@@ -92,6 +92,6 @@ The **REP** label in the top right corner, under your name, shows a four-digit n
 
 ---
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-01._
+_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

@@ -1,0 +1,116 @@
+# Aktualisieren und deinstallieren
+
+Wie sich die App aktualisiert, was sie in deinen Automobilista-2-Ordner schreibt und wie du jede einzelne dieser Dateien zurückbekommst.
+
+## Die App aktualisieren
+
+Die App sucht bei jedem Öffnen nach einer neuen Version. Gibt es eine, erscheint ein Feld mit der Überschrift **Update available**, der Versionsnummer, einer Liste **What's new** und zwei Knöpfen.
+
+**What's new** ist eine Schlagzeile pro Änderung, mit der Anzahl der Änderungen daneben. **Show the detail** klappt den Absatz unter jeder Schlagzeile auf, **Headlines only** faltet ihn wieder zusammen. Sind die Notizen einer Veröffentlichung nicht in dieser Form geschrieben, wird der Block einfach nicht gezeichnet, und der Rest des Feldes arbeitet wie gewohnt.
+
+**Later** legt das Feld weg, bis du die App das nächste Mal öffnest. Über einem bereits gestarteten Rennen erscheint es nie.
+
+Du kannst auch selbst danach suchen. **Settings** → **Updates** zeigt **Current version** und einen Knopf **Check for updates** und antwortet mit **You are up to date** oder mit der verfügbaren Version, gefolgt vom selben **What's new**-Block und einem Knopf **Install now**. Der Bildschirm mit dem Knopf **Play** schreibt die installierte Version unten links in die Ecke, mit derselben Statuszeile daneben.
+
+**Install now** lädt die Veröffentlichung herunter, zeigt dabei **Downloading…** mit einem Prozentwert, sagt dann **Restarting to apply the update…** und startet die App für dich neu. Geht etwas schief, lautet die Zeile **Update error** mit dem Grund, und es wird nichts installiert. Das Startfeld lässt dir danach nur noch **Later**; **Settings** → **Updates** macht aus seinem Knopf wieder **Check for updates**, und dort probierst du es erneut. Die App nimmt Updates ausschließlich aus offiziellen Veröffentlichungen, und genau das sagt die Zeile unter dieser Überschrift.
+
+Schließe Automobilista 2, bevor du eines installierst. Das Update schließt das Spiel nicht für dich und rührt deine KI-Dateien nicht an, aber die App startet sich zum Abschluss neu, und ein Spiel, das bereits läuft, behält die Version, mit der es gestartet ist. Die App formuliert es selbst so, wenn du dich an ein bereits geöffnetes Spiel hängen willst: *Windows only reads the overlay file when the game starts, so it has to be restarted.*
+
+## Was ein Update mit deiner Karriere macht
+
+Nichts. Karrieren, Profile, Einstellungen und Protokolle liegen in `%LOCALAPPDATA%\ZeroToApex`, und kein Update fasst diesen Ordner an. Ein Speicherstand aus einer älteren Version geht nach dem Aktualisieren mit seiner Schwierigkeit je Kategorie, seinem Wettermodus, seiner Gelbflaggen-Einstellung, seiner Telemetrie-Entscheidung und seinen Verträgen so auf, wie sie waren. Stammt deine Karriere aus einer Version, die ihre Dateien noch unter dem alten Ordnernamen abgelegt hat, findet die App sie trotzdem. Eine Karriere, die lose außerhalb des Speicherordners liegt, wird beim nächsten Start dort einsortiert, samt Saison- und Meisterschaftswertungen, und sie überschreibt dabei nie eine neuere, die schon dort liegt.
+
+Was ein Update sehr wohl ändert, sind die eigenen Daten des Mods: Kalender, Serien und die Liste der empfohlenen Lackierungen. Die App prüft diese Daten bei jedem Start und kopiert die neue Fassung hinein, wenn sie sich geändert hat, sodass sie beim ersten Start nach der Installation ankommt – also bei dem Neustart, den das Update ohnehin für dich macht.
+
+## Nach einem Update von Automobilista 2
+
+Zwei Dinge lohnen sich, wenn das Spiel selbst aktualisiert wird.
+
+Neue Autos und Strecken brauchen ihre Bilder. **Settings** → **Game assets** → **Regenerate**, was dir sagt, was es tun wird: *Regenerate after an AMS2 update to pick up new cars and tracks. Existing images are kept; only missing ones are created.*
+
+Hat der Mod das Spiel noch nicht eingeholt, bekommst du den Bildschirm **AMS2 version not supported**, der die Version nennt, die du hast, und die Versionen, die diese Mod-Version unterstützt, und der **Check for a mod update** sowie **Continue anyway (at your own risk)** anbietet. Nimm das Erste vor dem Zweiten.
+
+## Was der Mod in deinen Spielordner schreibt
+
+Drei Dinge, und sie kommen auf drei verschiedenen Wegen zurück.
+
+| Was | Wohin | Wer es zurücknimmt |
+|---|---|---|
+| KI-Startfelder für die Klassen, die du fährst | `UserData\CustomAIDrivers` | **Restore originals** und das Deinstallationsprogramm |
+| `dinput8.dll`, die Datei, über die das Spiel den Mod lädt | neben der ausführbaren Datei des Spiels | die App beim Schließen und das Deinstallationsprogramm |
+| Lackierungspakete, die du über **Skins** installiert hast | `Vehicles\Textures\CustomLiveries\Overrides` | niemand |
+
+Bevor der Mod ein Startfeld schreibt, legt er deine eigene Datei für diese Klasse zur Seite und behält sie. Eine Datei, die er nie überschrieben hat, gehört ihm nicht und bleibt, wo sie ist.
+
+`dinput8.dll` wird entfernt, wenn du die App schließt, Alt+F4 eingeschlossen, und beim nächsten Start aufgeräumt, falls die App abgeschossen statt geschlossen wurde. Windows löscht keine Datei, die das Spiel offen hält, also wartet die App bei laufendem Automobilista 2, bis sich das Spiel beendet, bevor sie sie entfernt; hält das Spiel länger durch als diese Wartezeit, erledigt es der nächste Start der App. Hattest du dort bereits eine eigene `dinput8.dll`, wird sie unter demselben Namen mit angehängtem `.ztobak` zur Seite gelegt und zurückgelegt, sobald die Kopie des Mods verschwindet.
+
+## Deine ursprünglichen KI-Dateien zurückholen
+
+Der Knopf sitzt auf dem Bildschirm mit **Play**, unten links in der Ecke, in derselben Zeile wie die Version: **Restore originals**. Er wird zu **Confirm restore** und **Cancel**, also zwei Klicks, weil er Dateien überschreibt. Wenn du mit dem Zeiger darauf gehst, siehst du die ganze Regel: *The career mod writes its own AI grids to UserData\CustomAIDrivers, backing up any file you already had. This restores your originals and removes the mod's files. Close AMS2 first; the mod will rewrite its grids next time you play.*
+
+Automobilista 2 muss geschlossen sein. Bei laufendem Spiel bekommst du **Close Automobilista 2 first — its files are in use while the game runs.** und es wird nichts angefasst. Kann die App nicht feststellen, ob das Spiel läuft, verweigert sie auf dieselbe Weise und zeigt stattdessen den aufgetretenen Fehler: Geschlossen ist der einzige Zustand, in dem sie handelt. Der Knopf ist außerdem ausgegraut, während die App das Spiel startet oder noch verbindet – lass diesen Bildschirm also erst zur Ruhe kommen.
+
+Wenn es klappt, antwortet er **Done — {n} of your files restored, {n} mod files removed.** Das sind zwei verschiedene Zahlen. Wiederhergestellt heißt: deine eigenen Dateien zurückgelegt. Entfernt heißt: die Startfelder des Mods in Klassen, in denen du nie eine eigene Datei hattest. Ist die erste Zahl kleiner, als du erwartet hast, ist das so gewollt: Er gibt nur zurück, was er genommen hat.
+
+Die Wiederherstellung hält bis zum nächsten Start. Ein Druck auf **Play** schreibt die Startfelder des Mods vor dem Spielstart erneut, die namentlichen Rivalen kommen also zurück und deine Dateien gehen wieder zur Seite. Wenn du willst, dass dieser Ordner dauerhaft in Ruhe gelassen wird, deinstalliere, oder starte das Spiel nicht mehr aus der App.
+
+Der Knopf fasst genau diesen einen Ordner an und sonst nichts. `dinput8.dll` gehört nicht dazu und verschwindet, wenn du die App schließt.
+
+Beide Zahlen landen im Protokoll, unter **Settings** → **Support** → **View log**, sodass du hinterher nachsehen kannst, dass es gelaufen ist.
+
+**No configuration found — complete the first-run wizard first.** heißt, dass die App nicht weiß, wo Automobilista 2 installiert ist. Schließe den Willkommensassistenten ab, mit dem sich die App öffnet, wenn sie keine Konfiguration hat, und versuche es erneut.
+
+## Deinstallieren
+
+Deinstalliere **Zero to Apex** über Windows, so wie du alles andere deinstallierst.
+
+Seine Bestätigungsseite trägt ein eigenes Kästchen, **Delete the application data**, und es ist zu Beginn nicht angehakt.
+
+- Nicht angehakt bleibt `%LOCALAPPDATA%\ZeroToApex` mit deinen Karrieren, Profilen, Einstellungen und Protokollen liegen, wo es ist. Installiere die App später erneut, und sie nimmt sie direkt wieder auf.
+- Angehakt wird dieser Ordner gelöscht, Karrieren eingeschlossen. Die App bewahrt nirgendwo sonst eine Kopie auf. Im Zweifel kopierst du den Ordner vorher woanders hin.
+
+Danach räumt es den Spielordner auf, und dabei redet es mit dir:
+
+1. Wenn Automobilista 2 offen ist: *Automobilista 2 is running and must be closed to restore your AI files and remove dinput8.dll from the game folder. Anything you have on track will be lost. Click OK to close it, or Cancel to stop the uninstall.* Ein Abbruch stoppt die Deinstallation, ohne dass etwas geändert wurde.
+2. Wenn das Schließen nicht griff: *Could not confirm Automobilista 2 was closed. If it is still running, the next step may offer a retry.*
+3. Es stellt die KI-Dateien genauso wieder her wie der Knopf und nimmt `dinput8.dll` wieder aus dem Spielordner heraus.
+4. Wenn diese Datei noch gesperrt ist: *dinput8.dll may still be in use, or the restore step failed to run. Close Automobilista 2 and retry, or cancel and remove it by hand later.* Wiederhole, sobald das Spiel wirklich weg ist.
+5. Wenn sonst etwas schiefging: *Cleanup finished with warnings (code N). If Automobilista 2 misbehaves, check for a leftover dinput8.dll in the game folder.* Die Deinstallation läuft trotzdem zu Ende. Die Zahl lohnt sich in einem Fehlerbericht.
+
+Deine Daten werden zuletzt gelöscht, nach diesem Aufräumen. Brichst du bei einer der ersten beiden Abfragen ab, hört die Deinstallation dort auf, ohne dass etwas geändert wurde und ohne dass deine Karrieren angetastet werden. Brichst du bei der Abfrage zur gesperrten Datei ab, läuft die Deinstallation stattdessen bis zum Ende durch: Die Datei bleibt im Spielordner liegen, damit du sie von Hand löschst, und ein angehaktes **Delete the application data** nimmt trotzdem deine Daten mit.
+
+## Was nach der Deinstallation zurückbleibt
+
+Deine Lackierungen. Der Reiter **Skins** installiert Pakete in Automobilista 2 selbst, einen Ordner pro Auto unter `Vehicles\Textures\CustomLiveries\Overrides`, und das ist Spielinhalt und kein Mod-Inhalt: Das Spiel liest diese Lackierungen, ob dieser Mod installiert ist oder nicht, Pakete aus anderen Quellen liegen am selben Ort, und den Ordner leerzuräumen würde die Arbeit anderer Leute mitnehmen. Deshalb öffnet das Deinstallationsprogramm ihn nie. Um eine Lackierung loszuwerden, schließt du das Spiel, löschst den Fahrzeugordner, den du nicht mehr willst, und startest AMS2 wieder.
+
+Deine Anzeigeeinstellung. Wenn du den Willkommensassistenten mit **Fix it for me** das Spiel auf randlos hast stellen lassen, ging diese Änderung in die spieleigene Anzeigekonfiguration, und die Deinstallation macht sie nicht rückgängig. Eine Kopie der Datei im Zustand vor der Änderung liegt daneben. Stelle den Fenstermodus, den du willst, in den Videoeinstellungen des Spiels ein.
+
+Deine eigenen KI-Dateien, worum es beim Wiederherstellungsschritt ja gerade geht. Nach einer Deinstallation enthält dieser Ordner das, was du hineingelegt hast, und nichts sonst.
+
+## Wenn etwas seltsam aussieht
+
+- **„Ich habe deinstalliert und die Skins des Mods sind immer noch im Spiel"** – das sind Lackierungen, die du in Automobilista 2 installiert hast, keine Mod-Dateien, und das Deinstallationsprogramm lässt den Lackierungsordner des Spiels absichtlich in Ruhe. Schließe das Spiel und lösche unter `Vehicles\Textures\CustomLiveries\Overrides` die Fahrzeugordner, die du nicht mehr willst.
+- **„Restore originals sagt, ich solle AMS2 schließen, und das Spiel ist geschlossen"** – ein zurückgebliebener Prozess zählt auch. Suche im Task-Manager nach AMS2AVX.exe und versuche es erneut. Ist die Meldung ein unbekannter Fehler statt dieser Zeile, ist die Prüfung selbst gescheitert und es wurde nichts angefasst, was so gewollt ist.
+- **„Ich habe meine Dateien wiederhergestellt und die Fahrer des Mods stehen wieder im Feld"** – **Play** schreibt die Startfelder vor jedem Start neu. Die Wiederherstellung hält bis dahin.
+- **„Die Wiederherstellung hat weniger Dateien zurückgelegt, als im Ordner liegen"** – sie gibt nur Dateien zurück, die sie zur Seite gelegt hat. Der Rest wurde nie überschrieben.
+- **„Ich habe deinstalliert und das Spiel verhält sich weiter, als wäre der Mod da"** – eine `dinput8.dll`, die im Spielordner liegen geblieben ist, und genau darauf zielt die Aufräumwarnung. Lösche sie bei geschlossenem Spiel. Hattest du eine eigene, liegt ihre Kopie mit angehängtem `.ztobak` daneben; nimm die Endung weg, um sie zurückzulegen.
+- **„Ich habe aktualisiert und ein Kalender oder eine Serie sieht immer noch aus wie vorher"** – die neuen Daten kommen beim ersten Start der App nach dem Update an. Schließe die App vollständig, öffne sie wieder und starte danach AMS2 neu, damit es die Startfelder erneut liest.
+- **„Das Update-Feld kommt immer wieder"** – **Later** blendet es nur für diese Sitzung aus, nicht dauerhaft.
+- **„Ich habe Delete the application data angehakt und will meine Karriere zurück"** – nirgendwo wurde eine Kopie aufbewahrt. Wenn du noch eine ältere `career.sav` hast, holt sie **Import existing save** im Willkommensassistenten herein.
+
+## Siehe auch
+
+- [[Installing]]
+- [[Where-Your-Save-Lives]]
+- [[Requirements-And-Compatibility]]
+- [[Skins-And-Liveries]]
+- [[Rivals-And-Grids]]
+- [[Versions-And-Updates]]
+- [[Troubleshooting]]
+
+---
+
+_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Automatic adaptation of the English original. Corrections welcome on Discord._
+
+_This wiki is regenerated from the app itself; edits made here are overwritten._

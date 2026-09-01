@@ -8,7 +8,7 @@ A new career starts with 20,000. A career created in **Sandbox** mode starts wit
 
 The top bar carries it on every screen, as a pill: **₡ 20,000**. It refreshes on its own a few seconds after anything charges you, and immediately after any button you press, so a car you just bought or a card you just signed shows up there without leaving the screen.
 
-Right of the pill, past the window buttons, sits your name with the label **REP** and a four-digit number under it. **That number is not money, and it is not your reputation points either: it is your Rating.** The label is in the wrong place and it will be corrected. Your reputation points are the small number in **Market**, under **REPUTATION**. [[Glossary]] takes the two apart properly.
+Right of the pill, past the window buttons, sits your name with the label **REP** and a four-digit number under it. **That number is not money, and it is not your reputation points either: it is your Rating.** The label is in the wrong place and it will be corrected. Your reputation points are the small number in **Paddock** → **OPPORTUNITIES**, under **REPUTATION**. [[Glossary]] takes the two apart properly.
 
 | Where | What it shows |
 |---|---|
@@ -166,6 +166,6 @@ Ways back up:
 
 ---
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-01._
+_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

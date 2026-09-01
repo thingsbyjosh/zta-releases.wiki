@@ -57,7 +57,7 @@ When a renewal carries money, a gold figure sits on the right: **+₡ n/race**. 
 
 Below it are three buttons — **Renew**, **New objectives**, **Decline** — and **Renew** is greyed out when nothing has been offered. **Confirm and advance** stays disabled until you pick one of the three.
 
-None of the three signs anything. **New objectives** closes the screen and switches you to the **Market** tab. **Renew** and **Decline** just close the screen. The renewal itself is answered from its mail in **Inbox**, and the mail says so: *This offer is between you and us; it never goes through the market.* Press **Accept the offer** there and it is signed.
+None of the three signs anything. **New objectives** closes the screen and switches you to **Paddock** → **OPPORTUNITIES**. **Renew** and **Decline** just close the screen. The renewal itself is answered from its mail in **Inbox**, and the mail says so: *This offer is between you and us; it never goes through the market.* Press **Accept the offer** there and it is signed.
 
 When a renewal is on the table you also get **Go to next event of this championship**, which opens the ordinary jump dialog aimed at that series. With no renewal, no button. If that series has nothing ahead of you, the line beside it reads **There's no race ahead to jump to right now.**
 
@@ -130,6 +130,6 @@ When that happens a banner appears: **The grids on track are out of date** — *
 
 ---
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-01._
+_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

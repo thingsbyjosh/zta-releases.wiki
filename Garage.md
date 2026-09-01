@@ -103,6 +103,6 @@ The same filter applies on the pre-race screen, so a car missing here is missing
 
 ---
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-01._
+_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._
