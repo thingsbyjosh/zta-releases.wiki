@@ -54,6 +54,8 @@ Quando funciona, ele responde **Done — {n} of your files restored, {n} mod fil
 
 A restauração vale até a próxima abertura. Apertar **Play** escreve os grids do mod de novo antes de o jogo iniciar, então os rivais com nome voltam e os seus arquivos vão de novo para o lado. Se você quer aquela pasta em paz para sempre, desinstale ou pare de abrir o jogo pelo app.
 
+Se você prefere olhar com os seus próprios olhos, as cópias estão nessa mesma pasta, ao lado dos arquivos de onde saíram: o seu original mantém o nome que tinha, com `.careerbak` no fim. Procurar por essa palavra dentro da pasta encontra todos os arquivos que o mod pôs de lado. Pôr um de volta na mão é fechar o jogo, apagar a versão do mod e tirar esse pedaço do nome — o botão faz exatamente isso, com todos de uma vez.
+
 O botão mexe naquela pasta e em mais nada. O `dinput8.dll` não faz parte disso, e sai quando você fecha o app.
 
 As duas contagens vão para o registro, em **Settings** → **Support** → **View log**, então dá para conferir depois que a operação rodou.

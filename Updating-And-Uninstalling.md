@@ -54,6 +54,8 @@ When it works it answers **Done — {n} of your files restored, {n} mod files re
 
 The restore holds until the next launch. Pressing **Play** writes the mod's grids again before the game starts, so the named rivals come back and your files go aside again. If you want that folder left alone for good, uninstall, or stop launching the game from the app.
 
+If you would rather look for yourself, the backups are in that same folder, beside the files they came from: your original keeps its own name with `.careerbak` on the end. Searching the folder for that word finds every file the mod set aside. Putting one back by hand is a matter of closing the game, deleting the mod's version and taking the suffix off — the button does exactly that for all of them at once.
+
 The button touches that one folder and nothing else. `dinput8.dll` is not part of it, and goes when you close the app.
 
 Both counts go into the log, at **Settings** → **Support** → **View log**, so you can check afterwards that it ran.

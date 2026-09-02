@@ -54,6 +54,8 @@ Wenn es klappt, antwortet er **Done — {n} of your files restored, {n} mod file
 
 Die Wiederherstellung hält bis zum nächsten Start. Ein Druck auf **Play** schreibt die Startfelder des Mods vor dem Spielstart erneut, die namentlichen Rivalen kommen also zurück und deine Dateien gehen wieder zur Seite. Wenn du willst, dass dieser Ordner dauerhaft in Ruhe gelassen wird, deinstalliere, oder starte das Spiel nicht mehr aus der App.
 
+Willst du lieber selbst nachsehen: Die Sicherungen liegen in genau diesem Ordner, direkt neben den Dateien, aus denen sie stammen. Deine ursprüngliche Datei behält ihren eigenen Namen, mit angehängtem `.careerbak`. Suchst du im Ordner nach diesem Wort, findest du jede Datei, die der Mod zur Seite gelegt hat. Eine davon von Hand zurückzulegen heißt: das Spiel schließen, die Fassung des Mods löschen und die Endung wegnehmen – der Knopf macht genau das, für alle auf einmal.
+
 Der Knopf fasst genau diesen einen Ordner an und sonst nichts. `dinput8.dll` gehört nicht dazu und verschwindet, wenn du die App schließt.
 
 Beide Zahlen landen im Protokoll, unter **Settings** → **Support** → **View log**, sodass du hinterher nachsehen kannst, dass es gelaufen ist.

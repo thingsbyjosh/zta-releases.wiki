@@ -54,6 +54,8 @@ Cuando funciona responde **Listo: {n} archivos tuyos restaurados, {n} archivos d
 
 La restauración aguanta hasta el siguiente lanzamiento. Pulsar **Jugar** vuelve a escribir las parrillas del mod antes de arrancar el juego, así que los rivales con nombre vuelven y tus archivos se apartan otra vez. Si quieres que esa carpeta quede en paz para siempre, desinstala, o deja de lanzar el juego desde la app.
 
+Si prefieres mirarlo tú mismo, las copias están en esa misma carpeta, al lado de los archivos de los que salieron: tu original conserva su propio nombre con `.careerbak` al final. Buscar esa palabra en la carpeta saca todos los archivos que apartó el mod. Devolver uno a su sitio a mano es cerrar el juego, borrar la versión del mod y quitarle esa terminación; el botón hace exactamente eso con todos de una vez.
+
 El botón toca esa única carpeta y nada más. `dinput8.dll` no forma parte de esto, y se va cuando cierras la app.
 
 Las dos cuentas quedan anotadas en el registro, en **Ajustes** → **Soporte** → **Ver registro**, para que puedas comprobar después que se ejecutó.

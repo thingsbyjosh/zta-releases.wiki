@@ -54,6 +54,8 @@ Quand cela fonctionne, il répond **Done — {n} of your files restored, {n} mod
 
 La restauration tient jusqu'au lancement suivant. Appuyer sur **Play** réécrit les grilles du mod avant le démarrage du jeu : les rivaux nommés reviennent et vos fichiers repartent de côté. Si vous voulez qu'on laisse ce dossier tranquille pour de bon, désinstallez, ou cessez de lancer le jeu depuis l'application.
 
+Si vous préférez aller voir par vous-même, les sauvegardes sont dans ce même dossier, à côté des fichiers dont elles proviennent : votre original garde son propre nom avec `.careerbak` à la fin. Chercher ce mot dans le dossier fait apparaître tous les fichiers que le mod a mis de côté. En remettre un à la main revient à fermer le jeu, supprimer la version du mod et retirer cette terminaison — le bouton ne fait rien d'autre, pour tous à la fois.
+
 Le bouton ne touche qu'à ce dossier-là, et à rien d'autre. `dinput8.dll` n'en fait pas partie, et s'en va quand vous fermez l'application.
 
 Les deux décomptes vont dans le journal, à **Settings** → **Support** → **View log**, ce qui vous permet de vérifier après coup que l'opération a bien eu lieu.

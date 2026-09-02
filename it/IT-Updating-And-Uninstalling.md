@@ -54,6 +54,8 @@ Quando funziona risponde **Done — {n} of your files restored, {n} mod files re
 
 Il ripristino regge fino al lancio successivo. Premere **Play** riscrive le griglie del mod prima che il gioco parta, quindi i rivali con nome tornano e i tuoi file vanno di nuovo da parte. Se vuoi quella cartella lasciata in pace per sempre, disinstalla, oppure smetti di avviare il gioco dall'app.
 
+Se preferisci andare a vedere di persona, le copie di sicurezza stanno in quella stessa cartella, accanto ai file da cui vengono: il tuo originale tiene il suo nome con `.careerbak` in coda. Cercare quella parola dentro la cartella tira fuori ogni file che il mod ha messo da parte. Rimetterne a posto uno a mano vuol dire chiudere il gioco, cancellare la versione del mod e togliere il suffisso — il pulsante fa esattamente questo, per tutti in una volta.
+
 Il pulsante tocca quell'unica cartella e nient'altro. `dinput8.dll` non ne fa parte, e se ne va quando chiudi l'app.
 
 Entrambi i conteggi finiscono nel registro, in **Settings** → **Support** → **View log**, così puoi verificare a posteriori che sia stato eseguito.
