@@ -100,6 +100,8 @@ Una volta agganciato, quando l'app mostra le sue schede, guarda l'angolo in alto
 
 ---
 
+[English](Installing) · [Español](ES-Installing) · **Italiano** · [Deutsch](DE-Installing) · [Français](FR-Installing) · [Русский](RU-Installing) · [한국어](KO-Installing)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

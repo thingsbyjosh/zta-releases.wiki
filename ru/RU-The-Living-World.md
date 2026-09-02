@@ -166,6 +166,8 @@ AMS2 читает свои решётки один раз, при старте. 
 
 ---
 
+[English](The-Living-World) · [Español](ES-The-Living-World) · [Italiano](IT-The-Living-World) · [Deutsch](DE-The-Living-World) · [Français](FR-The-Living-World) · **Русский** · [한국어](KO-The-Living-World)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

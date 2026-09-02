@@ -141,6 +141,8 @@ I ricordi d'epoca ignorano tutti e quattro. Un campionato precedente al 2000 ti 
 
 ---
 
+[English](Series-And-Eras) · [Español](ES-Series-And-Eras) · **Italiano** · [Deutsch](DE-Series-And-Eras) · [Français](FR-Series-And-Eras) · [Русский](RU-Series-And-Eras) · [한국어](KO-Series-And-Eras)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

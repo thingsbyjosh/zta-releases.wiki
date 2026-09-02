@@ -231,6 +231,8 @@ Donc : fermez AMS2, puis ouvrez et fermez l'application une fois, puis démarrez
 
 ---
 
+[English](Troubleshooting) · [Español](ES-Troubleshooting) · [Italiano](IT-Troubleshooting) · [Deutsch](DE-Troubleshooting) · **Français** · [Русский](RU-Troubleshooting) · [한국어](KO-Troubleshooting)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

@@ -148,6 +148,8 @@ AI는 그 클래스의 내 적응형 수치로 돌아갑니다. 같은 카테고
 
 ---
 
+[English](Special-Events) · [Español](ES-Special-Events) · [Italiano](IT-Special-Events) · [Deutsch](DE-Special-Events) · [Français](FR-Special-Events) · [Русский](RU-Special-Events) · **한국어**
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

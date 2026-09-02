@@ -130,6 +130,8 @@ El mod compara la parrilla real con la que escribió, en pista, en cada carrera.
 
 ---
 
+[English](Rivals-And-Grids) · **Español** · [Italiano](IT-Rivals-And-Grids) · [Deutsch](DE-Rivals-And-Grids) · [Français](FR-Rivals-And-Grids) · [Русский](RU-Rivals-And-Grids) · [한국어](KO-Rivals-And-Grids)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 

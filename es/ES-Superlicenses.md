@@ -114,6 +114,8 @@ Lo que no hace es meterte en un coche. Los tres campeonatos son **L7 · Oficial*
 
 ---
 
+[English](Superlicenses) · **Español** · [Italiano](IT-Superlicenses) · [Deutsch](DE-Superlicenses) · [Français](FR-Superlicenses) · [Русский](RU-Superlicenses) · [한국어](KO-Superlicenses)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 

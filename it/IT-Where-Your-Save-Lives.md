@@ -99,6 +99,8 @@ Se sei qui da prima del cambio di nome, `AMS2Career` nello stesso posto è quell
 
 ---
 
+[English](Where-Your-Save-Lives) · [Español](ES-Where-Your-Save-Lives) · **Italiano** · [Deutsch](DE-Where-Your-Save-Lives) · [Français](FR-Where-Your-Save-Lives) · [Русский](RU-Where-Your-Save-Lives) · [한국어](KO-Where-Your-Save-Lives)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

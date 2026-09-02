@@ -154,6 +154,8 @@ Si algo no se ha podido aplicar, el panel se convierte en **REVISA LA CONFIGURAC
 
 ---
 
+[English](Weather-And-Race-Format) · **Español** · [Italiano](IT-Weather-And-Race-Format) · [Deutsch](DE-Weather-And-Race-Format) · [Français](FR-Weather-And-Race-Format) · [Русский](RU-Weather-And-Race-Format) · [한국어](KO-Weather-And-Race-Format)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 

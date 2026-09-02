@@ -100,6 +100,8 @@ Il livello di una serie non è solo un cancello. È lui a fissare i soldi: quote
 
 ---
 
+[English](The-Ladder-And-Series-Access) · [Español](ES-The-Ladder-And-Series-Access) · **Italiano** · [Deutsch](DE-The-Ladder-And-Series-Access) · [Français](FR-The-Ladder-And-Series-Access) · [Русский](RU-The-Ladder-And-Series-Access) · [한국어](KO-The-Ladder-And-Series-Access)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

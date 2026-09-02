@@ -103,6 +103,8 @@
 
 ---
 
+[English](Garage) · [Español](ES-Garage) · [Italiano](IT-Garage) · [Deutsch](DE-Garage) · [Français](FR-Garage) · **Русский** · [한국어](KO-Garage)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

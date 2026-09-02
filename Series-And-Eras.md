@@ -141,6 +141,8 @@ Era memories ignore all four. A pre-2000 championship asks you to own one of its
 
 ---
 
+**English** · [Español](ES-Series-And-Eras) · [Italiano](IT-Series-And-Eras) · [Deutsch](DE-Series-And-Eras) · [Français](FR-Series-And-Eras) · [Русский](RU-Series-And-Eras) · [한국어](KO-Series-And-Eras)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

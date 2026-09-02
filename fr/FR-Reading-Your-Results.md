@@ -140,6 +140,8 @@ Une pénalité ne rend pas non plus une course sale à elle seule. La ligne **Cl
 
 ---
 
+[English](Reading-Your-Results) · [Español](ES-Reading-Your-Results) · [Italiano](IT-Reading-Your-Results) · [Deutsch](DE-Reading-Your-Results) · **Français** · [Русский](RU-Reading-Your-Results) · [한국어](KO-Reading-Your-Results)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

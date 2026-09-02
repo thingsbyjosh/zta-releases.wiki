@@ -94,6 +94,8 @@ Zero to Apex работает внутри Automobilista 2. Пока эти дв
 
 ---
 
+[English](Linking-With-AMS2) · [Español](ES-Linking-With-AMS2) · [Italiano](IT-Linking-With-AMS2) · [Deutsch](DE-Linking-With-AMS2) · [Français](FR-Linking-With-AMS2) · **Русский** · [한국어](KO-Linking-With-AMS2)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

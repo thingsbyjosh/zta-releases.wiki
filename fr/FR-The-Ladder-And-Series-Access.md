@@ -100,6 +100,8 @@ Le niveau d'une série n'est pas qu'une barrière. Il ancre l'argent : droits d'
 
 ---
 
+[English](The-Ladder-And-Series-Access) · [Español](ES-The-Ladder-And-Series-Access) · [Italiano](IT-The-Ladder-And-Series-Access) · [Deutsch](DE-The-Ladder-And-Series-Access) · **Français** · [Русский](RU-The-Ladder-And-Series-Access) · [한국어](KO-The-Ladder-And-Series-Access)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

@@ -127,6 +127,8 @@
 
 ---
 
+[English](The-Driver-Market) · [Español](ES-The-Driver-Market) · [Italiano](IT-The-Driver-Market) · [Deutsch](DE-The-Driver-Market) · [Français](FR-The-Driver-Market) · [Русский](RU-The-Driver-Market) · **한국어**
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

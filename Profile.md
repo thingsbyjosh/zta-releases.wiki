@@ -140,6 +140,8 @@ The dropdown filters the table by series. **All series** is the default, and the
 
 ---
 
+**English** · [Español](ES-Profile) · [Italiano](IT-Profile) · [Deutsch](DE-Profile) · [Français](FR-Profile) · [Русский](RU-Profile) · [한국어](KO-Profile)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

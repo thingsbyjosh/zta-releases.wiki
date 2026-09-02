@@ -100,6 +100,8 @@ En esta pantalla, como en todas, la esquina superior derecha muestra tu nombre c
 
 ---
 
+[English](Times) · **Español** · [Italiano](IT-Times) · [Deutsch](DE-Times) · [Français](FR-Times) · [Русский](RU-Times) · [한국어](KO-Times)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 

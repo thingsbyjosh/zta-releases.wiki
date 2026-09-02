@@ -74,6 +74,8 @@ Automobilista 2에서 돌아가는 것은 진짜 레이스이고, 다만 짧습�
 
 ---
 
+[English](Tryouts) · [Español](ES-Tryouts) · [Italiano](IT-Tryouts) · [Deutsch](DE-Tryouts) · [Français](FR-Tryouts) · [Русский](RU-Tryouts) · **한국어**
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

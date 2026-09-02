@@ -1,3 +1,7 @@
+[English](Home) · [Español](ES-Home) · **Italiano** · [Deutsch](DE-Home) · [Français](FR-Home) · [Русский](RU-Home) · [한국어](KO-Home)
+
+---
+
 **Start here**
 
 - [[IT-Home]]

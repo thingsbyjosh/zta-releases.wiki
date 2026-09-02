@@ -130,6 +130,8 @@ Automobilista 2 привязывает каждого пилота к машин
 
 ---
 
+[English](Rivals-And-Grids) · [Español](ES-Rivals-And-Grids) · [Italiano](IT-Rivals-And-Grids) · [Deutsch](DE-Rivals-And-Grids) · [Français](FR-Rivals-And-Grids) · **Русский** · [한국어](KO-Rivals-And-Grids)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

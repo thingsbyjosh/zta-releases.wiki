@@ -92,6 +92,8 @@
 
 ---
 
+[English](Card-Shop) · [Español](ES-Card-Shop) · [Italiano](IT-Card-Shop) · [Deutsch](DE-Card-Shop) · [Français](FR-Card-Shop) · **Русский** · [한국어](KO-Card-Shop)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

@@ -157,6 +157,8 @@ Cuando reportes algo, los archivos que hay que adjuntar son los que están detr�
 
 ---
 
+[English](FAQ) · **Español** · [Italiano](IT-FAQ) · [Deutsch](DE-FAQ) · [Français](FR-FAQ) · [Русский](RU-FAQ) · [한국어](KO-FAQ)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 

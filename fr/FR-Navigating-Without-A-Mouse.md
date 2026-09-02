@@ -108,6 +108,8 @@ Il y a un moment où il ne faut surtout pas basculer à la main. Tant que l'aver
 
 ---
 
+[English](Navigating-Without-A-Mouse) · [Español](ES-Navigating-Without-A-Mouse) · [Italiano](IT-Navigating-Without-A-Mouse) · [Deutsch](DE-Navigating-Without-A-Mouse) · **Français** · [Русский](RU-Navigating-Without-A-Mouse) · [한국어](KO-Navigating-Without-A-Mouse)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

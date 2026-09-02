@@ -92,6 +92,8 @@
 
 ---
 
+[English](Versions-And-Updates) · [Español](ES-Versions-And-Updates) · [Italiano](IT-Versions-And-Updates) · [Deutsch](DE-Versions-And-Updates) · [Français](FR-Versions-And-Updates) · **Русский** · [한국어](KO-Versions-And-Updates)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

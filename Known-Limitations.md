@@ -151,6 +151,8 @@ Until then, read that corner as your Rating. Your reputation points are the two-
 
 ---
 
+**English** · [Español](ES-Known-Limitations) · [Italiano](IT-Known-Limitations) · [Deutsch](DE-Known-Limitations) · [Français](FR-Known-Limitations) · [Русский](RU-Known-Limitations) · [한국어](KO-Known-Limitations)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

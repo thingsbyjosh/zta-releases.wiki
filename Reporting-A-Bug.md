@@ -102,6 +102,8 @@ Sharing race data is a different thing. **Settings** → **Send race data** send
 
 ---
 
+**English** · [Español](ES-Reporting-A-Bug) · [Italiano](IT-Reporting-A-Bug) · [Deutsch](DE-Reporting-A-Bug) · [Français](FR-Reporting-A-Bug) · [Русский](RU-Reporting-A-Bug) · [한국어](KO-Reporting-A-Bug)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

@@ -132,6 +132,8 @@ VR로 들어가게 해 주는 쪽은 **Game launch mode**(게임을 어떤 방�
 
 ---
 
+[English](Playing-In-VR) · [Español](ES-Playing-In-VR) · [Italiano](IT-Playing-In-VR) · [Deutsch](DE-Playing-In-VR) · [Français](FR-Playing-In-VR) · [Русский](RU-Playing-In-VR) · **한국어**
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

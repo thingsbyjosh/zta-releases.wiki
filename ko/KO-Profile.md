@@ -140,6 +140,8 @@ Rating 패널 아래의 선 그래프는 레이스별 Rating입니다. 왼쪽이
 
 ---
 
+[English](Profile) · [Español](ES-Profile) · [Italiano](IT-Profile) · [Deutsch](DE-Profile) · [Français](FR-Profile) · [Русский](RU-Profile) · **한국어**
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

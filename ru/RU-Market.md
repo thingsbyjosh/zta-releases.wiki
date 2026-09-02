@@ -163,6 +163,8 @@
 
 ---
 
+[English](Market) · [Español](ES-Market) · [Italiano](IT-Market) · [Deutsch](DE-Market) · [Français](FR-Market) · **Русский** · [한국어](KO-Market)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

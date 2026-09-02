@@ -85,6 +85,8 @@ Die obere Leiste trägt das Spiegelbild desselben Fehlers. Unter deinem Namen dr
 
 ---
 
+[English](Tree) · [Español](ES-Tree) · [Italiano](IT-Tree) · **Deutsch** · [Français](FR-Tree) · [Русский](RU-Tree) · [한국어](KO-Tree)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

@@ -145,6 +145,8 @@ Red, with a reason where the tick would be:
 
 ---
 
+**English** · [Español](ES-Negotiation) · [Italiano](IT-Negotiation) · [Deutsch](DE-Negotiation) · [Français](FR-Negotiation) · [Русский](RU-Negotiation) · [한국어](KO-Negotiation)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

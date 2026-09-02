@@ -136,6 +136,8 @@ Il pannello è una copia della finestra dell'app, quindi si porta dietro la barr
 
 ---
 
+[English](VR-Troubleshooting) · [Español](ES-VR-Troubleshooting) · **Italiano** · [Deutsch](DE-VR-Troubleshooting) · [Français](FR-VR-Troubleshooting) · [Русский](RU-VR-Troubleshooting) · [한국어](KO-VR-Troubleshooting)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

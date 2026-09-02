@@ -139,6 +139,8 @@ Una cuota por carrera sale del premio de carrera, y las cartas nunca pueden deja
 
 ---
 
+[English](Sponsors) · **Español** · [Italiano](IT-Sponsors) · [Deutsch](DE-Sponsors) · [Français](FR-Sponsors) · [Русский](RU-Sponsors) · [한국어](KO-Sponsors)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 

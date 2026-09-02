@@ -130,6 +130,8 @@ Cuando pasa, aparece un aviso: **Las parrillas en pista están desfasadas** —*
 
 ---
 
+[English](Season-Rollover) · **Español** · [Italiano](IT-Season-Rollover) · [Deutsch](DE-Season-Rollover) · [Français](FR-Season-Rollover) · [Русский](RU-Season-Rollover) · [한국어](KO-Season-Rollover)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 

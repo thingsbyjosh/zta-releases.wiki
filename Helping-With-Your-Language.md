@@ -110,6 +110,8 @@ Send the screen it is on, which language you were in, and a screenshot. For a me
 
 ---
 
+**English** · [Español](ES-Helping-With-Your-Language) · [Italiano](IT-Helping-With-Your-Language) · [Deutsch](DE-Helping-With-Your-Language) · [Français](FR-Helping-With-Your-Language) · [Русский](RU-Helping-With-Your-Language) · [한국어](KO-Helping-With-Your-Language)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

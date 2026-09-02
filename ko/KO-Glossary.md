@@ -256,6 +256,8 @@ XP가 이 값을 올립니다. 내리는 것은 없습니다.
 
 ---
 
+[English](Glossary) · [Español](ES-Glossary) · [Italiano](IT-Glossary) · [Deutsch](DE-Glossary) · [Français](FR-Glossary) · [Русский](RU-Glossary) · **한국어**
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

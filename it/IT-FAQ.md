@@ -157,6 +157,8 @@ Quando segnali qualcosa, i file da allegare sono quelli dietro a **Settings** �
 
 ---
 
+[English](FAQ) · [Español](ES-FAQ) · **Italiano** · [Deutsch](DE-FAQ) · [Français](FR-FAQ) · [Русский](RU-FAQ) · [한국어](KO-FAQ)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

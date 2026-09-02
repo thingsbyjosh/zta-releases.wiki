@@ -140,6 +140,8 @@ Le menu déroulant filtre le tableau par série. **All series** est la valeur pa
 
 ---
 
+[English](Profile) · [Español](ES-Profile) · [Italiano](IT-Profile) · [Deutsch](DE-Profile) · **Français** · [Русский](RU-Profile) · [한국어](KO-Profile)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

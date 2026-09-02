@@ -168,6 +168,8 @@ I movimenti veri del tuo mondo arrivano per posta, e fanno i nomi:
 
 ---
 
+[English](The-Living-World) · [Español](ES-The-Living-World) · **Italiano** · [Deutsch](DE-The-Living-World) · [Français](FR-The-Living-World) · [Русский](RU-The-Living-World) · [한국어](KO-The-Living-World)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

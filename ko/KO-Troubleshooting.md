@@ -231,6 +231,8 @@ Automobilista 2는 리버리 이름으로 각 AI 드라이버를 차에 붙입�
 
 ---
 
+[English](Troubleshooting) · [Español](ES-Troubleshooting) · [Italiano](IT-Troubleshooting) · [Deutsch](DE-Troubleshooting) · [Français](FR-Troubleshooting) · [Русский](RU-Troubleshooting) · **한국어**
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

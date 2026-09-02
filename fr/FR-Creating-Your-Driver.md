@@ -111,6 +111,8 @@ Il n'y a ni lettres accentuées ni Ñ dessus, et c'est délibéré. Si votre nom
 
 ---
 
+[English](Creating-Your-Driver) · [Español](ES-Creating-Your-Driver) · [Italiano](IT-Creating-Your-Driver) · [Deutsch](DE-Creating-Your-Driver) · **Français** · [Русский](RU-Creating-Your-Driver) · [한국어](KO-Creating-Your-Driver)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

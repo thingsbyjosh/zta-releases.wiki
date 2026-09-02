@@ -122,6 +122,8 @@ Automobilista 2는 시작할 때 리버리를 읽고, 모드도 마찬가지입�
 
 ---
 
+[English](Skins) · [Español](ES-Skins) · [Italiano](IT-Skins) · [Deutsch](DE-Skins) · [Français](FR-Skins) · [Русский](RU-Skins) · **한국어**
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

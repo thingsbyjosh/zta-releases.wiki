@@ -85,6 +85,8 @@ La barra superior lleva el mismo error en espejo. Bajo tu nombre la app escribe 
 
 ---
 
+[English](Tree) · **Español** · [Italiano](IT-Tree) · [Deutsch](DE-Tree) · [Français](FR-Tree) · [Русский](RU-Tree) · [한국어](KO-Tree)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 

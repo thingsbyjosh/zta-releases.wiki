@@ -151,6 +151,8 @@ AMS2 должна работать в режиме окна без рамки; �
 
 ---
 
+[English](Known-Limitations) · [Español](ES-Known-Limitations) · [Italiano](IT-Known-Limitations) · [Deutsch](DE-Known-Limitations) · [Français](FR-Known-Limitations) · **Русский** · [한국어](KO-Known-Limitations)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

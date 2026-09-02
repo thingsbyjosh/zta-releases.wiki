@@ -166,6 +166,8 @@ AMS2는 시작할 때 그리드를 한 번만 읽습니다. 그래서 게임이 
 
 ---
 
+[English](The-Living-World) · [Español](ES-The-Living-World) · [Italiano](IT-The-Living-World) · [Deutsch](DE-The-Living-World) · [Français](FR-The-Living-World) · [Русский](RU-The-Living-World) · **한국어**
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

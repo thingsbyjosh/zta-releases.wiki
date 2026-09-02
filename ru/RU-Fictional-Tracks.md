@@ -101,6 +101,8 @@ Azure и Kansai — те две, что выполняют работу наст
 
 ---
 
+[English](Fictional-Tracks) · [Español](ES-Fictional-Tracks) · [Italiano](IT-Fictional-Tracks) · [Deutsch](DE-Fictional-Tracks) · [Français](FR-Fictional-Tracks) · **Русский** · [한국어](KO-Fictional-Tracks)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

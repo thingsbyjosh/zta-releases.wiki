@@ -141,6 +141,8 @@ Los recuerdos de época se saltan las cuatro. Un campeonato anterior al año 200
 
 ---
 
+[English](Series-And-Eras) · **Español** · [Italiano](IT-Series-And-Eras) · [Deutsch](DE-Series-And-Eras) · [Français](FR-Series-And-Eras) · [Русский](RU-Series-And-Eras) · [한국어](KO-Series-And-Eras)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 

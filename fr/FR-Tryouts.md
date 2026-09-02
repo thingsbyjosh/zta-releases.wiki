@@ -74,6 +74,8 @@ Si l'écran d'essai s'ouvre sans verdict à montrer, il affiche le briefing à l
 
 ---
 
+[English](Tryouts) · [Español](ES-Tryouts) · [Italiano](IT-Tryouts) · [Deutsch](DE-Tryouts) · **Français** · [Русский](RU-Tryouts) · [한국어](KO-Tryouts)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

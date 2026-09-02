@@ -103,6 +103,8 @@ The same filter applies on the pre-race screen, so a car missing here is missing
 
 ---
 
+**English** · [Español](ES-Garage) · [Italiano](IT-Garage) · [Deutsch](DE-Garage) · [Français](FR-Garage) · [Русский](RU-Garage) · [한국어](KO-Garage)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

@@ -130,6 +130,8 @@ AMS2는 실행할 때 그리드를 읽고, 다시는 불러오지 않습니다. 
 
 ---
 
+[English](Season-Rollover) · [Español](ES-Season-Rollover) · [Italiano](IT-Season-Rollover) · [Deutsch](DE-Season-Rollover) · [Français](FR-Season-Rollover) · [Русский](RU-Season-Rollover) · **한국어**
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

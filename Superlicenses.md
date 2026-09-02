@@ -114,6 +114,8 @@ What it does not do is put you in a car. All three of these championships are **
 
 ---
 
+**English** · [Español](ES-Superlicenses) · [Italiano](IT-Superlicenses) · [Deutsch](DE-Superlicenses) · [Français](FR-Superlicenses) · [Русский](RU-Superlicenses) · [한국어](KO-Superlicenses)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

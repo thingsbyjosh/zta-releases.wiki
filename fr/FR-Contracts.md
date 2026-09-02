@@ -155,6 +155,8 @@ Les manches que vous laissez tomber entrent malgré tout au classement du champi
 
 ---
 
+[English](Contracts) · [Español](ES-Contracts) · [Italiano](IT-Contracts) · [Deutsch](DE-Contracts) · **Français** · [Русский](RU-Contracts) · [한국어](KO-Contracts)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

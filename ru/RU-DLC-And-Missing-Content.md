@@ -118,6 +118,8 @@ AMS2 кладёт файлы всех паков в любую установк�
 
 ---
 
+[English](DLC-And-Missing-Content) · [Español](ES-DLC-And-Missing-Content) · [Italiano](IT-DLC-And-Missing-Content) · [Deutsch](DE-DLC-And-Missing-Content) · [Français](FR-DLC-And-Missing-Content) · **Русский** · [한국어](KO-DLC-And-Missing-Content)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

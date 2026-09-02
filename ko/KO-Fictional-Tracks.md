@@ -101,6 +101,8 @@ Ortona는 카팅 계약에 사인하기 전에 알아 둘 값어치가 있습니
 
 ---
 
+[English](Fictional-Tracks) · [Español](ES-Fictional-Tracks) · [Italiano](IT-Fictional-Tracks) · [Deutsch](DE-Fictional-Tracks) · [Français](FR-Fictional-Tracks) · [Русский](RU-Fictional-Tracks) · **한국어**
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

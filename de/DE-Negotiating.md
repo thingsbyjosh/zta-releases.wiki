@@ -150,6 +150,8 @@ Der Grund erscheint in Rot dort, wo du gedrückt hast, und jeder bedeutet etwas 
 
 ---
 
+[English](Negotiating) · [Español](ES-Negotiating) · [Italiano](IT-Negotiating) · **Deutsch** · [Français](FR-Negotiating) · [Русский](RU-Negotiating) · [한국어](KO-Negotiating)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

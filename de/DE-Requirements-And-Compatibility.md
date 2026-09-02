@@ -114,6 +114,8 @@ VR wird unterstützt und hat eigene Seiten. Kurz gefasst: Die Zeile auf dem **Pl
 
 ---
 
+[English](Requirements-And-Compatibility) · [Español](ES-Requirements-And-Compatibility) · [Italiano](IT-Requirements-And-Compatibility) · **Deutsch** · [Français](FR-Requirements-And-Compatibility) · [Русский](RU-Requirements-And-Compatibility) · [한국어](KO-Requirements-And-Compatibility)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

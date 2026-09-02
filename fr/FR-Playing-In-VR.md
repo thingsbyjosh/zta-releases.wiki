@@ -132,6 +132,8 @@ Ce que vous pouvez choisir, c'est la façon dont il démarre. **Choose in Steam*
 
 ---
 
+[English](Playing-In-VR) · [Español](ES-Playing-In-VR) · [Italiano](IT-Playing-In-VR) · [Deutsch](DE-Playing-In-VR) · **Français** · [Русский](RU-Playing-In-VR) · [한국어](KO-Playing-In-VR)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

@@ -183,6 +183,8 @@ Which season you just signed for depends on when you signed. Inside the transfer
 
 ---
 
+**English** · [Español](ES-Offers) · [Italiano](IT-Offers) · [Deutsch](DE-Offers) · [Français](FR-Offers) · [Русский](RU-Offers) · [한국어](KO-Offers)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

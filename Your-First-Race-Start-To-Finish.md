@@ -138,6 +138,8 @@ Three warnings can appear on top of any of this. The first two are banners acros
 
 ---
 
+**English** · [Español](ES-Your-First-Race-Start-To-Finish) · [Italiano](IT-Your-First-Race-Start-To-Finish) · [Deutsch](DE-Your-First-Race-Start-To-Finish) · [Français](FR-Your-First-Race-Start-To-Finish) · [Русский](RU-Your-First-Race-Start-To-Finish) · [한국어](KO-Your-First-Race-Start-To-Finish)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

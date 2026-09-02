@@ -108,6 +108,8 @@ There is one moment when you should not swap by hand at all. While the hands-off
 
 ---
 
+**English** · [Español](ES-Navigating-Without-A-Mouse) · [Italiano](IT-Navigating-Without-A-Mouse) · [Deutsch](DE-Navigating-Without-A-Mouse) · [Français](FR-Navigating-Without-A-Mouse) · [Русский](RU-Navigating-Without-A-Mouse) · [한국어](KO-Navigating-Without-A-Mouse)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

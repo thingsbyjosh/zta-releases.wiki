@@ -183,6 +183,8 @@ Per quale stagione hai appena firmato dipende da quando hai firmato. Dentro la f
 
 ---
 
+[English](Offers) · [Español](ES-Offers) · **Italiano** · [Deutsch](DE-Offers) · [Français](FR-Offers) · [Русский](RU-Offers) · [한국어](KO-Offers)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

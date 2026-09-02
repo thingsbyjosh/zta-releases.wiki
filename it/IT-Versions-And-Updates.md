@@ -92,6 +92,8 @@ L'etichetta **REP** in alto a destra, sotto il tuo nome, mostra un numero di qua
 
 ---
 
+[English](Versions-And-Updates) · [Español](ES-Versions-And-Updates) · **Italiano** · [Deutsch](DE-Versions-And-Updates) · [Français](FR-Versions-And-Updates) · [Русский](RU-Versions-And-Updates) · [한국어](KO-Versions-And-Updates)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

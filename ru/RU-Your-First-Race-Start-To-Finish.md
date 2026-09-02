@@ -138,6 +138,8 @@
 
 ---
 
+[English](Your-First-Race-Start-To-Finish) · [Español](ES-Your-First-Race-Start-To-Finish) · [Italiano](IT-Your-First-Race-Start-To-Finish) · [Deutsch](DE-Your-First-Race-Start-To-Finish) · [Français](FR-Your-First-Race-Start-To-Finish) · **Русский** · [한국어](KO-Your-First-Race-Start-To-Finish)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

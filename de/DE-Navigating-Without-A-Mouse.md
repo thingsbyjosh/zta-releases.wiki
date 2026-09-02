@@ -108,6 +108,8 @@ Einen Moment gibt es, in dem du gar nicht von Hand wechseln solltest. Während d
 
 ---
 
+[English](Navigating-Without-A-Mouse) · [Español](ES-Navigating-Without-A-Mouse) · [Italiano](IT-Navigating-Without-A-Mouse) · **Deutsch** · [Français](FR-Navigating-Without-A-Mouse) · [Русский](RU-Navigating-Without-A-Mouse) · [한국어](KO-Navigating-Without-A-Mouse)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

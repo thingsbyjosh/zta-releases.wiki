@@ -100,6 +100,8 @@ Auf diesem Bildschirm steht wie auf jedem anderen oben rechts dein Name mit der 
 
 ---
 
+[English](Times) · [Español](ES-Times) · [Italiano](IT-Times) · **Deutsch** · [Français](FR-Times) · [Русский](RU-Times) · [한국어](KO-Times)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

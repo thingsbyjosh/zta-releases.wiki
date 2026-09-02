@@ -85,6 +85,8 @@ Tree의 카드는 **차량 카테고리**, 즉 게임 자체의 차량 분류입
 
 ---
 
+[English](Tree) · [Español](ES-Tree) · [Italiano](IT-Tree) · [Deutsch](DE-Tree) · [Français](FR-Tree) · [Русский](RU-Tree) · **한국어**
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

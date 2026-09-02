@@ -78,6 +78,8 @@
 
 ---
 
+[English](The-Calibration-Race) · [Español](ES-The-Calibration-Race) · [Italiano](IT-The-Calibration-Race) · [Deutsch](DE-The-Calibration-Race) · [Français](FR-The-Calibration-Race) · **Русский** · [한국어](KO-The-Calibration-Race)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

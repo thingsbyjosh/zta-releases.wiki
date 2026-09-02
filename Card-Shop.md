@@ -92,6 +92,8 @@ Once it is closed, **Sponsors** no longer shows the pending button, and the next
 
 ---
 
+**English** · [Español](ES-Card-Shop) · [Italiano](IT-Card-Shop) · [Deutsch](DE-Card-Shop) · [Français](FR-Card-Shop) · [Русский](RU-Card-Shop) · [한국어](KO-Card-Shop)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

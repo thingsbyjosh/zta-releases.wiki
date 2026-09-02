@@ -122,6 +122,8 @@ There is no uninstall button here. Delete the car's folder from `Vehicles\Textur
 
 ---
 
+**English** · [Español](ES-Skins) · [Italiano](IT-Skins) · [Deutsch](DE-Skins) · [Français](FR-Skins) · [Русский](RU-Skins) · [한국어](KO-Skins)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

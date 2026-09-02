@@ -163,6 +163,8 @@ Market은 독립된 탭이 아닙니다. 세계의 모든 좌석을 보여 주�
 
 ---
 
+[English](Market) · [Español](ES-Market) · [Italiano](IT-Market) · [Deutsch](DE-Market) · [Français](FR-Market) · [Русский](RU-Market) · **한국어**
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

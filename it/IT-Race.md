@@ -193,6 +193,8 @@ Quando un campionato in cui eri chiude la sua stagione, nell'angolo in basso a s
 
 ---
 
+[English](Race) · [Español](ES-Race) · **Italiano** · [Deutsch](DE-Race) · [Français](FR-Race) · [Русский](RU-Race) · [한국어](KO-Race)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

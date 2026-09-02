@@ -121,6 +121,8 @@ Le mod vérifie cela à chaque course et écrit ce qu'il a trouvé — y compris
 
 ---
 
+[English](Skins-And-Liveries) · [Español](ES-Skins-And-Liveries) · [Italiano](IT-Skins-And-Liveries) · [Deutsch](DE-Skins-And-Liveries) · **Français** · [Русский](RU-Skins-And-Liveries) · [한국어](KO-Skins-And-Liveries)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

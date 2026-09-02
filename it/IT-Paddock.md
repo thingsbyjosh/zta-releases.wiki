@@ -187,6 +187,8 @@ Firmare sposta un pilota vero fuori da una macchina vera, e AMS2 legge le grigli
 
 ---
 
+[English](Paddock) · [Español](ES-Paddock) · **Italiano** · [Deutsch](DE-Paddock) · [Français](FR-Paddock) · [Русский](RU-Paddock) · [한국어](KO-Paddock)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

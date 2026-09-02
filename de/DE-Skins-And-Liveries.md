@@ -123,6 +123,8 @@ Der Mod prüft das bei jedem Rennen und schreibt, was er gefunden hat – einsch
 
 ---
 
+[English](Skins-And-Liveries) · [Español](ES-Skins-And-Liveries) · [Italiano](IT-Skins-And-Liveries) · **Deutsch** · [Français](FR-Skins-And-Liveries) · [Русский](RU-Skins-And-Liveries) · [한국어](KO-Skins-And-Liveries)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

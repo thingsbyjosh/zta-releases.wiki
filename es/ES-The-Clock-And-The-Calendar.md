@@ -148,6 +148,8 @@ El reloj de tu carrera deportiva es tuyo. Las **Pruebas especiales** corren con 
 
 ---
 
+[English](The-Clock-And-The-Calendar) · **Español** · [Italiano](IT-The-Clock-And-The-Calendar) · [Deutsch](DE-The-Clock-And-The-Calendar) · [Français](FR-The-Clock-And-The-Calendar) · [Русский](RU-The-Clock-And-The-Calendar) · [한국어](KO-The-Clock-And-The-Calendar)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 

@@ -118,6 +118,8 @@ L'auto non è venduta, non è persa e non è rimborsata. La proprietà vive nel 
 
 ---
 
+[English](DLC-And-Missing-Content) · [Español](ES-DLC-And-Missing-Content) · **Italiano** · [Deutsch](DE-DLC-And-Missing-Content) · [Français](FR-DLC-And-Missing-Content) · [Русский](RU-DLC-And-Missing-Content) · [한국어](KO-DLC-And-Missing-Content)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

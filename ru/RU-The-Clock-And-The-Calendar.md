@@ -148,6 +148,8 @@
 
 ---
 
+[English](The-Clock-And-The-Calendar) · [Español](ES-The-Clock-And-The-Calendar) · [Italiano](IT-The-Clock-And-The-Calendar) · [Deutsch](DE-The-Clock-And-The-Calendar) · [Français](FR-The-Clock-And-The-Calendar) · **Русский** · [한국어](KO-The-Clock-And-The-Calendar)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

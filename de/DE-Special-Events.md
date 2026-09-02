@@ -150,6 +150,8 @@ Auf diesem Bildschirm ist das wichtig, weil das Preisgeld eines Events echte Rep
 
 ---
 
+[English](Special-Events) · [Español](ES-Special-Events) · [Italiano](IT-Special-Events) · **Deutsch** · [Français](FR-Special-Events) · [Русский](RU-Special-Events) · [한국어](KO-Special-Events)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

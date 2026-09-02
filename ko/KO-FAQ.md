@@ -157,6 +157,8 @@ AI 레벨은 **Settings**의 별도 블록이고, AMS2 자체의 70~120 척도�
 
 ---
 
+[English](FAQ) · [Español](ES-FAQ) · [Italiano](IT-FAQ) · [Deutsch](DE-FAQ) · [Français](FR-FAQ) · [Русский](RU-FAQ) · **한국어**
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

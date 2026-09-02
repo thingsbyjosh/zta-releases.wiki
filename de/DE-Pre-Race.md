@@ -199,6 +199,8 @@ Statt der Autoliste kann auch eine einzelne Meldung erscheinen – der Bildschir
 
 ---
 
+[English](Pre-Race) · [Español](ES-Pre-Race) · [Italiano](IT-Pre-Race) · **Deutsch** · [Français](FR-Pre-Race) · [Русский](RU-Pre-Race) · [한국어](KO-Pre-Race)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

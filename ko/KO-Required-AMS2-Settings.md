@@ -121,6 +121,8 @@ NVIDIA의 Smooth Motion이 알려진 사례입니다. NVIDIA App에서 **Graphic
 
 ---
 
+[English](Required-AMS2-Settings) · [Español](ES-Required-AMS2-Settings) · [Italiano](IT-Required-AMS2-Settings) · [Deutsch](DE-Required-AMS2-Settings) · [Français](FR-Required-AMS2-Settings) · [Русский](RU-Required-AMS2-Settings) · **한국어**
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

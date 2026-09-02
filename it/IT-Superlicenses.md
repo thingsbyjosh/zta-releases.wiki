@@ -116,6 +116,8 @@ Quello che non fa è metterti in macchina. Tutti e tre questi campionati sono **
 
 ---
 
+[English](Superlicenses) · [Español](ES-Superlicenses) · **Italiano** · [Deutsch](DE-Superlicenses) · [Français](FR-Superlicenses) · [Русский](RU-Superlicenses) · [한국어](KO-Superlicenses)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

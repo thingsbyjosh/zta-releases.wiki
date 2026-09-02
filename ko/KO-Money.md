@@ -166,6 +166,8 @@
 
 ---
 
+[English](Money) · [Español](ES-Money) · [Italiano](IT-Money) · [Deutsch](DE-Money) · [Français](FR-Money) · [Русский](RU-Money) · **한국어**
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

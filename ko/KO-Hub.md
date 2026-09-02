@@ -145,6 +145,8 @@ Hub 위쪽, 이름 아래에 앱은 **REP**과 네 자리 숫자를 표시합니
 
 ---
 
+[English](Hub) · [Español](ES-Hub) · [Italiano](IT-Hub) · [Deutsch](DE-Hub) · [Français](FR-Hub) · [Русский](RU-Hub) · **한국어**
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

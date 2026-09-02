@@ -157,6 +157,8 @@
 
 ---
 
+[English](FAQ) · [Español](ES-FAQ) · [Italiano](IT-FAQ) · [Deutsch](DE-FAQ) · [Français](FR-FAQ) · **Русский** · [한국어](KO-FAQ)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

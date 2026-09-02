@@ -102,6 +102,8 @@ Su questa schermata, come su tutte, in alto a destra c'è il tuo nome con l'etic
 
 ---
 
+[English](Times) · [Español](ES-Times) · **Italiano** · [Deutsch](DE-Times) · [Français](FR-Times) · [Русский](RU-Times) · [한국어](KO-Times)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

@@ -92,6 +92,8 @@ La etiqueta **REP** de la esquina superior derecha, debajo de tu nombre, muestra
 
 ---
 
+[English](Versions-And-Updates) · **Español** · [Italiano](IT-Versions-And-Updates) · [Deutsch](DE-Versions-And-Updates) · [Français](FR-Versions-And-Updates) · [Русский](RU-Versions-And-Updates) · [한국어](KO-Versions-And-Updates)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 

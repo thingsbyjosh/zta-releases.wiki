@@ -74,6 +74,8 @@ Fällst du durch, bekommst du **Not this time. The seat goes elsewhere for now, 
 
 ---
 
+[English](Tryouts) · [Español](ES-Tryouts) · [Italiano](IT-Tryouts) · **Deutsch** · [Français](FR-Tryouts) · [Русский](RU-Tryouts) · [한국어](KO-Tryouts)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

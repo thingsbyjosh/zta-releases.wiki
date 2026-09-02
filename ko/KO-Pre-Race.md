@@ -199,6 +199,8 @@ VR에서는 이 중 어느 것도 헤드셋에 닿지 않으므로, 앱이 같�
 
 ---
 
+[English](Pre-Race) · [Español](ES-Pre-Race) · [Italiano](IT-Pre-Race) · [Deutsch](DE-Pre-Race) · [Français](FR-Pre-Race) · [Русский](RU-Pre-Race) · **한국어**
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

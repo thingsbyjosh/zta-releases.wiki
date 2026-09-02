@@ -155,6 +155,8 @@ Rounds you then leave behind still go into the championship table as a no-show. 
 
 ---
 
+**English** · [Español](ES-Contracts) · [Italiano](IT-Contracts) · [Deutsch](DE-Contracts) · [Français](FR-Contracts) · [Русский](RU-Contracts) · [한국어](KO-Contracts)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

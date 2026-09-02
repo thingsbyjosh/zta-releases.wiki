@@ -83,6 +83,8 @@ Iscriverti alla tappa 5 di un campionato che non hai mai corso registra le tappe
 
 ---
 
+[English](Memories) · [Español](ES-Memories) · **Italiano** · [Deutsch](DE-Memories) · [Français](FR-Memories) · [Русский](RU-Memories) · [한국어](KO-Memories)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

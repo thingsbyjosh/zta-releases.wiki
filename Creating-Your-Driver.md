@@ -111,6 +111,8 @@ There are no accented letters and no Ñ on it, on purpose. If your name carries 
 
 ---
 
+**English** · [Español](ES-Creating-Your-Driver) · [Italiano](IT-Creating-Your-Driver) · [Deutsch](DE-Creating-Your-Driver) · [Français](FR-Creating-Your-Driver) · [Русский](RU-Creating-Your-Driver) · [한국어](KO-Creating-Your-Driver)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

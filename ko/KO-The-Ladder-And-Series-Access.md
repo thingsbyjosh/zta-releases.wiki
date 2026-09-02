@@ -100,6 +100,8 @@ L1에서 시작하고, 레벨을 올리는 것은 XP뿐입니다. 레벨을 빼�
 
 ---
 
+[English](The-Ladder-And-Series-Access) · [Español](ES-The-Ladder-And-Series-Access) · [Italiano](IT-The-Ladder-And-Series-Access) · [Deutsch](DE-The-Ladder-And-Series-Access) · [Français](FR-The-Ladder-And-Series-Access) · [Русский](RU-The-Ladder-And-Series-Access) · **한국어**
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

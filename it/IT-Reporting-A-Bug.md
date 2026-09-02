@@ -102,6 +102,8 @@ Condividere i dati delle gare è un'altra cosa. **Settings** → **Send race dat
 
 ---
 
+[English](Reporting-A-Bug) · [Español](ES-Reporting-A-Bug) · **Italiano** · [Deutsch](DE-Reporting-A-Bug) · [Français](FR-Reporting-A-Bug) · [Русский](RU-Reporting-A-Bug) · [한국어](KO-Reporting-A-Bug)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

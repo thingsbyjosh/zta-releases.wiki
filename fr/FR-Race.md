@@ -191,6 +191,8 @@ Quand un championnat où vous étiez engagé termine sa saison, une carte **SEAS
 
 ---
 
+[English](Race) · [Español](ES-Race) · [Italiano](IT-Race) · [Deutsch](DE-Race) · **Français** · [Русский](RU-Race) · [한국어](KO-Race)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

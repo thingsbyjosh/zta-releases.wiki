@@ -166,6 +166,8 @@ Your world's real movements arrive as mail, and they name names:
 
 ---
 
+**English** · [Español](ES-The-Living-World) · [Italiano](IT-The-Living-World) · [Deutsch](DE-The-Living-World) · [Français](FR-The-Living-World) · [Русский](RU-The-Living-World) · [한국어](KO-The-Living-World)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

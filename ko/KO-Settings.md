@@ -235,6 +235,8 @@ Patreon이 연동되어 있는지와, 그것을 바꾸는 버튼입니다. 줄�
 
 ---
 
+[English](Settings) · [Español](ES-Settings) · [Italiano](IT-Settings) · [Deutsch](DE-Settings) · [Français](FR-Settings) · [Русский](RU-Settings) · **한국어**
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

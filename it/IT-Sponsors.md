@@ -139,6 +139,8 @@ Una tassa a gara esce dal premio della gara, e le carte non possono mai spingere
 
 ---
 
+[English](Sponsors) · [Español](ES-Sponsors) · **Italiano** · [Deutsch](DE-Sponsors) · [Français](FR-Sponsors) · [Русский](RU-Sponsors) · [한국어](KO-Sponsors)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

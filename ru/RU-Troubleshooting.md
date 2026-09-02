@@ -231,6 +231,8 @@ Automobilista 2 привязывает каждого пилота ИИ к ма�
 
 ---
 
+[English](Troubleshooting) · [Español](ES-Troubleshooting) · [Italiano](IT-Troubleshooting) · [Deutsch](DE-Troubleshooting) · [Français](FR-Troubleshooting) · **Русский** · [한국어](KO-Troubleshooting)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

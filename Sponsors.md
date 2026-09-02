@@ -139,6 +139,8 @@ A per-race fee comes out of the race prize, and cards can never drive a prize be
 
 ---
 
+**English** · [Español](ES-Sponsors) · [Italiano](IT-Sponsors) · [Deutsch](DE-Sponsors) · [Français](FR-Sponsors) · [Русский](RU-Sponsors) · [한국어](KO-Sponsors)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

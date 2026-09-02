@@ -151,6 +151,8 @@ La boîte conserve environ soixante messages, avec une limite par type pour qu'a
 
 ---
 
+[English](Inbox) · [Español](ES-Inbox) · [Italiano](IT-Inbox) · [Deutsch](DE-Inbox) · **Français** · [Русский](RU-Inbox) · [한국어](KO-Inbox)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

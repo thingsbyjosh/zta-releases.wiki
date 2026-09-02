@@ -110,6 +110,8 @@ I tuoi file IA, che è tutto il senso del passo di ripristino. Dopo una disinsta
 
 ---
 
+[English](Updating-And-Uninstalling) · [Español](ES-Updating-And-Uninstalling) · **Italiano** · [Deutsch](DE-Updating-And-Uninstalling) · [Français](FR-Updating-And-Uninstalling) · [Русский](RU-Updating-And-Uninstalling) · [한국어](KO-Updating-And-Uninstalling)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

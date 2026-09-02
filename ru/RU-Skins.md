@@ -122,6 +122,8 @@ Automobilista 2 читает ливреи при запуске, и мод то�
 
 ---
 
+[English](Skins) · [Español](ES-Skins) · [Italiano](IT-Skins) · [Deutsch](DE-Skins) · [Français](FR-Skins) · **Русский** · [한국어](KO-Skins)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

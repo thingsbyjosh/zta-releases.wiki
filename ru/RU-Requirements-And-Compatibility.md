@@ -114,6 +114,8 @@ VR поддерживается, и у него есть свои страниц
 
 ---
 
+[English](Requirements-And-Compatibility) · [Español](ES-Requirements-And-Compatibility) · [Italiano](IT-Requirements-And-Compatibility) · [Deutsch](DE-Requirements-And-Compatibility) · [Français](FR-Requirements-And-Compatibility) · **Русский** · [한국어](KO-Requirements-And-Compatibility)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

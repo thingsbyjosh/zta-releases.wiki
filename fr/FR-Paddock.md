@@ -187,6 +187,8 @@ Signer déplace un vrai pilote hors d'une vraie voiture, et AMS2 ne lit les gril
 
 ---
 
+[English](Paddock) · [Español](ES-Paddock) · [Italiano](IT-Paddock) · [Deutsch](DE-Paddock) · **Français** · [Русский](RU-Paddock) · [한국어](KO-Paddock)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

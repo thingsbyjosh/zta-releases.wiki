@@ -145,6 +145,8 @@ Faites passer l'horloge au-delà du 31 décembre et l'année change ici. Dès qu
 
 ---
 
+[English](Hub) · [Español](ES-Hub) · [Italiano](IT-Hub) · [Deutsch](DE-Hub) · **Français** · [Русский](RU-Hub) · [한국어](KO-Hub)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

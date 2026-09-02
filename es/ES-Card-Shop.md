@@ -92,6 +92,8 @@ Una vez cerrada, **Sponsors** ya no muestra el botón de pendiente, y la siguien
 
 ---
 
+[English](Card-Shop) · **Español** · [Italiano](IT-Card-Shop) · [Deutsch](DE-Card-Shop) · [Français](FR-Card-Shop) · [Русский](RU-Card-Shop) · [한국어](KO-Card-Shop)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 

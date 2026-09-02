@@ -141,6 +141,8 @@ Les époques historiques ignorent ces quatre barrières. Un championnat d'avant 
 
 ---
 
+[English](Series-And-Eras) · [Español](ES-Series-And-Eras) · [Italiano](IT-Series-And-Eras) · [Deutsch](DE-Series-And-Eras) · **Français** · [Русский](RU-Series-And-Eras) · [한국어](KO-Series-And-Eras)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

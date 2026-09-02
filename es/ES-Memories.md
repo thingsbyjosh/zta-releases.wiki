@@ -83,6 +83,8 @@ Entrar en la ronda 5 de un campeonato que no has corrido nunca registra las rond
 
 ---
 
+[English](Memories) · **Español** · [Italiano](IT-Memories) · [Deutsch](DE-Memories) · [Français](FR-Memories) · [Русский](RU-Memories) · [한국어](KO-Memories)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 

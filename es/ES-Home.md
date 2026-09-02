@@ -1,5 +1,8 @@
 # Zero to Apex
 
+[English](Home) · **Español** · [Italiano](IT-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Русский](RU-Home) · [한국어](KO-Home)
+
+
 Una capa de carrera profesional montada sobre Automobilista 2. Tienes un piloto, un calendario, contratos, facturas y rivales con carrera propia, y cada carrera la conduces tú, en AMS2. Esta wiki es el manual: qué instalar, qué hace cada pantalla y qué está decidiendo la carrera detrás de cada número.
 
 ## Empieza por aquí
@@ -107,6 +110,8 @@ Cuando algo falle, [[Troubleshooting]] es la lista larga de síntomas, [[FAQ]] l
 - [[FAQ]]
 
 ---
+
+[English](Home) · **Español** · [Italiano](IT-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Русский](RU-Home) · [한국어](KO-Home)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

@@ -235,6 +235,8 @@ El nivel es lo que decide si un evento especial para mecenas se puede jugar o es
 
 ---
 
+[English](Settings) · **Español** · [Italiano](IT-Settings) · [Deutsch](DE-Settings) · [Français](FR-Settings) · [Русский](RU-Settings) · [한국어](KO-Settings)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 

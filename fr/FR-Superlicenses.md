@@ -114,6 +114,8 @@ Ce qu'elle ne fait pas, c'est vous mettre dans une voiture. Ces trois championna
 
 ---
 
+[English](Superlicenses) · [Español](ES-Superlicenses) · [Italiano](IT-Superlicenses) · [Deutsch](DE-Superlicenses) · **Français** · [Русский](RU-Superlicenses) · [한국어](KO-Superlicenses)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

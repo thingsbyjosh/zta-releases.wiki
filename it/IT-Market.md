@@ -163,6 +163,8 @@ Dentro la finestra, un elenco vuoto mostra **open seats: 0** e il testo *Seats o
 
 ---
 
+[English](Market) · [Español](ES-Market) · **Italiano** · [Deutsch](DE-Market) · [Français](FR-Market) · [Русский](RU-Market) · [한국어](KO-Market)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

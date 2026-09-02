@@ -191,6 +191,8 @@
 
 ---
 
+[English](Race) · [Español](ES-Race) · [Italiano](IT-Race) · [Deutsch](DE-Race) · [Français](FR-Race) · **Русский** · [한국어](KO-Race)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

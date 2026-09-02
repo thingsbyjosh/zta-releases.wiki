@@ -101,6 +101,8 @@ Le mappe vengono generate dalla tua copia di AMS2 la prima volta che configuri l
 
 ---
 
+[English](Fictional-Tracks) · [Español](ES-Fictional-Tracks) · **Italiano** · [Deutsch](DE-Fictional-Tracks) · [Français](FR-Fictional-Tracks) · [Русский](RU-Fictional-Tracks) · [한국어](KO-Fictional-Tracks)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

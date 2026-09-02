@@ -166,6 +166,8 @@ Los movimientos reales de tu mundo llegan por correo, y llevan nombres y apellid
 
 ---
 
+[English](The-Living-World) · **Español** · [Italiano](IT-The-Living-World) · [Deutsch](DE-The-Living-World) · [Français](FR-The-Living-World) · [Русский](RU-The-Living-World) · [한국어](KO-The-Living-World)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 

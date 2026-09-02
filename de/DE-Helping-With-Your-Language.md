@@ -110,6 +110,8 @@ Schick den Bildschirm, auf dem es steht, die Sprache, in der du warst, und einen
 
 ---
 
+[English](Helping-With-Your-Language) · [Español](ES-Helping-With-Your-Language) · [Italiano](IT-Helping-With-Your-Language) · **Deutsch** · [Français](FR-Helping-With-Your-Language) · [Русский](RU-Helping-With-Your-Language) · [한국어](KO-Helping-With-Your-Language)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

@@ -140,6 +140,8 @@ Das Auswahlmenü filtert die Tabelle nach Serie. **All series** ist die Voreinst
 
 ---
 
+[English](Profile) · [Español](ES-Profile) · [Italiano](IT-Profile) · **Deutsch** · [Français](FR-Profile) · [Русский](RU-Profile) · [한국어](KO-Profile)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

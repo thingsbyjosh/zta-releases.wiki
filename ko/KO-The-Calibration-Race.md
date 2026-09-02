@@ -78,6 +78,8 @@ Brands Hatch Indy에서 달리는 4랩짜리 레이스로, 여러분의 페이�
 
 ---
 
+[English](The-Calibration-Race) · [Español](ES-The-Calibration-Race) · [Italiano](IT-The-Calibration-Race) · [Deutsch](DE-The-Calibration-Race) · [Français](FR-The-Calibration-Race) · [Русский](RU-The-Calibration-Race) · **한국어**
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

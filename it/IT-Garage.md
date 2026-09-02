@@ -103,6 +103,8 @@ Lo stesso filtro vale nella pre-gara, quindi una macchina che manca qui manca an
 
 ---
 
+[English](Garage) · [Español](ES-Garage) · **Italiano** · [Deutsch](DE-Garage) · [Français](FR-Garage) · [Русский](RU-Garage) · [한국어](KO-Garage)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 

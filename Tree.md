@@ -85,6 +85,8 @@ The top bar carries the mirror image of the same mistake. Under your name the ap
 
 ---
 
+**English** · [Español](ES-Tree) · [Italiano](IT-Tree) · [Deutsch](DE-Tree) · [Français](FR-Tree) · [Русский](RU-Tree) · [한국어](KO-Tree)
+
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._
