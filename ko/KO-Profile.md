@@ -12,7 +12,7 @@
 
 숫자 옆의 초록색 위 화살표나 붉은색 아래 화살표는 지난 레이스가 Rating에 미친 영향입니다. 움직였을 때만 나타납니다. 이 값은 세이브에 저장되지 않습니다. 앱을 다시 켜거나 **Settings**에서 다른 드라이버 프로필로 바꾸면, 다음 레이스를 뛸 때까지 숫자만 홀로 남습니다. **Hub**(홈 탭)의 **Rating** 패널도 같은 화살표를 보여 주고 같은 순간에 잃습니다.
 
-패널 아래에는 정의가 직접 적혀 있습니다. **Your sporting level (ELO): it rises when you beat rivals and falls when they beat you. Teams look at it when offering seats, and it sets your world rank.**(경기력 수준입니다. 라이벌을 이기면 오르고 지면 내려갑니다. 팀은 좌석을 제안할 때 이 값을 보고, 세계 순위도 여기서 정해집니다.) 무엇이 이 값을 움직이는지는 [[Glossary]]에서 다룹니다.
+패널 아래에는 정의가 직접 적혀 있습니다. **Your sporting level (ELO): it rises when you beat rivals and falls when they beat you. Teams look at it when offering seats, and it sets your world rank.**(경기력 수준입니다. 라이벌을 이기면 오르고 지면 내려갑니다. 팀은 좌석을 제안할 때 이 값을 보고, 세계 순위도 여기서 정해집니다.) 무엇이 이 값을 움직이는지는 [용어집](KO-Glossary)에서 다룹니다.
 
 패널 맨 오른쪽에는 **WORLD RANK** 위로 **#12** 같은 숫자가 크게 나옵니다. 활성 세계 전체에서의 위치이며, 순위 패널의 필터를 무엇으로 두든 이 값은 전 세계 기준을 유지합니다.
 
@@ -91,7 +91,7 @@ Rating 패널 아래의 선 그래프는 레이스별 Rating입니다. 왼쪽이
 
 미보유 줄은 전부 **Until earned: its calendar rounds stay locked and its market offers stay held.**로 끝납니다. **Race**에서 잠긴 라운드가 **Requires superlicense**로 표시되는 것도, **Paddock**에서 서명이 **You need this championship's superlicense first**로 거부되는 것도 같은 규칙입니다.
 
-앱이 모드에서 이 목록을 받아 오지 못하면 패널 자체가 사라집니다. 앱과 모드의 버전이 서로 다를 때 그렇습니다. 나머지는 [[Superlicenses]]에서 다룹니다.
+앱이 모드에서 이 목록을 받아 오지 못하면 패널 자체가 사라집니다. 앱과 모드의 버전이 서로 다를 때 그렇습니다. 나머지는 [슈퍼라이선스](KO-Superlicenses)에서 다룹니다.
 
 ## WORLD RANK
 
@@ -109,7 +109,7 @@ Rating 패널 아래의 선 그래프는 레이스별 Rating입니다. 왼쪽이
 
 - **“구석에는 REP이라고 적혀 있는데 누가 봐도 제 ELO입니다”** — 맞습니다. 표시가 잘못되었고 바로잡을 예정입니다. 이 화면은 같은 숫자를 육각형에 넣고 그 아래 줄에서 **ELO**라고 부릅니다. 평판 점수는 **Market**의 **REPUTATION** 패널에 있습니다.
 - **“Rating 옆에 화살표가 없습니다”** — 화살표는 지난 레이스가 만든 변화입니다. 저장되지 않으므로, 앱을 다시 켜거나 프로필을 바꾸면 다시 달릴 때까지 사라집니다. 레이스가 Rating을 전혀 움직이지 않았을 때도 표시되지 않습니다.
-- **“육각형도 Established, Hub 칩도 Established라고 나옵니다”** — 같은 단어를 쓰는 서로 다른 두 사다리입니다. 육각형은 Rating 등급이고, **Hub**의 별 칩은 평판 등급입니다. [[Glossary]]가 둘을 갈라 줍니다.
+- **“육각형도 Established, Hub 칩도 Established라고 나옵니다”** — 같은 단어를 쓰는 서로 다른 두 사다리입니다. 육각형은 Rating 등급이고, **Hub**의 별 칩은 평판 등급입니다. [용어집](KO-Glossary)가 둘을 갈라 줍니다.
 - **“RACES는 3인데 우승은 열두 번 했습니다”** — **RACES**는 이번 시즌만 세고 해가 바뀌면 초기화됩니다. **WINS**, **PODIUMS**, **TITLES**는 커리어 전체입니다. 통산 출전 횟수는 **Hub**의 드라이버 카드에 있는 **RACES** 값입니다.
 - **“여기 XP가 Hub의 XP와 다릅니다”** — 다른 숫자이고, 사다리 진척도가 아닙니다. **Hub**의 **Rating** 패널 막대나 **Results**의 **Next tier** 패널을 보십시오.
 - **“커리어 궤적의 점이 Times 목록보다 적습니다”** — 정산 시점에 Rating이 기록된 레이스만 점이 됩니다. 더 오래된 레이스와 앱이 순위를 잡지 못한 레이스는 0으로 그리는 대신 빠집니다.
@@ -122,21 +122,21 @@ Rating 패널 아래의 선 그래프는 레이스별 Rating입니다. 왼쪽이
 - **“같이 달린 드라이버가 순위표에 없습니다”** — 이 표에는 올 시즌 현대 시리즈에서 좌석을 가진, 살아 있고 은퇴하지 않은 드라이버만 들어갑니다. 역사적인 시대의 드라이버는 절대 나오지 않습니다.
 - **“육각형 패널의 순위가 필터를 건 표의 제 줄과 다릅니다”** — 원래 그렇습니다. Rating 패널의 **#**는 전 세계 순위이고, 필터는 표만 바꿉니다.
 - **“View all 버튼이 없습니다”** — 그 필터로 보여 줄 것이 이미 다 나와 있습니다.
-- **“Superlicenses 패널이 없습니다”** — 앱이 모드에서 목록을 받아 오지 못했습니다. 앱과 모드가 같은 버전인지 확인하십시오. [[Updating-And-Uninstalling]]을 보십시오.
+- **“Superlicenses 패널이 없습니다”** — 앱이 모드에서 목록을 받아 오지 못했습니다. 앱과 모드가 같은 버전인지 확인하십시오. [업데이트와 제거](KO-Updating-And-Uninstalling)을 보십시오.
 - **“화면에 No active career yet.이 뜹니다”** — 불러온 세이브가 없습니다. **Settings**에서 어느 드라이버 프로필이 활성인지 확인하십시오. 대신 **Loading…**이 떠 있다면 아직 모드의 응답을 기다리는 중입니다.
 
 ## 함께 보기
 
-- [[Glossary]]
-- [[Hub]]
-- [[Reading-Your-Results]]
-- [[Times]]
-- [[Superlicenses]]
-- [[The-Ladder-And-Series-Access]]
-- [[Rivals-And-Grids]]
-- [[The-Living-World]]
-- [[The-Driver-Market]]
-- [[Season-Rollover]]
+- [용어집](KO-Glossary)
+- [Hub](KO-Hub)
+- [결과 화면 읽는 법](KO-Reading-Your-Results)
+- [Race Times](KO-Times)
+- [슈퍼라이선스](KO-Superlicenses)
+- [사다리와 시리즈 출전 조건](KO-The-Ladder-And-Series-Access)
+- [라이벌과 그리드](KO-Rivals-And-Grids)
+- [살아 있는 세계](KO-The-Living-World)
+- [드라이버 시장](KO-The-Driver-Market)
+- [시즌 전환](KO-Season-Rollover)
 
 ---
 

@@ -89,14 +89,14 @@ Auf diesem Bildschirm steht wie auf jedem anderen oben rechts dein Name mit der 
 
 ## Siehe auch
 
-- [[Reading-Your-Results]]
-- [[Championships]]
-- [[Hub]]
-- [[Profile]]
-- [[Glossary]]
-- [[Where-Your-Save-Lives]]
-- [[Troubleshooting]]
-- [[Known-Limitations]]
+- [Dein Ergebnis lesen](DE-Reading-Your-Results)
+- [Championships](DE-Championships)
+- [Der Hub](DE-Hub)
+- [Profile](DE-Profile)
+- [Glossar](DE-Glossary)
+- [Wo dein Speicherstand liegt](DE-Where-Your-Save-Lives)
+- [Fehlersuche](DE-Troubleshooting)
+- [Bekannte Grenzen](DE-Known-Limitations)
 
 ---
 

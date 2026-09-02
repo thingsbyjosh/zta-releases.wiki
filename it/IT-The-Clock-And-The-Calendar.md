@@ -39,7 +39,7 @@ Servono due clic, ed è voluto. La prima schermata ti dice quanto costa il salto
 
 La prima riga è sempre **You'll land on {{weekday}}, {{date}} {{year}}.** Sotto, quando è il caso:
 
-- **That crosses into a new season.** Il cambio d'anno e tutto quello che comporta avviene dentro questo salto. Vedi [[Season-Rollover]].
+- **That crosses into a new season.** Il cambio d'anno e tutto quello che comporta avviene dentro questo salto. Vedi [Il cambio di stagione](IT-Season-Rollover).
 - **You will jump over the decision week of {{date}}, when the seats up for grabs are settled. It gets decided without you.** La settimana si risolve comunque alla data prevista; semplicemente ne leggerai il risultato all'arrivo.
 - **Races you'll miss**, un blocco rosso che elenca ogni round che salteresti, raggruppato per classe, ciascuno con la sua serie, il circuito e la data.
 
@@ -57,7 +57,7 @@ Quello che succede sotto è che il round si corre senza di te. I piloti IA lo di
 
 Il resto dipende da se dietro quel sedile c'è un contratto. Un round che ti spettava per contratto ti abbassa anche il Rating e pesa contro di te nel bilancio stagionale con la squadra, e quando ne hai accumulati abbastanza il contratto si straccia da solo, il che costa in più punti reputazione e una penale di rescissione. Un round a cui ti eri iscritto con i tuoi soldi ti costa la classifica e nient'altro.
 
-In quell'avviso c'è una parola da correggere, perché è lo stesso equivoco che l'app fa nel suo angolo in alto a destra. Il numero che un'assenza sposta gara dopo gara è il tuo **Rating**, quello a quattro cifre. L'angolo dell'app mostra quel numero a quattro cifre sotto l'etichetta **REP**, e quell'etichetta è sbagliata: è il tuo Rating, non i tuoi punti reputazione. Verrà corretta. I tuoi punti reputazione sono il numero piccolo in **Market** (la scheda del mercato) sotto **REPUTATION**, e l'unica cosa qui che li tocca è la rottura di un contratto. [[Glossary]] spiega la differenza per intero.
+In quell'avviso c'è una parola da correggere, perché è lo stesso equivoco che l'app fa nel suo angolo in alto a destra. Il numero che un'assenza sposta gara dopo gara è il tuo **Rating**, quello a quattro cifre. L'angolo dell'app mostra quel numero a quattro cifre sotto l'etichetta **REP**, e quell'etichetta è sbagliata: è il tuo Rating, non i tuoi punti reputazione. Verrà corretta. I tuoi punti reputazione sono il numero piccolo in **Market** (la scheda del mercato) sotto **REPUTATION**, e l'unica cosa qui che li tocca è la rottura di un contratto. [Glossario](IT-Glossary) spiega la differenza per intero.
 
 ## Una gara al giorno, e cosa vuol dire «giorno»
 
@@ -78,7 +78,7 @@ Tutto questo lo vedi in tre modi. I round che si accavallano portano la targhett
 
 Dopo che hai corso, gli altri round di quella giornata su altri circuiti passano a **Elsewhere** per il resto della giornata. E non tornano: sposta l'orologio e te li sei semplicemente lasciati alle spalle. Un secondo round sullo **stesso** circuito resta accessibile se il suo orario di partenza lascia spazio dopo quello che hai corso.
 
-I round storici stanno fuori da tutto questo. Portano la scritta **Free time · no clock**: non spostano la data, non si accavallano mai con niente e niente si accavalla con loro, quindi un round d'epoca può stare nello stesso weekend di uno reale senza costarti nulla. Vedi [[Memories]].
+I round storici stanno fuori da tutto questo. Portano la scritta **Free time · no clock**: non spostano la data, non si accavallano mai con niente e niente si accavalla con loro, quindi un round d'epoca può stare nello stesso weekend di uno reale senza costarti nulla. Vedi [Memories](IT-Memories).
 
 ## I contratti e il tuo calendario
 
@@ -108,13 +108,13 @@ La tua prima stagione, prima di tutto questo, corre un ciclo compresso tutto suo
 
 **NEXT AVAILABLE** tratta il primo giorno di una decision week come una destinazione a pieno titolo, quindi se cade prima della prossima gara a cui puoi iscriverti, il salto si ferma lì. Senza un sedile quella è l'unica data dell'anno per cui vale la pena esserci, ed è questo a impedire al salto di volarci sopra fino a gennaio.
 
-Le offerte invecchiano mentre l'orologio si muove, e un salto le invecchia tutte in un colpo. Una scheda offerta dice **Expires in {{n}} wk** e la sua mail dice **{{n}} weeks to reply**; oltre quel termine diventa **Offer expired**, con il motivo scritto per esteso — *The time to reply ran out, so this seat is no longer yours to take*, oppure *This offer belongs to a transfer window that has already closed*. Saltare quattro mesi in avanti per arrivare a una gara significa anche saltare oltre ogni offerta aperta che hai sulla scrivania. Vedi [[The-Driver-Market]] e [[Paddock]].
+Le offerte invecchiano mentre l'orologio si muove, e un salto le invecchia tutte in un colpo. Una scheda offerta dice **Expires in {{n}} wk** e la sua mail dice **{{n}} weeks to reply**; oltre quel termine diventa **Offer expired**, con il motivo scritto per esteso — *The time to reply ran out, so this seat is no longer yours to take*, oppure *This offer belongs to a transfer window that has already closed*. Saltare quattro mesi in avanti per arrivare a una gara significa anche saltare oltre ogni offerta aperta che hai sulla scrivania. Vedi [Il mercato piloti](IT-The-Driver-Market) e [Paddock](IT-Paddock).
 
-Superare il 31 dicembre esegue sempre il cambio di stagione, sul posto, una volta per ogni anno attraversato. Non c'è modo di andare oltre e sistemarlo dopo. Vedi [[Season-Rollover]].
+Superare il 31 dicembre esegue sempre il cambio di stagione, sul posto, una volta per ogni anno attraversato. Non c'è modo di andare oltre e sistemarlo dopo. Vedi [Il cambio di stagione](IT-Season-Rollover).
 
 ## Gli eventi speciali corrono su un altro orologio
 
-L'orologio della carriera è tuo. Gli **Special events** corrono sul tempo del mondo reale, preso dai nostri server: per questo le loro schede contano in giorni veri — **STARTS IN {{count}} DAYS**, **LIVE · {{count}} DAYS**, **FINISHED** — ed è per questo che far avanzare la carriera di sei mesi non ne apre né ne chiude neanche uno. E siccome la finestra arriva dal server e non dalla tua macchina, un orologio del PC sbagliato non apre un evento in anticipo né lo chiude in ritardo, e il conto alla rovescia continua a girare correttamente anche giocando offline. Vedi [[Special-Events]].
+L'orologio della carriera è tuo. Gli **Special events** corrono sul tempo del mondo reale, preso dai nostri server: per questo le loro schede contano in giorni veri — **STARTS IN {{count}} DAYS**, **LIVE · {{count}} DAYS**, **FINISHED** — ed è per questo che far avanzare la carriera di sei mesi non ne apre né ne chiude neanche uno. E siccome la finestra arriva dal server e non dalla tua macchina, un orologio del PC sbagliato non apre un evento in anticipo né lo chiude in ritardo, e il conto alla rovescia continua a girare correttamente anche giocando offline. Vedi [Gli eventi speciali](IT-Special-Events).
 
 ## Se qualcosa non torna
 
@@ -135,16 +135,16 @@ L'orologio della carriera è tuo. Gli **Special events** corrono sul tempo del m
 
 ## Vedi anche
 
-- [[Race]]
-- [[Hub]]
-- [[Contracts]]
-- [[The-Driver-Market]]
-- [[Paddock]]
-- [[Season-Rollover]]
-- [[Championships]]
-- [[Memories]]
-- [[Special-Events]]
-- [[Glossary]]
+- [Race](IT-Race)
+- [Hub](IT-Hub)
+- [Contratti](IT-Contracts)
+- [Il mercato piloti](IT-The-Driver-Market)
+- [Paddock](IT-Paddock)
+- [Il cambio di stagione](IT-Season-Rollover)
+- [Championships](IT-Championships)
+- [Memories](IT-Memories)
+- [Gli eventi speciali](IT-Special-Events)
+- [Glossario](IT-Glossary)
 
 ---
 

@@ -48,7 +48,7 @@ Der Filter **Discipline** bietet nur die Disziplinen an, die in der Liste vor di
 
 Das ist inzwischen alles von Hand einsortiert. Siehst du noch einen Ginetta mit blauem Punkt oder einen Caterham im GT-Rot statt im Einstiegs-Grün, läufst du auf einem älteren Stand; aktualisiere die App, und die Farben landen dort, wo sie hingehören.
 
-Eine Abweichung bleibt mit Absicht bestehen, und sie liegt zwischen den Bildschirmen, nicht innerhalb eines einzelnen. Fünf Kategorien sitzen in **Tree** in einer anderen Reihe als der Disziplin, die ihre Meisterschaften in **Race** tragen: **Copa Truck** und **GTE** sind im Baum GT, **Sprint Race** ist dort Offroad, **Garage 56 Le Mans 2023** ist dort Endurance und **Copa Uno** ist dort Entry. [[Tree]] führt sie in einer Tabelle mit dem, was jede wird. Wenn die beiden sich widersprechen, entscheidet **Race**, was du fahren kannst und wie sich der Filter **Discipline** verhält.
+Eine Abweichung bleibt mit Absicht bestehen, und sie liegt zwischen den Bildschirmen, nicht innerhalb eines einzelnen. Fünf Kategorien sitzen in **Tree** in einer anderen Reihe als der Disziplin, die ihre Meisterschaften in **Race** tragen: **Copa Truck** und **GTE** sind im Baum GT, **Sprint Race** ist dort Offroad, **Garage 56 Le Mans 2023** ist dort Endurance und **Copa Uno** ist dort Entry. [Der Tree](DE-Tree) führt sie in einer Tabelle mit dem, was jede wird. Wenn die beiden sich widersprechen, entscheidet **Race**, was du fahren kannst und wie sich der Filter **Discipline** verhält.
 
 ## Aktuelle Saisons und Epochen-Saisons
 
@@ -89,7 +89,7 @@ Du meldest dich in einer Klasse, du punktest in der Wertung dieser Klasse, und j
 
 ## Bei den Prototypen zählen die Zahlen abwärts
 
-Die brasilianische Langstreckenleiter fährt **P4**, **P3**, **P2**, **P1**, und die Ziffer wird kleiner, je größer die Kategorie wird. P4 ist der Einstiegsprototyp, P1 die Spitze der Familie. Die Karriere sortiert sie in dieser Reihenfolge ein – **L3**, **L4**, **L5**, **L6** –, und das Geld sagt dasselbe: Jede Stufe nach oben kostet mehr im Kauf und in der Miete, verlangt ein höheres Startgeld und zahlt eine größere Siegprämie und einen größeren Titelbonus. Ältere Stände hatten P3 und P4 vertauscht, im Baum und in den Preisen. Das war ein Datenfehler, er ist behoben, und ein Update der App rückt sie zurecht. [[The-Ladder-And-Series-Access]] führt die Stufen in einer Tabelle.
+Die brasilianische Langstreckenleiter fährt **P4**, **P3**, **P2**, **P1**, und die Ziffer wird kleiner, je größer die Kategorie wird. P4 ist der Einstiegsprototyp, P1 die Spitze der Familie. Die Karriere sortiert sie in dieser Reihenfolge ein – **L3**, **L4**, **L5**, **L6** –, und das Geld sagt dasselbe: Jede Stufe nach oben kostet mehr im Kauf und in der Miete, verlangt ein höheres Startgeld und zahlt eine größere Siegprämie und einen größeren Titelbonus. Ältere Stände hatten P3 und P4 vertauscht, im Baum und in den Preisen. Das war ein Datenfehler, er ist behoben, und ein Update der App rückt sie zurecht. [Die Leiter und der Zugang zu den Serien](DE-The-Ladder-And-Series-Access) führt die Stufen in einer Tabelle.
 
 Es gibt zwei Arten, sie zu fahren, und beide bestehen mit Absicht:
 
@@ -100,20 +100,20 @@ Es gibt zwei Arten, sie zu fahren, und beide bestehen mit Absicht:
 
 Vier Hürden, und nur eine davon ist deine Stufe.
 
-Deine **Karrierestufe**, **L1** bis **L7**, ist das, was Karten in **Tree** abdunkelt und woran **Championships** entscheidet, ob eine Serie dir offensteht. Mit dieser Stufe hat die vierstellige Zahl oben rechts in der Ecke der App nichts zu tun. Diese Ecke ist mit **REP** beschriftet, aber die Zahl darunter ist dein **Rating**, nicht deine Reputationspunkte. Das sind zwei verschiedene Zahlen auf zwei verschiedenen Skalen; das Kürzel steht an der falschen Stelle und wird korrigiert. Bis dahin lies diese Ecke als dein Rating und nimm deine Reputationspunkte aus **Market**. [[Glossary]] zieht die beiden sauber auseinander.
+Deine **Karrierestufe**, **L1** bis **L7**, ist das, was Karten in **Tree** abdunkelt und woran **Championships** entscheidet, ob eine Serie dir offensteht. Mit dieser Stufe hat die vierstellige Zahl oben rechts in der Ecke der App nichts zu tun. Diese Ecke ist mit **REP** beschriftet, aber die Zahl darunter ist dein **Rating**, nicht deine Reputationspunkte. Das sind zwei verschiedene Zahlen auf zwei verschiedenen Skalen; das Kürzel steht an der falschen Stelle und wird korrigiert. Bis dahin lies diese Ecke als dein Rating und nimm deine Reputationspunkte aus **Market**. [Glossar](DE-Glossary) zieht die beiden sauber auseinander.
 
 Dann kommen drei Hürden, die deine Stufe nicht öffnet:
 
 - Ein **geschlossenes Feld** zeigt **By invitation** und reagiert auf keinen Klick. Teams in diesen Meisterschaften stellen über **Market** ein; das Auto selbst zu kaufen oder zu mieten bringt dich nirgendwohin. Ungefähr die Hälfte des Katalogs läuft so, und es ist nicht nur die teure Hälfte: Die gesamte Formelleiter ab **Formula Vee Brasil** aufwärts ist geschlossen, dazu die Stock-Car- und NASCAR-Saisons und die Werks-Prototypenmeisterschaften.
-- Eine **Superlicense** (Superlizenz) sperrt eine Handvoll der größten Meisterschaften hinter je einem einzelnen Rennen. Drei gibt es – **F1 Superlicense Test (Rookie)**, **WEC Superlicense Test (Prologue)** und **IMSA Superlicense Test (GTP)** –, und jede Laufkarte, die eine verlangt, trägt einen goldenen Chip **SUPERLICENSE TEST**, der dich direkt dorthin bringt. [[Superlicenses]] behandelt sie.
-- **Requires DLC**, mit dem Namen des Pakets. Ein Lauf, dessen Strecke fehlt, zieht entweder auf einen Ersatz gleicher Art und Epoche um, markiert mit einem kleinen **⇄ swapped**, dessen Tooltip die vertretene Strecke nennt, oder er sperrt ganz. Eine Kategorie, die dir fehlt, bietet dir überhaupt keine Cockpits mehr an. [[DLC-And-Missing-Content]] behandelt das vollständig.
+- Eine **Superlicense** (Superlizenz) sperrt eine Handvoll der größten Meisterschaften hinter je einem einzelnen Rennen. Drei gibt es – **F1 Superlicense Test (Rookie)**, **WEC Superlicense Test (Prologue)** und **IMSA Superlicense Test (GTP)** –, und jede Laufkarte, die eine verlangt, trägt einen goldenen Chip **SUPERLICENSE TEST**, der dich direkt dorthin bringt. [Superlizenzen](DE-Superlicenses) behandelt sie.
+- **Requires DLC**, mit dem Namen des Pakets. Ein Lauf, dessen Strecke fehlt, zieht entweder auf einen Ersatz gleicher Art und Epoche um, markiert mit einem kleinen **⇄ swapped**, dessen Tooltip die vertretene Strecke nennt, oder er sperrt ganz. Eine Kategorie, die dir fehlt, bietet dir überhaupt keine Cockpits mehr an. [DLC und fehlende Inhalte](DE-DLC-And-Missing-Content) behandelt das vollständig.
 
-Epochen-Erinnerungen ignorieren alle vier Hürden. Eine Meisterschaft von vor 2000 verlangt von dir, eines ihrer Autos zu besitzen, und sonst nichts – siehe [[Memories]].
+Epochen-Erinnerungen ignorieren alle vier Hürden. Eine Meisterschaft von vor 2000 verlangt von dir, eines ihrer Autos zu besitzen, und sonst nichts – siehe [Memories](DE-Memories).
 
 ## Wenn etwas nicht stimmt
 
 - **„Ein Caterham oder ein Ginetta zeigt den blauen Formel-Punkt"** – ein älterer Stand hat alles, was er nicht erkannte, als Formelsport einsortiert. Aktualisiere die App.
-- **„Race nennt das Touring und der Tree hat es unter GT einsortiert"** – sie beschriften Verschiedenes: eine Kategorie in **Tree**, eine Meisterschaft in **Race**. **Race** entscheidet, was du fahren kannst und was der Filter **Discipline** findet. [[Tree]] listet die fünf Abweichungen.
+- **„Race nennt das Touring und der Tree hat es unter GT einsortiert"** – sie beschriften Verschiedenes: eine Kategorie in **Tree**, eine Meisterschaft in **Race**. **Race** entscheidet, was du fahren kannst und was der Filter **Discipline** findet. [Der Tree](DE-Tree) listet die fünf Abweichungen.
 - **„Die Ecke der Karte ist bernsteinfarben und der Punkt ist rot"** – die Ecke wird bernsteinfarben, wenn dieser Lauf mit einem anderen Rennen kollidiert, für das du gemeldet bist. Der Punkt neben der Klasse trägt immer die Disziplinfarbe; die Ecke tut das nur, solange kein Konflikt vorliegt.
 - **„Diese Serie fährt Autos aus den 1960ern und hat keinen Free-time-Chip"** – einsortiert wird nach der Saison, die die Meisterschaft nachstellt, nicht nach dem Alter der Autos. Eine erfundene Meisterschaft aus alten Autos ist eine aktuelle, und sie verbraucht Zeit auf der Uhr.
 - **„Ich habe zwei Meisterschaften mit exakt denselben Autos gefunden"** – eine Kategorie, mehrere Meisterschaften. Sieh auf das Regionskürzel vor der Strecke; das sind getrennte Saisons mit getrennten Wertungen und getrennten Startgeldern.
@@ -127,17 +127,17 @@ Epochen-Erinnerungen ignorieren alle vier Hürden. Eine Meisterschaft von vor 20
 
 ## Siehe auch
 
-- [[Tree]]
-- [[The-Ladder-And-Series-Access]]
-- [[Championships]]
-- [[Race]]
-- [[Memories]]
-- [[Superlicenses]]
-- [[DLC-And-Missing-Content]]
-- [[The-Clock-And-The-Calendar]]
-- [[Rivals-And-Grids]]
-- [[The-Living-World]]
-- [[Glossary]]
+- [Der Tree](DE-Tree)
+- [Die Leiter und der Zugang zu den Serien](DE-The-Ladder-And-Series-Access)
+- [Championships](DE-Championships)
+- [Race](DE-Race)
+- [Memories](DE-Memories)
+- [Superlizenzen](DE-Superlicenses)
+- [DLC und fehlende Inhalte](DE-DLC-And-Missing-Content)
+- [Die Uhr und der Kalender](DE-The-Clock-And-The-Calendar)
+- [Gegner und Startfelder](DE-Rivals-And-Grids)
+- [Die lebende Welt](DE-The-Living-World)
+- [Glossar](DE-Glossary)
 
 ---
 

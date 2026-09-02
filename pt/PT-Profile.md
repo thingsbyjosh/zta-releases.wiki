@@ -12,7 +12,7 @@ O número grande é o seu rating. Embaixo, um selo nomeia a faixa: **Unranked**,
 
 Ao lado do número, uma cifra verde com seta para cima ou uma vermelha com seta para baixo é o que a sua última corrida fez com o seu rating. Ela só está lá quando houve movimento. Essa cifra não é guardada no seu save: reinicie, ou troque para outro perfil de piloto em **Settings**, e o número volta a ficar sozinho até a sua próxima corrida. O **Hub** (a tela inicial) mostra a mesma seta no painel **Rating** e a perde no mesmo instante.
 
-O painel imprime a própria definição embaixo: **Your sporting level (ELO): it rises when you beat rivals and falls when they beat you. Teams look at it when offering seats, and it sets your world rank.** — o seu nível esportivo, que sobe quando você bate rivais e cai quando eles batem você; as equipes olham para ele na hora de oferecer vagas, e é ele que define a sua posição no mundo. [[Glossary]] entra no detalhe do que o move.
+O painel imprime a própria definição embaixo: **Your sporting level (ELO): it rises when you beat rivals and falls when they beat you. Teams look at it when offering seats, and it sets your world rank.** — o seu nível esportivo, que sobe quando você bate rivais e cai quando eles batem você; as equipes olham para ele na hora de oferecer vagas, e é ele que define a sua posição no mundo. [Glossário](PT-Glossary) entra no detalhe do que o move.
 
 Na ponta direita do painel, um **#12** grande sobre **WORLD RANK**. Essa é a sua posição no mundo ativo inteiro, e ela continua global seja qual for o filtro que você puser no painel do ranking.
 
@@ -91,7 +91,7 @@ Qualquer uma das vias basta sozinha. Uma linha que mostra só **BY SEASON RESULT
 
 Toda linha pendente termina com **Until earned: its calendar rounds stay locked and its market offers stay held.** — até você conquistá-la, as rodadas dela no calendário ficam travadas e as ofertas dela no mercado ficam retidas. É a mesma regra que você encontra em **Race**, onde as rodadas travadas dizem **Requires superlicense**, e em **Paddock**, onde a assinatura é recusada com **You need this championship's superlicense first**.
 
-O painel some por completo quando o app não consegue obter a lista do mod, que é o que acontece quando os dois não estão na mesma versão. [[Superlicenses]] cobre o resto.
+O painel some por completo quando o app não consegue obter a lista do mod, que é o que acontece quando os dois não estão na mesma versão. [Superlicenças](PT-Superlicenses) cobre o resto.
 
 ## WORLD RANK
 
@@ -109,7 +109,7 @@ O menu suspenso filtra a tabela por categoria. **All series** é o padrão, e a 
 
 - **"O canto diz REP, mas aquilo é claramente o meu ELO"** - é mesmo. O rótulo está errado e vai ser corrigido. Esta tela mostra o mesmo número no hexágono e o chama de **ELO** na linha embaixo. Os seus pontos de reputação estão em **Market**, no painel **REPUTATION**.
 - **"Não tem seta ao lado do meu rating"** - a seta é o que a sua última corrida fez. Ela não é salva, então some depois de um reinício ou de uma troca de perfil, até você correr de novo. Ela também fica oculta quando a corrida não mexeu no seu rating.
-- **"Meu hexágono diz Established e o selo do Hub também diz Established"** - são duas escadas diferentes reaproveitando a mesma palavra. O hexágono é a sua faixa de rating; o selo com estrela do **Hub** é a sua faixa de reputação. [[Glossary]] separa as duas.
+- **"Meu hexágono diz Established e o selo do Hub também diz Established"** - são duas escadas diferentes reaproveitando a mesma palavra. O hexágono é a sua faixa de rating; o selo com estrela do **Hub** é a sua faixa de reputação. [Glossário](PT-Glossary) separa as duas.
 - **"RACES diz 3 e eu venci doze vezes"** - **RACES** conta só esta temporada e zera na virada do ano. **WINS**, **PODIUMS** e **TITLES** são da carreira inteira. A sua contagem de corridas de todos os tempos é a cifra **RACES** da sua ficha de piloto no **Hub**.
 - **"O XP daqui não é o XP do Hub"** - é outro número, e não é o seu progresso na escada. Leia a barra do painel **Rating** no **Hub**, ou o painel **Next tier** em **Results**.
 - **"Meu arco de carreira tem menos pontos que a minha lista em Times"** - uma corrida só vira ponto se um rating foi registrado quando ela se acertou. Corridas antigas, e corridas em que o app não conseguiu situar você, ficam de fora em vez de serem desenhadas em zero.
@@ -122,21 +122,21 @@ O menu suspenso filtra a tabela por categoria. **All series** é o padrão, e a 
 - **"Um piloto contra quem eu corri não está no ranking"** - a tabela só reúne pilotos com vaga nesta temporada numa categoria moderna, vivos e não aposentados. Pilotos de eras históricas nunca aparecem nela.
 - **"A posição do painel do hexágono não bate com a minha linha na tabela filtrada"** - e não deveria bater. O **#** do painel de rating é a sua posição global; o filtro só muda a tabela.
 - **"Não tem botão View all"** - o recorte já está mostrando tudo o que existe para aquele filtro.
-- **"O painel Superlicenses sumiu"** - o app não conseguiu obter a lista do mod. Verifique se o app e o mod estão na mesma versão; veja [[Updating-And-Uninstalling]].
+- **"O painel Superlicenses sumiu"** - o app não conseguiu obter a lista do mod. Verifique se o app e o mod estão na mesma versão; veja [Atualizar e desinstalar](PT-Updating-And-Uninstalling).
 - **"A tela diz No active career yet."** - nenhum save está carregado. Abra **Settings** e confira qual perfil de piloto está ativo. Já **Loading…** quer dizer que ele ainda está esperando o mod responder.
 
 ## Veja também
 
-- [[Glossary]]
-- [[Hub]]
-- [[Reading-Your-Results]]
-- [[Times]]
-- [[Superlicenses]]
-- [[The-Ladder-And-Series-Access]]
-- [[Rivals-And-Grids]]
-- [[The-Living-World]]
-- [[The-Driver-Market]]
-- [[Season-Rollover]]
+- [Glossário](PT-Glossary)
+- [O Hub](PT-Hub)
+- [Como ler os seus resultados](PT-Reading-Your-Results)
+- [Race Times](PT-Times)
+- [Superlicenças](PT-Superlicenses)
+- [A escada e o acesso às séries](PT-The-Ladder-And-Series-Access)
+- [Rivais e grids](PT-Rivals-And-Grids)
+- [O mundo vivo](PT-The-Living-World)
+- [O mercado de pilotos](PT-The-Driver-Market)
+- [A virada de temporada](PT-Season-Rollover)
 
 ---
 

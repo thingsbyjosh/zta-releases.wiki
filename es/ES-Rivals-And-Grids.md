@@ -26,9 +26,9 @@ Puedes leer el reparto entero sin lanzar nada. **Paddock** muestra quién conduc
 
 Cada piloto entra en el juego con un nombre y un código de país. Automobilista 2 tira sin decir nada cualquier código que no reconozca, y ese piloto acaba corriendo bajo la bandera equivocada. Por eso todos los países se comprueban antes de escribir una parrilla, y las grafías alternativas habituales de un país se traducen al código que el juego sí entiende.
 
-La valoración que aparece junto al nombre de un rival en **Perfil** y en el ranking mundial está en la misma escala que la tuya. Una etiqueta que conviene tener clara mientras lo lees: la esquina superior derecha muestra **REP** seguido de un número de cuatro dígitos, y ese número es tu Rating, no tus puntos de reputación. La etiqueta está mal puesta y se corregirá. Tus puntos de reputación son la cifra pequeña de **Mercado**, bajo **REPUTACIÓN**; consulta [[Glossary]].
+La valoración que aparece junto al nombre de un rival en **Perfil** y en el ranking mundial está en la misma escala que la tuya. Una etiqueta que conviene tener clara mientras lo lees: la esquina superior derecha muestra **REP** seguido de un número de cuatro dígitos, y ese número es tu Rating, no tus puntos de reputación. La etiqueta está mal puesta y se corregirá. Tus puntos de reputación son la cifra pequeña de **Mercado**, bajo **REPUTACIÓN**; consulta [Glosario](ES-Glossary).
 
-Si la app llega a mostrarte un código donde debería haber un nombre, se trata de un piloto que el mundo inventó para tapar un asiento vacío y cuyo nombre no llegó a construirse. Solo existen a partir de tu segunda temporada, cuando empiezan las retiradas, y por eso nadie ve esto en la primera. Merece la pena reportarlo: consulta [[Reporting-A-Bug]].
+Si la app llega a mostrarte un código donde debería haber un nombre, se trata de un piloto que el mundo inventó para tapar un asiento vacío y cuyo nombre no llegó a construirse. Solo existen a partir de tu segunda temporada, cuando empiezan las retiradas, y por eso nadie ve esto en la primera. Merece la pena reportarlo: consulta [Reportar un fallo](ES-Reporting-A-Bug).
 
 ## Cuántos coches
 
@@ -52,7 +52,7 @@ Cada clase tiene su propia horquilla: cuánto más lento rueda el último coche 
 
 El coche también cuenta, y el coche es del equipo, no del piloto. Los dos coches de un equipo llevan exactamente el mismo material, así que no existe eso de que tu compañero se lleve el bueno, y un piloto del montón con buen material acaba por delante de uno mejor con material flojo. En una monomarca —Carrera Cup, los Caterham, el ARC Camaro— esa diferencia es cero por definición: todos los coches son idénticos y solo los separa el piloto. En una época de constructores libres la horquilla es enorme y en la misma parrilla conviven coches buenos y malos. La fiabilidad va por ese mismo eje, así que la frecuencia con la que ves un abandono depende de lo que lleve el pelotón.
 
-Por encima de todo eso está el número de dificultad, que es el que mueve todo a la vez: súbelo y el pelotón entero es más rápido y va más junto; bájalo y esa misma parrilla se estira. Ese número vive en **Ajustes** → **Dificultad**; consulta [[Difficulty-And-Adaptive-AI]].
+Por encima de todo eso está el número de dificultad, que es el que mueve todo a la vez: súbelo y el pelotón entero es más rápido y va más junto; bájalo y esa misma parrilla se estira. Ese número vive en **Ajustes** → **Dificultad**; consulta [Dificultad e IA adaptativa](ES-Difficulty-And-Adaptive-AI).
 
 ## Cómo corren
 
@@ -72,7 +72,7 @@ Las banderas azules dependen del coche. Los monoplazas ceden antes que los coche
 
 La IA vive bajo los mismos multiplicadores de desgaste y consumo que tú. **Ajustes** → **Configuración de carrera** contiene **Multiplicadores automáticos de carrera** —*Escala el desgaste de neumáticos y el consumo según la duración de cada carrera*—. Sube **Desgaste de neumáticos** y **Consumo de combustible** en las carreras cortas para que la estrategia siga significando algo, y devuelve tu ajuste global cuando acaba la carrera.
 
-El repostaje solo está prohibido donde lo prohibía el reglamento real. El motivo es directo: prohibir el repostaje es una regla dura que ata también a la IA, y un rival que se queda sin gasolina simplemente se para en pista. En el resto de casos está permitido, lo que no obliga a nadie a parar: un sprint sin parada obligatoria sigue sin ver a nadie entrar en boxes. Si hay parada obligatoria, cuántos neumáticos hay que cambiar y cuál es el límite de velocidad en el pit lane salen de la serie y del formato de la ronda: una ronda de endurance añade siempre la parada y permite repostar; una de sprint quita la parada obligatoria. La pantalla previa a la carrera enumera lo que se aplica antes de salir; consulta [[Weather-And-Race-Format]].
+El repostaje solo está prohibido donde lo prohibía el reglamento real. El motivo es directo: prohibir el repostaje es una regla dura que ata también a la IA, y un rival que se queda sin gasolina simplemente se para en pista. En el resto de casos está permitido, lo que no obliga a nadie a parar: un sprint sin parada obligatoria sigue sin ver a nadie entrar en boxes. Si hay parada obligatoria, cuántos neumáticos hay que cambiar y cuál es el límite de velocidad en el pit lane salen de la serie y del formato de la ronda: una ronda de endurance añade siempre la parada y permite repostar; una de sprint quita la parada obligatoria. La pantalla previa a la carrera enumera lo que se aplica antes de salir; consulta [Clima y formato de carrera](ES-Weather-And-Race-Format).
 
 ## Tus propios ficheros de Custom AI
 
@@ -82,7 +82,7 @@ Si ya tenías ficheros en `UserData\CustomAIDrivers`, la app no los destruye. La
 
 Hacen falta dos pulsaciones: el botón y luego **Confirmar restauración**. Automobilista 2 tiene que estar cerrado. Con el juego abierto sale *Cierra Automobilista 2 primero — sus ficheros están en uso mientras el juego corre* y no se toca nada; y si la app no puede saber si el juego está abierto, se niega igual en vez de adivinar. Cuando sale bien, informa de cuántos ficheros tuyos han vuelto y cuántos de los nuestros se han quitado.
 
-Dos cosas al respecto que sorprenden. Restaura hasta el siguiente arranque: pulsar **Jugar** vuelve a escribir las parrillas, porque en eso consiste construir tu carrera. Y solo toca las ranuras que llevan nuestra marca: un fichero de esa carpeta que no hayamos escrito nunca se borra. Para librarte de las parrillas de forma definitiva, desinstala: consulta [[Updating-And-Uninstalling]].
+Dos cosas al respecto que sorprenden. Restaura hasta el siguiente arranque: pulsar **Jugar** vuelve a escribir las parrillas, porque en eso consiste construir tu carrera. Y solo toca las ranuras que llevan nuestra marca: un fichero de esa carpeta que no hayamos escrito nunca se borra. Para librarte de las parrillas de forma definitiva, desinstala: consulta [Actualizar y desinstalar](ES-Updating-And-Uninstalling).
 
 Un pack de libreas que además traiga pilotos de IA se trata igual. Instálalo desde **Skins** y solo entran las skins: *Este pack también incluye pilotos de IA — solo se instalan las skins; de los pilotos se encarga tu carrera.*
 
@@ -116,17 +116,17 @@ El mod compara la parrilla real con la que escribió, en pista, en cada carrera.
 
 ## Ver también
 
-- [[Difficulty-And-Adaptive-AI]]
-- [[The-Living-World]]
-- [[Paddock]]
-- [[Times]]
-- [[Skins-And-Liveries]]
-- [[DLC-And-Missing-Content]]
-- [[Weather-And-Race-Format]]
-- [[Settings]]
-- [[Updating-And-Uninstalling]]
-- [[Troubleshooting]]
-- [[Glossary]]
+- [Dificultad e IA adaptativa](ES-Difficulty-And-Adaptive-AI)
+- [El mundo vivo](ES-The-Living-World)
+- [Paddock](ES-Paddock)
+- [Tiempos de carrera](ES-Times)
+- [Libreas y packs de skins](ES-Skins-And-Liveries)
+- [DLC y contenido que falta](ES-DLC-And-Missing-Content)
+- [Clima y formato de carrera](ES-Weather-And-Race-Format)
+- [Ajustes](ES-Settings)
+- [Actualizar y desinstalar](ES-Updating-And-Uninstalling)
+- [Resolución de problemas](ES-Troubleshooting)
+- [Glosario](ES-Glossary)
 
 ---
 

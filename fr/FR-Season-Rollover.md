@@ -6,7 +6,7 @@ Le passage d'une année à l'autre : tout ce que le mod règle à l'instant où 
 
 Rien dans l'app ne lance un changement de saison, et rien ne le repousse. Le franchissement du 31 décembre par la date de votre carrière le déclenche sur-le-champ. Un saut de plusieurs années exécute un changement de saison par année traversée.
 
-Vous êtes prévenu avant. La fenêtre **Jump forward in time** imprime **That crosses into a new season.** sous la ligne de destination, et seul le second clic fait avancer l'horloge. Disputer une manche située dans l'année suivante fait franchir l'année elle aussi, puisque terminer une manche place votre date au jour de cette manche. Voir [[The-Clock-And-The-Calendar]].
+Vous êtes prévenu avant. La fenêtre **Jump forward in time** imprime **That crosses into a new season.** sous la ligne de destination, et seul le second clic fait avancer l'horloge. Disputer une manche située dans l'année suivante fait franchir l'année elle aussi, puisque terminer une manche place votre date au jour de cette manche. Voir [L'horloge et le calendrier](FR-The-Clock-And-The-Calendar).
 
 Tout ce qui suit s'est déjà produit au moment où vous en prenez connaissance. Cela vaut aussi pour l'écran **Season end**, qui est un bilan et non un point de décision.
 
@@ -14,7 +14,7 @@ Tout ce qui suit s'est déjà produit au moment où vous en prenez connaissance.
 
 **Vos championnats se clôturent et paient.** Chaque saison à laquelle vous étiez inscrit est close et archivée avec votre position finale, et le gain arrive en crédits, en XP et en points de réputation. Un gros versement d'XP peut vous faire monter d'un niveau de carrière, parfois de plusieurs. Une victoire compte un titre. Vous n'obtenez le panneau **SEASON COMPLETE** — **Final position** P n / plateau, avec les trois chiffres en dessous — que si vous disputez vous-même la dernière manche ; une saison que le changement d'année clôture pour vous paie exactement la même chose, sans le panneau. Dans les deux cas, une carte **SEASON RESULT** apparaît en bas à gauche de **Race** (l'onglet du calendrier) avec **Your finish**, et un courrier **Season closed** arrive avec vos victoires, vos podiums et ce que l'année a fait à votre solde.
 
-Un mot sur ce versement, parce que l'app rend l'erreur de lecture facile. Le panneau **SEASON COMPLETE** paie **+n REP**, et il s'agit là de *points de réputation* : le petit nombre affiché dans **Paddock** (l'onglet du paddock) → **OPPORTUNITIES** (les offres, son premier sous-onglet), sous **REPUTATION**. Le nombre à quatre chiffres du coin supérieur droit de l'app, lui aussi étiqueté **REP**, n'est pas celui-là — c'est votre Rating. L'étiquette est mal placée et sera corrigée. En attendant, lisez le coin comme votre Rating, et lisez votre réputation dans **OPPORTUNITIES**. [[Glossary]] fait le partage en entier.
+Un mot sur ce versement, parce que l'app rend l'erreur de lecture facile. Le panneau **SEASON COMPLETE** paie **+n REP**, et il s'agit là de *points de réputation* : le petit nombre affiché dans **Paddock** (l'onglet du paddock) → **OPPORTUNITIES** (les offres, son premier sous-onglet), sous **REPUTATION**. Le nombre à quatre chiffres du coin supérieur droit de l'app, lui aussi étiqueté **REP**, n'est pas celui-là — c'est votre Rating. L'étiquette est mal placée et sera corrigée. En attendant, lisez le coin comme votre Rating, et lisez votre réputation dans **OPPORTUNITIES**. [Glossaire](FR-Glossary) fait le partage en entier.
 
 **Vos contrats consomment une saison.** Chaque accord que vous détenez brûle l'une de ses saisons. Un accord auquel il reste une saison est reporté et vous réinscrit dans cette série pour la nouvelle année, engagement compris. Un accord qui arrive au terme de sa durée est jugé sur la saison que vous venez de faire : atteignez l'**AGREED OBJECTIVE** et un renouvellement arrive ; restez nettement en deçà et il n'en vient aucun — votre baquet est libéré, il retourne sur le marché, et **They're not renewing** atterrit dans **Inbox** (l'onglet du courrier). Un baquet garanti ou une clause anti-remplacement obtenus en négociation l'emportent sur ce jugement : l'équipe est tenue de vous garder, et le renouvellement arrive quand même, à vos conditions du moment. Terminez la dernière saison d'un contrat sur le podium et des équipes rivales de votre propre série surenchérissent face au renouvellement, chacune arrivant sous la forme **{team} wants to sign you**. En signer une éteint les boutons de toutes les autres.
 
@@ -117,16 +117,16 @@ Quand cela arrive, une bannière apparaît : **The grids on track are out of dat
 
 ## Voir aussi
 
-- [[Contracts]]
-- [[The-Clock-And-The-Calendar]]
-- [[Paddock]]
-- [[The-Driver-Market]]
-- [[Offers]]
-- [[Inbox]]
-- [[Championships]]
-- [[Money]]
-- [[The-Living-World]]
-- [[Glossary]]
+- [Contrats](FR-Contracts)
+- [L'horloge et le calendrier](FR-The-Clock-And-The-Calendar)
+- [**Paddock**](FR-Paddock)
+- [Le marché des pilotes](FR-The-Driver-Market)
+- [Les offres](FR-Offers)
+- [**Inbox**](FR-Inbox)
+- [Championships](FR-Championships)
+- [L'argent](FR-Money)
+- [Le monde vivant](FR-The-Living-World)
+- [Glossaire](FR-Glossary)
 
 ---
 

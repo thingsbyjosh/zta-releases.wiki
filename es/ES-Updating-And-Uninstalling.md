@@ -100,13 +100,13 @@ Tus propios archivos de IA, que es el sentido del paso de restauración. Despué
 
 ## Ver también
 
-- [[Installing]]
-- [[Where-Your-Save-Lives]]
-- [[Requirements-And-Compatibility]]
-- [[Skins-And-Liveries]]
-- [[Rivals-And-Grids]]
-- [[Versions-And-Updates]]
-- [[Troubleshooting]]
+- [Instalación](ES-Installing)
+- [Dónde vive tu partida](ES-Where-Your-Save-Lives)
+- [Requisitos y compatibilidad](ES-Requirements-And-Compatibility)
+- [Libreas y packs de skins](ES-Skins-And-Liveries)
+- [Rivales y parrillas](ES-Rivals-And-Grids)
+- [Versiones y actualizaciones](ES-Versions-And-Updates)
+- [Resolución de problemas](ES-Troubleshooting)
 
 ---
 

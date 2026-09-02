@@ -239,18 +239,18 @@
 
 ## Смотри также
 
-- [[Profile]]
-- [[The-Ladder-And-Series-Access]]
-- [[The-Driver-Market]]
-- [[Contracts]]
-- [[Negotiating]]
-- [[Tryouts]]
-- [[Superlicenses]]
-- [[Season-Rollover]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Sponsor-Cards]]
-- [[Reading-Your-Results]]
-- [[Money]]
+- [Вкладка **Profile**](RU-Profile)
+- [Лестница и доступ к сериям](RU-The-Ladder-And-Series-Access)
+- [Рынок пилотов](RU-The-Driver-Market)
+- [Контракты](RU-Contracts)
+- [Переговоры](RU-Negotiating)
+- [Отборочные заезды](RU-Tryouts)
+- [Суперлицензии](RU-Superlicenses)
+- [Смена сезона](RU-Season-Rollover)
+- [Сложность и адаптивный ИИ](RU-Difficulty-And-Adaptive-AI)
+- [Спонсорские карточки](RU-Sponsor-Cards)
+- [Как читать итоги гонки](RU-Reading-Your-Results)
+- [Деньги](RU-Money)
 
 ---
 

@@ -104,17 +104,17 @@ El coche no está vendido, ni perdido, ni devuelto. La propiedad vive en tu part
 
 ## Ver también
 
-- [[Tree]]
-- [[Race]]
-- [[Championships]]
-- [[Garage]]
-- [[Settings]]
-- [[Special-Events]]
-- [[Fictional-Tracks]]
-- [[Series-And-Eras]]
-- [[Rivals-And-Grids]]
-- [[The-Driver-Market]]
-- [[Troubleshooting]]
+- [El Árbol](ES-Tree)
+- [Carreras](ES-Race)
+- [Campeonatos](ES-Championships)
+- [Garaje](ES-Garage)
+- [Ajustes](ES-Settings)
+- [Eventos especiales](ES-Special-Events)
+- [Circuitos ficticios](ES-Fictional-Tracks)
+- [Series y épocas](ES-Series-And-Eras)
+- [Rivales y parrillas](ES-Rivals-And-Grids)
+- [El mercado de pilotos](ES-The-Driver-Market)
+- [Resolución de problemas](ES-Troubleshooting)
 
 ---
 

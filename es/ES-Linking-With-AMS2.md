@@ -83,14 +83,14 @@ Cerrar la app con el juego abierto pregunta **¿Cerrar también AMS2?**, con **C
 
 ## Ver también
 
-- [[Installing]]
-- [[Requirements-And-Compatibility]]
-- [[Required-AMS2-Settings]]
-- [[Playing-In-VR]]
-- [[VR-Troubleshooting]]
-- [[Troubleshooting]]
-- [[Reporting-A-Bug]]
-- [[Glossary]]
+- [Instalación](ES-Installing)
+- [Requisitos y compatibilidad](ES-Requirements-And-Compatibility)
+- [Ajustes necesarios en AMS2](ES-Required-AMS2-Settings)
+- [Jugar en VR](ES-Playing-In-VR)
+- [Problemas en VR](ES-VR-Troubleshooting)
+- [Resolución de problemas](ES-Troubleshooting)
+- [Reportar un fallo](ES-Reporting-A-Bug)
+- [Glosario](ES-Glossary)
 
 ---
 

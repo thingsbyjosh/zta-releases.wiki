@@ -73,13 +73,13 @@
 
 ## Смотрите также
 
-- [[Series-And-Eras]]
-- [[Garage]]
-- [[Pre-Race]]
-- [[The-Clock-And-The-Calendar]]
-- [[Skins-And-Liveries]]
-- [[Special-Events]]
-- [[DLC-And-Missing-Content]]
+- [Серии и эпохи](RU-Series-And-Eras)
+- [Вкладка **Garage**](RU-Garage)
+- [Предгоночный экран](RU-Pre-Race)
+- [Часы и календарь](RU-The-Clock-And-The-Calendar)
+- [Ливреи и паки скинов](RU-Skins-And-Liveries)
+- [Специальные события](RU-Special-Events)
+- [DLC и недостающий контент](RU-DLC-And-Missing-Content)
 
 ---
 

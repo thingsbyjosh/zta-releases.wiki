@@ -102,15 +102,15 @@ Lo que no hace es meterte en un coche. Los tres campeonatos son **L7 · Oficial*
 
 ## Ver también
 
-- [[The-Ladder-And-Series-Access]]
-- [[Profile]]
-- [[Championships]]
-- [[Race]]
-- [[Pre-Race]]
-- [[The-Driver-Market]]
-- [[Contracts]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Glossary]]
+- [La escalera y el acceso a las series](ES-The-Ladder-And-Series-Access)
+- [Perfil](ES-Profile)
+- [Campeonatos](ES-Championships)
+- [Carreras](ES-Race)
+- [La pantalla de precarrera](ES-Pre-Race)
+- [El mercado de pilotos](ES-The-Driver-Market)
+- [Contratos](ES-Contracts)
+- [Dificultad e IA adaptativa](ES-Difficulty-And-Adaptive-AI)
+- [Glosario](ES-Glossary)
 
 ---
 

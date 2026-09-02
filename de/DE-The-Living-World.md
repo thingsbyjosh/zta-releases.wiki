@@ -72,21 +72,21 @@ Er bekommt außerdem seine eigene Grenze, und diese Grenzen sind ungleich vertei
 
 Sie nimmt dir kein Cockpit, für das du unter Vertrag stehst. Kein Rücktritt, kein Aufstieg, kein Rookie und kein Fahrer, der den Sport verlässt, kann es anrühren. Jeder Schritt des Jahreswechsels überspringt deine Cockpits mit Absicht.
 
-Was dich dieses Cockpit trotzdem kosten kann, bist du selbst. Verpass drei Läufe, zu denen du vertraglich verpflichtet bist, und der Vertrag löst sich mitten in der Saison selbst auf — mit derselben Gebühr und demselben Reputationsverlust wie bei einem Ausstieg. Die Warnung vor einem Zeitsprung sagt es vorher: *Miss enough and you risk losing your seat before the season ends.* Davon abgesehen wechselt das Cockpit nur über die Verlängerungsentscheidung am Ende deines Vertrags den Besitzer, die du auf **Season end** liest und aus deiner Verlängerungspost beantwortest. Siehe [[Contracts]] und [[Season-Rollover]].
+Was dich dieses Cockpit trotzdem kosten kann, bist du selbst. Verpass drei Läufe, zu denen du vertraglich verpflichtet bist, und der Vertrag löst sich mitten in der Saison selbst auf — mit derselben Gebühr und demselben Reputationsverlust wie bei einem Ausstieg. Die Warnung vor einem Zeitsprung sagt es vorher: *Miss enough and you risk losing your seat before the season ends.* Davon abgesehen wechselt das Cockpit nur über die Verlängerungsentscheidung am Ende deines Vertrags den Besitzer, die du auf **Season end** liest und aus deiner Verlängerungspost beantwortest. Siehe [Verträge](DE-Contracts) und [Der Jahreswechsel](DE-Season-Rollover).
 
-Die historischen Epochen rotieren ebenfalls nicht. Eine Serie in einer vergangenen Epoche ist ein Memory: Ihr Feld ist eine Momentaufnahme ihrer Zeit, dort altert also niemand, tritt niemand zurück und wechselt niemand das Cockpit. Siehe [[Memories]].
+Die historischen Epochen rotieren ebenfalls nicht. Eine Serie in einer vergangenen Epoche ist ein Memory: Ihr Feld ist eine Momentaufnahme ihrer Zeit, dort altert also niemand, tritt niemand zurück und wechselt niemand das Cockpit. Siehe [Memories](DE-Memories).
 
 ## Ratings bewegen sich an Wochenenden, an denen du nicht gefahren bist
 
 **Profile** stellt deinen **World rank** neben dein Rating-Hexagon, und **View all** öffnet **Full world ranking** mit **{{n}} drivers** und einem Serienfilter, der auf **All series** steht.
 
-Diese Tabelle bewegt sich ohne dich, denn ein Rating wird über eine ganze Zielankunft verrechnet, und was ein Fahrer gewinnt, verliert der Rest des Feldes. Deine eigenen Rennen bewegen sie. Und ebenso die Läufe deiner eigenen Meisterschaften, die du ausgelassen hast: Die laufen trotzdem, die KI-Fahrer bestreiten sie, die Meisterschaftstabelle nimmt ihre Punkte, und ihre Ratings pendeln sich ein — du kommst schlicht als Letzter mit einem **DNF** hinein. Was dich das kostet, steht in [[The-Clock-And-The-Calendar]].
+Diese Tabelle bewegt sich ohne dich, denn ein Rating wird über eine ganze Zielankunft verrechnet, und was ein Fahrer gewinnt, verliert der Rest des Feldes. Deine eigenen Rennen bewegen sie. Und ebenso die Läufe deiner eigenen Meisterschaften, die du ausgelassen hast: Die laufen trotzdem, die KI-Fahrer bestreiten sie, die Meisterschaftstabelle nimmt ihre Punkte, und ihre Ratings pendeln sich ein — du kommst schlicht als Letzter mit einem **DNF** hinein. Was dich das kostet, steht in [Die Uhr und der Kalender](DE-The-Clock-And-The-Calendar).
 
 Die Tabelle führt nur die moderne Leiter. Zurückgetretene Fahrer fallen heraus, historische Felder tauchen nie auf, und Fahrer jenseits des Altersfensters sind ebenfalls verschwunden. Ein Name, gegen den du letzte Saison gefahren bist, kann also fehlen, ohne dass irgendetwas kaputt ist.
 
 ### Das Label in der Ecke ist falsch, und das ist die Zahl, die es meint
 
-Unter deinem Namen druckt die App auf jedem Bildschirm **REP** und eine vierstellige Zahl. **Diese Zahl ist dein Rating, nicht deine Reputationspunkte.** Es ist dieselbe Skala, um die es auf dieser ganzen Seite geht: die, auf der jeder Fahrer der Welt gemessen wird, die deinen **World rank** bestimmt, und die ein Team liest, wenn es dir ein Cockpit anbietet. Deine Reputationspunkte sind eine eigene, viel kleinere Zahl: Du liest sie im **Market** unter der Überschrift **REPUTATION** und nach jedem Rennen auf der Karte **REP** in den **Results**, direkt neben der Karte **ELO**, die die Zahl trägt, um die es hier geht. Das Label in der Ecke sitzt an der falschen Stelle. Es wird korrigiert; bis dahin lies diese Ecke als dein Rating. [[Glossary]] nimmt die beiden Zahlen vollständig auseinander.
+Unter deinem Namen druckt die App auf jedem Bildschirm **REP** und eine vierstellige Zahl. **Diese Zahl ist dein Rating, nicht deine Reputationspunkte.** Es ist dieselbe Skala, um die es auf dieser ganzen Seite geht: die, auf der jeder Fahrer der Welt gemessen wird, die deinen **World rank** bestimmt, und die ein Team liest, wenn es dir ein Cockpit anbietet. Deine Reputationspunkte sind eine eigene, viel kleinere Zahl: Du liest sie im **Market** unter der Überschrift **REPUTATION** und nach jedem Rennen auf der Karte **REP** in den **Results**, direkt neben der Karte **ELO**, die die Zahl trägt, um die es hier geht. Das Label in der Ecke sitzt an der falschen Stelle. Es wird korrigiert; bis dahin lies diese Ecke als dein Rating. [Glossar](DE-Glossary) nimmt die beiden Zahlen vollständig auseinander.
 
 ## Deine Generation
 
@@ -102,17 +102,17 @@ Teams sind keine flache Liste. Sie haben Schwestermarken, Partner, direkte Konku
 
 In einem Angebot buchstabiert das Panel **Relations** aus, was eine Unterschrift dort für den Rest des Paddocks bedeutet: **Opens a path toward: {{list}}**, **Signing here warms {{list}} to you** und **...and cools {{list}}**. Die Angebotskarte trägt eine Kurzfassung der ersten Zeile als Chip. Auf einem Cockpit-Datenblatt im **Paddock** zeigt ein Balken **RELATION**, wie das Team speziell zu dir steht — und das entscheidet, ob es überhaupt nach dir sucht.
 
-Jedes Team hat außerdem einen Charakter, der auf dem Datenblatt unter **WHAT THEY ASK, OUT LOUD** in einer Zeile steht: **They pick on merit**, **They build around youth**, **They want a safe pair of hands**, **They follow the money**, **They race under their own flag** oder **They reward loyalty to the brand**. Die Zeilen darunter zeigen, was dieses Team gewichtet und wie du in jedem Punkt abschneidest. Zwei Teams mit demselben offenen Cockpit können dieselben Kandidaten in umgekehrter Reihenfolge einsortieren. Siehe [[The-Driver-Market]] und [[Negotiating]].
+Jedes Team hat außerdem einen Charakter, der auf dem Datenblatt unter **WHAT THEY ASK, OUT LOUD** in einer Zeile steht: **They pick on merit**, **They build around youth**, **They want a safe pair of hands**, **They follow the money**, **They race under their own flag** oder **They reward loyalty to the brand**. Die Zeilen darunter zeigen, was dieses Team gewichtet und wie du in jedem Punkt abschneidest. Zwei Teams mit demselben offenen Cockpit können dieselben Kandidaten in umgekehrter Reihenfolge einsortieren. Siehe [Der Fahrermarkt](DE-The-Driver-Market) und [Verhandeln](DE-Negotiating).
 
 ## Das Auto gehört dem Team, nicht dem Fahrer
 
-Ein Team bringt für beide Autos immer dasselbe Material. Es gibt keine Saison, in der dein Teamkollege das bessere Auto bekommt — ein starkes Paket macht euch beide schnell, ein fragiles bricht unter euch beiden zusammen. Es bedeutet auch, dass ein Mittelfeldfahrer in gutem Material einen besseren Fahrer in schlechtem Material schlägt, und das ist meistens das, was du liest, wenn ein bekannter Name nirgends in der Nähe der Spitze auftaucht. Siehe [[Rivals-And-Grids]].
+Ein Team bringt für beide Autos immer dasselbe Material. Es gibt keine Saison, in der dein Teamkollege das bessere Auto bekommt — ein starkes Paket macht euch beide schnell, ein fragiles bricht unter euch beiden zusammen. Es bedeutet auch, dass ein Mittelfeldfahrer in gutem Material einen besseren Fahrer in schlechtem Material schlägt, und das ist meistens das, was du liest, wenn ein bekannter Name nirgends in der Nähe der Spitze auftaucht. Siehe [Gegner und Startfelder](DE-Rivals-And-Grids).
 
 ## Cockpits werden nicht nur im Dezember frei
 
 Das Paddock bewegt sich auch während der Saison. Im Vorlauf zum eigenen Saisonstart lässt eine Serie einen Teil des hinteren Feldes ziehen, deshalb tauchen Zeilen mit **open seat** in **THE PADDOCK** für verschiedene Meisterschaften zu verschiedenen Zeiten auf. Unterschreiben kannst du weiterhin nur im Transferfenster; was sich dazwischen ändert, ist das Bild, gegen das du planst.
 
-Auch die Entscheidung des Marktes fällt nach Plan, ob du dabei bist oder nicht. Springst du mit der Uhr über die Woche, in der die Teams entscheiden, wird sie an dem Datum beurteilt, an dem sie hätte beurteilt werden müssen, mit den Ergebnissen, die du bis dahin hattest, und du liest das Urteil bei deiner Ankunft. Siehe [[The-Clock-And-The-Calendar]] und [[The-Driver-Market]].
+Auch die Entscheidung des Marktes fällt nach Plan, ob du dabei bist oder nicht. Springst du mit der Uhr über die Woche, in der die Teams entscheiden, wird sie an dem Datum beurteilt, an dem sie hätte beurteilt werden müssen, mit den Ergebnissen, die du bis dahin hattest, und du liest das Urteil bei deiner Ankunft. Siehe [Die Uhr und der Kalender](DE-The-Clock-And-The-Calendar) und [Der Fahrermarkt](DE-The-Driver-Market).
 
 ## Wenn sich die Welt bewegt, veralten die Felder auf der Strecke
 
@@ -148,21 +148,21 @@ Die echten Bewegungen deiner Welt kommen als Post, und sie nennen Namen:
 - **„Ein Fahrer ist in einem Winter zwei ganze Kategorien gefallen"** – zwei Stufen sind die Grenze, kein Fehler. Er hat das höchste Cockpit behalten, das er noch halten konnte, und die Alternative war das Ende seiner Laufbahn.
 - **„Jemand, gegen den ich letztes Jahr gefahren bin, fehlt in der Weltrangliste"** – die Tabelle deckt nur die moderne Leiter ab und lässt zurückgetretene Fahrer und historische Felder weg.
 - **„Ein Rookie ist in einer Spitzenserie aufgetaucht"** – er hat das Niveau dieser Kategorie aus eigener Kraft erreicht. Das soll selten sein, und genau deshalb führt die Pressekolumne damit auf.
-- **„Ich habe ein Cockpit verloren, das ich für meins hielt"** – nichts in der Eigenbewegung der Welt kann ein vertraglich gebundenes Cockpit nehmen. Entweder sind drei vertraglich zugesagte Läufe unbesucht vergangen und der Vertrag hat sich selbst aufgelöst, oder er hat die Verlängerungsentscheidung am Jahresende erreicht. Siehe [[Contracts]].
+- **„Ich habe ein Cockpit verloren, das ich für meins hielt"** – nichts in der Eigenbewegung der Welt kann ein vertraglich gebundenes Cockpit nehmen. Entweder sind drei vertraglich zugesagte Läufe unbesucht vergangen und der Vertrag hat sich selbst aufgelöst, oder er hat die Verlängerungsentscheidung am Jahresende erreicht. Siehe [Verträge](DE-Contracts).
 
 ## Siehe auch
 
-- [[Paddock]]
-- [[The-Driver-Market]]
-- [[Season-Rollover]]
-- [[Contracts]]
-- [[Profile]]
-- [[Rivals-And-Grids]]
-- [[The-Clock-And-The-Calendar]]
-- [[Inbox]]
-- [[Memories]]
-- [[The-Ladder-And-Series-Access]]
-- [[Glossary]]
+- [Paddock](DE-Paddock)
+- [Der Fahrermarkt](DE-The-Driver-Market)
+- [Der Jahreswechsel](DE-Season-Rollover)
+- [Verträge](DE-Contracts)
+- [Profile](DE-Profile)
+- [Gegner und Startfelder](DE-Rivals-And-Grids)
+- [Die Uhr und der Kalender](DE-The-Clock-And-The-Calendar)
+- [Inbox](DE-Inbox)
+- [Memories](DE-Memories)
+- [Die Leiter und der Zugang zu den Serien](DE-The-Ladder-And-Series-Access)
+- [Glossar](DE-Glossary)
 
 ---
 

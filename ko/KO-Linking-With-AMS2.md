@@ -83,14 +83,14 @@ AMS2가 메인 메뉴에 도달하면 앱이 마지막에 쓰던 창 모드 그�
 
 ## 함께 보기
 
-- [[Installing]]
-- [[Requirements-And-Compatibility]]
-- [[Required-AMS2-Settings]]
-- [[Playing-In-VR]]
-- [[VR-Troubleshooting]]
-- [[Troubleshooting]]
-- [[Reporting-A-Bug]]
-- [[Glossary]]
+- [설치](KO-Installing)
+- [요구 사항과 호환성](KO-Requirements-And-Compatibility)
+- [필수 AMS2 설정](KO-Required-AMS2-Settings)
+- [VR로 플레이하기](KO-Playing-In-VR)
+- [VR 문제 해결](KO-VR-Troubleshooting)
+- [문제 해결](KO-Troubleshooting)
+- [버그 신고하기](KO-Reporting-A-Bug)
+- [용어집](KO-Glossary)
 
 ---
 

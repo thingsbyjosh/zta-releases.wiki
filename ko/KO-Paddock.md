@@ -38,7 +38,7 @@
 
 세계 목록 위에는 **IN PLAY**가 있습니다. 이번 이적 기간에 판에 올라온 좌석들이며, 시리즈별로 묶여 옆에 **TIER {n}**가 붙고 상위 티어부터 나옵니다. 이적 기간 밖에는 아무것도 없는데, 그럴 때는 빈칸으로 두는 대신 이유를 적어 줍니다. **No seats in play — the window opens later in the year.** 고장이 아니라 아직 때가 아닌 겁니다.
 
-세계의 빈 좌석이 전부 이 목록에 올라오지는 않습니다. 가입하는 대신 [[Memories]]로 뛰는 시대별 시리즈는 이적 기간을 열지 않습니다. 차나 트랙을 설치하지 않은 시리즈, 그리고 당신이 도달한 수준보다 한참 아래인 카테고리도 마찬가지입니다. 이런 시리즈도 아래쪽 세계 목록에서는 그대로 둘러볼 수 있습니다.
+세계의 빈 좌석이 전부 이 목록에 올라오지는 않습니다. 가입하는 대신 [Memories](KO-Memories)로 뛰는 시대별 시리즈는 이적 기간을 열지 않습니다. 차나 트랙을 설치하지 않은 시리즈, 그리고 당신이 도달한 수준보다 한참 아래인 카테고리도 마찬가지입니다. 이런 시리즈도 아래쪽 세계 목록에서는 그대로 둘러볼 수 있습니다.
 
 좌석 줄에는 팀, 현재 그 자리를 지키는 드라이버와 **until {year}**, 그리고 상태 칩이 차례로 나옵니다.
 
@@ -164,7 +164,7 @@
 - **“팀이 저를 문의했는데 좌석은 다른 사람에게 갔습니다”** — **THEY ASKED ABOUT YOU**는 초대이지 지원이 아닙니다. 지원하지 않은 좌석은 당신을 두고 심사하지도 않습니다.
 - **“THE PADDOCK 탭이 비어 보입니다”** — **No seats in play — the window opens later in the year**라고 적혀 있다면 지금은 **SEASON** 시기이고 아직 판에 올라온 자리가 없습니다. **No seats in play right now.**는 이적 기간이 열렸지만 올해 당신 근처에서는 아무것도 나오지 않았다는 뜻입니다. 어느 쪽이든 아래쪽의 세계 목록은 그대로 둘러볼 수 있습니다.
 - **“제 팀의 좌석이 목록에 있는데 Apply가 없습니다”** — 그건 당신의 재계약입니다. 계약 마지막 시즌에는 당신의 좌석도 다른 자리처럼 이적 기간을 거치고, 결정 주간은 후보 명단이 아니라 **AGREED OBJECTIVE**로 판단합니다.
-- **“원하는 시리즈가 아예 이적 기간에 안 보입니다”** — 시대별 시리즈는 이적 기간을 열지 않습니다. 그런 시리즈는 [[Memories]]로 뜁니다. 차나 트랙을 설치하지 않은 시리즈, 당신이 올라온 수준보다 한참 아래인 카테고리도 마찬가지입니다. [[DLC-And-Missing-Content]]를 보십시오.
+- **“원하는 시리즈가 아예 이적 기간에 안 보입니다”** — 시대별 시리즈는 이적 기간을 열지 않습니다. 그런 시리즈는 [Memories](KO-Memories)로 뜁니다. 차나 트랙을 설치하지 않은 시리즈, 당신이 올라온 수준보다 한참 아래인 카테고리도 마찬가지입니다. [DLC와 없는 콘텐츠](KO-DLC-And-Missing-Content)를 보십시오.
 - **“계약 카드에 목표는 있는데 ON TARGET도 AT RISK도 없습니다”** — 올해 그 시리즈의 챔피언십 순위표가 아직 없습니다. 한 라운드를 뛰면 판정이 나타납니다.
 - **“제 계약에 TEAMMATE 줄이 없습니다”** — 그 시리즈에서 팀이 차를 한 대만 굴립니다. 상위 카테고리 밖에서는 정상입니다.
 - **“서명했는데 트랙의 드라이버는 예전 그대로입니다”** — AMS2를 다시 시작하십시오. 그리드는 실행할 때만 읽습니다.
@@ -172,18 +172,18 @@
 
 ## 함께 보기
 
-- [[The-Driver-Market]]
-- [[Market]]
-- [[Offers]]
-- [[Contracts]]
-- [[Negotiating]]
-- [[Season-Rollover]]
-- [[The-Clock-And-The-Calendar]]
-- [[The-Ladder-And-Series-Access]]
-- [[Superlicenses]]
-- [[The-Living-World]]
-- [[Profile]]
-- [[Glossary]]
+- [드라이버 시장](KO-The-Driver-Market)
+- [Market 화면](KO-Market)
+- [오퍼](KO-Offers)
+- [계약](KO-Contracts)
+- [협상](KO-Negotiating)
+- [시즌 전환](KO-Season-Rollover)
+- [시계와 달력](KO-The-Clock-And-The-Calendar)
+- [사다리와 시리즈 출전 조건](KO-The-Ladder-And-Series-Access)
+- [슈퍼라이선스](KO-Superlicenses)
+- [살아 있는 세계](KO-The-Living-World)
+- [Profile](KO-Profile)
+- [용어집](KO-Glossary)
 
 ---
 

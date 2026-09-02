@@ -33,7 +33,7 @@ Trocar de carreira reescreve os grids de IA, então o **Settings** manda reinici
 
 A pasta de uma carreira guarda o seu dinheiro e os seus carros com as pinturas em que você os comprou, o seu contrato com objetivos e anos restantes, a sua caixa de entrada, as negociações em andamento, as disputas por vaga e as rivalidades, a classificação de cada temporada que você fechou e o histórico de corridas que está por trás de **Times**. Ela também guarda o seu Rating e os seus pontos de reputação, que são dois números diferentes.
 
-Vale saber antes de sair procurando qualquer um dos dois ali dentro: o canto superior direito do app mostra a etiqueta **REP** seguida de um número de quatro dígitos, e **esse número é o seu Rating, não os seus pontos de reputação**. A etiqueta está no lugar errado e vai ser corrigida. Os seus pontos de reputação são o número menor em **Market**, sob **REPUTATION**. O [[Glossary]] explica qual é qual.
+Vale saber antes de sair procurando qualquer um dos dois ali dentro: o canto superior direito do app mostra a etiqueta **REP** seguida de um número de quatro dígitos, e **esse número é o seu Rating, não os seus pontos de reputação**. A etiqueta está no lugar errado e vai ser corrigida. Os seus pontos de reputação são o número menor em **Market**, sob **REPUTATION**. O [Glossário](PT-Glossary) explica qual é qual.
 
 Alguns ajustes também moram dentro da carreira, para poderem ser diferentes entre as três: a dificuldade adaptativa de cada categoria, a sua escolha de **Weather source** e a regra de **Safety car / Full Course Yellow**. O resto — idioma, os caminhos até o AMS2, o painel do headset, o **Most cars on track**, a sua resposta ao **Send race data**, a sua ligação com o Patreon — é do app inteiro e vale para as três carreiras.
 
@@ -89,13 +89,13 @@ Se você está por aqui desde antes da mudança de nome, a `AMS2Career` no mesmo
 
 ## Veja também
 
-- [[Installing]]
-- [[Updating-And-Uninstalling]]
-- [[Settings]]
-- [[Creating-Your-Driver]]
-- [[Glossary]]
-- [[Reporting-A-Bug]]
-- [[Troubleshooting]]
+- [Instalação](PT-Installing)
+- [Atualizar e desinstalar](PT-Updating-And-Uninstalling)
+- [Settings](PT-Settings)
+- [Criar o seu piloto](PT-Creating-Your-Driver)
+- [Glossário](PT-Glossary)
+- [Reportando um bug](PT-Reporting-A-Bug)
+- [Resolvendo problemas](PT-Troubleshooting)
 
 ---
 

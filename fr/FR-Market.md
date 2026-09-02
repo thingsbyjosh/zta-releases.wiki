@@ -147,19 +147,19 @@ Pendant la fenêtre, une liste vide affiche **open seats: 0** et explique que le
 
 ## Voir aussi
 
-- [[Paddock]]
-- [[Offers]]
-- [[The-Driver-Market]]
-- [[Negotiation]]
-- [[Negotiating]]
-- [[Tryouts]]
-- [[Contracts]]
-- [[Superlicenses]]
-- [[The-Ladder-And-Series-Access]]
-- [[The-Clock-And-The-Calendar]]
-- [[Season-Rollover]]
-- [[Money]]
-- [[Glossary]]
+- [**Paddock**](FR-Paddock)
+- [Les offres](FR-Offers)
+- [Le marché des pilotes](FR-The-Driver-Market)
+- [L'écran de négociation](FR-Negotiation)
+- [Négocier](FR-Negotiating)
+- [La course d'essai](FR-Tryouts)
+- [Contrats](FR-Contracts)
+- [Superlicences](FR-Superlicenses)
+- [L'échelle et l'accès aux séries](FR-The-Ladder-And-Series-Access)
+- [L'horloge et le calendrier](FR-The-Clock-And-The-Calendar)
+- [Le changement de saison](FR-Season-Rollover)
+- [L'argent](FR-Money)
+- [Glossaire](FR-Glossary)
 
 ---
 

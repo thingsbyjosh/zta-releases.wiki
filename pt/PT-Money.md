@@ -8,7 +8,7 @@ Uma carreira nova começa com 20.000. Uma carreira criada no modo **Sandbox** co
 
 A barra superior o carrega em todas as telas, como uma etiqueta: **₡ 20,000**. Ela se atualiza sozinha alguns segundos depois de qualquer cobrança, e imediatamente depois de qualquer botão que você aperte, então um carro que você acabou de comprar ou uma carta que acabou de assinar aparecem ali sem precisar sair da tela.
 
-À direita da etiqueta, passando os botões de janela, fica o seu nome com o rótulo **REP** e um número de quatro dígitos embaixo. **Esse número não é dinheiro, e também não são os seus pontos de reputação: é o seu Rating.** O rótulo está no lugar errado e será corrigido. Os seus pontos de reputação são o número pequeno em **Paddock** (a aba do paddock) → **OPPORTUNITIES**, sob **REPUTATION**. O [[Glossary]] separa os dois direito.
+À direita da etiqueta, passando os botões de janela, fica o seu nome com o rótulo **REP** e um número de quatro dígitos embaixo. **Esse número não é dinheiro, e também não são os seus pontos de reputação: é o seu Rating.** O rótulo está no lugar errado e será corrigido. Os seus pontos de reputação são o número pequeno em **Paddock** (a aba do paddock) → **OPPORTUNITIES**, sob **REPUTATION**. O [Glossário](PT-Glossary) separa os dois direito.
 
 | Onde | O que mostra |
 |---|---|
@@ -62,11 +62,11 @@ Alguns detalhes que vale conhecer antes que surpreendam:
 - **Season entry** aparece na sua primeira corrida de uma série em determinado ano e não volta naquele ano, então a etapa de abertura de uma temporada custa mais que o resto dela.
 - **Tyres**, **Fuel** e **Fluids** variam com a duração da corrida. Uma etapa de quarenta voltas custa mais para rodar do que uma de dezoito com o mesmo carro.
 - **Tyres** e **Fuel** são então precificados pelo que a corrida de fato tirou do carro. Cuide deles e a conta cai; abuse e ela sobe. **Fluids** e **Insurance** não se movem. Nada disso vale para um aluguel, que é tudo incluso por um preço fixo.
-- **Travel** é o trecho do último circuito em que você correu até este. Dentro de um mesmo país é pouco, outro país no mesmo continente custa mais, e cruzar continentes custa o máximo. O primeiro trecho de uma carreira parte da nacionalidade na sua ficha de piloto. Circuitos fictícios são cobrados como o lugar real que representam, então uma corrida no Azure Circuit é uma viagem a Mônaco — veja [[Fictional-Tracks]].
+- **Travel** é o trecho do último circuito em que você correu até este. Dentro de um mesmo país é pouco, outro país no mesmo continente custa mais, e cruzar continentes custa o máximo. O primeiro trecho de uma carreira parte da nacionalidade na sua ficha de piloto. Circuitos fictícios são cobrados como o lugar real que representam, então uma corrida no Azure Circuit é uma viagem a Mônaco — veja [Circuitos fictícios](PT-Fictional-Tracks).
 - **Coverage** nunca pode ser maior que os custos de inscrição e de carro que você realmente pagou, então ela reembolsa uma conta e nunca vira dinheiro por cima dela.
 - O desconto de custo de uma carta de patrocinador só corta uma linha que você foi de fato cobrado. Uma vaga de fábrica não é cobrada por nenhum custo de carro, então um desconto de pneus ou de combustível não acha nada ali; um aluguel é cobrado como a linha única **Car rental (all-in)**, na qual só um **Rental discount** encosta.
 
-Trocar de carro ou de pintura no meio da temporada custa dinheiro por cima: a tela de pré-corrida informa o valor e avisa *Switching colours mid-season costs −Cr N, settled after the race, and your image with sponsors takes the hit.* Entre temporadas a troca é gratuita. Rasgar um contrato custa uma indenização além da reputação, e o **Paddock** imprime o preço na sua vaga antes de você tocar em qualquer coisa — **Walking out costs ₡ N**. [[Contracts]] cobre os dois casos.
+Trocar de carro ou de pintura no meio da temporada custa dinheiro por cima: a tela de pré-corrida informa o valor e avisa *Switching colours mid-season costs −Cr N, settled after the race, and your image with sponsors takes the hit.* Entre temporadas a troca é gratuita. Rasgar um contrato custa uma indenização além da reputação, e o **Paddock** imprime o preço na sua vaga antes de você tocar em qualquer coisa — **Walking out costs ₡ N**. [Contratos](PT-Contracts) cobre os dois casos.
 
 ## Danos, franquia e prêmio de seguro
 
@@ -74,7 +74,7 @@ Os danos chegam à sua conta duas vezes, em dois lugares diferentes, e é fácil
 
 A linha **Deductible** em **Results** é a de cada corrida. É a sua franquia sobre a conta de reparos daquele fim de semana, e ela varia conforme o quanto o carro foi de fato machucado: termine uma corrida limpa e ela é zero ou quase, e quanto mais forte a batida, maior ela fica. O que o carro sofre é medido a partir do próprio jogo, componente por componente, e o componente mais castigado define o valor.
 
-A franquia é sempre em parte sua. O painel **Includes** de uma oferta tem uma linha **Damage** que diz **Covered by the team** ou **You pay**, e, mesmo quando diz coberto, uma linha **Deductible** continua aparecendo em **Results** — bem menor que a de um privateer, mas nunca zero quando há dano. Aquela linha rege a conta de reparos; a franquia é outra coisa, e nenhum contrato a elimina por completo. A única coisa que a reduz ainda mais é a exigência de responsabilidade por danos na mesa de negociação, que corta pela metade o que você paga depois de uma batida. Veja [[Negotiating]].
+A franquia é sempre em parte sua. O painel **Includes** de uma oferta tem uma linha **Damage** que diz **Covered by the team** ou **You pay**, e, mesmo quando diz coberto, uma linha **Deductible** continua aparecendo em **Results** — bem menor que a de um privateer, mas nunca zero quando há dano. Aquela linha rege a conta de reparos; a franquia é outra coisa, e nenhum contrato a elimina por completo. A única coisa que a reduz ainda mais é a exigência de responsabilidade por danos na mesa de negociação, que corta pela metade o que você paga depois de uma batida. Veja [Negociar](PT-Negotiating).
 
 Reiniciar uma corrida limpa a ficha. O dano de uma tentativa que você abandonou não é levado para o acerto da tentativa que você terminou, então uma batida, um reinício e uma segunda corrida limpa não custam nada em reparos.
 
@@ -92,7 +92,7 @@ Comprar sempre passa por uma confirmação. **Buy this car?** informa o carro, o
 
 **Você não pode vender um carro.** O **Garage** (a aba da garagem) marca tudo o que você tem como **◆ Collectible** e não oferece ação de venda em lugar nenhum. Dinheiro que entra num carro fica no carro. Planeje as compras pensando nisso, especialmente as caras — um carro muito caro é comprado tanto pela coleção quanto pela corrida, e ele não vai devolver o próprio preço.
 
-O que você pode vender são cartas de patrocinador. **Sponsors** (a aba de patrocinadores) mostra **Sell for** em toda carta, e a nota na tela informa a taxa: *sell at 40% of price paid*. Esse é o único ativo líquido da carreira, e é o fundo de emergência de último recurso. Entregar uma carta a uma equipe durante uma negociação a destrói sem nada em troca, então venda em vez de doar se o que você precisa é de dinheiro. Veja [[Sponsor-Cards]].
+O que você pode vender são cartas de patrocinador. **Sponsors** (a aba de patrocinadores) mostra **Sell for** em toda carta, e a nota na tela informa a taxa: *sell at 40% of price paid*. Esse é o único ativo líquido da carreira, e é o fundo de emergência de último recurso. Entregar uma carta a uma equipe durante uma negociação a destrói sem nada em troca, então venda em vez de doar se o que você precisa é de dinheiro. Veja [Cartas de patrocinador](PT-Sponsor-Cards).
 
 Os carros de época são a exceção a toda essa economia. Na primeira vez que você abre **Memories** (a aba das memórias), você ganha um de presente — *Your first period car: a 1967 F1. It is yours, no charge* — e cada época seguinte se abre comprando o carro dela uma vez, com o preço mostrado na régua e eventos rotativos colocando esses carros em desconto.
 
@@ -114,13 +114,13 @@ Duas coisas sobre isso pegam as pessoas.
 
 A bolsa é cortada na mesma proporção da duração de corrida que você escolher. O cabeçalho se atualiza conforme você move o seletor — **50% · winner** — e a nota abaixo dos botões diz claramente: *Shorter duration → proportionally smaller reward*. O aluguel não encolhe junto. Um aluguel é uma fração do valor do carro e custa o mesmo se você rodar a distância inteira ou um quarto dela, então uma corrida encurtada num carro caro pode facilmente custar mais do que a bolsa reduzida paga.
 
-Mesmo na distância cheia, a conta nem sempre fecha. Os eventos abrem a lista inteira de carros para compra e aluguel, incluindo equipamento muito acima da bolsa, então compare o **estimated total race cost** abaixo dos botões com o **PRIZE** do cabeçalho antes de confirmar — aquele valor é o custo de rodar a corrida, então some o preço do botão **Buy** por cima se você for comprar. A maioria dos eventos traz uma etiqueta **BUY & RENT −N% THIS EVENT**, e esse desconto já está aplicado nos preços que você vê. Se você já tem algo adequado, correr com carro próprio é quase sempre o caminho lucrativo. Veja [[Special-Events]].
+Mesmo na distância cheia, a conta nem sempre fecha. Os eventos abrem a lista inteira de carros para compra e aluguel, incluindo equipamento muito acima da bolsa, então compare o **estimated total race cost** abaixo dos botões com o **PRIZE** do cabeçalho antes de confirmar — aquele valor é o custo de rodar a corrida, então some o preço do botão **Buy** por cima se você for comprar. A maioria dos eventos traz uma etiqueta **BUY & RENT −N% THIS EVENT**, e esse desconto já está aplicado nos preços que você vê. Se você já tem algo adequado, correr com carro próprio é quase sempre o caminho lucrativo. Veja [Eventos especiais](PT-Special-Events).
 
 ## Ficar sem dinheiro
 
 Estar quebrado não encerra uma carreira. Todo lugar em que você escolhe gastar recusa em vez de deixar você gastar além da conta.
 
-Antes de uma corrida que você não pode pagar, o botão de lançamento vira **Need · Cr N** com o valor exato e não faz nada ao ser apertado. A loja de patrocinadores marca as cartas com **No funds**. O prêmio de seguro da temporada é pulado em vez de cobrado. Uma oferta cujo valor de entrada você não pode cobrir se recusa a ser assinada, com **You can't cover this seat's buy-in**. E o teste de superlicença cobra a taxa só quando você passa: perder não custa nada, e vencer quebrado simplesmente deixa a licença fechada sem nada cobrado, então você pode voltar com o dinheiro e vencer de novo. Veja [[Superlicenses]].
+Antes de uma corrida que você não pode pagar, o botão de lançamento vira **Need · Cr N** com o valor exato e não faz nada ao ser apertado. A loja de patrocinadores marca as cartas com **No funds**. O prêmio de seguro da temporada é pulado em vez de cobrado. Uma oferta cujo valor de entrada você não pode cobrir se recusa a ser assinada, com **You can't cover this seat's buy-in**. E o teste de superlicença cobra a taxa só quando você passa: perder não custa nada, e vencer quebrado simplesmente deixa a licença fechada sem nada cobrado, então você pode voltar com o dinheiro e vencer de novo. Veja [Superlicenças](PT-Superlicenses).
 
 Você também é avisado. Quando uma corrida em que você é esperado se aproxima e o custo mínimo dela é maior que o seu saldo, o seu empresário escreve: **Money check before {track}**, informando o custo e o seu saldo.
 
@@ -131,7 +131,7 @@ Caminhos de volta:
 - Descer de categoria. As taxas de inscrição e os aluguéis nas séries de acesso são uma fração do que as classes rápidas cobram, e o painel de pré-corrida mostra o número antes de você confirmar.
 - Alugar em vez de comprar. Um aluguel custa uma fração de uma compra e coloca você no grid neste fim de semana.
 - Vender uma carta de patrocinador. **Sell for** devolve 40% do que você investiu nela, na hora.
-- Aceitar um contrato que cubra a vaga. Numa vaga coberta ou de fábrica, o painel de pré-corrida mostra um salário em vez de uma conta: você é pago para aparecer, e não cobrado por isso. O **Garage** lista exatamente o que o seu acordo atual cobre — **seat**, **consumables**, **repairs**, **travel** — contra o que você paga. Veja [[Contracts]].
+- Aceitar um contrato que cubra a vaga. Numa vaga coberta ou de fábrica, o painel de pré-corrida mostra um salário em vez de uma conta: você é pago para aparecer, e não cobrado por isso. O **Garage** lista exatamente o que o seu acordo atual cobre — **seat**, **consumables**, **repairs**, **travel** — contra o que você paga. Veja [Contratos](PT-Contracts).
 - Correr as gratuitas. Um teste de admissão não custa nada e a equipe fornece o carro.
 
 ## Se algo parecer errado
@@ -149,20 +149,20 @@ Caminhos de volta:
 
 ## Veja também
 
-- [[Pre-Race]]
-- [[Reading-Your-Results]]
-- [[Contracts]]
-- [[Negotiating]]
-- [[Sponsor-Cards]]
-- [[Card-Shop]]
-- [[Garage]]
-- [[Memories]]
-- [[Special-Events]]
-- [[Season-Rollover]]
-- [[Superlicenses]]
-- [[Series-And-Eras]]
-- [[Fictional-Tracks]]
-- [[Glossary]]
+- [A tela de pré-corrida](PT-Pre-Race)
+- [Como ler os seus resultados](PT-Reading-Your-Results)
+- [Contratos](PT-Contracts)
+- [Negociar](PT-Negotiating)
+- [Cartas de patrocinador](PT-Sponsor-Cards)
+- [A loja de patrocínio](PT-Card-Shop)
+- [Garage](PT-Garage)
+- [Memories](PT-Memories)
+- [Eventos especiais](PT-Special-Events)
+- [A virada de temporada](PT-Season-Rollover)
+- [Superlicenças](PT-Superlicenses)
+- [Séries e eras](PT-Series-And-Eras)
+- [Circuitos fictícios](PT-Fictional-Tracks)
+- [Glossário](PT-Glossary)
 
 ---
 

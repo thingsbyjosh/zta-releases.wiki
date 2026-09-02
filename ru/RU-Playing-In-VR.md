@@ -121,14 +121,14 @@
 
 ## См. также
 
-- [[VR-Troubleshooting]]
-- [[Navigating-Without-A-Mouse]]
-- [[Linking-With-AMS2]]
-- [[Required-AMS2-Settings]]
-- [[Settings]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Glossary]]
-- [[Troubleshooting]]
+- [Решение проблем в VR](RU-VR-Troubleshooting)
+- [Управление без мыши](RU-Navigating-Without-A-Mouse)
+- [Связь с AMS2](RU-Linking-With-AMS2)
+- [Обязательные настройки AMS2](RU-Required-AMS2-Settings)
+- [Вкладка **Settings**](RU-Settings)
+- [Первая гонка от начала до конца](RU-Your-First-Race-Start-To-Finish)
+- [Словарь терминов](RU-Glossary)
+- [Решение проблем](RU-Troubleshooting)
 
 ---
 

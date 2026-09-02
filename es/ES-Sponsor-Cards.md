@@ -130,12 +130,12 @@ Si el acuerdo se cierra, la carta desaparece de tu cartera. No hay devolución: 
 
 ## Ver también
 
-- [[Card-Shop]]
-- [[Sponsors]]
-- [[Reading-Your-Results]]
-- [[Money]]
-- [[Negotiating]]
-- [[Glossary]]
+- [La tienda de sponsors](ES-Card-Shop)
+- [Sponsors](ES-Sponsors)
+- [Leer tus resultados](ES-Reading-Your-Results)
+- [Dinero](ES-Money)
+- [Negociar](ES-Negotiating)
+- [Glosario](ES-Glossary)
 
 ---
 

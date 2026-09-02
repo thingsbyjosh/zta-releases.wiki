@@ -100,13 +100,13 @@ Deine eigenen KI-Dateien, worum es beim Wiederherstellungsschritt ja gerade geht
 
 ## Siehe auch
 
-- [[Installing]]
-- [[Where-Your-Save-Lives]]
-- [[Requirements-And-Compatibility]]
-- [[Skins-And-Liveries]]
-- [[Rivals-And-Grids]]
-- [[Versions-And-Updates]]
-- [[Troubleshooting]]
+- [Installation](DE-Installing)
+- [Wo dein Speicherstand liegt](DE-Where-Your-Save-Lives)
+- [Voraussetzungen und Kompatibilität](DE-Requirements-And-Compatibility)
+- [Lackierungen und Skin-Packs](DE-Skins-And-Liveries)
+- [Gegner und Startfelder](DE-Rivals-And-Grids)
+- [Versionen und Updates](DE-Versions-And-Updates)
+- [Fehlersuche](DE-Troubleshooting)
 
 ---
 

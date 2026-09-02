@@ -6,7 +6,7 @@ Il passaggio d'anno: tutto quello che il mod regola nell'istante in cui il tuo o
 
 Nell'app non c'è niente che faccia partire un cambio di stagione, e niente che lo rimandi. È la data della tua carriera che, superando il 31 dicembre, lo fa scattare sul posto. Un salto di più anni fa scattare un cambio di stagione per ogni anno attraversato.
 
-Vieni avvisato prima che succeda. La finestra **Jump forward in time** (il salto in avanti nel tempo) stampa **That crosses into a new season.** sotto la riga della destinazione, e a muovere l'orologio è solo il secondo clic. Anche correre un round che cade nell'anno successivo fa passare l'anno, perché chiudere un round porta la tua data al giorno di quel round. Vedi [[The-Clock-And-The-Calendar]].
+Vieni avvisato prima che succeda. La finestra **Jump forward in time** (il salto in avanti nel tempo) stampa **That crosses into a new season.** sotto la riga della destinazione, e a muovere l'orologio è solo il secondo clic. Anche correre un round che cade nell'anno successivo fa passare l'anno, perché chiudere un round porta la tua data al giorno di quel round. Vedi [L'orologio e il calendario](IT-The-Clock-And-The-Calendar).
 
 Tutto quello che c'è qui sotto è già successo quando lo leggi. Vale anche per la schermata **Season end**, che è un riepilogo e non un punto in cui decidere.
 
@@ -14,7 +14,7 @@ Tutto quello che c'è qui sotto è già successo quando lo leggi. Vale anche per
 
 **I tuoi campionati si chiudono e pagano.** Ogni stagione a cui eri iscritto viene chiusa e archiviata con la tua posizione finale, e quello che spetta arriva in crediti, XP e punti reputazione. Una bella dose di XP può farti salire di livello di carriera, a volte di più di uno. Una vittoria conta un titolo. Il pannello **SEASON COMPLETE** — **Final position** P n / field, con le tre cifre sotto — lo vedi soltanto se sei tu a correre l'ultimo round; una stagione che ti viene chiusa dal cambio d'anno paga esattamente uguale, senza pannello. In entrambi i casi in basso a sinistra su **Race** (la scheda delle gare) compare una scheda **SEASON RESULT** con il tuo **Your finish**, e arriva una mail **Season closed** con vittorie, podi e quello che l'anno ha fatto al tuo saldo.
 
-Una precisazione su quel pagamento, perché l'app si presta a farlo leggere male. Il pannello **SEASON COMPLETE** paga **+n REP**, e quelli sono *punti reputazione*: la cifra piccola in **Paddock** (la scheda del paddock) → **OPPORTUNITIES** (la prima sotto-scheda, quella delle offerte), sotto **REPUTATION**. Il numero a quattro cifre nell'angolo in alto a destra dell'app, anche lui etichettato **REP**, non è quel numero: è il tuo Rating. L'etichetta sta nel posto sbagliato e verrà corretta. Fino ad allora, leggi l'angolo come il tuo Rating e leggi la tua reputazione in **Paddock** → **OPPORTUNITIES**. [[Glossary]] spiega la separazione per intero.
+Una precisazione su quel pagamento, perché l'app si presta a farlo leggere male. Il pannello **SEASON COMPLETE** paga **+n REP**, e quelli sono *punti reputazione*: la cifra piccola in **Paddock** (la scheda del paddock) → **OPPORTUNITIES** (la prima sotto-scheda, quella delle offerte), sotto **REPUTATION**. Il numero a quattro cifre nell'angolo in alto a destra dell'app, anche lui etichettato **REP**, non è quel numero: è il tuo Rating. L'etichetta sta nel posto sbagliato e verrà corretta. Fino ad allora, leggi l'angolo come il tuo Rating e leggi la tua reputazione in **Paddock** → **OPPORTUNITIES**. [Glossario](IT-Glossary) spiega la separazione per intero.
 
 **I tuoi contratti consumano una stagione.** Ogni accordo che hai in mano ne brucia una. Un accordo a cui resta ancora una stagione prosegue e ti riscrive a quella serie per l'anno nuovo, iscrizione compresa. Un accordo arrivato a fine corsa viene giudicato sulla stagione che hai appena fatto: centra l'**AGREED OBJECTIVE** e arriva un rinnovo, restaci ben lontano e non arriva niente — il tuo sedile si libera, torna sul mercato, e in **Inbox** (la posta) ti arriva **They're not renewing**. Un sedile garantito o una clausola anti-sostituzione strappati in trattativa passano sopra quel giudizio: la squadra è obbligata a tenerti e il rinnovo arriva comunque, alle condizioni che hai adesso. Chiudi sul podio l'ultima stagione di un contratto e le squadre rivali della tua stessa serie rilanciano contro il rinnovo, ciascuna con un **{team} wants to sign you**. Firmarne una qualsiasi spegne i pulsanti di tutte le altre.
 
@@ -117,16 +117,16 @@ Quando succede compare un avviso: **The grids on track are out of date** — *Dr
 
 ## Vedi anche
 
-- [[Contracts]]
-- [[The-Clock-And-The-Calendar]]
-- [[Paddock]]
-- [[The-Driver-Market]]
-- [[Offers]]
-- [[Inbox]]
-- [[Championships]]
-- [[Money]]
-- [[The-Living-World]]
-- [[Glossary]]
+- [Contratti](IT-Contracts)
+- [L'orologio e il calendario](IT-The-Clock-And-The-Calendar)
+- [Paddock](IT-Paddock)
+- [Il mercato piloti](IT-The-Driver-Market)
+- [Le offerte](IT-Offers)
+- [Inbox](IT-Inbox)
+- [Championships](IT-Championships)
+- [Soldi](IT-Money)
+- [Il mondo vivo](IT-The-Living-World)
+- [Glossario](IT-Glossary)
 
 ---
 

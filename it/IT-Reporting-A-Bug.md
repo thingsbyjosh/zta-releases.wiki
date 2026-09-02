@@ -64,13 +64,13 @@ Accanto ai log può comparire anche un file chiamato `zta_crash_<data>_<ora>.dmp
 
 Segnalare di nuovo queste ti costa tempo e a noi non dice niente di nuovo.
 
-**Il numero REP in alto a destra.** Sotto il tuo nome l'app mostra l'etichetta **REP** seguita da un numero di quattro cifre. Quel numero è il tuo Rating, non i tuoi punti reputazione. Sono due cose diverse: il Rating è il tuo livello sportivo ed è sempre di quattro cifre, mentre i punti reputazione partono da zero e restano piccoli a lungo. L'etichetta è nel posto sbagliato e verrà corretta. Fino ad allora leggi quell'angolo come il tuo Rating, e leggi i punti reputazione in **Market** (il mercato piloti), sotto **REPUTATION**. [[Glossary]] spiega qual è quale e dove viene mostrato ciascuno.
+**Il numero REP in alto a destra.** Sotto il tuo nome l'app mostra l'etichetta **REP** seguita da un numero di quattro cifre. Quel numero è il tuo Rating, non i tuoi punti reputazione. Sono due cose diverse: il Rating è il tuo livello sportivo ed è sempre di quattro cifre, mentre i punti reputazione partono da zero e restano piccoli a lungo. L'etichetta è nel posto sbagliato e verrà corretta. Fino ad allora leggi quell'angolo come il tuo Rating, e leggi i punti reputazione in **Market** (il mercato piloti), sotto **REPUTATION**. [Glossario](IT-Glossary) spiega qual è quale e dove viene mostrato ciascuno.
 
 **Safe mode: this AMS2 build is not supported; game actions are disabled.** e l'avviso **AMS2 version not supported** sono il mod che si rifiuta di girare contro una versione di AMS2 su cui non è stato verificato. È una protezione, non un guasto. Quello che vale la pena dirci è su quale versione di AMS2 sei.
 
 **Requires DLC** su una serie, e un appuntamento legato a un circuito che non possiedi, sono contenuti che non hai e non un difetto. Il log nomina il pacchetto.
 
-[[Known-Limitations]] contiene il resto dell'elenco.
+[Limiti noti](IT-Known-Limitations) contiene il resto dell'elenco.
 
 ## Dove mandarla
 
@@ -92,13 +92,13 @@ Condividere i dati delle gare è un'altra cosa. **Settings** → **Send race dat
 
 ## Vedi anche
 
-- [[Troubleshooting]]
-- [[Known-Limitations]]
-- [[Where-Your-Save-Lives]]
-- [[Settings]]
-- [[Glossary]]
-- [[Versions-And-Updates]]
-- [[VR-Troubleshooting]]
+- [Risoluzione dei problemi](IT-Troubleshooting)
+- [Limiti noti](IT-Known-Limitations)
+- [Dove vive il tuo salvataggio](IT-Where-Your-Save-Lives)
+- [Settings](IT-Settings)
+- [Glossario](IT-Glossary)
+- [Versioni e aggiornamenti](IT-Versions-And-Updates)
+- [Risoluzione dei problemi in VR](IT-VR-Troubleshooting)
 
 ---
 

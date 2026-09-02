@@ -12,7 +12,7 @@ Die große Zahl ist dein Rating. Darunter benennt ein Chip die Klasse: **Unranke
 
 Neben der Zahl steht, in Grün mit Pfeil nach oben oder in Rot mit Pfeil nach unten, was dein letztes Rennen mit deinem Rating gemacht hat. Sie erscheint nur, wenn sich etwas bewegt hat. Dieser Wert wird nicht im Spielstand gespeichert: Nach einem Neustart oder einem Wechsel zu einem anderen Fahrerprofil in **Settings** steht die Zahl wieder für sich allein, bis zu deinem nächsten Rennen. **Hub** (die Startseite) zeigt denselben Pfeil in seinem Feld **Rating** und verliert ihn im selben Moment.
 
-Das Feld liefert seine eigene Definition darunter mit: **Your sporting level (ELO): it rises when you beat rivals and falls when they beat you. Teams look at it when offering seats, and it sets your world rank.** Was es bewegt, steht ausführlich in [[Glossary]].
+Das Feld liefert seine eigene Definition darunter mit: **Your sporting level (ELO): it rises when you beat rivals and falls when they beat you. Teams look at it when offering seats, and it sets your world rank.** Was es bewegt, steht ausführlich in [Glossar](DE-Glossary).
 
 Ganz rechts im Feld ein großes **#12** über **WORLD RANK**. Das ist deine Position in der gesamten aktiven Welt, und sie bleibt global, ganz gleich, was du im Filter der Rangliste einstellst.
 
@@ -91,7 +91,7 @@ Jeder Weg genügt für sich allein. Eine Zeile, die nur **BY SEASON RESULT** zei
 
 Jede ausstehende Zeile endet mit **Until earned: its calendar rounds stay locked and its market offers stay held.** Das ist dieselbe Regel, die dir auf **Race** begegnet, wo gesperrte Läufe **Requires superlicense** anzeigen, und in **Paddock**, wo eine Unterschrift mit **You need this championship's superlicense first** abgewiesen wird.
 
-Das Feld fehlt ganz, wenn die App die Liste nicht vom Mod bekommt – was passiert, wenn beide nicht auf demselben Stand sind. Alles Weitere steht in [[Superlicenses]].
+Das Feld fehlt ganz, wenn die App die Liste nicht vom Mod bekommt – was passiert, wenn beide nicht auf demselben Stand sind. Alles Weitere steht in [Superlizenzen](DE-Superlicenses).
 
 ## WORLD RANK
 
@@ -109,7 +109,7 @@ Das Auswahlmenü filtert die Tabelle nach Serie. **All series** ist die Voreinst
 
 - **„Oben rechts steht REP, aber das ist eindeutig mein ELO“** – ist es. Die Beschriftung ist falsch und wird korrigiert. Dieser Bildschirm zeigt dieselbe Zahl im Sechseck und nennt sie in der Zeile darunter **ELO**. Deine Reputationspunkte stehen in **Market**, im Feld **REPUTATION**.
 - **„Neben meinem Rating ist kein Pfeil“** – der Pfeil zeigt, was dein letztes Rennen bewirkt hat. Er wird nicht gespeichert, ist also nach einem Neustart oder Profilwechsel weg, bis du wieder fährst. Er fehlt außerdem, wenn das Rennen dein Rating gar nicht bewegt hat.
-- **„Mein Sechseck sagt Established und mein Chip auf Hub auch“** – zwei verschiedene Leitern, die dasselbe Wort benutzen. Das Sechseck ist deine Rating-Klasse; der Stern-Chip auf **Hub** ist dein Reputationsrang. [[Glossary]] trennt sie sauber.
+- **„Mein Sechseck sagt Established und mein Chip auf Hub auch“** – zwei verschiedene Leitern, die dasselbe Wort benutzen. Das Sechseck ist deine Rating-Klasse; der Stern-Chip auf **Hub** ist dein Reputationsrang. [Glossar](DE-Glossary) trennt sie sauber.
 - **„RACES sagt 3, und ich habe zwölfmal gewonnen“** – **RACES** zählt nur diese Saison und wird zum Jahreswechsel zurückgesetzt. **WINS**, **PODIUMS** und **TITLES** gelten für die ganze Karriere. Deine lebenslange Rennanzahl ist der Wert **RACES** auf deiner Fahrerkarte auf **Hub**.
 - **„Das XP hier ist nicht das XP auf Hub“** – es ist eine andere Zahl und nicht dein Fortschritt auf der Leiter. Lies den Balken im Feld **Rating** auf **Hub** oder das Feld **Next tier** auf **Results**.
 - **„Mein Karriereverlauf hat weniger Punkte als meine Liste in Times“** – ein Rennen wird nur zu einem Punkt, wenn bei der Verrechnung ein Rating festgehalten wurde. Ältere Rennen und solche, in denen die App dich nicht verorten konnte, fehlen, statt bei null gezeichnet zu werden.
@@ -122,21 +122,21 @@ Das Auswahlmenü filtert die Tabelle nach Serie. **All series** ist die Voreinst
 - **„Ein Fahrer, gegen den ich gefahren bin, steht nicht in der Rangliste“** – das Tableau führt nur Fahrer mit einem Cockpit dieser Saison in einer modernen Serie, lebend und nicht zurückgetreten. Fahrer aus historischen Epochen erscheinen nie darauf.
 - **„Der Rang im Rating-Feld passt nicht zu meiner Zeile in der gefilterten Tabelle“** – das soll er auch nicht. Das **#** im Rating-Feld ist dein globaler Rang; der Filter ändert nur die Tabelle.
 - **„Es gibt keine View all-Schaltfläche“** – der Ausschnitt zeigt bereits alles, was es für diesen Filter gibt.
-- **„Das Feld Superlicenses fehlt“** – die App konnte die Liste nicht vom Mod bekommen. Prüf, ob App und Mod auf demselben Stand sind; siehe [[Updating-And-Uninstalling]].
+- **„Das Feld Superlicenses fehlt“** – die App konnte die Liste nicht vom Mod bekommen. Prüf, ob App und Mod auf demselben Stand sind; siehe [Aktualisieren und deinstallieren](DE-Updating-And-Uninstalling).
 - **„Auf dem Bildschirm steht No active career yet.“** – es ist kein Spielstand geladen. Öffne **Settings** und sieh nach, welches Fahrerprofil aktiv ist. **Loading…** heißt stattdessen, dass noch auf die Antwort des Mods gewartet wird.
 
 ## Siehe auch
 
-- [[Glossary]]
-- [[Hub]]
-- [[Reading-Your-Results]]
-- [[Times]]
-- [[Superlicenses]]
-- [[The-Ladder-And-Series-Access]]
-- [[Rivals-And-Grids]]
-- [[The-Living-World]]
-- [[The-Driver-Market]]
-- [[Season-Rollover]]
+- [Glossar](DE-Glossary)
+- [Der Hub](DE-Hub)
+- [Dein Ergebnis lesen](DE-Reading-Your-Results)
+- [Rennzeiten](DE-Times)
+- [Superlizenzen](DE-Superlicenses)
+- [Die Leiter und der Zugang zu den Serien](DE-The-Ladder-And-Series-Access)
+- [Gegner und Startfelder](DE-Rivals-And-Grids)
+- [Die lebende Welt](DE-The-Living-World)
+- [Der Fahrermarkt](DE-The-Driver-Market)
+- [Der Jahreswechsel](DE-Season-Rollover)
 
 ---
 

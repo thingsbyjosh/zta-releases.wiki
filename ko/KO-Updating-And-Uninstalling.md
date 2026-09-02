@@ -100,13 +100,13 @@ Automobilista 2는 닫혀 있어야 합니다. 게임이 실행 중이면 **Clos
 
 ## 함께 보기
 
-- [[Installing]]
-- [[Where-Your-Save-Lives]]
-- [[Requirements-And-Compatibility]]
-- [[Skins-And-Liveries]]
-- [[Rivals-And-Grids]]
-- [[Versions-And-Updates]]
-- [[Troubleshooting]]
+- [설치](KO-Installing)
+- [세이브가 저장되는 곳](KO-Where-Your-Save-Lives)
+- [요구 사항과 호환성](KO-Requirements-And-Compatibility)
+- [리버리와 스킨 팩](KO-Skins-And-Liveries)
+- [라이벌과 그리드](KO-Rivals-And-Grids)
+- [버전과 업데이트](KO-Versions-And-Updates)
+- [문제 해결](KO-Troubleshooting)
 
 ---
 

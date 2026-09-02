@@ -12,7 +12,7 @@ Le grand nombre est votre rating. En dessous, une pastille nomme le palier : **U
 
 À côté du nombre, un chiffre vert avec une flèche vers le haut, ou rouge avec une flèche vers le bas, indique ce que votre dernière course a fait à votre rating. Il n'est là que s'il y a eu un mouvement. Ce chiffre n'est pas conservé dans votre sauvegarde : redémarrez, ou passez à un autre profil de pilote dans **Settings**, et le nombre reste seul jusqu'à votre prochaine course. **Hub** affiche la même flèche dans son panneau **Rating** et la perd au même moment.
 
-Le panneau imprime sa propre définition en dessous : **Your sporting level (ELO): it rises when you beat rivals and falls when they beat you. Teams look at it when offering seats, and it sets your world rank.** Autrement dit, votre niveau sportif : il monte quand vous battez des rivaux, il descend quand ils vous battent, les équipes le regardent avant de proposer un baquet, et il fixe votre rang mondial. [[Glossary]] détaille ce qui le fait bouger.
+Le panneau imprime sa propre définition en dessous : **Your sporting level (ELO): it rises when you beat rivals and falls when they beat you. Teams look at it when offering seats, and it sets your world rank.** Autrement dit, votre niveau sportif : il monte quand vous battez des rivaux, il descend quand ils vous battent, les équipes le regardent avant de proposer un baquet, et il fixe votre rang mondial. [Glossaire](FR-Glossary) détaille ce qui le fait bouger.
 
 Tout à droite du panneau, un grand **#12** au-dessus de **WORLD RANK**. C'est votre position dans le monde actif tout entier, et elle reste globale quel que soit le filtre appliqué au panneau de classement.
 
@@ -91,7 +91,7 @@ Chacune des deux voies suffit à elle seule. Une ligne qui n'affiche que **BY SE
 
 Chaque ligne en attente se termine par **Until earned: its calendar rounds stay locked and its market offers stay held.** Tant que la licence n'est pas obtenue, ses manches restent verrouillées au calendrier et ses offres restent en suspens sur le marché. C'est la même règle que vous croisez dans **Race**, où les manches verrouillées affichent **Requires superlicense**, et dans **Paddock**, où la signature est refusée avec **You need this championship's superlicense first**.
 
-Le panneau disparaît complètement quand l'application n'arrive pas à obtenir la liste depuis le mod, ce qui se produit lorsque les deux ne sont pas sur la même version. [[Superlicenses]] couvre le reste.
+Le panneau disparaît complètement quand l'application n'arrive pas à obtenir la liste depuis le mod, ce qui se produit lorsque les deux ne sont pas sur la même version. [Superlicences](FR-Superlicenses) couvre le reste.
 
 ## WORLD RANK
 
@@ -109,7 +109,7 @@ Le menu déroulant filtre le tableau par série. **All series** est la valeur pa
 
 - **« Le coin dit REP alors que c'est clairement mon ELO »** - c'est bien cela. L'étiquette est fausse et sera corrigée. Cet écran affiche le même nombre dans l'hexagone et l'appelle **ELO** dans la ligne en dessous. Vos points de réputation sont dans **Market**, dans le panneau **REPUTATION**.
 - **« Il n'y a pas de flèche à côté de mon rating »** - la flèche est l'effet de votre dernière course. Elle n'est pas sauvegardée : elle disparaît donc après un redémarrage ou un changement de profil, jusqu'à votre prochaine course. Elle est également masquée quand la course n'a pas fait bouger votre rating.
-- **« Mon hexagone dit Established et ma pastille sur Hub dit Established aussi »** - deux échelles différentes qui réutilisent un même mot. L'hexagone est votre palier de rating ; la pastille à étoile de **Hub** est votre palier de réputation. [[Glossary]] les sépare.
+- **« Mon hexagone dit Established et ma pastille sur Hub dit Established aussi »** - deux échelles différentes qui réutilisent un même mot. L'hexagone est votre palier de rating ; la pastille à étoile de **Hub** est votre palier de réputation. [Glossaire](FR-Glossary) les sépare.
 - **« RACES affiche 3 alors que j'ai gagné douze fois »** - **RACES** ne compte que la saison en cours et repart à zéro au changement d'année. **WINS**, **PODIUMS** et **TITLES** couvrent toute la carrière. Votre nombre de courses total est le chiffre **RACES** de votre fiche pilote sur **Hub**.
 - **« L'XP d'ici n'est pas celle de Hub »** - c'est un autre nombre, et ce n'est pas votre progression sur l'échelle des catégories. Lisez la barre du panneau **Rating** sur **Hub**, ou le panneau **Next tier** sur **Results**.
 - **« Ma courbe de carrière a moins de points que ma liste dans Times »** - une course ne devient un point que si un rating a été enregistré au règlement. Les courses anciennes, et celles où l'application n'a pas pu vous situer, sont laissées de côté plutôt que dessinées à zéro.
@@ -122,21 +122,21 @@ Le menu déroulant filtre le tableau par série. **All series** est la valeur pa
 - **« Un pilote que j'ai affronté n'est pas dans le classement »** - le tableau ne retient que les pilotes ayant un baquet cette saison dans une série moderne, vivants et non retraités. Les pilotes des époques historiques n'y apparaissent jamais.
 - **« Le rang de l'hexagone ne correspond pas à ma ligne dans le tableau filtré »** - ce n'est pas censé correspondre. Le **#** du panneau de rating est votre rang mondial ; le filtre ne change que le tableau.
 - **« Il n'y a pas de bouton View all »** - la coupe montre déjà tout ce qui existe pour ce filtre.
-- **« Le panneau Superlicenses a disparu »** - l'application n'a pas pu obtenir la liste depuis le mod. Vérifiez que l'application et le mod sont sur la même version ; voir [[Updating-And-Uninstalling]].
+- **« Le panneau Superlicenses a disparu »** - l'application n'a pas pu obtenir la liste depuis le mod. Vérifiez que l'application et le mod sont sur la même version ; voir [Mise à jour et désinstallation](FR-Updating-And-Uninstalling).
 - **« L'écran affiche No active career yet. »** - aucune sauvegarde n'est chargée. Ouvrez **Settings** et vérifiez quel profil de pilote est actif. **Loading…** signifie au contraire qu'il attend encore la réponse du mod.
 
 ## Voir aussi
 
-- [[Glossary]]
-- [[Hub]]
-- [[Reading-Your-Results]]
-- [[Times]]
-- [[Superlicenses]]
-- [[The-Ladder-And-Series-Access]]
-- [[Rivals-And-Grids]]
-- [[The-Living-World]]
-- [[The-Driver-Market]]
-- [[Season-Rollover]]
+- [Glossaire](FR-Glossary)
+- [Le Hub](FR-Hub)
+- [Lire vos résultats](FR-Reading-Your-Results)
+- [Temps de course](FR-Times)
+- [Superlicences](FR-Superlicenses)
+- [L'échelle et l'accès aux séries](FR-The-Ladder-And-Series-Access)
+- [Rivaux et grilles](FR-Rivals-And-Grids)
+- [Le monde vivant](FR-The-Living-World)
+- [Le marché des pilotes](FR-The-Driver-Market)
+- [Le changement de saison](FR-Season-Rollover)
 
 ---
 

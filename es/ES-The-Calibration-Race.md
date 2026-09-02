@@ -64,15 +64,15 @@ Si el nivel con el que te ha dejado no es el bueno, para eso están los **Ajuste
 
 ## Ver también
 
-- [[Creating-Your-Driver]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Pre-Race]]
-- [[Reading-Your-Results]]
-- [[Settings]]
-- [[Required-AMS2-Settings]]
-- [[Glossary]]
-- [[Troubleshooting]]
+- [Crear tu piloto](ES-Creating-Your-Driver)
+- [Tu primera carrera, de principio a fin](ES-Your-First-Race-Start-To-Finish)
+- [Dificultad e IA adaptativa](ES-Difficulty-And-Adaptive-AI)
+- [La pantalla de precarrera](ES-Pre-Race)
+- [Leer tus resultados](ES-Reading-Your-Results)
+- [Ajustes](ES-Settings)
+- [Ajustes necesarios en AMS2](ES-Required-AMS2-Settings)
+- [Glosario](ES-Glossary)
+- [Resolución de problemas](ES-Troubleshooting)
 
 ---
 

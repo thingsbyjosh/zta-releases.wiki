@@ -6,7 +6,7 @@ Die App wird auf Englisch und Spanisch ausgeliefert. Diese Seite behandelt, wie 
 
 Englisch und Spanisch. Das ist die vollständige Liste. Es wartet keine weitere Sprache hinter einer Einstellung, und du kannst auch nichts in deinen Ordner legen, um eine hinzuzufügen: Beide sind fest in die App eingebaut.
 
-Ist deine Sprache nicht dabei – und Deutsch ist es nicht –, ist das Sinnvollste, das auf den Kanälen aus [[Reporting-A-Bug]] zu sagen und die Sprache zu nennen. Dorthin geht auch eine schlecht geschriebene Zeile, und eine schlecht geschriebene Zeile ist mehr wert, als sie klingt.
+Ist deine Sprache nicht dabei – und Deutsch ist es nicht –, ist das Sinnvollste, das auf den Kanälen aus [Einen Fehler melden](DE-Reporting-A-Bug) zu sagen und die Sprache zu nennen. Dorthin geht auch eine schlecht geschriebene Zeile, und eine schlecht geschriebene Zeile ist mehr wert, als sie klingt.
 
 Die App liest die Sprache von Windows nicht aus. Sie startet auf Englisch und bleibt dabei, bis du etwas anderes sagst. Wenn dein Rechner deutsch eingestellt ist und die App auf Englisch hochkommt, ist nichts kaputt.
 
@@ -66,13 +66,13 @@ Eine Nachricht verhält sich anders als der Rest. Eine Einladung zu einer Sonder
 
 ## Dieses Wiki zitiert die Beschriftungen auf Englisch
 
-Diese Seiten sind auf Deutsch geschrieben, aber jede Beschriftung wird auf Englisch zitiert – auch dort, wo du sie mit der App auf Spanisch liest. Die Tabelle oben ist die Zuordnung für die Reiter; [[Glossary]] trägt den Rest des Karrierevokabulars.
+Diese Seiten sind auf Deutsch geschrieben, aber jede Beschriftung wird auf Englisch zitiert – auch dort, wo du sie mit der App auf Spanisch liest. Die Tabelle oben ist die Zuordnung für die Reiter; [Glossar](DE-Glossary) trägt den Rest des Karrierevokabulars.
 
 ## Eine Beschriftung, die in beiden Sprachen falsch ist
 
 Oben rechts in der Ecke, unter deinem Namen, steht **REP** und eine vierstellige Zahl. Diese Zahl ist dein Rating, nicht dein Ruf. Das ist kein Übersetzungsfehler: Die Beschriftung selbst sitzt an der falschen Stelle, und sie liest sich auf Englisch wie auf Spanisch **REP**, weil diese drei Buchstaben in beiden Sprachen so stehen bleiben.
 
-Sie wird korrigiert. Bis dahin lies diese Ecke als dein Rating. Deine Ruf-Punkte sind die kleine Zahl unter der Überschrift **REPUTATION**, in **Paddock** → **OPPORTUNITIES** (Fahrerlager → Gelegenheiten), und nach einem Rennen legt **Results** (Ergebnisse) die beiden als **ELO**-Karte und **REP**-Karte nebeneinander, sodass du sie auseinanderlaufen siehst. [[Glossary]] nimmt sie sauber auseinander.
+Sie wird korrigiert. Bis dahin lies diese Ecke als dein Rating. Deine Ruf-Punkte sind die kleine Zahl unter der Überschrift **REPUTATION**, in **Paddock** → **OPPORTUNITIES** (Fahrerlager → Gelegenheiten), und nach einem Rennen legt **Results** (Ergebnisse) die beiden als **ELO**-Karte und **REP**-Karte nebeneinander, sodass du sie auseinanderlaufen siehst. [Glossar](DE-Glossary) nimmt sie sauber auseinander.
 
 ## Wenn sich eine Zeile falsch liest, schick sie
 
@@ -100,13 +100,13 @@ Schick den Bildschirm, auf dem es steht, die Sprache, in der du warst, und einen
 
 ## Siehe auch
 
-- [[Installing]]
-- [[Settings]]
-- [[Inbox]]
-- [[Glossary]]
-- [[Reporting-A-Bug]]
-- [[Known-Limitations]]
-- [[Special-Events]]
+- [Installation](DE-Installing)
+- [Settings](DE-Settings)
+- [Inbox](DE-Inbox)
+- [Glossar](DE-Glossary)
+- [Einen Fehler melden](DE-Reporting-A-Bug)
+- [Bekannte Grenzen](DE-Known-Limitations)
+- [Special Events](DE-Special-Events)
 
 ---
 

@@ -2,7 +2,7 @@
 
 **Race** é o seu calendário. Toda etapa com data que você tem permissão de ver está aqui, agrupada por dia, e é nesta tela que você aperta o botão que começa uma corrida.
 
-A aba nem aparece antes de você ter corrido ou pulado a corrida de calibração. Veja [[The-Calibration-Race]].
+A aba nem aparece antes de você ter corrido ou pulado a corrida de calibração. Veja [A corrida de calibração](PT-The-Calibration-Race).
 
 ## O que há na tela
 
@@ -12,7 +12,7 @@ Abaixo disso vem **YOUR COMMITMENTS** com uma contagem: **{{enrolled}} enrolled 
 
 No meio fica a pílula **TODAY** com o dia da semana, a data e o ano. A lista já abre no dia de hoje quando você chega; clique na pílula para voltar a ele depois de rolar a tela.
 
-À direita ficam os controles de tempo: seletores de dia, mês e ano com o **GO TO DATE**, e depois **NEXT AVAILABLE** e **NEXT ENROLLED**. Todos abrem a mesma confirmação de duas etapas. Tudo sobre como eles se comportam, quanto custa um salto e como o relógio funciona está em [[The-Clock-And-The-Calendar]].
+À direita ficam os controles de tempo: seletores de dia, mês e ano com o **GO TO DATE**, e depois **NEXT AVAILABLE** e **NEXT ENROLLED**. Todos abrem a mesma confirmação de duas etapas. Tudo sobre como eles se comportam, quanto custa um salto e como o relógio funciona está em [O relógio e o calendário](PT-The-Clock-And-The-Calendar).
 
 Depois vem a barra de filtros e então a lista de dias. Um cartão **SEASON RESULT** pode ficar empilhado no canto inferior esquerdo, e assim que você rola perto do fim aparece um botão **Jump to year {{year}}** no canto inferior direito.
 
@@ -52,10 +52,10 @@ Os selos ficam à esquerda da linha de cima, ao lado da classe, e um cartão pod
 |---|---|
 | **Enrolled** (pequeno, ao lado da classe) | Você está naquela série. Aparece nas etapas cuja etiqueta de estado já diz outra coisa: uma etapa concluída ou uma mais adiante na temporada. |
 | **MULTICLASS** | Mais de um campeonato divide aquela data e aquele circuito, e eles correm juntos. O número de **Grid** conta então o evento inteiro, não só a sua classe. |
-| **SUPERLICENSE TEST** | A etapa é uma prova única que concede uma superlicença. Passe o mouse: vencer essa prova única concede a superlicença que ela guarda. Veja [[Superlicenses]]. |
+| **SUPERLICENSE TEST** | A etapa é uma prova única que concede uma superlicença. Passe o mouse: vencer essa prova única concede a superlicença que ela guarda. Veja [Superlicenças](PT-Superlicenses). |
 | **NEXT SEASON** | Uma etapa do calendário do ano que vem, mostrada como prévia. Nunca clicável. |
-| **Free time · no clock** | Uma etapa histórica. Ela não move a data e nunca conflita com nada. Veja [[Memories]]. |
-| **SPECIAL** | Um evento especial injetado no calendário. Veja [[Special-Events]]. |
+| **Free time · no clock** | Uma etapa histórica. Ela não move a data e nunca conflita com nada. Veja [Memories](PT-Memories). |
+| **SPECIAL** | Um evento especial injetado no calendário. Veja [Eventos especiais](PT-Special-Events). |
 
 ### Formato, duração e pontos
 
@@ -63,18 +63,18 @@ O formato é um entre **Sprint**, **Feature** e **Endurance**. Ao lado dele, **(
 
 A duração é ou voltas ou tempo — **42 laps**, **45min**, **2h**, **1h30**. Essa é a duração cheia de referência da etapa. O que você dirige de verdade é uma porcentagem dela, escolhida na tela seguinte.
 
-Um ⇄ ao lado do circuito quer dizer que aquela etapa não está sendo disputada na pista original dela. Falta um DLC para você, e por isso ela se mudou para um substituto. Passe o mouse pelas setas e elas nomeiam o circuito substituído e o produto que falta. A etapa continua contando para tudo. Veja [[DLC-And-Missing-Content]].
+Um ⇄ ao lado do circuito quer dizer que aquela etapa não está sendo disputada na pista original dela. Falta um DLC para você, e por isso ela se mudou para um substituto. Passe o mouse pelas setas e elas nomeiam o circuito substituído e o produto que falta. A etapa continua contando para tudo. Veja [DLC e conteúdo que falta](PT-DLC-And-Missing-Content).
 
 ### Por que uma etapa está trancada
 
 Quatro coisas diferentes produzem uma etiqueta **Locked**, e elas têm respostas diferentes.
 
-- **O seu nível de carreira está abaixo do da série.** Nada no cartão avisa isso, porque não há o que resolver no momento — a etapa abre quando o seu nível a alcançar. XP sobe o seu nível; veja o [[Glossary]].
+- **O seu nível de carreira está abaixo do da série.** Nada no cartão avisa isso, porque não há o que resolver no momento — a etapa abre quando o seu nível a alcançar. XP sobe o seu nível; veja o [Glossário](PT-Glossary).
 - **Uma superlicença que você não conquistou.** O cartão mostra uma etiqueta dourada **Requires superlicense**. Quando a prova que a concede está no calendário, a etiqueta é clicável: ela limpa os seus filtros, rola direto até o cartão da prova e o faz piscar em dourado por alguns segundos.
 - **Conteúdo que você não instalou.** O cartão mostra **Requires DLC** com o nome do pacote, quando ele é conhecido. Isso vale para uma série ou um circuito sem substituto possível: tudo o que podia ser substituído já foi, e leva o ⇄ no lugar.
 - **Uma série histórica cujo carro você não tem.** As etapas de época não são travadas por nível. Elas abrem quando um carro daquela classe está na sua garagem, e até lá ficam trancadas com o selo **Free time · no clock**.
 
-O **By invitation** é uma coisa à parte de tudo isso. Aqueles grids são fechados: nível nenhum, licença nenhuma e dinheiro nenhum colocam você lá dentro, e alugar ou comprar um carro também não. A única porta é um contrato com uma equipe daquela série, tirado do [[Market]]. Os saltos de tempo sabem disso também — o **NEXT AVAILABLE** nunca vai levar você a uma dessas etapas enquanto você não tiver contrato.
+O **By invitation** é uma coisa à parte de tudo isso. Aqueles grids são fechados: nível nenhum, licença nenhuma e dinheiro nenhum colocam você lá dentro, e alugar ou comprar um carro também não. A única porta é um contrato com uma equipe daquela série, tirado do [A tela **Market**](PT-Market). Os saltos de tempo sabem disso também — o **NEXT AVAILABLE** nunca vai levar você a uma dessas etapas enquanto você não tiver contrato.
 
 ## Quem abre uma etapa é o seu nível, não o número do canto
 
@@ -82,7 +82,7 @@ Vale dizer isso com todas as letras, porque o canto superior direito do app conv
 
 Aquele canto mostra a etiqueta **REP** seguida de um número de quatro dígitos. **Aquele número é o seu Rating, não os seus pontos de reputação.** A etiqueta está no lugar errado e vai ser corrigida. Nada nesta tela lê esse número: nenhuma etapa do calendário se desbloqueia porque o seu Rating subiu. O seu nível de carreira abre etapas, uma superlicença abre as bloqueadas e um contrato abre as fechadas.
 
-O seu Rating ainda importa aqui, só que mais tarde — é o que as equipes leem quando decidem se oferecem um assento a você, e um assento é o jeito de entrar num grid fechado. Os seus pontos de reputação são o número pequeno em **Market**, embaixo de **REPUTATION**. O [[Glossary]] traz a separação completa.
+O seu Rating ainda importa aqui, só que mais tarde — é o que as equipes leem quando decidem se oferecem um assento a você, e um assento é o jeito de entrar num grid fechado. Os seus pontos de reputação são o número pequeno em **Market**, embaixo de **REPUTATION**. O [Glossário](PT-Glossary) traz a separação completa.
 
 ## Filtros
 
@@ -112,11 +112,11 @@ A coluna da esquerda de cada faixa dá o número do dia e o mês. Quando um dia 
 
 Uma barra na cor de destaque com o rótulo **TODAY** marca onde você está. Os dias acima dela ficam apagados. Os dias em que todas as etapas estão resolvidas — corridas ou perdidas como DNF — ganham um fundo cinza suave, para um fim de semana encerrado ser reconhecido como encerrado num relance.
 
-Alguns dias não têm cartão nenhum e ainda assim levam um rótulo. O dia em que a janela de transferências abre é marcado com **Paddock open** em cinza, e todos os dias da semana de decisão são marcados com **Teams are deciding** em dourado. Essas são as datas do mercado, desenhadas dia a dia para que um trecho de pré-temporada não pareça uma semana em que nada acontece. Veja [[Paddock]] e [[The-Driver-Market]].
+Alguns dias não têm cartão nenhum e ainda assim levam um rótulo. O dia em que a janela de transferências abre é marcado com **Paddock open** em cinza, e todos os dias da semana de decisão são marcados com **Teams are deciding** em dourado. Essas são as datas do mercado, desenhadas dia a dia para que um trecho de pré-temporada não pareça uma semana em que nada acontece. Veja [Paddock](PT-Paddock) e [O mercado de pilotos](PT-The-Driver-Market).
 
 Lá embaixo, depois de um divisor **SEASON {{year}}**, você tem uma prévia das primeiras etapas do ano que vem — até seis delas, cada uma com o selo **NEXT SEASON**, apagadas e sem clique.
 
-As regras completas sobre o que significa um "dia", por que duas etapas separadas por dias ainda podem conflitar e quanto custa uma etapa perdida estão em [[The-Clock-And-The-Calendar]].
+As regras completas sobre o que significa um "dia", por que duas etapas separadas por dias ainda podem conflitar e quanto custa uma etapa perdida estão em [O relógio e o calendário](PT-The-Clock-And-The-Calendar).
 
 ## Entrar numa corrida
 
@@ -124,15 +124,15 @@ Clicar num cartão com a pílula **ENTER →** faz uma de duas coisas.
 
 Se aquela etapa passar por cima de uma etapa com a qual você já se comprometeu, primeiro aparece o **Schedule conflict**: você já tem aquela série naquele dia, e correr esta aqui vai marcar aquela como DNF; deseja continuar? As opções são **Race anyway** e **Cancel**. Nada é gasto e nada é perdido até você escolher.
 
-Nada impede você de entrar numa etapa marcada para daqui a meses. Correr nela arrasta o relógio até aquele dia, e toda etapa em que você estava inscrito entre aqui e lá é dada como **DNF** — com as mesmas consequências de reputação e de contrato de qualquer outra ausência. Diferentemente de um salto no tempo, este caminho não mostra nenhuma lista do que você está prestes a perder; a caixa de **Schedule conflict** só olha para as corridas que se sobrepõem à que você clicou. Se você vai saltar longe, use antes o **GO TO DATE** ou o **NEXT AVAILABLE** e leia o que a caixa diz que isso vai custar. Veja [[The-Clock-And-The-Calendar]]. As etapas históricas são a exceção: elas nunca movem a data.
+Nada impede você de entrar numa etapa marcada para daqui a meses. Correr nela arrasta o relógio até aquele dia, e toda etapa em que você estava inscrito entre aqui e lá é dada como **DNF** — com as mesmas consequências de reputação e de contrato de qualquer outra ausência. Diferentemente de um salto no tempo, este caminho não mostra nenhuma lista do que você está prestes a perder; a caixa de **Schedule conflict** só olha para as corridas que se sobrepõem à que você clicou. Se você vai saltar longe, use antes o **GO TO DATE** ou o **NEXT AVAILABLE** e leia o que a caixa diz que isso vai custar. Veja [O relógio e o calendário](PT-The-Clock-And-The-Calendar). As etapas históricas são a exceção: elas nunca movem a data.
 
-Fora esse caso, o clique leva você direto à tela de pré-corrida. É ali que você escolhe o carro e a pintura, ali que o **PER-RACE COSTS** dá o preço do fim de semana e o **YOU PAY** dá o total, e ali que a taxa de inscrição é de fato cobrada. O cartão do calendário mostra o **PRIZE** que o vencedor leva, nunca o que entrar custa a você — isso mora na tela seguinte. Veja [[Pre-Race]] e [[Money]].
+Fora esse caso, o clique leva você direto à tela de pré-corrida. É ali que você escolhe o carro e a pintura, ali que o **PER-RACE COSTS** dá o preço do fim de semana e o **YOU PAY** dá o total, e ali que a taxa de inscrição é de fato cobrada. O cartão do calendário mostra o **PRIZE** que o vencedor leva, nunca o que entrar custa a você — isso mora na tela seguinte. Veja [A tela de pré-corrida](PT-Pre-Race) e [Dinheiro](PT-Money).
 
 ### A duração da corrida se escolhe na tela de pré-corrida
 
 A duração impressa no cartão do calendário é a duração de referência da etapa. O seletor chamado **RACE LENGTH**, na tela de pré-corrida, a escala: **5%**, **10%**, **25%**, **50%**, **75%**, **100%**, com a distância que você vai realmente dirigir mostrada embaixo, em letra grande.
 
-Numa etapa de calendário a porcentagem encurta a corrida, e nada além disso. O **PRIZE** do cartão é o que o vencedor leva em qualquer duração, e o que você recebe pela sua posição de chegada não é dividido pela porcentagem que você escolheu. Uma corrida mais curta compra uma noite mais curta, não um cheque menor. Os eventos especiais funcionam ao contrário — neles a recompensa acompanha a duração que você escolher. Veja [[Special-Events]].
+Numa etapa de calendário a porcentagem encurta a corrida, e nada além disso. O **PRIZE** do cartão é o que o vencedor leva em qualquer duração, e o que você recebe pela sua posição de chegada não é dividido pela porcentagem que você escolheu. Uma corrida mais curta compra uma noite mais curta, não um cheque menor. Os eventos especiais funcionam ao contrário — neles a recompensa acompanha a duração que você escolher. Veja [Eventos especiais](PT-Special-Events).
 
 Duas coisas podem tirar essa escolha de você, e só duas.
 
@@ -146,7 +146,7 @@ Em particular, **assinar um contrato não fixa a duração da sua corrida**. Já
 
 O app sai da frente e aparece o **Race launched**: é para passar para o Automobilista 2 e dirigir, e o seu resultado aparece ali assim que a corrida for acertada.
 
-Cruzar a linha de chegada não é o último passo. Quando o resultado chega, a tela vira **Race scored**: o seu resultado entrou, e é para sair da corrida no Automobilista 2 e voltar ao menu principal, que aí a tela abre aqui. Saia da sessão dentro do jogo e a tela de resultados abre sozinha. Se o jogo fechar ou travar na saída, o resultado é mostrado do mesmo jeito, em vez de ficar encalhado. Veja [[Reading-Your-Results]].
+Cruzar a linha de chegada não é o último passo. Quando o resultado chega, a tela vira **Race scored**: o seu resultado entrou, e é para sair da corrida no Automobilista 2 e voltar ao menu principal, que aí a tela abre aqui. Saia da sessão dentro do jogo e a tela de resultados abre sozinha. Se o jogo fechar ou travar na saída, o resultado é mostrado do mesmo jeito, em vez de ficar encalhado. Veja [Como ler os seus resultados](PT-Reading-Your-Results).
 
 ## Cartões de resultado de temporada
 
@@ -159,7 +159,7 @@ O **GO TO NEXT EVENT** do cartão leva você à próxima etapa daquele campeonat
 - **“Não consigo mais mudar a minha distância de corrida, e na temporada passada eu conseguia”** - o seletor de duração fica na tela de pré-corrida, não aqui, e um contrato não o trava mais. Veja se as porcentagens que você quer não estão apagadas por ficarem abaixo de três voltas ou oito minutos, e se você não está numa corrida de calibração, num teste de contratação ou numa substituição, que são as três que fixam mesmo. A dica de tutorial que diz que contratos fixam a duração está desatualizada.
 - **“A disciplina em Race não bate com a do Tree”** - o **Tree** arquiva classes de carro, **Race** arquiva campeonatos. Um carro GT rodando uma temporada de endurance é **GT** num e **Endurance** no outro, e os dois estão certos. Algumas classes também estão claramente mal arquivadas no **Tree**; o filtro de **Race** segue o campeonato.
 - **“O filtro de disciplina esconde uma etapa que eu sei que está lá”** - ele filtra pela disciplina do campeonato, então o **WEC LMGTE Pro** está em **Endurance** mesmo com a classe ao lado dizendo GTE. Aperte **Clear** e role a lista.
-- **“Cliquei em Enter e não aconteceu nada”** - ele deveria sempre abrir a tela de pré-corrida. Se a tela não mudar, nada foi cobrado; anote a etapa e reporte. Veja [[Reporting-A-Bug]].
+- **“Cliquei em Enter e não aconteceu nada”** - ele deveria sempre abrir a tela de pré-corrida. Se a tela não mudar, nada foi cobrado; anote a etapa e reporte. Veja [Reportando um bug](PT-Reporting-A-Bug).
 - **“Uma etapa que eu posso pagar diz Locked e não diz por quê”** - dinheiro nunca tranca um cartão aqui. É o seu nível de carreira, a menos que o cartão também mostre **Requires superlicense** ou **Requires DLC**. As etapas históricas, em vez disso, abrem quando você tem um carro daquela classe.
 - **“Esta série está desbloqueada no Tree mas eu não consigo entrar nela em Race”** - os grids fechados mostram **By invitation** e nunca são clicáveis. O caminho é um contrato pelo **Market**. O **Tree** mostra o que existe no seu nível, não o que vai deixar você entrar.
 - **“O prêmio do cartão é muito maior do que o que eu recebi”** - o **PRIZE** é o que o vencedor leva. O que você ganhou, menos o que o fim de semana custou, está no detalhamento dos resultados.
@@ -174,20 +174,20 @@ O **GO TO NEXT EVENT** do cartão leva você à próxima etapa daquele campeonat
 
 ## Veja também
 
-- [[The-Clock-And-The-Calendar]]
-- [[Pre-Race]]
-- [[Reading-Your-Results]]
-- [[Tree]]
-- [[Championships]]
-- [[Superlicenses]]
-- [[The-Ladder-And-Series-Access]]
-- [[Market]]
-- [[Memories]]
-- [[Special-Events]]
-- [[DLC-And-Missing-Content]]
-- [[The-Calibration-Race]]
-- [[Money]]
-- [[Glossary]]
+- [O relógio e o calendário](PT-The-Clock-And-The-Calendar)
+- [A tela de pré-corrida](PT-Pre-Race)
+- [Como ler os seus resultados](PT-Reading-Your-Results)
+- [O Tree](PT-Tree)
+- [Championships](PT-Championships)
+- [Superlicenças](PT-Superlicenses)
+- [A escada e o acesso às séries](PT-The-Ladder-And-Series-Access)
+- [A tela **Market**](PT-Market)
+- [Memories](PT-Memories)
+- [Eventos especiais](PT-Special-Events)
+- [DLC e conteúdo que falta](PT-DLC-And-Missing-Content)
+- [A corrida de calibração](PT-The-Calibration-Race)
+- [Dinheiro](PT-Money)
+- [Glossário](PT-Glossary)
 
 ---
 

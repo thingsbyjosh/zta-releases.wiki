@@ -102,15 +102,15 @@
 
 ## Смотрите также
 
-- [[The-Ladder-And-Series-Access]]
-- [[Profile]]
-- [[Championships]]
-- [[Race]]
-- [[Pre-Race]]
-- [[The-Driver-Market]]
-- [[Contracts]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Glossary]]
+- [Лестница и доступ к сериям](RU-The-Ladder-And-Series-Access)
+- [Вкладка **Profile**](RU-Profile)
+- [Чемпионаты](RU-Championships)
+- [Гонки](RU-Race)
+- [Предгоночный экран](RU-Pre-Race)
+- [Рынок пилотов](RU-The-Driver-Market)
+- [Контракты](RU-Contracts)
+- [Сложность и адаптивный ИИ](RU-Difficulty-And-Adaptive-AI)
+- [Словарь терминов](RU-Glossary)
 
 ---
 

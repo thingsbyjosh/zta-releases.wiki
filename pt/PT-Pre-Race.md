@@ -28,7 +28,7 @@ O **PER-RACE COSTS** ao lado é a conta desta corrida só. Rodando um carro seu,
 
 Três casos substituem a lista por inteiro. Uma avaliação diz **Free audition** — *No cost — the team provides the car. Finish inside the target to earn the seat.*, sem custo, a equipe fornece o carro, e terminar dentro do alvo conquista a vaga. A corrida de calibração diz **Free (calibration)**. Uma vaga de fábrica sob contrato diz o oposto: um **Factory salary / race** verde e *seat costs covered by the team*, os custos da vaga cobertos pela equipe.
 
-Esses números são uma estimativa para a rodada. Quando a corrida se acerta, **Tyres** e **Fuel** são ajustados pelo quanto você de fato gastou, então uma tarde castigada custa mais do que a tela dizia e uma cuidadosa custa menos. [[Money]] percorre o acerto linha por linha.
+Esses números são uma estimativa para a rodada. Quando a corrida se acerta, **Tyres** e **Fuel** são ajustados pelo quanto você de fato gastou, então uma tarde castigada custa mais do que a tela dizia e uma cuidadosa custa menos. [Dinheiro](PT-Money) percorre o acerto linha por linha.
 
 ## Pinturas
 
@@ -89,9 +89,9 @@ Qual botão você recebe depende do que você tem selecionado.
 - **Need · Cr n** — você não tem como cobrir. O botão está morto e o número é o total que a corrida custaria a você, não o que falta.
 - **Requires Title reputation (REP 400)** — um carro de fábrica acima da sua posição. Essa trava lê pontos de reputação, e 400 é a cifra de pontos que ela quer. Os seus pontos são o número pequeno em **Market**, embaixo de **REPUTATION**, e não a cifra de quatro dígitos do canto superior direito.
 
-Aquele canto merece um parágrafo próprio. Ele mostra o rótulo **REP** seguido de um número de quatro dígitos, e **esse número é o seu Rating, não os seus pontos de reputação**. São duas escalas separadas que por acaso dividem um rótulo: o Rating começa em 1250 e se move conforme quem você deixa para trás, e os pontos começam em 0 e se movem conforme onde você termina. O rótulo está no lugar errado e vai ser corrigido. Até lá, leia o canto como o seu Rating e leia o **Market** para a sua reputação. [[Glossary]] tem os dois lado a lado.
+Aquele canto merece um parágrafo próprio. Ele mostra o rótulo **REP** seguido de um número de quatro dígitos, e **esse número é o seu Rating, não os seus pontos de reputação**. São duas escalas separadas que por acaso dividem um rótulo: o Rating começa em 1250 e se move conforme quem você deixa para trás, e os pontos começam em 0 e se movem conforme onde você termina. O rótulo está no lugar errado e vai ser corrigido. Até lá, leia o canto como o seu Rating e leia o **Market** para a sua reputação. [Glossário](PT-Glossary) tem os dois lado a lado.
 
-Mais uma linha pode aparecer sob os botões, com um **−Cr n** correspondente dentro do próprio botão. Se você corre com dinheiro seu e já se decidiu por um carro e uma pintura nesta temporada, mudar qualquer um dos dois é cobrado: *Switching colours mid-season costs −Cr n, settled after the race, and your image with sponsors takes the hit. The new car & livery become your ride.* — trocar de cores no meio da temporada custa −Cr n, acertado depois da corrida, e a sua imagem com os patrocinadores leva o baque; o novo carro e a nova pintura passam a ser a sua montaria. Entre temporadas a mudança é de graça. [[Glossary]] cobre esse pareamento em **Privateer**.
+Mais uma linha pode aparecer sob os botões, com um **−Cr n** correspondente dentro do próprio botão. Se você corre com dinheiro seu e já se decidiu por um carro e uma pintura nesta temporada, mudar qualquer um dos dois é cobrado: *Switching colours mid-season costs −Cr n, settled after the race, and your image with sponsors takes the hit. The new car & livery become your ride.* — trocar de cores no meio da temporada custa −Cr n, acertado depois da corrida, e a sua imagem com os patrocinadores leva o baque; o novo carro e a nova pintura passam a ser a sua montaria. Entre temporadas a mudança é de graça. [Glossário](PT-Glossary) cobre esse pareamento em **Privateer**.
 
 ## Apertar Race, e os segundos seguintes
 
@@ -107,9 +107,9 @@ Quando ela levanta, uma pequena pílula no topo da tela diz como foi, e então v
 |---|---|
 | **ALL SET** | Tudo entrou. *Some of it will not show here until the race loads, so do not worry if something looks wrong: leave it and hit Start.* — parte disso só aparece quando a corrida carrega, então não se preocupe se algo parecer errado: deixe como está e aperte Start. |
 | **CHECK THE SETUP** | *We could not apply everything. Check this before hitting Start:* — não deu para aplicar tudo; confira isto antes de apertar Start. Uma segunda linha diz o quê. |
-| **SHARED MEMORY OFF** | A corrida não vai ser pontuada de jeito nenhum. Resolva isso antes de qualquer outra coisa — veja [[Required-AMS2-Settings]]. |
+| **SHARED MEMORY OFF** | A corrida não vai ser pontuada de jeito nenhum. Resolva isso antes de qualquer outra coisa — veja [Ajustes obrigatórios no AMS2](PT-Required-AMS2-Settings). |
 
-Em VR nada disso chega ao headset, então o app desenha os mesmos três estados no painel dele. Veja [[Playing-In-VR]].
+Em VR nada disso chega ao headset, então o app desenha os mesmos três estados no painel dele. Veja [Jogando em VR](PT-Playing-In-VR).
 
 ## CHECK THE SETUP
 
@@ -146,13 +146,13 @@ Uma corrida que sai com metade dos seus ajustes, ou com nenhum, quase sempre tem
 
 **Um campo em Inherited.** **Settings** → **Race setup** → **Auto or Inherited** decide campo a campo quem manda: *Auto = the career sets it for you; Inherited = we leave it alone and your own Custom Race setup applies.* — em **Auto** a carreira ajusta por você; em **Inherited** deixamos quieto e vale a sua própria configuração do Custom Race. Os seis campos são **Start time**, **Time progression**, **Start type**, **Pit rules**, **AI difficulty** e **Practice & qualifying**. O clima tem controle próprio na seção **Weather**, e o safety car tem a linha própria dele sob **Auto race multipliers**. Tudo o que estiver em **Inherited** aparece na cobertura como **Your setup** e nunca vai se mexer, por projeto — esta é a primeira coisa a conferir e, de longe, a resposta mais comum.
 
-**Um preset deixado ativo no jogo.** Um preset escreve as regras dele na mesma tela de Custom Race em que o mod escreve, e um campo em **Inherited** vai herdar alegremente o que o preset deixou ali. [[Required-AMS2-Settings]] explica como identificar um e desligá-lo.
+**Um preset deixado ativo no jogo.** Um preset escreve as regras dele na mesma tela de Custom Race em que o mod escreve, e um campo em **Inherited** vai herdar alegremente o que o preset deixou ali. [Ajustes obrigatórios no AMS2](PT-Required-AMS2-Settings) explica como identificar um e desligá-lo.
 
 **Algo tocado durante a contagem.** Um clique, uma tecla ou um Alt+Tab feito na mão enquanto o **Hands off for a few seconds** está de pé cai nos menus em que o mod está digitando. Espere o **ALL SET**.
 
 **A tela de Custom Race editada na mão depois.** Uma vez que a cobertura levanta, a corrida está escrita. Mudar o carro, o circuito ou os adversários por conta própria substitui partes dela, e o app não tem como saber.
 
-**A janela do jogo fora da tela enquanto a configuração roda.** O mod conduz a janela de desktop do jogo. Se ela estiver minimizada ou escondida, as escritas entram pela metade. Essa é a causa habitual em VR — veja [[Playing-In-VR]].
+**A janela do jogo fora da tela enquanto a configuração roda.** O mod conduz a janela de desktop do jogo. Se ela estiver minimizada ou escondida, as escritas entram pela metade. Essa é a causa habitual em VR — veja [Jogando em VR](PT-Playing-In-VR).
 
 **O treino livre.** O mod nunca liga o treino livre; ele só define a duração. A cobertura diz isso, imprimindo **Off** ou os minutos seguidos de *if enabled*. A classificação é diferente: toda corrida que o app lança ganha uma, e ela não é opcional.
 
@@ -162,7 +162,7 @@ Uma corrida que sai com metade dos seus ajustes, ou com nenhum, quase sempre tem
 
 Eventos vindos do **Hub**, e corridas de substituição que você aceita em **Inbox**, abrem uma versão de aparência diferente desta tela: uma imagem de capa com **CONDITIONS** — clima, hora de largada, grid, distância —, uma etiqueta **SPECIAL EVENT**, os dias restantes, abas de classe num evento multiclasse, e a mesma lista de carros, faixa de pinturas e botões de duração sob **YOUR ENTRY**. Duas diferenças importam. Todo carro ali é comprável ou alugável, com contrato ou sem, e um selo **BUY & RENT −n% THIS EVENT** dá desconto neles enquanto o evento dura. E a duração divide o prêmio: *Shorter duration → proportionally smaller reward*, duração menor, recompensa proporcionalmente menor.
 
-No lugar da lista de carros você também pode receber uma única mensagem, que é a tela dizendo por que não vai abrir em vez de deixar você olhando uma engrenagem girar: **This event hasn't started yet**, **This event is over**, **You need {product}** para conteúdo que você não tem, **Missing content**, ou **Couldn't set this event up**. Veja [[Special-Events]] e [[DLC-And-Missing-Content]].
+No lugar da lista de carros você também pode receber uma única mensagem, que é a tela dizendo por que não vai abrir em vez de deixar você olhando uma engrenagem girar: **This event hasn't started yet**, **This event is over**, **You need {product}** para conteúdo que você não tem, **Missing content**, ou **Couldn't set this event up**. Veja [Eventos especiais](PT-Special-Events) e [DLC e conteúdo que falta](PT-DLC-And-Missing-Content).
 
 ## Se algo parecer errado
 
@@ -182,20 +182,20 @@ No lugar da lista de carros você também pode receber uma única mensagem, que 
 
 ## Veja também
 
-- [[Your-First-Race-Start-To-Finish]]
-- [[Race]]
-- [[Money]]
-- [[Weather-And-Race-Format]]
-- [[Required-AMS2-Settings]]
-- [[Settings]]
-- [[Skins]]
-- [[Garage]]
-- [[Special-Events]]
-- [[Tryouts]]
-- [[The-Calibration-Race]]
-- [[Playing-In-VR]]
-- [[Glossary]]
-- [[Troubleshooting]]
+- [Sua primeira corrida, do início ao fim](PT-Your-First-Race-Start-To-Finish)
+- [Race](PT-Race)
+- [Dinheiro](PT-Money)
+- [Clima e formato de corrida](PT-Weather-And-Race-Format)
+- [Ajustes obrigatórios no AMS2](PT-Required-AMS2-Settings)
+- [Settings](PT-Settings)
+- [Skins](PT-Skins)
+- [Garage](PT-Garage)
+- [Eventos especiais](PT-Special-Events)
+- [Testes de avaliação](PT-Tryouts)
+- [A corrida de calibração](PT-The-Calibration-Race)
+- [Jogando em VR](PT-Playing-In-VR)
+- [Glossário](PT-Glossary)
+- [Resolvendo problemas](PT-Troubleshooting)
 
 ---
 

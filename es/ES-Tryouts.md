@@ -59,18 +59,18 @@ Si la pantalla de prueba se abre sin veredicto que mostrar, muestra el planteami
 - **«La IA no se parecía en nada a mis carreras habituales»** - una prueba corre a 80 tengas la dificultad que tengas, así que se hace fácil en una categoría en la que corres alto y difícil en una en la que corres bajo. Tu nivel adaptativo no se toca en ningún caso.
 - **«No puedo elegir coche, ni librea, ni duración»** - las tres cosas son del equipo aquí, que es lo que significa la etiqueta **Prueba — coche del equipo** de la cabecera.
 - **«Cinco vueltas y cuatro rivales no es la serie a la que me presenté»** - la prueba es corta y monomarca a propósito, para que nada más que tu conducción te separe del resto. El asiento en sí corre el calendario completo.
-- **«Mi saldo se movió después de una carrera que ponía Prueba gratuita»** - **Prueba gratuita** cubre el rodar: el equipo te da el coche, así que no hay nada que comprar, nada que alquilar y ninguna cuota que pagar antes de salir. Si aun así te salen créditos de la cuenta, eso sí merece un aviso: mira [[Reporting-A-Bug]].
+- **«Mi saldo se movió después de una carrera que ponía Prueba gratuita»** - **Prueba gratuita** cubre el rodar: el equipo te da el coche, así que no hay nada que comprar, nada que alquilar y ninguna cuota que pagar antes de salir. Si aun así te salen créditos de la cuenta, eso sí merece un aviso: mira [Reportar un fallo](ES-Reporting-A-Bug).
 
 ## Ver también
 
-- [[Offers]]
-- [[Market]]
-- [[Paddock]]
-- [[Negotiating]]
-- [[Contracts]]
-- [[Pre-Race]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Glossary]]
+- [Ofertas](ES-Offers)
+- [La pantalla de Mercado](ES-Market)
+- [Paddock](ES-Paddock)
+- [Negociar](ES-Negotiating)
+- [Contratos](ES-Contracts)
+- [La pantalla de precarrera](ES-Pre-Race)
+- [Dificultad e IA adaptativa](ES-Difficulty-And-Adaptive-AI)
+- [Glosario](ES-Glossary)
 
 ---
 

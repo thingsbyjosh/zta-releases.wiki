@@ -2,7 +2,7 @@
 
 **Race** ist dein Kalender. Jeder datierte Lauf, den du sehen darfst, sitzt hier, nach Tagen gruppiert, und auf diesem Bildschirm drückst du die Schaltfläche, die einen davon startet.
 
-Der Reiter erscheint überhaupt erst, wenn du das Kalibrierungsrennen gefahren oder übersprungen hast. Siehe [[The-Calibration-Race]].
+Der Reiter erscheint überhaupt erst, wenn du das Kalibrierungsrennen gefahren oder übersprungen hast. Siehe [Das Kalibrierungsrennen](DE-The-Calibration-Race).
 
 ## Was auf dem Bildschirm steht
 
@@ -12,7 +12,7 @@ Darunter **YOUR COMMITMENTS** und ein Zähler: **{{enrolled}} enrolled · {{clas
 
 In der Mitte sitzt die Pille **TODAY** mit Wochentag, Datum und Jahr. Die Liste öffnet sich ohnehin auf dem heutigen Tag; klick auf die Pille, um nach dem Scrollen wieder dorthin zu kommen.
 
-Rechts liegen die Zeitregler: Auswahlfelder für Tag, Monat und Jahr mit **GO TO DATE**, dann **NEXT AVAILABLE** und **NEXT ENROLLED**. Alle öffnen dieselbe zweistufige Bestätigung. Wie sie sich verhalten, was ein Sprung kostet und wie die Uhr funktioniert, steht in [[The-Clock-And-The-Calendar]].
+Rechts liegen die Zeitregler: Auswahlfelder für Tag, Monat und Jahr mit **GO TO DATE**, dann **NEXT AVAILABLE** und **NEXT ENROLLED**. Alle öffnen dieselbe zweistufige Bestätigung. Wie sie sich verhalten, was ein Sprung kostet und wie die Uhr funktioniert, steht in [Die Uhr und der Kalender](DE-The-Clock-And-The-Calendar).
 
 Dann die Filterleiste, dann die Tagesliste. Eine Karte **SEASON RESULT** kann sich unten links stapeln, und wenn du dich dem Ende näherst, erscheint unten rechts eine Schaltfläche **Jump to year {{year}}**.
 
@@ -52,10 +52,10 @@ Die Abzeichen sitzen links in der obersten Zeile, neben der Klasse, und eine Kar
 |---|---|
 | **Enrolled** (klein, neben der Klasse) | Du bist in dieser Serie; erscheint auf Läufen, deren Status-Chip bereits etwas anderes sagt — ein gefahrener Lauf oder einer weiter hinten in der Saison. |
 | **MULTICLASS** | Mehr als eine Meisterschaft teilt sich dieses Datum und diese Strecke und fährt gemeinsam. Die Zahl bei **Grid** zählt dann die gesamte Veranstaltung, nicht nur deine Klasse. |
-| **SUPERLICENSE TEST** | Der Lauf ist ein einmaliger Test, der eine Superlizenz einbringt. Beim Überfahren: *Win this one-off test to earn the superlicense it guards*. Siehe [[Superlicenses]]. |
+| **SUPERLICENSE TEST** | Der Lauf ist ein einmaliger Test, der eine Superlizenz einbringt. Beim Überfahren: *Win this one-off test to earn the superlicense it guards*. Siehe [Superlizenzen](DE-Superlicenses). |
 | **NEXT SEASON** | Ein Lauf aus dem Kalender des nächsten Jahres, als Vorschau gezeigt. Nie anklickbar. |
-| **Free time · no clock** | Ein historischer Lauf. Er bewegt das Datum nicht und kollidiert nie mit etwas. Siehe [[Memories]]. |
-| **SPECIAL** | Ein in den Kalender eingefügtes Special Event. Siehe [[Special-Events]]. |
+| **Free time · no clock** | Ein historischer Lauf. Er bewegt das Datum nicht und kollidiert nie mit etwas. Siehe [Memories](DE-Memories). |
+| **SPECIAL** | Ein in den Kalender eingefügtes Special Event. Siehe [Special Events](DE-Special-Events). |
 
 ### Format, Länge und Punkte
 
@@ -63,18 +63,18 @@ Das Format ist **Sprint**, **Feature** oder **Endurance**. Daneben bedeutet **(1
 
 Die Länge ist entweder eine Rundenzahl oder eine Zeit — **42 laps**, **45min**, **2h**, **1h30**. Das ist die volle Referenzlänge des Laufs. Was du tatsächlich fährst, ist ein Prozentsatz davon, den du auf dem nächsten Bildschirm wählst.
 
-Ein ⇄ neben der Strecke heißt, dass dieser Lauf nicht auf seiner vorgesehenen Strecke ausgetragen wird. Dir fehlt ein DLC, also ist er auf einen Ersatz ausgewichen. Fahr über die Pfeile, und sie nennen die ersetzte Strecke und das fehlende Produkt. Der Lauf zählt trotzdem für alles. Siehe [[DLC-And-Missing-Content]].
+Ein ⇄ neben der Strecke heißt, dass dieser Lauf nicht auf seiner vorgesehenen Strecke ausgetragen wird. Dir fehlt ein DLC, also ist er auf einen Ersatz ausgewichen. Fahr über die Pfeile, und sie nennen die ersetzte Strecke und das fehlende Produkt. Der Lauf zählt trotzdem für alles. Siehe [DLC und fehlende Inhalte](DE-DLC-And-Missing-Content).
 
 ### Warum ein Lauf gesperrt ist
 
 Vier verschiedene Dinge erzeugen einen **Locked**-Chip, und sie haben unterschiedliche Antworten.
 
-- **Deine Karrierestufe liegt unter der Serie.** Auf der Karte steht dazu nichts, weil es im Moment nichts zu reparieren gibt — sie öffnet sich, wenn deine Stufe sie erreicht. XP heben deine Stufe; siehe [[Glossary]].
+- **Deine Karrierestufe liegt unter der Serie.** Auf der Karte steht dazu nichts, weil es im Moment nichts zu reparieren gibt — sie öffnet sich, wenn deine Stufe sie erreicht. XP heben deine Stufe; siehe [Glossar](DE-Glossary).
 - **Eine Superlizenz, die du nicht erworben hast.** Die Karte zeigt einen goldenen Chip **Requires superlicense**. Steht der Test, der sie öffnet, im Kalender, ist der Chip anklickbar: Er räumt deine Filter ab, scrollt direkt zur Karte des Tests und lässt sie ein paar Sekunden golden aufblitzen.
 - **Inhalt, den du nicht installiert hast.** Die Karte zeigt **Requires DLC** mit dem Paketnamen, sofern bekannt. Das gilt für eine Serie oder eine Strecke ohne möglichen Ersatz — alles, was sich ersetzen ließ, wurde bereits ersetzt und trägt stattdessen das ⇄.
 - **Eine historische Serie, deren Auto dir nicht gehört.** Epochenläufe sind nicht an die Stufe gebunden. Sie öffnen sich, wenn ein Auto dieser Klasse in deiner Garage steht, und bis dahin bleiben sie gesperrt, mit dem Abzeichen **Free time · no clock**.
 
-**By invitation** ist von all dem getrennt. Diese Felder sind geschlossen: Keine Stufe, keine Lizenz und kein Geld bringen dich hinein, und ein Auto zu mieten oder zu kaufen auch nicht. Die einzige Tür ist ein Vertrag mit einem Team dieser Serie, aus dem [[Market]]. Auch Zeitsprünge wissen das — **NEXT AVAILABLE** setzt dich nie auf einem solchen Lauf ab, solange du keinen Vertrag hast.
+**By invitation** ist von all dem getrennt. Diese Felder sind geschlossen: Keine Stufe, keine Lizenz und kein Geld bringen dich hinein, und ein Auto zu mieten oder zu kaufen auch nicht. Die einzige Tür ist ein Vertrag mit einem Team dieser Serie, aus dem [Der Market-Bildschirm](DE-Market). Auch Zeitsprünge wissen das — **NEXT AVAILABLE** setzt dich nie auf einem solchen Lauf ab, solange du keinen Vertrag hast.
 
 ## Was einen Lauf öffnet, ist deine Stufe, nicht die Zahl in der Ecke
 
@@ -82,7 +82,7 @@ Das gehört klar gesagt, denn die obere rechte Ecke der App legt den gegenteilig
 
 Dort steht die Bezeichnung **REP** mit einer vierstelligen Zahl. **Diese Zahl ist dein Rating, nicht deine Reputationspunkte.** Die Bezeichnung sitzt an der falschen Stelle und wird korrigiert. Nichts auf diesem Bildschirm liest sie: Kein Lauf im Kalender geht auf, weil dein Rating gestiegen ist. Deine Karrierestufe öffnet Läufe, eine Superlizenz öffnet die gesperrten, und ein Vertrag öffnet die geschlossenen.
 
-Dein Rating zählt hier trotzdem, nur später — es ist das, was Teams lesen, wenn sie entscheiden, ob sie dir ein Cockpit anbieten, und ein Cockpit ist der Weg in ein geschlossenes Feld. Deine Reputationspunkte sind die kleine Zahl im **Market** unter **REPUTATION**. [[Glossary]] hat die vollständige Aufteilung.
+Dein Rating zählt hier trotzdem, nur später — es ist das, was Teams lesen, wenn sie entscheiden, ob sie dir ein Cockpit anbieten, und ein Cockpit ist der Weg in ein geschlossenes Feld. Deine Reputationspunkte sind die kleine Zahl im **Market** unter **REPUTATION**. [Glossar](DE-Glossary) hat die vollständige Aufteilung.
 
 ## Filter
 
@@ -112,11 +112,11 @@ Die linke Spalte jedes Blocks nennt Tageszahl und Monat. Hält ein Tag mehr als 
 
 Ein Akzentbalken mit der Aufschrift **TODAY** markiert, wo du bist. Tage darüber sind abgeblendet. Tage, an denen jeder Lauf erledigt ist — gefahren oder als DNF abgeschrieben —, bekommen eine sanft graue Unterlegung, damit ein abgeschlossenes Wochenende auf einen Blick als erledigt zu lesen ist.
 
-Manche Tage haben keine Karten und tragen trotzdem eine Beschriftung. Der Tag, an dem das Transferfenster aufgeht, ist grau mit **Paddock open** markiert, und jeder Tag der Entscheidungswoche golden mit **Teams are deciding**. Das sind die Termine des Marktes, Tag für Tag eingezeichnet, damit sich eine Strecke Vorsaison nicht wie eine Woche liest, in der nichts passiert. Siehe [[Paddock]] und [[The-Driver-Market]].
+Manche Tage haben keine Karten und tragen trotzdem eine Beschriftung. Der Tag, an dem das Transferfenster aufgeht, ist grau mit **Paddock open** markiert, und jeder Tag der Entscheidungswoche golden mit **Teams are deciding**. Das sind die Termine des Marktes, Tag für Tag eingezeichnet, damit sich eine Strecke Vorsaison nicht wie eine Woche liest, in der nichts passiert. Siehe [Paddock](DE-Paddock) und [Der Fahrermarkt](DE-The-Driver-Market).
 
 Ganz unten, nach einem Trenner **SEASON {{year}}**, bekommst du eine Vorschau auf die ersten Läufe des nächsten Jahres — bis zu sechs, jeweils mit **NEXT SEASON** gekennzeichnet, abgeblendet und nicht anklickbar.
 
-Die vollständigen Regeln dazu, was ein „Tag" bedeutet, warum zwei Läufe mit Tagen Abstand trotzdem kollidieren können und was ein verpasster Lauf kostet, stehen in [[The-Clock-And-The-Calendar]].
+Die vollständigen Regeln dazu, was ein „Tag" bedeutet, warum zwei Läufe mit Tagen Abstand trotzdem kollidieren können und was ein verpasster Lauf kostet, stehen in [Die Uhr und der Kalender](DE-The-Clock-And-The-Calendar).
 
 ## In ein Rennen einsteigen
 
@@ -124,15 +124,15 @@ Ein Klick auf eine Karte mit einer **ENTER →**-Pille tut eines von zwei Dingen
 
 Würde dieser Lauf über einen Lauf gehen, zu dem du bereits verpflichtet bist, bekommst du zuerst **Schedule conflict**: *You already have {{series}} that day. Racing this will mark that race as a DNF. Continue?* Deine Optionen sind **Race anyway** und **Cancel**. Bis zu deiner Wahl wird nichts ausgegeben und nichts verloren.
 
-Nichts hält dich davon ab, in einen Lauf einzusteigen, der Monate voraus liegt. Ihn zu fahren zieht die Uhr auf sein Datum, und jeder Lauf, in den du zwischen hier und dort eingeschrieben warst, wird als **DNF** abgeschrieben — mit denselben Folgen für Reputation und Vertrag wie jedes andere Fernbleiben. Anders als bei einem Zeitsprung zeigt dir dieser Weg keine Liste dessen, was du gleich verpasst; der Dialog **Schedule conflict** schaut nur auf Rennen, die sich mit dem angeklickten überschneiden. Springst du weit, nimm vorher **GO TO DATE** oder **NEXT AVAILABLE** und lies, was der Dialog als Preis nennt. Siehe [[The-Clock-And-The-Calendar]]. Historische Läufe sind die Ausnahme: Sie bewegen das Datum nie.
+Nichts hält dich davon ab, in einen Lauf einzusteigen, der Monate voraus liegt. Ihn zu fahren zieht die Uhr auf sein Datum, und jeder Lauf, in den du zwischen hier und dort eingeschrieben warst, wird als **DNF** abgeschrieben — mit denselben Folgen für Reputation und Vertrag wie jedes andere Fernbleiben. Anders als bei einem Zeitsprung zeigt dir dieser Weg keine Liste dessen, was du gleich verpasst; der Dialog **Schedule conflict** schaut nur auf Rennen, die sich mit dem angeklickten überschneiden. Springst du weit, nimm vorher **GO TO DATE** oder **NEXT AVAILABLE** und lies, was der Dialog als Preis nennt. Siehe [Die Uhr und der Kalender](DE-The-Clock-And-The-Calendar). Historische Läufe sind die Ausnahme: Sie bewegen das Datum nie.
 
-Andernfalls landest du direkt auf dem Bildschirm vor dem Rennen. Dort wählst du Auto und Lackierung, dort beziffern **PER-RACE COSTS** das Wochenende und **YOU PAY** die Summe, und dort wird das Startgeld tatsächlich abgebucht. Die Karte im Kalender zeigt das **PRIZE**, das der Sieger bekommt, nie das, was dich das Antreten kostet — das steht auf dem nächsten Bildschirm. Siehe [[Pre-Race]] und [[Money]].
+Andernfalls landest du direkt auf dem Bildschirm vor dem Rennen. Dort wählst du Auto und Lackierung, dort beziffern **PER-RACE COSTS** das Wochenende und **YOU PAY** die Summe, und dort wird das Startgeld tatsächlich abgebucht. Die Karte im Kalender zeigt das **PRIZE**, das der Sieger bekommt, nie das, was dich das Antreten kostet — das steht auf dem nächsten Bildschirm. Siehe [Der Vorstartbildschirm](DE-Pre-Race) und [Geld](DE-Money).
 
 ### Die Renndistanz wählst du auf dem Bildschirm vor dem Rennen
 
 Die auf der Kalenderkarte gedruckte Länge ist die Referenzlänge des Laufs. Die Auswahl **RACE LENGTH** auf dem Bildschirm vor dem Rennen skaliert sie: **5%**, **10%**, **25%**, **50%**, **75%**, **100%**, mit der tatsächlich zu fahrenden Distanz darunter in großer Schrift.
 
-Bei einem Kalenderlauf verkürzt der Prozentsatz das Rennen und sonst nichts. Das **PRIZE** auf der Karte ist das, was der Sieger bei jeder Länge bekommt, und was du für deine Platzierung ausgezahlt bekommst, wird nicht durch den gewählten Prozentsatz geteilt. Ein kürzeres Rennen kauft dir einen kürzeren Abend, keinen kleineren Scheck. Special Events funktionieren andersherum — dort skaliert die Belohnung sehr wohl mit der gewählten Länge. Siehe [[Special-Events]].
+Bei einem Kalenderlauf verkürzt der Prozentsatz das Rennen und sonst nichts. Das **PRIZE** auf der Karte ist das, was der Sieger bei jeder Länge bekommt, und was du für deine Platzierung ausgezahlt bekommst, wird nicht durch den gewählten Prozentsatz geteilt. Ein kürzeres Rennen kauft dir einen kürzeren Abend, keinen kleineren Scheck. Special Events funktionieren andersherum — dort skaliert die Belohnung sehr wohl mit der gewählten Länge. Siehe [Special Events](DE-Special-Events).
 
 Zwei Dinge können dir die Wahl nehmen, und nur zwei.
 
@@ -146,7 +146,7 @@ Insbesondere gilt: **Ein unterschriebener Vertrag legt deine Renndistanz nicht f
 
 Die App tritt zur Seite, und **Race launched** erscheint: *Switch to Automobilista 2 to drive. Your result appears here once the race settles.*
 
-Die Ziellinie zu überqueren ist nicht der letzte Schritt. Wenn das Ergebnis eintrifft, wechselt der Bildschirm zu **Race scored**: *Your result is in. Exit the race in Automobilista 2 to get back to the main menu, and it opens here.* Verlass die Session im Spiel, und der Ergebnisbildschirm öffnet sich von selbst. Schließt sich das Spiel unterwegs oder stürzt es ab, wird das Ergebnis trotzdem gezeigt, statt hängen zu bleiben. Siehe [[Reading-Your-Results]].
+Die Ziellinie zu überqueren ist nicht der letzte Schritt. Wenn das Ergebnis eintrifft, wechselt der Bildschirm zu **Race scored**: *Your result is in. Exit the race in Automobilista 2 to get back to the main menu, and it opens here.* Verlass die Session im Spiel, und der Ergebnisbildschirm öffnet sich von selbst. Schließt sich das Spiel unterwegs oder stürzt es ab, wird das Ergebnis trotzdem gezeigt, statt hängen zu bleiben. Siehe [Dein Ergebnis lesen](DE-Reading-Your-Results).
 
 ## Saisonergebnis-Karten
 
@@ -159,7 +159,7 @@ Wenn eine Meisterschaft, in der du warst, ihre Saison beendet, erscheint unten l
 - **„Ich kann meine Renndistanz nicht mehr ändern, letzte Saison ging das noch"** – die Längenauswahl liegt auf dem Bildschirm vor dem Rennen, nicht hier, und ein Vertrag sperrt sie nicht mehr. Prüfe, ob die gewünschten Prozentsätze ausgegraut sind, weil sie unter drei Runden oder acht Minuten lägen, und ob du in einem Kalibrierungsrennen, einem Tryout oder einer Vertretung sitzt — das sind die drei, die sie festlegen. Der Tutorial-Hinweis, dass Verträge die Länge festlegen, ist veraltet.
 - **„Die Disziplin in Race passt nicht zu der im Tree"** – der **Tree** sortiert Fahrzeugklassen, **Race** sortiert Meisterschaften. Ein GT-Auto in einer Langstreckensaison ist in dem einen **GT** und in dem anderen **Endurance**, und beides stimmt. Ein paar Klassen sind im **Tree** außerdem klar falsch einsortiert; der Filter in **Race** folgt der Meisterschaft.
 - **„Der Disziplinfilter versteckt einen Lauf, von dem ich weiß, dass er da ist"** – er filtert nach der Disziplin der Meisterschaft, **WEC LMGTE Pro** steht also unter **Endurance**, obwohl daneben GTE als Klasse steht. Drück **Clear** und scroll.
-- **„Ich habe auf Enter geklickt und nichts ist passiert"** – es sollte immer der Bildschirm vor dem Rennen aufgehen. Ändert sich der Bildschirm nicht, wurde nichts abgebucht; notier den Lauf und melde ihn. Siehe [[Reporting-A-Bug]].
+- **„Ich habe auf Enter geklickt und nichts ist passiert"** – es sollte immer der Bildschirm vor dem Rennen aufgehen. Ändert sich der Bildschirm nicht, wurde nichts abgebucht; notier den Lauf und melde ihn. Siehe [Einen Fehler melden](DE-Reporting-A-Bug).
 - **„Ein Lauf, den ich mir leisten kann, sagt Locked und nennt keinen Grund"** – Geld sperrt hier nie eine Karte. Es ist deine Karrierestufe, es sei denn, die Karte zeigt zusätzlich **Requires superlicense** oder **Requires DLC**. Historische Läufe gehen stattdessen auf, wenn dir ein Auto dieser Klasse gehört.
 - **„Diese Serie ist im Tree freigeschaltet, aber ich komme in Race nicht hinein"** – geschlossene Felder zeigen **By invitation** und sind nie anklickbar. Der Weg hinein ist ein Vertrag aus dem **Market**. Der **Tree** zeigt, was es auf deiner Stufe gibt, nicht, was dich hineinlässt.
 - **„Das Preisgeld auf der Karte ist viel höher als das, was ausgezahlt wurde"** – **PRIZE** ist das, was der Sieger bekommt. Was du verdient hast, abzüglich der Kosten des Wochenendes, steht in der Ergebnisaufschlüsselung.
@@ -174,20 +174,20 @@ Wenn eine Meisterschaft, in der du warst, ihre Saison beendet, erscheint unten l
 
 ## Siehe auch
 
-- [[The-Clock-And-The-Calendar]]
-- [[Pre-Race]]
-- [[Reading-Your-Results]]
-- [[Tree]]
-- [[Championships]]
-- [[Superlicenses]]
-- [[The-Ladder-And-Series-Access]]
-- [[Market]]
-- [[Memories]]
-- [[Special-Events]]
-- [[DLC-And-Missing-Content]]
-- [[The-Calibration-Race]]
-- [[Money]]
-- [[Glossary]]
+- [Die Uhr und der Kalender](DE-The-Clock-And-The-Calendar)
+- [Der Vorstartbildschirm](DE-Pre-Race)
+- [Dein Ergebnis lesen](DE-Reading-Your-Results)
+- [Der Tree](DE-Tree)
+- [Championships](DE-Championships)
+- [Superlizenzen](DE-Superlicenses)
+- [Die Leiter und der Zugang zu den Serien](DE-The-Ladder-And-Series-Access)
+- [Der Market-Bildschirm](DE-Market)
+- [Memories](DE-Memories)
+- [Special Events](DE-Special-Events)
+- [DLC und fehlende Inhalte](DE-DLC-And-Missing-Content)
+- [Das Kalibrierungsrennen](DE-The-Calibration-Race)
+- [Geld](DE-Money)
+- [Glossar](DE-Glossary)
 
 ---
 

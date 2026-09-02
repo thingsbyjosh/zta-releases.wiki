@@ -16,7 +16,7 @@ Se você cair numa negociação que não pode ser aberta, a tela diz **This offe
 
 O topo da tela diz **NEGOTIATION WITH** e o nome da equipe, e à direita ficam dois números: **Your rating** e **Relationship**. Ambos numa escala de 0 a 100. **Your rating** é como o seu nível esportivo é lido por esta equipe, não o número de quatro dígitos do canto do aplicativo. **Relationship** é o quanto vocês dois se deram bem até aqui; este cabeçalho é o único lugar do aplicativo que coloca um número nisso.
 
-Já que você está por aqui, vale esclarecer aquele número do canto. O alto à direita do aplicativo mostra o rótulo **REP** seguido de quatro dígitos. **Esse número é o seu Rating, não os seus pontos de reputação.** O rótulo está no lugar errado e será corrigido. Os seus pontos de reputação são o valor pequeno em **Market**, sob **REPUTATION**. O [[Glossary]] traz o quadro completo de qual é qual.
+Já que você está por aqui, vale esclarecer aquele número do canto. O alto à direita do aplicativo mostra o rótulo **REP** seguido de quatro dígitos. **Esse número é o seu Rating, não os seus pontos de reputação.** O rótulo está no lugar errado e será corrigido. Os seus pontos de reputação são o valor pequeno em **Market**, sob **REPUTATION**. O [Glossário](PT-Glossary) traz o quadro completo de qual é qual.
 
 ## O ponto de partida
 
@@ -69,7 +69,7 @@ A primeira é a sua proposta contra o que o seu agente acha que a equipe vai ced
 
 A segunda é a paciência: **Receptive**, **Tense** ou **At the limit**. Paciência não é a mesma coisa que orçamento. Enviar uma rodada é o que mais custa; deixar a contraproposta parada custa um pouco mais a cada semana; uma proposta muito acima do que eles pagam custa um extra por cima da rodada. Perto do fim da vida de uma oferta — abaixo de três semanas em **Expires in {n} wk** — cada rodada custa o dobro. Quando a paciência acaba, a equipe se retira, mesmo de uma proposta que poderia ter aceitado. Vá longe demais do limite deles de uma vez só e eles tomam como insulto e saem na hora, inclusive na primeira rodada.
 
-Você tem mais a gastar quando outras equipes estão atrás de você com ofertas não respondidas arquivadas sob **They want you at**, quando esta equipe quer você de verdade, quando você passou no teste de admissão que ela pediu, e quando corre bem com as conversas abertas. Uma carta de patrocinador cujo **Special effect** diz **+10 leverage in contract talks** também soma, mas só enquanto essa carta estiver num slot. O [[Glossary]] lista o conjunto inteiro sob margem de barganha.
+Você tem mais a gastar quando outras equipes estão atrás de você com ofertas não respondidas arquivadas sob **They want you at**, quando esta equipe quer você de verdade, quando você passou no teste de admissão que ela pediu, e quando corre bem com as conversas abertas. Uma carta de patrocinador cujo **Special effect** diz **+10 leverage in contract talks** também soma, mas só enquanto essa carta estiver num slot. O [Glossário](PT-Glossary) lista o conjunto inteiro sob margem de barganha.
 
 ## Enviar, e esperar
 
@@ -115,7 +115,7 @@ O motivo aparece em vermelho onde você apertou, e cada um significa uma coisa e
 - **You already have a contract with this series for that season** — um acordo por série por temporada.
 - **Your exclusive contract blocks signing for that season** — a sua vaga atual proíbe uma segunda.
 - **You can't cover this seat's buy-in** — uma vaga de piloto pagante cobra na assinatura e o seu saldo é insuficiente.
-- **You need this championship's superlicense first** — veja [[Superlicenses]].
+- **You need this championship's superlicense first** — veja [Superlicenças](PT-Superlicenses).
 - **The signing window is closed** — assinaturas só acontecem dentro da janela de transferências.
 - **This offer is no longer available** — ela expirou, ou a vaga foi preenchida enquanto você lia.
 - **Negotiation closed** — a conversa acabou, normalmente retirada ou encerrada por uma assinatura em outro lugar.
@@ -136,17 +136,17 @@ O motivo aparece em vermelho onde você apertou, e cada um significa uma coisa e
 
 ## Veja também
 
-- [[Negotiation]]
-- [[Offers]]
-- [[The-Driver-Market]]
-- [[Contracts]]
-- [[Tryouts]]
-- [[Sponsor-Cards]]
-- [[Season-Rollover]]
-- [[Money]]
-- [[Inbox]]
-- [[Market]]
-- [[Glossary]]
+- [A tela de negociação](PT-Negotiation)
+- [As ofertas](PT-Offers)
+- [O mercado de pilotos](PT-The-Driver-Market)
+- [Contratos](PT-Contracts)
+- [Testes de avaliação](PT-Tryouts)
+- [Cartas de patrocinador](PT-Sponsor-Cards)
+- [A virada de temporada](PT-Season-Rollover)
+- [Dinheiro](PT-Money)
+- [Inbox](PT-Inbox)
+- [A tela **Market**](PT-Market)
+- [Glossário](PT-Glossary)
 
 ---
 

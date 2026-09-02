@@ -73,13 +73,13 @@ Entrar na rodada 5 de um campeonato em que você nunca correu registra as rodada
 
 ## Veja também
 
-- [[Series-And-Eras]]
-- [[Garage]]
-- [[Pre-Race]]
-- [[The-Clock-And-The-Calendar]]
-- [[Skins-And-Liveries]]
-- [[Special-Events]]
-- [[DLC-And-Missing-Content]]
+- [Séries e eras](PT-Series-And-Eras)
+- [Garage](PT-Garage)
+- [A tela de pré-corrida](PT-Pre-Race)
+- [O relógio e o calendário](PT-The-Clock-And-The-Calendar)
+- [Pinturas e pacotes de skins](PT-Skins-And-Liveries)
+- [Eventos especiais](PT-Special-Events)
+- [DLC e conteúdo que falta](PT-DLC-And-Missing-Content)
 
 ---
 

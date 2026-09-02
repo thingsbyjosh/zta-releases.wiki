@@ -12,7 +12,7 @@ Chaque course que vous lancez est écrite dans Automobilista 2 pour vous : sa lo
 | **Auto race multipliers** | L'usure des pneus et la consommation, mises à l'échelle de la longueur réelle de la course. L'interrupteur **Safety car / Full Course Yellow** occupe la dernière ligne de ce bloc |
 | **Weather** | D'où vient la météo, et quels types peuvent apparaître |
 
-La ligne sous le premier bloc en trace la frontière : *Applies to calendar races. The calibration race, contract trials and special events always use their own setup.* Ces trois-là portent leur propre format parce que, chez elles, le format est justement le sujet — voir [[The-Calibration-Race]], [[Tryouts]] et [[Special-Events]]. Le bloc météo est délimité par sa propre ligne, un peu plus bas. Les multiplicateurs et la voiture de sécurité, eux, ne sont bornés par rien : ils s'appliquent à toutes les courses que le mod lance pour vous.
+La ligne sous le premier bloc en trace la frontière : *Applies to calendar races. The calibration race, contract trials and special events always use their own setup.* Ces trois-là portent leur propre format parce que, chez elles, le format est justement le sujet — voir [La course de calibration](FR-The-Calibration-Race), [La course d'essai](FR-Tryouts) et [Les événements spéciaux](FR-Special-Events). Le bloc météo est délimité par sa propre ligne, un peu plus bas. Les multiplicateurs et la voiture de sécurité, eux, ne sont bornés par rien : ils s'appliquent à toutes les courses que le mod lance pour vous.
 
 ## Auto or Inherited
 
@@ -51,7 +51,7 @@ Un contrat d'usine n'en fait **pas** partie, et un événement spécial non plus
 
 ### Sprint, Feature, Endurance
 
-Chaque carte du calendrier annonce son format à côté du circuit : **Sprint**, **Feature** ou **Endurance**. Ce n'est pas un ornement, cela modifie les règles. Une manche d'endurance reçoit un arrêt obligatoire et le ravitaillement, même là où le règlement de la catégorie interdisait de ravitailler, parce qu'une course de six heures sans arrêt n'est pas une course. Une manche sprint supprime l'arrêt obligatoire, même dans une catégorie qui en a normalement un. Une manche feature applique les règles de la catégorie sans y toucher. Certaines cartes portent aussi **(1/2 points)**, l'autre conséquence du format — voir [[Championships]].
+Chaque carte du calendrier annonce son format à côté du circuit : **Sprint**, **Feature** ou **Endurance**. Ce n'est pas un ornement, cela modifie les règles. Une manche d'endurance reçoit un arrêt obligatoire et le ravitaillement, même là où le règlement de la catégorie interdisait de ravitailler, parce qu'une course de six heures sans arrêt n'est pas une course. Une manche sprint supprime l'arrêt obligatoire, même dans une catégorie qui en a normalement un. Une manche feature applique les règles de la catégorie sans y toucher. Certaines cartes portent aussi **(1/2 points)**, l'autre conséquence du format — voir [Championships](FR-Championships).
 
 ## Usure des pneus et carburant
 
@@ -89,7 +89,7 @@ Une seule manche de tout le calendrier a sa météo écrite à la main, et elle 
 
 Quand la pluie est annoncée, l'IA porte un handicap sur le mouillé qui grandit avec l'intensité, léger sous **Drizzle**, lourd sous **Thunderstorm**. C'est ce qui empêche le plateau de tourner sous la pluie comme si la piste était sèche.
 
-Cela a un effet de bord qu'il vaut mieux connaître. Sur **Random**, le mod ne peut pas savoir ce qui va tomber : il prépare donc le plateau à la pluie dans tous les cas. Si vous voulez l'IA à son plein rythme sur le sec, utilisez **Your picks** avec des types secs cochés. **Inherited** tranche dans l'autre sens : le mod n'écrit aucune météo, donc il n'applique aucun handicap pluie — réglez un déluge dans votre propre Custom Race et le plateau roulera dedans comme si la piste était sèche. [[Difficulty-And-Adaptive-AI]] traite du chiffre de difficulté lui-même.
+Cela a un effet de bord qu'il vaut mieux connaître. Sur **Random**, le mod ne peut pas savoir ce qui va tomber : il prépare donc le plateau à la pluie dans tous les cas. Si vous voulez l'IA à son plein rythme sur le sec, utilisez **Your picks** avec des types secs cochés. **Inherited** tranche dans l'autre sens : le mod n'écrit aucune météo, donc il n'applique aucun handicap pluie — réglez un déluge dans votre propre Custom Race et le plateau roulera dedans comme si la piste était sèche. [Difficulté et IA adaptative](FR-Difficulty-And-Adaptive-AI) traite du chiffre de difficulté lui-même.
 
 ## La voiture de sécurité
 
@@ -135,22 +135,22 @@ Si quelque chose n'a pas pu être appliqué, le panneau se change en **CHECK THE
 - **« Les essais libres n'apparaissent jamais »** — le mod règle leur durée mais ne les active jamais. Activez les essais dans votre propre configuration de week-end. C'est exactement pour cela que l'écran de chargement affiche **if enabled**.
 - **« La course était trois fois plus longue que prévu »** — le grand chiffre sous **RACE LENGTH** est la longueur que vous allez parcourir ; la distance complète de la série n'est plus affichée. Tout ce qui dépasse une heure se lit en heures et minutes.
 - **« CHECK THE SETUP a nommé WEATHER »** — une ou plusieurs valeurs météo ne sont pas arrivées dans la séance du jeu. Ressortez de la course et relancez-la au lieu de la démarrer.
-- **« Le panneau de chargement ne disparaît jamais »** — c'est un problème de Shared Memory, pas de format. Le panneau affiche alors **SHARED MEMORY OFF**, et [[Linking-With-AMS2]] donne le remède.
+- **« Le panneau de chargement ne disparaît jamais »** — c'est un problème de Shared Memory, pas de format. Le panneau affiche alors **SHARED MEMORY OFF**, et [Se raccrocher à AMS2](FR-Linking-With-AMS2) donne le remède.
 
 ## Voir aussi
 
-- [[Pre-Race]]
-- [[Settings]]
-- [[Race]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Special-Events]]
-- [[Series-And-Eras]]
-- [[Championships]]
-- [[The-Calibration-Race]]
-- [[Tryouts]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Linking-With-AMS2]]
-- [[Glossary]]
+- [L'écran de préparation de course](FR-Pre-Race)
+- [**Settings**](FR-Settings)
+- [Race](FR-Race)
+- [Difficulté et IA adaptative](FR-Difficulty-And-Adaptive-AI)
+- [Les événements spéciaux](FR-Special-Events)
+- [Séries et époques](FR-Series-And-Eras)
+- [Championships](FR-Championships)
+- [La course de calibration](FR-The-Calibration-Race)
+- [La course d'essai](FR-Tryouts)
+- [Votre première course, du début à la fin](FR-Your-First-Race-Start-To-Finish)
+- [Se raccrocher à AMS2](FR-Linking-With-AMS2)
+- [Glossaire](FR-Glossary)
 
 ---
 

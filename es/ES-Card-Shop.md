@@ -28,7 +28,7 @@ Algunas cartas de tu cartera cambian esta pantalla, pero solo mientras estén en
 | **La tienda muestra una 4.ª carta** | se reparten cuatro cartas en vez de tres |
 | **El primer reparto nuevo de cada tienda es gratis** | el primer reparto nuevo de cada tienda pone **↻ Repartir de nuevo · GRATIS** |
 
-Manda cualquiera de ellas al banquillo y la tienda vuelve a la normalidad en el acto. Mira [[Sponsor-Cards]].
+Manda cualquiera de ellas al banquillo y la tienda vuelve a la normalidad en el acto. Mira [Cartas de sponsor](ES-Sponsor-Cards).
 
 La primera vez que llegas aquí, tres burbujas te guían: **Tienda de cartas**, **La oferta** y **Repartir de nuevo o salir**. No vuelven solas. **Ajustes** → **Tutorial de la interfaz** → **Volver a mostrar** las repite.
 
@@ -36,7 +36,7 @@ La primera vez que llegas aquí, tres burbujas te guían: **Tienda de cartas**, 
 
 Todas las caras llevan lo mismo. Arriba a la izquierda, la rareza — **Local**, **Regional**, **Nacional**, **Internacional** o **Élite** — y arriba a la derecha la vida útil, o bien **∞ PERMANENTE** o bien una cuenta atrás en **CARRERAS** o en **USOS**. Luego la marca y su lema. Luego el disparador, que es la condición que necesita la carta para hacer algo, y debajo el efecto: un multiplicador sobre el premio de la carrera, un pago fijo, un porcentaje de descuento en alguna de tus facturas, o un multiplicador sobre el **XP** o el **REP**. Una ★ en lugar de ese número significa que el efecto está escrito con palabras: las tres cartas que cambian esta misma pantalla son todas cartas ★.
 
-Una segunda línea, más pequeña, bajo el efecto es una pega, no un extra: una **cuota por carrera**, o un multiplicador por debajo de uno. Una línea con ⚠ es una cláusula, y es la parte que puede costarte dinero (**DNF → multa de…**) o la carta misma (**Sin top 10 en … carreras → se pierde la carta**). Los puntos del borde inferior son los niveles a los que se puede subir la carta más adelante. En [[Sponsor-Cards]] está todo explicado a fondo.
+Una segunda línea, más pequeña, bajo el efecto es una pega, no un extra: una **cuota por carrera**, o un multiplicador por debajo de uno. Una línea con ⚠ es una cláusula, y es la parte que puede costarte dinero (**DNF → multa de…**) o la carta misma (**Sin top 10 en … carreras → se pierde la carta**). Los puntos del borde inferior son los niveles a los que se puede subir la carta más adelante. En [Cartas de sponsor](ES-Sponsor-Cards) está todo explicado a fondo.
 
 La rareza fija el precio y fija cada cuánto sale una carta de ese tipo en un reparto. No dice lo útil que va a serte: una carta **Local** que rebaja una factura que pagas todos los fines de semana vale más que una **Élite** cuyo disparador se cumple dos veces al año.
 
@@ -44,13 +44,13 @@ Lo que la tienda puede repartirte se amplía con tu nivel de carrera. Al princip
 
 ### La carta que dice REP
 
-Una carta cuya línea de efecto termina en **REP** multiplica tus puntos de reputación: la tarjeta **REP** de **Resultados**, el panel **REPUTACIÓN** de **Mercado**. No tiene nada que ver con el número de cuatro cifras que hay junto a **REP** en la esquina superior derecha de la app. Esa esquina muestra tu **Rating**, bajo una etiqueta que sencillamente está en el sitio equivocado, y se corregirá. Dos números distintos, una sola etiqueta entre ambos. Mira [[Glossary]].
+Una carta cuya línea de efecto termina en **REP** multiplica tus puntos de reputación: la tarjeta **REP** de **Resultados**, el panel **REPUTACIÓN** de **Mercado**. No tiene nada que ver con el número de cuatro cifras que hay junto a **REP** en la esquina superior derecha de la app. Esa esquina muestra tu **Rating**, bajo una etiqueta que sencillamente está en el sitio equivocado, y se corregirá. Dos números distintos, una sola etiqueta entre ambos. Mira [Glosario](ES-Glossary).
 
 ## Firmar una carta
 
 El botón de debajo de una carta pone **Firmar** con el precio. Púlsalo y el dinero sale al momento, la carta recibe un sello **FIRMADA**, su botón pasa a **✓ Firmada**, la etiqueta baja a **0/1 COMPRA** y las demás cartas se apagan con sus botones puestos en **Máximo de la tienda alcanzado**. Una carta que no puedes pagar pone **Sin fondos** antes de que la toques.
 
-La carta entra en tu cartera de inmediato, en la primera ranura numerada libre. Con todas las ranuras llenas se va al banquillo, donde no gana nada hasta que la muevas, así que merece la pena abrir **Sponsors** después de una compra. Mira [[Sponsors]].
+La carta entra en tu cartera de inmediato, en la primera ranura numerada libre. Con todas las ranuras llenas se va al banquillo, donde no gana nada hasta que la muevas, así que merece la pena abrir **Sponsors** después de una compra. Mira [Sponsors](ES-Sponsors).
 
 ## Repartir de nuevo
 
@@ -83,12 +83,12 @@ Una vez cerrada, **Sponsors** ya no muestra el botón de pendiente, y la siguien
 
 ## Ver también
 
-- [[Sponsor-Cards]]
-- [[Sponsors]]
-- [[Reading-Your-Results]]
-- [[Money]]
-- [[Tryouts]]
-- [[Glossary]]
+- [Cartas de sponsor](ES-Sponsor-Cards)
+- [Sponsors](ES-Sponsors)
+- [Leer tus resultados](ES-Reading-Your-Results)
+- [Dinero](ES-Money)
+- [Pruebas](ES-Tryouts)
+- [Glosario](ES-Glossary)
 
 ---
 

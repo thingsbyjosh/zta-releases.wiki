@@ -73,13 +73,13 @@ Entrer à la manche 5 d'un championnat que vous n'avez jamais couru enregistre l
 
 ## Voir aussi
 
-- [[Series-And-Eras]]
-- [[Garage]]
-- [[Pre-Race]]
-- [[The-Clock-And-The-Calendar]]
-- [[Skins-And-Liveries]]
-- [[Special-Events]]
-- [[DLC-And-Missing-Content]]
+- [Séries et époques](FR-Series-And-Eras)
+- [**Garage**](FR-Garage)
+- [L'écran de préparation de course](FR-Pre-Race)
+- [L'horloge et le calendrier](FR-The-Clock-And-The-Calendar)
+- [Les livrées et les packs de skins](FR-Skins-And-Liveries)
+- [Les événements spéciaux](FR-Special-Events)
+- [Les DLC et le contenu manquant](FR-DLC-And-Missing-Content)
 
 ---
 

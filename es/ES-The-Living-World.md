@@ -72,21 +72,21 @@ También recibe un techo propio, y los techos son desiguales: la inmensa mayorí
 
 No te va a quitar un asiento que tengas bajo contrato. Ni una retirada, ni un ascenso, ni un novato, ni un piloto que deja el deporte pueden tocarlo. Todos los pasos del relevo saltan tus asientos a propósito.
 
-Lo que sí puede costarte ese asiento eres tú. Si faltas a tres rondas contratadas, el contrato se rescinde solo, a mitad de temporada, con la misma penalización económica y de reputación que largarse; el aviso del salto lo dice antes de moverte: *Si faltas a suficientes, te arriesgas a perder el asiento antes de que acabe la temporada.* Salvo eso, el asiento cambia de manos por la decisión de renovación al final de tu contrato, que lees en **Fin de temporada** y respondes desde tu correo de renovación. Consulta [[Contracts]] y [[Season-Rollover]].
+Lo que sí puede costarte ese asiento eres tú. Si faltas a tres rondas contratadas, el contrato se rescinde solo, a mitad de temporada, con la misma penalización económica y de reputación que largarse; el aviso del salto lo dice antes de moverte: *Si faltas a suficientes, te arriesgas a perder el asiento antes de que acabe la temporada.* Salvo eso, el asiento cambia de manos por la decisión de renovación al final de tu contrato, que lees en **Fin de temporada** y respondes desde tu correo de renovación. Consulta [Contratos](ES-Contracts) y [Fin de temporada](ES-Season-Rollover).
 
-Las épocas históricas tampoco rotan. Una serie ambientada en el pasado es un Recuerdo: su parrilla es una foto fija de su época, así que allí nadie envejece, se retira ni cambia de asiento. Consulta [[Memories]].
+Las épocas históricas tampoco rotan. Una serie ambientada en el pasado es un Recuerdo: su parrilla es una foto fija de su época, así que allí nadie envejece, se retira ni cambia de asiento. Consulta [Recuerdos](ES-Memories).
 
 ## Las valoraciones se mueven en fines de semana que no corriste
 
 **Perfil** pone tu **Ranking mundial** junto al hexágono de tu valoración, y **Ver todos** abre el **Ranking mundial completo** con **{{n}} pilotos** y un filtro de serie que arranca en **Todas las series**.
 
-Ese tablero se mueve sin ti, porque la valoración se reparte sobre un orden de llegada completo y lo que gana un piloto lo pierde el resto de la parrilla. Tus propias carreras lo mueven. También lo mueven las rondas de tus campeonatos que te saltaste: esas se corren igual, los pilotos de IA las disputan, la tabla del campeonato se lleva sus puntos y sus valoraciones se recolocan; tú simplemente entras el último con un **DNF**. Consulta [[The-Clock-And-The-Calendar]] para saber qué te cuesta eso.
+Ese tablero se mueve sin ti, porque la valoración se reparte sobre un orden de llegada completo y lo que gana un piloto lo pierde el resto de la parrilla. Tus propias carreras lo mueven. También lo mueven las rondas de tus campeonatos que te saltaste: esas se corren igual, los pilotos de IA las disputan, la tabla del campeonato se lleva sus puntos y sus valoraciones se recolocan; tú simplemente entras el último con un **DNF**. Consulta [El reloj y el calendario](ES-The-Clock-And-The-Calendar) para saber qué te cuesta eso.
 
 El tablero solo lista la escalera moderna. Los pilotos retirados se caen de él, las parrillas de época nunca aparecen, y los pilotos que han pasado la ventana de edad de competición también desaparecen. Así que un nombre contra el que corriste la temporada pasada puede faltar sin que nada esté roto.
 
 ### La etiqueta de la esquina está mal, y este es el número que quiere decir
 
-Bajo tu nombre, en todas las pantallas, la app escribe **REP** y un número de cuatro dígitos. **Ese número es tu Rating, no tus puntos de reputación.** Es la misma escala de la que trata toda esta página: la que mide a todos los pilotos del mundo, la que fija tu **Ranking mundial** y la que lee un equipo cuando te ofrece un asiento. Tus puntos de reputación son un número aparte y mucho más pequeño: los lees en **Mercado** bajo el encabezado **REPUTACIÓN**, y después de cada carrera en la tarjeta **REP** de **Resultados**, al lado de la tarjeta **ELO** que lleva el número del que va esta página. La etiqueta de la esquina está mal puesta. Se corregirá; hasta entonces, lee esa esquina como tu Rating. [[Glossary]] separa los dos números en detalle.
+Bajo tu nombre, en todas las pantallas, la app escribe **REP** y un número de cuatro dígitos. **Ese número es tu Rating, no tus puntos de reputación.** Es la misma escala de la que trata toda esta página: la que mide a todos los pilotos del mundo, la que fija tu **Ranking mundial** y la que lee un equipo cuando te ofrece un asiento. Tus puntos de reputación son un número aparte y mucho más pequeño: los lees en **Mercado** bajo el encabezado **REPUTACIÓN**, y después de cada carrera en la tarjeta **REP** de **Resultados**, al lado de la tarjeta **ELO** que lleva el número del que va esta página. La etiqueta de la esquina está mal puesta. Se corregirá; hasta entonces, lee esa esquina como tu Rating. [Glosario](ES-Glossary) separa los dos números en detalle.
 
 ## Tu generación
 
@@ -102,17 +102,17 @@ Los equipos no son una lista plana. Tienen marcas hermanas, socios, competidores
 
 En una oferta, el panel **Relaciones** detalla lo que firmar ahí le hace al resto del paddock: **Abre camino hacia: {{list}}**, **Firmar aquí te acerca a {{list}}** y **...y te enfría con {{list}}**. La tarjeta de oferta lleva una versión corta de la primera línea como chapa. En la ficha de un asiento en **Paddock**, una barra de **RELACIÓN** muestra qué opina el equipo de ti en concreto, que es lo que decide si van a venir a buscarte siquiera.
 
-Cada equipo tiene además un carácter, impreso en la ficha del asiento bajo **LO QUE PIDEN, EN VOZ ALTA**, en una línea: **Eligen por mérito**, **Apuestan por la juventud**, **Quieren manos seguras**, **Van al dinero**, **Corren bajo su bandera** o **Premian la lealtad a la marca**. Las filas de debajo muestran qué valora ese equipo y cómo puntúas tú en cada cosa. Dos equipos con el mismo asiento libre pueden ordenar a los mismos candidatos justo al revés. Consulta [[The-Driver-Market]] y [[Negotiating]].
+Cada equipo tiene además un carácter, impreso en la ficha del asiento bajo **LO QUE PIDEN, EN VOZ ALTA**, en una línea: **Eligen por mérito**, **Apuestan por la juventud**, **Quieren manos seguras**, **Van al dinero**, **Corren bajo su bandera** o **Premian la lealtad a la marca**. Las filas de debajo muestran qué valora ese equipo y cómo puntúas tú en cada cosa. Dos equipos con el mismo asiento libre pueden ordenar a los mismos candidatos justo al revés. Consulta [El mercado de pilotos](ES-The-Driver-Market) y [Negociar](ES-Negotiating).
 
 ## El coche es del equipo, no del piloto
 
-Un equipo alinea el mismo material en sus dos coches, siempre. No existe ninguna temporada en la que tu compañero se lleve el coche bueno: un paquete fuerte os hace rápidos a los dos y uno frágil se os rompe a los dos. También significa que un piloto del montón con buen material gana a uno mejor con material malo, que es la mayor parte de lo que estás leyendo cuando un nombre conocido no aparece ni de lejos por delante. Consulta [[Rivals-And-Grids]].
+Un equipo alinea el mismo material en sus dos coches, siempre. No existe ninguna temporada en la que tu compañero se lleve el coche bueno: un paquete fuerte os hace rápidos a los dos y uno frágil se os rompe a los dos. También significa que un piloto del montón con buen material gana a uno mejor con material malo, que es la mayor parte de lo que estás leyendo cuando un nombre conocido no aparece ni de lejos por delante. Consulta [Rivales y parrillas](ES-Rivals-And-Grids).
 
 ## Los asientos no solo se quedan libres en diciembre
 
 El paddock sigue moviéndose durante la temporada. En la antesala de que una serie abra su propio año, esa serie suelta parte del final de su parrilla, así que las filas de **asiento libre** aparecen en **EL PADDOCK** en momentos distintos según el campeonato. Firmar sigue estando limitado por la ventana de fichajes; lo que cambia mientras tanto es el panorama sobre el que planificas.
 
-La decisión del propio mercado también ocurre en su fecha, estés o no. Si te saltas con el reloj la semana en la que deciden los equipos, se juzga en la fecha en la que debía juzgarse, con los resultados que tuvieras entonces, y el veredicto lo lees al llegar. Consulta [[The-Clock-And-The-Calendar]] y [[The-Driver-Market]].
+La decisión del propio mercado también ocurre en su fecha, estés o no. Si te saltas con el reloj la semana en la que deciden los equipos, se juzga en la fecha en la que debía juzgarse, con los resultados que tuvieras entonces, y el veredicto lo lees al llegar. Consulta [El reloj y el calendario](ES-The-Clock-And-The-Calendar) y [El mercado de pilotos](ES-The-Driver-Market).
 
 ## Cuando el mundo se mueve, las parrillas en pista se quedan viejas
 
@@ -148,21 +148,21 @@ Los movimientos reales de tu mundo llegan por correo, y llevan nombres y apellid
 - **«Un piloto bajó dos categorías enteras en un invierno»** - dos niveles es el límite, no un fallo. Se quedó con el asiento más alto que todavía podía mantener, y la alternativa era dejar el deporte.
 - **«Alguien contra quien corrí el año pasado no está en el ranking mundial»** - el tablero cubre solo la escalera moderna, y deja fuera a los retirados y a las parrillas de época.
 - **«Ha aparecido un novato en una serie de arriba»** - superó el listón de esa categoría por méritos propios. Está pensado para que sea raro, y por eso la columna de prensa abre con ello.
-- **«He perdido un asiento que creía mío»** - nada del movimiento propio del mundo puede quitarte un asiento bajo contrato. O pasaron tres rondas contratadas sin presentarte y el contrato se rompió solo, o llegó la decisión de renovación al final del año. Consulta [[Contracts]].
+- **«He perdido un asiento que creía mío»** - nada del movimiento propio del mundo puede quitarte un asiento bajo contrato. O pasaron tres rondas contratadas sin presentarte y el contrato se rompió solo, o llegó la decisión de renovación al final del año. Consulta [Contratos](ES-Contracts).
 
 ## Ver también
 
-- [[Paddock]]
-- [[The-Driver-Market]]
-- [[Season-Rollover]]
-- [[Contracts]]
-- [[Profile]]
-- [[Rivals-And-Grids]]
-- [[The-Clock-And-The-Calendar]]
-- [[Inbox]]
-- [[Memories]]
-- [[The-Ladder-And-Series-Access]]
-- [[Glossary]]
+- [Paddock](ES-Paddock)
+- [El mercado de pilotos](ES-The-Driver-Market)
+- [Fin de temporada](ES-Season-Rollover)
+- [Contratos](ES-Contracts)
+- [Perfil](ES-Profile)
+- [Rivales y parrillas](ES-Rivals-And-Grids)
+- [El reloj y el calendario](ES-The-Clock-And-The-Calendar)
+- [Correos](ES-Inbox)
+- [Recuerdos](ES-Memories)
+- [La escalera y el acceso a las series](ES-The-Ladder-And-Series-Access)
+- [Glosario](ES-Glossary)
 
 ---
 

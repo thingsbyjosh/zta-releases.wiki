@@ -59,7 +59,7 @@ AI 숫자는 자체 화면을 가진 별개의 것입니다. 출발점은 카드
 
 출발 자금으로 오른쪽 위 구석에 **₡ 20,000**이 들어옵니다. 캘린더는 첫 시즌 1월 1일에 열리므로 프리시즌 상태이고, 그래서 첫날부터 이적 시장이 열려 있으며 **Market**에도 해가 바뀔 때까지 텅 비어 있는 대신 입문 단계 시트가 이미 들어 있습니다.
 
-그다음 앱은 곧바로 **Caterham Academy** 시트에 관한 매니저의 메시지로 넘어갑니다. 그것이 측정 레이스이고, 그것을 달리거나 버튼 아래의 작은 링크 **Skip the measurement (default difficulty)**를 쓰기 전까지는 탭이 하나도 나타나지 않습니다. 그 화면에는 끌기 전에 읽어 둘 만한 조작 수단이 하나 있으며, [[The-Calibration-Race]]에서 다룹니다.
+그다음 앱은 곧바로 **Caterham Academy** 시트에 관한 매니저의 메시지로 넘어갑니다. 그것이 측정 레이스이고, 그것을 달리거나 버튼 아래의 작은 링크 **Skip the measurement (default difficulty)**를 쓰기 전까지는 탭이 하나도 나타나지 않습니다. 그 화면에는 끌기 전에 읽어 둘 만한 조작 수단이 하나 있으며, [측정 레이스](KO-The-Calibration-Race)에서 다룹니다.
 
 생년월일을 기점으로 매년 하나가 더 도착합니다. 매니저가 **Inbox**로 보내는 생일 메모이고, 1년에 한 번, 두 번은 오지 않습니다.
 
@@ -75,7 +75,7 @@ AI 숫자는 자체 화면을 가진 별개의 것입니다. 출발점은 카드
 
 오른쪽 위 구석, 이름 아래에 앱은 **REP**와 네 자리 숫자를 찍습니다. **그 숫자는 레이팅이지 평판 점수가 아닙니다.** 라벨이 잘못된 자리에 붙어 있고 앞으로 고칩니다. 그때까지는 그 구석을 레이팅으로 읽으세요. 1250에서 시작하고 누구보다 앞에서 끝냈는지에 따라 움직입니다.
 
-평판 점수는 그것과 다른, 훨씬 작은 숫자이고 **Market**의 **REPUTATION** 항목 아래에 있습니다. [[Glossary]]에서 둘을 나란히 놓고 설명합니다.
+평판 점수는 그것과 다른, 훨씬 작은 숫자이고 **Market**의 **REPUTATION** 항목 아래에 있습니다. [용어집](KO-Glossary)에서 둘을 나란히 놓고 설명합니다.
 
 ## 헤드셋을 쓴 채로 이름 입력하기
 
@@ -98,16 +98,16 @@ AI 숫자는 자체 화면을 가진 별개의 것입니다. 출발점은 카드
 
 ## 함께 보기
 
-- [[The-Calibration-Race]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Glossary]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Money]]
-- [[Profile]]
-- [[Settings]]
-- [[Championships]]
-- [[Where-Your-Save-Lives]]
-- [[Playing-In-VR]]
+- [측정 레이스](KO-The-Calibration-Race)
+- [첫 레이스, 처음부터 끝까지](KO-Your-First-Race-Start-To-Finish)
+- [용어집](KO-Glossary)
+- [난이도와 적응형 AI](KO-Difficulty-And-Adaptive-AI)
+- [돈](KO-Money)
+- [Profile](KO-Profile)
+- [Settings](KO-Settings)
+- [Championships](KO-Championships)
+- [세이브가 저장되는 곳](KO-Where-Your-Save-Lives)
+- [VR로 플레이하기](KO-Playing-In-VR)
 
 ---
 

@@ -12,7 +12,7 @@ Qué necesita Zero to Apex en tu PC, contra qué versiones de Automobilista 2 es
 | Unos 10 GB libres en la unidad que Windows usa para archivos temporales, y unos 450 MB que se quedan después | La primera ejecución genera las fotos de los coches y los mapas de los circuitos a partir de tu propia instalación. Los 10 GB son temporales y se liberan solos cuando termina el paso. |
 | El Runtime de .NET para Windows de 64 bits | Solo para ese paso de las imágenes. Sin él sale un mensaje con la página de descarga, y puedes saltarte el paso y jugar con imágenes de relleno. |
 
-También hay dos ajustes dentro de AMS2 que tienen que estar bien: **Shared Memory** en **Project CARS 2**, y la ventana sin bordes. [[Required-AMS2-Settings]] cubre los dos; el del modo sin bordes lo comprueba por ti el asistente de la primera ejecución.
+También hay dos ajustes dentro de AMS2 que tienen que estar bien: **Shared Memory** en **Project CARS 2**, y la ventana sin bordes. [Ajustes necesarios en AMS2](ES-Required-AMS2-Settings) cubre los dos; el del modo sin bordes lo comprueba por ti el asistente de la primera ejecución.
 
 Todo lo que hace el mod es para un jugador. Escribe tu carrera en la **Carrera Personalizada** del propio juego y lee el resultado; no tiene nada que ver con las salas en línea.
 
@@ -101,16 +101,16 @@ VR está soportado y tiene sus propias páginas. En resumen: la fila de la panta
 
 ## Ver también
 
-- [[Installing]]
-- [[Linking-With-AMS2]]
-- [[Required-AMS2-Settings]]
-- [[Updating-And-Uninstalling]]
-- [[Playing-In-VR]]
-- [[DLC-And-Missing-Content]]
-- [[Where-Your-Save-Lives]]
-- [[Versions-And-Updates]]
-- [[Troubleshooting]]
-- [[Known-Limitations]]
+- [Instalación](ES-Installing)
+- [Enlazar con AMS2](ES-Linking-With-AMS2)
+- [Ajustes necesarios en AMS2](ES-Required-AMS2-Settings)
+- [Actualizar y desinstalar](ES-Updating-And-Uninstalling)
+- [Jugar en VR](ES-Playing-In-VR)
+- [DLC y contenido que falta](ES-DLC-And-Missing-Content)
+- [Dónde vive tu partida](ES-Where-Your-Save-Lives)
+- [Versiones y actualizaciones](ES-Versions-And-Updates)
+- [Resolución de problemas](ES-Troubleshooting)
+- [Limitaciones conocidas](ES-Known-Limitations)
 
 ---
 

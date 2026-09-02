@@ -102,15 +102,15 @@ Was sie nicht tut, ist dich in ein Auto zu setzen. Alle drei Meisterschaften sin
 
 ## Siehe auch
 
-- [[The-Ladder-And-Series-Access]]
-- [[Profile]]
-- [[Championships]]
-- [[Race]]
-- [[Pre-Race]]
-- [[The-Driver-Market]]
-- [[Contracts]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Glossary]]
+- [Die Leiter und der Zugang zu den Serien](DE-The-Ladder-And-Series-Access)
+- [Profile](DE-Profile)
+- [Championships](DE-Championships)
+- [Race](DE-Race)
+- [Der Vorstartbildschirm](DE-Pre-Race)
+- [Der Fahrermarkt](DE-The-Driver-Market)
+- [Verträge](DE-Contracts)
+- [Schwierigkeit und adaptive KI](DE-Difficulty-And-Adaptive-AI)
+- [Glossar](DE-Glossary)
 
 ---
 

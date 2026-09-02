@@ -125,17 +125,17 @@ Una sanción por sí sola tampoco ensucia la carrera. La línea **Carrera limpia
 
 ## Ver también
 
-- [[Times]]
-- [[Championships]]
-- [[Money]]
-- [[Sponsor-Cards]]
-- [[Card-Shop]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Glossary]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Tryouts]]
-- [[Troubleshooting]]
-- [[Known-Limitations]]
+- [Tiempos de carrera](ES-Times)
+- [Campeonatos](ES-Championships)
+- [Dinero](ES-Money)
+- [Cartas de sponsor](ES-Sponsor-Cards)
+- [La tienda de sponsors](ES-Card-Shop)
+- [Dificultad e IA adaptativa](ES-Difficulty-And-Adaptive-AI)
+- [Glosario](ES-Glossary)
+- [Tu primera carrera, de principio a fin](ES-Your-First-Race-Start-To-Finish)
+- [Pruebas](ES-Tryouts)
+- [Resolución de problemas](ES-Troubleshooting)
+- [Limitaciones conocidas](ES-Known-Limitations)
 
 ---
 

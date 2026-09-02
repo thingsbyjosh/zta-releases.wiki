@@ -130,12 +130,12 @@ Se l'accordo si chiude, la carta sparisce dal tuo portafogli. Non c'è rimborso:
 
 ## Vedi anche
 
-- [[Card-Shop]]
-- [[Sponsors]]
-- [[Reading-Your-Results]]
-- [[Money]]
-- [[Negotiating]]
-- [[Glossary]]
+- [Il negozio degli sponsor](IT-Card-Shop)
+- [Sponsors](IT-Sponsors)
+- [Leggere i tuoi risultati](IT-Reading-Your-Results)
+- [Soldi](IT-Money)
+- [Trattare](IT-Negotiating)
+- [Glossario](IT-Glossary)
 
 ---
 

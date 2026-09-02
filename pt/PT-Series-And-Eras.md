@@ -48,7 +48,7 @@ O filtro **Discipline** só oferece as disciplinas realmente presentes na lista 
 
 Hoje está tudo arquivado na mão. Se você ainda estiver vendo um Ginetta com o ponto azul, ou um Caterham com o vermelho de GT em vez do verde de entrada, você está numa versão antiga; atualize o app e as cores vão para onde devem.
 
-Uma discordância sobrevive de propósito, e ela é entre telas, não dentro de uma. Cinco categorias ficam numa linha do **Tree** diferente da disciplina que os campeonatos delas carregam no **Race**: **Copa Truck** e **GTE** são GT na árvore, **Sprint Race** é Offroad lá, **Garage 56 Le Mans 2023** é Endurance lá, e **Copa Uno** é Entry lá. [[Tree]] traz todas numa tabela com aquilo em que cada uma se transforma. Quando as duas discordam, é o **Race** que decide no que você pode entrar e como o filtro **Discipline** se comporta.
+Uma discordância sobrevive de propósito, e ela é entre telas, não dentro de uma. Cinco categorias ficam numa linha do **Tree** diferente da disciplina que os campeonatos delas carregam no **Race**: **Copa Truck** e **GTE** são GT na árvore, **Sprint Race** é Offroad lá, **Garage 56 Le Mans 2023** é Endurance lá, e **Copa Uno** é Entry lá. [O Tree](PT-Tree) traz todas numa tabela com aquilo em que cada uma se transforma. Quando as duas discordam, é o **Race** que decide no que você pode entrar e como o filtro **Discipline** se comporta.
 
 ## Temporadas atuais e temporadas de época
 
@@ -89,7 +89,7 @@ Você entra em uma classe, pontua na classificação daquela classe, e cada camp
 
 ## Os números dos protótipos contam para trás
 
-A escada brasileira de endurance vai de **P4**, **P3**, **P2** a **P1**, e o dígito diminui conforme a categoria cresce. P4 é o protótipo de entrada; P1 é o topo da família. A carreira arquiva nessa ordem — **L3**, **L4**, **L5**, **L6** — e o dinheiro diz o mesmo: cada degrau custa mais para comprar e para alugar, cobra uma inscrição maior e paga um prêmio de vitória e um bônus de título maiores. Versões antigas tinham P3 e P4 trocados, tanto na árvore quanto nos preços. Aquilo era erro de dado, está corrigido, e atualizar o app põe os dois no lugar. [[The-Ladder-And-Series-Access]] traz os níveis numa tabela.
+A escada brasileira de endurance vai de **P4**, **P3**, **P2** a **P1**, e o dígito diminui conforme a categoria cresce. P4 é o protótipo de entrada; P1 é o topo da família. A carreira arquiva nessa ordem — **L3**, **L4**, **L5**, **L6** — e o dinheiro diz o mesmo: cada degrau custa mais para comprar e para alugar, cobra uma inscrição maior e paga um prêmio de vitória e um bônus de título maiores. Versões antigas tinham P3 e P4 trocados, tanto na árvore quanto nos preços. Aquilo era erro de dado, está corrigido, e atualizar o app põe os dois no lugar. [A escada e o acesso às séries](PT-The-Ladder-And-Series-Access) traz os níveis numa tabela.
 
 Há dois jeitos de correr essa escada, e os dois existem de propósito:
 
@@ -100,20 +100,20 @@ Há dois jeitos de correr essa escada, e os dois existem de propósito:
 
 Quatro portões, e só um deles é o seu nível.
 
-O seu **nível de carreira**, de **L1** a **L7**, é o que apaga cards no **Tree** e o que o **Championships** usa para decidir se uma série está disponível para você. Nada nesse nível tem a ver com o número de quatro dígitos do canto superior direito do app. Aquele canto está rotulado como **REP**, mas o número embaixo é o seu **Rating**, não os seus pontos de reputação. São dois números diferentes em duas escalas diferentes; o rótulo está no lugar errado e será corrigido. Até lá, leia aquele canto como o seu Rating e pegue os seus pontos de reputação no **Market**. [[Glossary]] separa os dois direito.
+O seu **nível de carreira**, de **L1** a **L7**, é o que apaga cards no **Tree** e o que o **Championships** usa para decidir se uma série está disponível para você. Nada nesse nível tem a ver com o número de quatro dígitos do canto superior direito do app. Aquele canto está rotulado como **REP**, mas o número embaixo é o seu **Rating**, não os seus pontos de reputação. São dois números diferentes em duas escalas diferentes; o rótulo está no lugar errado e será corrigido. Até lá, leia aquele canto como o seu Rating e pegue os seus pontos de reputação no **Market**. [Glossário](PT-Glossary) separa os dois direito.
 
 Depois vêm três portões que o seu nível não abre:
 
 - Um **grid fechado** mostra **By invitation** e não responde a cliques. As equipes desses campeonatos contratam pelo **Market**; comprar ou alugar o carro por conta própria não leva a nada. Aproximadamente metade do catálogo funciona assim, e não é só a metade cara: toda a escada de fórmula, da **Formula Vee Brasil** para cima, é fechada, junto com as temporadas de Stock Car e de NASCAR e os campeonatos de protótipos oficiais.
-- Uma **superlicença** tranca um punhado dos maiores campeonatos atrás de uma corrida avulsa. Existem três — **F1 Superlicense Test (Rookie)**, **WEC Superlicense Test (Prologue)** e **IMSA Superlicense Test (GTP)** — e todo card de etapa que exige uma traz uma etiqueta dourada **SUPERLICENSE TEST** que te leva direto até ela. [[Superlicenses]] trata do assunto.
-- **Requires DLC**, com o nome do pacote. Uma etapa cujo circuito está faltando ou se muda para um substituto do mesmo tipo e da mesma era, marcado com um pequeno **⇄ swapped** cujo texto ao passar o mouse nomeia o circuito que ele está substituindo, ou tranca de vez. Uma categoria que você não tem para de te oferecer vagas por completo. [[DLC-And-Missing-Content]] cobre isso por inteiro.
+- Uma **superlicença** tranca um punhado dos maiores campeonatos atrás de uma corrida avulsa. Existem três — **F1 Superlicense Test (Rookie)**, **WEC Superlicense Test (Prologue)** e **IMSA Superlicense Test (GTP)** — e todo card de etapa que exige uma traz uma etiqueta dourada **SUPERLICENSE TEST** que te leva direto até ela. [Superlicenças](PT-Superlicenses) trata do assunto.
+- **Requires DLC**, com o nome do pacote. Uma etapa cujo circuito está faltando ou se muda para um substituto do mesmo tipo e da mesma era, marcado com um pequeno **⇄ swapped** cujo texto ao passar o mouse nomeia o circuito que ele está substituindo, ou tranca de vez. Uma categoria que você não tem para de te oferecer vagas por completo. [DLC e conteúdo que falta](PT-DLC-And-Missing-Content) cobre isso por inteiro.
 
-As memórias de época ignoram os quatro portões. Um campeonato anterior a 2000 pede que você tenha um dos carros dele e nada mais — veja [[Memories]].
+As memórias de época ignoram os quatro portões. Um campeonato anterior a 2000 pede que você tenha um dos carros dele e nada mais — veja [Memories](PT-Memories).
 
 ## Se alguma coisa parecer errada
 
 - **"Um Caterham ou um Ginetta mostra o ponto azul de monoposto"** - uma versão antiga arquivava como monoposto tudo o que não reconhecia. Atualize o app.
-- **"O Race chama isso de Touring e a árvore arquivou como GT"** - eles rotulam coisas diferentes: uma categoria no **Tree**, um campeonato no **Race**. O **Race** decide no que você pode entrar e o que o filtro **Discipline** encontra. [[Tree]] lista as cinco que discordam.
+- **"O Race chama isso de Touring e a árvore arquivou como GT"** - eles rotulam coisas diferentes: uma categoria no **Tree**, um campeonato no **Race**. O **Race** decide no que você pode entrar e o que o filtro **Discipline** encontra. [O Tree](PT-Tree) lista as cinco que discordam.
 - **"O canto do card está âmbar e o ponto está vermelho"** - o canto fica âmbar quando aquela etapa conflita com outra corrida em que você está inscrito. O ponto ao lado da classe é sempre a cor da disciplina; o canto só tem essa cor enquanto não houver conflito.
 - **"Esta série usa carros dos anos 1960 e não tem etiqueta de Free time"** - o arquivamento vai pela temporada que o campeonato recria, não pela idade dos carros. Um campeonato inventado de carros antigos é um campeonato atual, e gasta tempo de relógio.
 - **"Achei dois campeonatos com exatamente os mesmos carros"** - uma categoria, vários campeonatos. Confira o código de região antes do circuito; são temporadas separadas, com classificações e inscrições separadas.
@@ -127,17 +127,17 @@ As memórias de época ignoram os quatro portões. Um campeonato anterior a 2000
 
 ## Veja também
 
-- [[Tree]]
-- [[The-Ladder-And-Series-Access]]
-- [[Championships]]
-- [[Race]]
-- [[Memories]]
-- [[Superlicenses]]
-- [[DLC-And-Missing-Content]]
-- [[The-Clock-And-The-Calendar]]
-- [[Rivals-And-Grids]]
-- [[The-Living-World]]
-- [[Glossary]]
+- [O Tree](PT-Tree)
+- [A escada e o acesso às séries](PT-The-Ladder-And-Series-Access)
+- [Championships](PT-Championships)
+- [Race](PT-Race)
+- [Memories](PT-Memories)
+- [Superlicenças](PT-Superlicenses)
+- [DLC e conteúdo que falta](PT-DLC-And-Missing-Content)
+- [O relógio e o calendário](PT-The-Clock-And-The-Calendar)
+- [Rivais e grids](PT-Rivals-And-Grids)
+- [O mundo vivo](PT-The-Living-World)
+- [Glossário](PT-Glossary)
 
 ---
 

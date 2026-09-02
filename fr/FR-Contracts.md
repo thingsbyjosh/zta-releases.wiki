@@ -139,19 +139,19 @@ Les manches que vous laissez tomber entrent malgré tout au classement du champi
 
 ## Voir aussi
 
-- [[The-Driver-Market]]
-- [[Negotiating]]
-- [[Paddock]]
-- [[Offers]]
-- [[Season-Rollover]]
-- [[Money]]
-- [[The-Clock-And-The-Calendar]]
-- [[The-Ladder-And-Series-Access]]
-- [[Superlicenses]]
-- [[Tryouts]]
-- [[Garage]]
-- [[Skins]]
-- [[Glossary]]
+- [Le marché des pilotes](FR-The-Driver-Market)
+- [Négocier](FR-Negotiating)
+- [**Paddock**](FR-Paddock)
+- [Les offres](FR-Offers)
+- [Le changement de saison](FR-Season-Rollover)
+- [L'argent](FR-Money)
+- [L'horloge et le calendrier](FR-The-Clock-And-The-Calendar)
+- [L'échelle et l'accès aux séries](FR-The-Ladder-And-Series-Access)
+- [Superlicences](FR-Superlicenses)
+- [La course d'essai](FR-Tryouts)
+- [**Garage**](FR-Garage)
+- [**Skins**](FR-Skins)
+- [Glossaire](FR-Glossary)
 
 ---
 

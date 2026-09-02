@@ -61,7 +61,7 @@ Una serie con superlicencia añade un panel encima, **ACCESO · 2 VÍAS DE ENTRA
 - **GANA EL TEST**, seguido del nombre de la carrera de test y la fecha en la que aparece por primera vez en tu calendario. Si aún no tiene fechas, la línea dice **pendiente**.
 - **POR RESULTADO DE TEMPORADA**, con el requisito en la línea de debajo, del estilo de **Termina entre los 3 primeros en una temporada de clase F3**. Si ya estás corriendo esa clase, añade tu posición actual, destacada en color: **actualmente P2 en Formula Trainer**.
 
-Ganar el test cobra una tasa y concede la licencia de forma permanente. Nada te la quita. [[Superlicenses]] tiene el resto.
+Ganar el test cobra una tasa y concede la licencia de forma permanente. Nada te la quita. [Superlicencias](ES-Superlicenses) tiene el resto.
 
 ## Cuando se cierra una temporada
 
@@ -85,16 +85,16 @@ Al cambiar el año, todas las tablas de esta pantalla se vacían y las series co
 
 ## Ver también
 
-- [[The-Clock-And-The-Calendar]]
-- [[Race]]
-- [[Superlicenses]]
-- [[Season-Rollover]]
-- [[Reading-Your-Results]]
-- [[The-Ladder-And-Series-Access]]
-- [[Series-And-Eras]]
-- [[Contracts]]
-- [[Market]]
-- [[Glossary]]
+- [El reloj y el calendario](ES-The-Clock-And-The-Calendar)
+- [Carreras](ES-Race)
+- [Superlicencias](ES-Superlicenses)
+- [Fin de temporada](ES-Season-Rollover)
+- [Leer tus resultados](ES-Reading-Your-Results)
+- [La escalera y el acceso a las series](ES-The-Ladder-And-Series-Access)
+- [Series y épocas](ES-Series-And-Eras)
+- [Contratos](ES-Contracts)
+- [La pantalla de Mercado](ES-Market)
+- [Glosario](ES-Glossary)
 
 ---
 

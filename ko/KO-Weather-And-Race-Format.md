@@ -12,7 +12,7 @@
 | **Auto race multipliers** | 실제 경기 길이에 맞춘 타이어 마모와 연료 소모. **Safety car / Full Course Yellow** 스위치가 이 블록 마지막 줄에 있습니다 |
 | **Weather** | 날씨가 어디서 오는지, 어떤 종류가 나올 수 있는지 |
 
-첫 블록 아래의 문장이 그 블록의 경계를 그어 줍니다. *Applies to calendar races. The calibration race, contract trials and special events always use their own setup.* 이 셋은 포맷 자체가 요점이기 때문에 각자의 포맷을 갖고 있습니다. [[The-Calibration-Race]], [[Tryouts]], [[Special-Events]]를 보십시오. 날씨 블록은 조금 아래에 있는 자기 문장으로 경계가 그어집니다. 배율과 세이프티 카에는 경계가 없습니다. 모드가 실행하는 모든 경기에 적용됩니다.
+첫 블록 아래의 문장이 그 블록의 경계를 그어 줍니다. *Applies to calendar races. The calibration race, contract trials and special events always use their own setup.* 이 셋은 포맷 자체가 요점이기 때문에 각자의 포맷을 갖고 있습니다. [측정 레이스](KO-The-Calibration-Race), [트라이아웃](KO-Tryouts), [스페셜 이벤트](KO-Special-Events)를 보십시오. 날씨 블록은 조금 아래에 있는 자기 문장으로 경계가 그어집니다. 배율과 세이프티 카에는 경계가 없습니다. 모드가 실행하는 모든 경기에 적용됩니다.
 
 ## Auto와 Inherited
 
@@ -51,7 +51,7 @@
 
 ### Sprint, Feature, Endurance
 
-캘린더 카드마다 서킷 옆에 포맷 이름이 붙습니다. **Sprint**, **Feature**, **Endurance** 중 하나입니다. 장식이 아니라 규칙을 바꿉니다. 내구 라운드에는 해당 카테고리의 규정이 재급유를 금지했더라도 의무 정차와 재급유가 붙습니다. 정차 없는 여섯 시간 경기는 레이스가 아니니까요. 스프린트 라운드는 평소 의무 정차가 있는 카테고리에서도 그것을 없앱니다. 피처 라운드는 카테고리의 규칙을 그대로 굴립니다. 일부 카드에는 **(1/2 points)**도 붙는데, 그것이 포맷의 또 다른 결과입니다. [[Championships]]를 보십시오.
+캘린더 카드마다 서킷 옆에 포맷 이름이 붙습니다. **Sprint**, **Feature**, **Endurance** 중 하나입니다. 장식이 아니라 규칙을 바꿉니다. 내구 라운드에는 해당 카테고리의 규정이 재급유를 금지했더라도 의무 정차와 재급유가 붙습니다. 정차 없는 여섯 시간 경기는 레이스가 아니니까요. 스프린트 라운드는 평소 의무 정차가 있는 카테고리에서도 그것을 없앱니다. 피처 라운드는 카테고리의 규칙을 그대로 굴립니다. 일부 카드에는 **(1/2 points)**도 붙는데, 그것이 포맷의 또 다른 결과입니다. [Championships](KO-Championships)를 보십시오.
 
 ## 타이어 마모와 연료
 
@@ -89,7 +89,7 @@
 
 비가 예보에 있으면 AI는 우천 페널티를 안고 달리며, 비가 셀수록 그 폭이 커집니다. **Drizzle**에서는 작고 **Thunderstorm**에서는 큽니다. 젖은 노면에서 필드가 마른 노면처럼 도는 것을 막아 주는 장치입니다.
 
-알아 둘 만한 부작용이 있습니다. **Random**에서는 무엇이 내릴지 모드가 알 수 없으므로 어느 쪽이든 대비해 필드를 준비시킵니다. AI의 완전한 드라이 페이스를 보고 싶다면 **Your picks**에서 마른 날씨를 체크하십시오. **Inherited**는 반대 방향으로 작동합니다. 모드가 날씨를 쓰지 않으니 우천 페널티도 적용하지 않습니다. 커스텀 레이스에서 폭우를 설정해 두면 필드가 마른 노면처럼 달립니다. 난이도 숫자 자체는 [[Difficulty-And-Adaptive-AI]]에서 다룹니다.
+알아 둘 만한 부작용이 있습니다. **Random**에서는 무엇이 내릴지 모드가 알 수 없으므로 어느 쪽이든 대비해 필드를 준비시킵니다. AI의 완전한 드라이 페이스를 보고 싶다면 **Your picks**에서 마른 날씨를 체크하십시오. **Inherited**는 반대 방향으로 작동합니다. 모드가 날씨를 쓰지 않으니 우천 페널티도 적용하지 않습니다. 커스텀 레이스에서 폭우를 설정해 두면 필드가 마른 노면처럼 달립니다. 난이도 숫자 자체는 [난이도와 적응형 AI](KO-Difficulty-And-Adaptive-AI)에서 다룹니다.
 
 ## 세이프티 카
 
@@ -135,22 +135,22 @@
 - **"연습 세션이 나타나지 않습니다"** — 모드는 연습 길이만 설정하고 켜지는 않습니다. 여러분의 주말 설정에서 연습을 활성화하십시오. 커버에 **if enabled**라고 쓰여 있는 이유가 바로 이것입니다.
 - **"경기가 예상보다 세 배 길었습니다"** — **RACE LENGTH** 아래의 큰 숫자가 실제로 달릴 길이입니다. 시리즈의 풀 거리는 더 이상 표시되지 않습니다. 한 시간을 넘으면 시간과 분으로 표시됩니다.
 - **"CHECK THE SETUP에 WEATHER가 나왔습니다"** — 날씨 값 중 하나 이상이 게임 세션에 들어가지 못했습니다. 시작하지 말고 경기에서 빠져나와 다시 실행하십시오.
-- **"로딩 패널이 사라지지 않습니다"** — 포맷이 아니라 Shared Memory 문제입니다. 그 경우 패널에 **SHARED MEMORY OFF**라고 표시되며, 해결 방법은 [[Linking-With-AMS2]]에 있습니다.
+- **"로딩 패널이 사라지지 않습니다"** — 포맷이 아니라 Shared Memory 문제입니다. 그 경우 패널에 **SHARED MEMORY OFF**라고 표시되며, 해결 방법은 [AMS2와 연결하기](KO-Linking-With-AMS2)에 있습니다.
 
 ## 함께 보기
 
-- [[Pre-Race]]
-- [[Settings]]
-- [[Race]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Special-Events]]
-- [[Series-And-Eras]]
-- [[Championships]]
-- [[The-Calibration-Race]]
-- [[Tryouts]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Linking-With-AMS2]]
-- [[Glossary]]
+- [레이스 전 화면](KO-Pre-Race)
+- [Settings](KO-Settings)
+- [Race](KO-Race)
+- [난이도와 적응형 AI](KO-Difficulty-And-Adaptive-AI)
+- [스페셜 이벤트](KO-Special-Events)
+- [시리즈와 시대](KO-Series-And-Eras)
+- [Championships](KO-Championships)
+- [측정 레이스](KO-The-Calibration-Race)
+- [트라이아웃](KO-Tryouts)
+- [첫 레이스, 처음부터 끝까지](KO-Your-First-Race-Start-To-Finish)
+- [AMS2와 연결하기](KO-Linking-With-AMS2)
+- [용어집](KO-Glossary)
 
 ---
 

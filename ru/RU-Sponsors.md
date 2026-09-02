@@ -129,13 +129,13 @@
 
 ## Смотрите также
 
-- [[Card-Shop]]
-- [[Sponsor-Cards]]
-- [[Money]]
-- [[Reading-Your-Results]]
-- [[Negotiating]]
-- [[Glossary]]
-- [[The-Ladder-And-Series-Access]]
+- [Спонсорский магазин](RU-Card-Shop)
+- [Спонсорские карточки](RU-Sponsor-Cards)
+- [Деньги](RU-Money)
+- [Как читать итоги гонки](RU-Reading-Your-Results)
+- [Переговоры](RU-Negotiating)
+- [Словарь терминов](RU-Glossary)
+- [Лестница и доступ к сериям](RU-The-Ladder-And-Series-Access)
 
 ---
 

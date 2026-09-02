@@ -39,7 +39,7 @@ Er braucht mit Absicht zwei Klicks. Der erste Bildschirm sagt dir, was der Sprun
 
 Die erste Zeile lautet immer **You'll land on {{weekday}}, {{date}} {{year}}.** Darunter, sofern zutreffend:
 
-- **That crosses into a new season.** Der Jahreswechsel und alles, was er entscheidet, passiert innerhalb dieses Sprungs. Siehe [[Season-Rollover]].
+- **That crosses into a new season.** Der Jahreswechsel und alles, was er entscheidet, passiert innerhalb dieses Sprungs. Siehe [Der Jahreswechsel](DE-Season-Rollover).
 - **You will jump over the decision week of {{date}}, when the seats up for grabs are settled. It gets decided without you.** Die Woche löst sich trotzdem planmäßig auf; du liest das Ergebnis bei deiner Ankunft.
 - **Races you'll miss**, ein roter Block, der jeden Lauf auflistet, den du auslassen würdest, nach Klasse gruppiert, jeweils mit Serie, Strecke und Datum.
 
@@ -57,7 +57,7 @@ Darunter passiert Folgendes: Der Lauf wird ohne dich gefahren. Die KI-Fahrer bes
 
 Der Rest hängt davon ab, ob hinter dem Cockpit ein Vertrag steht. Ein Lauf, für den du unter Vertrag stehst, drückt zusätzlich dein Rating und zählt gegen deine Saison beim Team, und sobald sich genug davon angesammelt haben, zerreißt sich der Vertrag von selbst – was zusätzlich Reputationspunkte und eine Ausstiegsgebühr kostet. Ein Lauf, den du auf eigene Rechnung gemeldet hast, kostet dich die Tabelle und sonst nichts.
 
-Ein Wort in dieser Warnung gehört richtiggestellt, denn es ist dieselbe Verwechslung, die die App oben rechts in der Ecke begeht. Was ein Fernbleiben Rennen für Rennen bewegt, ist dein **Rating**, die vierstellige Zahl. Die Ecke der App zeigt diese vierstellige Zahl unter dem Kürzel **REP**, und dieses Kürzel ist falsch: Es ist dein Rating, nicht dein Reputationspunktestand. Es wird korrigiert. Deine Reputationspunkte sind die kleine Zahl in **Market** (dem Fahrermarkt) unter **REPUTATION**, und das Einzige hier, was sie berührt, ist ein Vertragsbruch. [[Glossary]] trennt beides vollständig auf.
+Ein Wort in dieser Warnung gehört richtiggestellt, denn es ist dieselbe Verwechslung, die die App oben rechts in der Ecke begeht. Was ein Fernbleiben Rennen für Rennen bewegt, ist dein **Rating**, die vierstellige Zahl. Die Ecke der App zeigt diese vierstellige Zahl unter dem Kürzel **REP**, und dieses Kürzel ist falsch: Es ist dein Rating, nicht dein Reputationspunktestand. Es wird korrigiert. Deine Reputationspunkte sind die kleine Zahl in **Market** (dem Fahrermarkt) unter **REPUTATION**, und das Einzige hier, was sie berührt, ist ein Vertragsbruch. [Glossar](DE-Glossary) trennt beides vollständig auf.
 
 ## Ein Rennen pro Tag, und was „Tag“ bedeutet
 
@@ -78,7 +78,7 @@ Du siehst das alles auf drei Wegen. Läufe, die kollidieren, tragen den bernstei
 
 Nachdem du gefahren bist, gehen die übrigen Läufe des Tages auf anderen Strecken für den Rest des Tages auf **Elsewhere**. Sie kommen nicht zurück: Bewege die Uhr weiter, und sie liegen schlicht hinter dir. Ein zweiter Lauf auf **derselben** Strecke bleibt startbar, wenn seine Startzeit nach dem gefahrenen Rennen noch Platz lässt.
 
-Historische Läufe stehen außerhalb von all dem. Sie tragen **Free time · no clock**: Sie bewegen das Datum nicht, kollidieren nie mit etwas und nichts kollidiert mit ihnen. Ein historischer Lauf kann also am selben Wochenende wie ein echter liegen und kostet dich nichts. Siehe [[Memories]].
+Historische Läufe stehen außerhalb von all dem. Sie tragen **Free time · no clock**: Sie bewegen das Datum nicht, kollidieren nie mit etwas und nichts kollidiert mit ihnen. Ein historischer Lauf kann also am selben Wochenende wie ein echter liegen und kostet dich nichts. Siehe [Memories](DE-Memories).
 
 ## Verträge und dein Kalender
 
@@ -108,13 +108,13 @@ Deine erste Saison fährt davor ihren eigenen, komprimierten Zyklus. Das Fenster
 
 **NEXT AVAILABLE** behandelt den ersten Tag einer Entscheidungswoche als eigenständiges Ziel: Fällt er vor das nächste Rennen, das du bestreiten kannst, hält der Sprung dort an. Ohne Cockpit ist das der eine Termin im Jahr, an dem es sich lohnt, anwesend zu sein, und genau das hindert den Sprung daran, darüber hinweg in den Januar zu fliegen.
 
-Angebote altern, während die Uhr läuft, und ein Sprung lässt sie alle auf einmal altern. Eine Angebotskarte sagt **Expires in {{n}} wk**, und ihre Post sagt **{{n}} weeks to reply**; danach wird sie zu **Offer expired**, mit ausgeschriebenem Grund – *The time to reply ran out, so this seat is no longer yours to take* oder *This offer belongs to a transfer window that has already closed*. Vier Monate vorzuspringen, um ein Rennen zu erreichen, heißt auch, über jedes offene Angebot auf deinem Schreibtisch hinwegzuspringen. Siehe [[The-Driver-Market]] und [[Paddock]].
+Angebote altern, während die Uhr läuft, und ein Sprung lässt sie alle auf einmal altern. Eine Angebotskarte sagt **Expires in {{n}} wk**, und ihre Post sagt **{{n}} weeks to reply**; danach wird sie zu **Offer expired**, mit ausgeschriebenem Grund – *The time to reply ran out, so this seat is no longer yours to take* oder *This offer belongs to a transfer window that has already closed*. Vier Monate vorzuspringen, um ein Rennen zu erreichen, heißt auch, über jedes offene Angebot auf deinem Schreibtisch hinwegzuspringen. Siehe [Der Fahrermarkt](DE-The-Driver-Market) und [Paddock](DE-Paddock).
 
-Den 31. Dezember zu überqueren führt immer den Jahreswechsel aus, auf der Stelle, einmal je überquertem Jahr. Es gibt keine Möglichkeit, darüber hinauszugehen und ihn später abzurechnen. Siehe [[Season-Rollover]].
+Den 31. Dezember zu überqueren führt immer den Jahreswechsel aus, auf der Stelle, einmal je überquertem Jahr. Es gibt keine Möglichkeit, darüber hinauszugehen und ihn später abzurechnen. Siehe [Der Jahreswechsel](DE-Season-Rollover).
 
 ## Sonderevents laufen auf einer anderen Uhr
 
-Die Karriereuhr gehört dir. **Special events** laufen auf echter Zeit von unseren Servern, weshalb ihre Karten in echten Tagen zählen – **STARTS IN {{count}} DAYS**, **LIVE · {{count}} DAYS**, **FINISHED** – und weshalb es kein einziges davon öffnet oder schließt, wenn du deine Karriere um sechs Monate vorstellst. Weil das Zeitfenster vom Server kommt und nicht von deinem Rechner, öffnet eine falsch gestellte PC-Uhr auch kein Event zu früh und schließt keines zu spät, und der Countdown läuft korrekt weiter, während du offline spielst. Siehe [[Special-Events]].
+Die Karriereuhr gehört dir. **Special events** laufen auf echter Zeit von unseren Servern, weshalb ihre Karten in echten Tagen zählen – **STARTS IN {{count}} DAYS**, **LIVE · {{count}} DAYS**, **FINISHED** – und weshalb es kein einziges davon öffnet oder schließt, wenn du deine Karriere um sechs Monate vorstellst. Weil das Zeitfenster vom Server kommt und nicht von deinem Rechner, öffnet eine falsch gestellte PC-Uhr auch kein Event zu früh und schließt keines zu spät, und der Countdown läuft korrekt weiter, während du offline spielst. Siehe [Special Events](DE-Special-Events).
 
 ## Wenn etwas nicht stimmt
 
@@ -135,16 +135,16 @@ Die Karriereuhr gehört dir. **Special events** laufen auf echter Zeit von unser
 
 ## Siehe auch
 
-- [[Race]]
-- [[Hub]]
-- [[Contracts]]
-- [[The-Driver-Market]]
-- [[Paddock]]
-- [[Season-Rollover]]
-- [[Championships]]
-- [[Memories]]
-- [[Special-Events]]
-- [[Glossary]]
+- [Race](DE-Race)
+- [Der Hub](DE-Hub)
+- [Verträge](DE-Contracts)
+- [Der Fahrermarkt](DE-The-Driver-Market)
+- [Paddock](DE-Paddock)
+- [Der Jahreswechsel](DE-Season-Rollover)
+- [Championships](DE-Championships)
+- [Memories](DE-Memories)
+- [Special Events](DE-Special-Events)
+- [Glossar](DE-Glossary)
 
 ---
 

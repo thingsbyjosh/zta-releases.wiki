@@ -26,9 +26,9 @@ Du kannst dir das ganze Ensemble ansehen, ohne irgendetwas zu starten. **Paddock
 
 Jeder Fahrer geht mit einem Namen und einem Ländercode ins Spiel. Automobilista 2 wirft einen Code, den es nicht kennt, kommentarlos weg, und der Fahrer fährt dann unter der falschen Flagge. Deshalb wird jedes Land geprüft, bevor ein Feld geschrieben wird, und die gängigen abweichenden Schreibweisen eines Landes werden in den Code übersetzt, den das Spiel versteht.
 
-Das Rating neben dem Namen eines Gegners in **Profile** und in der Weltrangliste steht auf derselben Skala wie deines. Ein Label solltest du dabei auseinanderhalten: Oben rechts steht **REP** und eine vierstellige Zahl, und diese Zahl ist dein Rating, nicht deine Reputationspunkte. Das Label sitzt an der falschen Stelle und wird korrigiert. Deine Reputationspunkte sind die kleine Zahl im **Market**, unter **REPUTATION** — siehe [[Glossary]].
+Das Rating neben dem Namen eines Gegners in **Profile** und in der Weltrangliste steht auf derselben Skala wie deines. Ein Label solltest du dabei auseinanderhalten: Oben rechts steht **REP** und eine vierstellige Zahl, und diese Zahl ist dein Rating, nicht deine Reputationspunkte. Das Label sitzt an der falschen Stelle und wird korrigiert. Deine Reputationspunkte sind die kleine Zahl im **Market**, unter **REPUTATION** — siehe [Glossar](DE-Glossary).
 
-Zeigt dir die App irgendwo einen Code, wo ein Name stehen müsste, dann ist das ein Fahrer, den die Welt erfunden hat, um ein leeres Cockpit zu füllen, und der Name konnte nicht gebildet werden. Solche Fahrer gibt es erst ab deiner zweiten Saison, sobald die ersten Rücktritte einsetzen — deshalb sieht das in Saison eins niemand. Es lohnt sich, das zu melden: siehe [[Reporting-A-Bug]].
+Zeigt dir die App irgendwo einen Code, wo ein Name stehen müsste, dann ist das ein Fahrer, den die Welt erfunden hat, um ein leeres Cockpit zu füllen, und der Name konnte nicht gebildet werden. Solche Fahrer gibt es erst ab deiner zweiten Saison, sobald die ersten Rücktritte einsetzen — deshalb sieht das in Saison eins niemand. Es lohnt sich, das zu melden: siehe [Einen Fehler melden](DE-Reporting-A-Bug).
 
 ## Wie viele Autos
 
@@ -52,7 +52,7 @@ Jede Klasse hat ihre eigene Streuung — wie viel langsamer das letzte Auto fäh
 
 Das Auto zählt ebenfalls, und das Auto gehört dem Team, nicht dem Fahrer. Beide Autos eines Teams haben exakt dasselbe Material, es gibt also nicht den Fall, dass dein Teamkollege das bessere bekommt, und ein durchschnittlicher Fahrer in starkem Material kommt vor einem besseren in schwachem Material ins Ziel. In einer Markenpokalserie — Carrera Cup, die Caterhams, ARC Camaro — ist dieser Unterschied per Definition null: Alle Autos sind identisch, und nur der Fahrer trennt sie. In einer Epoche freier Konstrukteure ist die Streuung enorm, und gute und schlechte Autos teilen sich dasselbe Feld. Die Zuverlässigkeit liegt auf derselben Achse: Wie oft du einen Ausfall siehst, hängt davon ab, was das Feld fährt.
 
-Über allem sitzt die Schwierigkeitszahl, und sie ist die eine, die alles auf einmal bewegt: Hebst du sie an, wird das ganze Feld schneller und rückt zusammen; senkst du sie, zieht sich dasselbe Feld auseinander. Diese Zahl lebt unter **Settings** → **Difficulty** — siehe [[Difficulty-And-Adaptive-AI]].
+Über allem sitzt die Schwierigkeitszahl, und sie ist die eine, die alles auf einmal bewegt: Hebst du sie an, wird das ganze Feld schneller und rückt zusammen; senkst du sie, zieht sich dasselbe Feld auseinander. Diese Zahl lebt unter **Settings** → **Difficulty** — siehe [Schwierigkeit und adaptive KI](DE-Difficulty-And-Adaptive-AI).
 
 ## Wie sie Rennen fahren
 
@@ -72,7 +72,7 @@ Blaue Flaggen richten sich nach dem Auto. Formelwagen lassen ein überrundendes 
 
 Die KI lebt unter denselben Verschleiß- und Verbrauchsmultiplikatoren wie du. **Settings** → **Race setup** enthält **Auto race multipliers** — *Scale tyre wear and fuel use to each race's length*. Das hebt **Tyre wear** und **Fuel usage** in kürzeren Rennen an, damit Strategie noch etwas bedeutet, und setzt deine globale Einstellung nach jedem Rennen zurück.
 
-Nachtanken ist nur dort verboten, wo es das echte Reglement verboten hat. Der Grund ist nüchtern: Ein Tankverbot ist eine harte Regel, die auch die KI bindet, und ein Gegner, dem der Sprit ausgeht, bleibt schlicht auf der Strecke stehen. Überall sonst ist es erlaubt, was niemanden zu einem Stopp zwingt — in einem Sprint ohne Pflichtstopp kommt trotzdem niemand an die Box. Ob es einen Pflichtstopp gibt, wie viele Reifen gewechselt werden müssen und wie hoch das Boxenlimit ist, ergibt sich aus der Serie und aus dem Format des Laufs: Ein Langstreckenlauf fügt den Stopp immer hinzu und erlaubt das Nachtanken, ein Sprint lässt den Pflichtstopp weg. Der Bildschirm vor dem Rennen listet auf, was gilt, bevor du hinausfährst — siehe [[Weather-And-Race-Format]].
+Nachtanken ist nur dort verboten, wo es das echte Reglement verboten hat. Der Grund ist nüchtern: Ein Tankverbot ist eine harte Regel, die auch die KI bindet, und ein Gegner, dem der Sprit ausgeht, bleibt schlicht auf der Strecke stehen. Überall sonst ist es erlaubt, was niemanden zu einem Stopp zwingt — in einem Sprint ohne Pflichtstopp kommt trotzdem niemand an die Box. Ob es einen Pflichtstopp gibt, wie viele Reifen gewechselt werden müssen und wie hoch das Boxenlimit ist, ergibt sich aus der Serie und aus dem Format des Laufs: Ein Langstreckenlauf fügt den Stopp immer hinzu und erlaubt das Nachtanken, ein Sprint lässt den Pflichtstopp weg. Der Bildschirm vor dem Rennen listet auf, was gilt, bevor du hinausfährst — siehe [Wetter und Rennformat](DE-Weather-And-Race-Format).
 
 ## Deine eigenen Custom-AI-Dateien
 
@@ -82,7 +82,7 @@ Hattest du bereits Dateien in `UserData\CustomAIDrivers`, zerstört die App sie 
 
 Es braucht zwei Klicks: die Schaltfläche, dann **Confirm restore**. Automobilista 2 muss geschlossen sein. Bei laufendem Spiel bekommst du *Close Automobilista 2 first — its files are in use while the game runs*, und es wird nichts angerührt; und wenn die App nicht feststellen kann, ob das Spiel läuft, verweigert sie genauso, statt zu raten. Geht es durch, meldet sie, wie viele deiner Dateien zurückgekommen und wie viele von unseren entfernt wurden.
 
-Zwei Dinge daran überraschen. Es hält nur bis zum nächsten Start: **Play** schreibt die Felder wieder, denn genau das heißt es, dein Rennen aufzubauen. Und es rührt nur Plätze an, die unsere Markierung tragen — eine Datei in diesem Ordner, die wir nie geschrieben haben, wird nie gelöscht. Um die Felder endgültig loszuwerden, deinstalliere: siehe [[Updating-And-Uninstalling]].
+Zwei Dinge daran überraschen. Es hält nur bis zum nächsten Start: **Play** schreibt die Felder wieder, denn genau das heißt es, dein Rennen aufzubauen. Und es rührt nur Plätze an, die unsere Markierung tragen — eine Datei in diesem Ordner, die wir nie geschrieben haben, wird nie gelöscht. Um die Felder endgültig loszuwerden, deinstalliere: siehe [Aktualisieren und deinstallieren](DE-Updating-And-Uninstalling).
 
 Ein Lackierungspaket, das zusätzlich KI-Fahrer mitbringt, wird genauso behandelt. Installiere es über **Skins**, und es gehen nur die Skins hinein: *This pack also bundles AI drivers — only the skins are installed; your career manages the drivers.*
 
@@ -116,17 +116,17 @@ Der Mod gleicht das tatsächliche Feld auf der Strecke in jedem Rennen mit dem a
 
 ## Siehe auch
 
-- [[Difficulty-And-Adaptive-AI]]
-- [[The-Living-World]]
-- [[Paddock]]
-- [[Times]]
-- [[Skins-And-Liveries]]
-- [[DLC-And-Missing-Content]]
-- [[Weather-And-Race-Format]]
-- [[Settings]]
-- [[Updating-And-Uninstalling]]
-- [[Troubleshooting]]
-- [[Glossary]]
+- [Schwierigkeit und adaptive KI](DE-Difficulty-And-Adaptive-AI)
+- [Die lebende Welt](DE-The-Living-World)
+- [Paddock](DE-Paddock)
+- [Rennzeiten](DE-Times)
+- [Lackierungen und Skin-Packs](DE-Skins-And-Liveries)
+- [DLC und fehlende Inhalte](DE-DLC-And-Missing-Content)
+- [Wetter und Rennformat](DE-Weather-And-Race-Format)
+- [Settings](DE-Settings)
+- [Aktualisieren und deinstallieren](DE-Updating-And-Uninstalling)
+- [Fehlersuche](DE-Troubleshooting)
+- [Glossar](DE-Glossary)
 
 ---
 

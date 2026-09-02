@@ -12,7 +12,7 @@ Toda corrida que você lança é escrita no Automobilista 2 por você: a duraç�
 | **Auto race multipliers** | Desgaste de pneu e consumo de combustível escalados conforme a duração real da corrida. A chave **Safety car / Full Course Yellow** fica na última linha deste bloco |
 | **Weather** | De onde vem o clima e que tipos podem aparecer |
 
-A linha embaixo do primeiro bloco desenha a fronteira dele: vale para as corridas de calendário, porque a corrida de calibração, os testes de contrato e os eventos especiais usam sempre a configuração própria deles. Esses três levam o formato deles porque neles o formato é o ponto — veja [[The-Calibration-Race]], [[Tryouts]] e [[Special-Events]]. O bloco de clima tem a própria fronteira, um pouco mais abaixo. Os multiplicadores e o safety car não têm fronteira nenhuma: valem para toda corrida que o mod lança para você.
+A linha embaixo do primeiro bloco desenha a fronteira dele: vale para as corridas de calendário, porque a corrida de calibração, os testes de contrato e os eventos especiais usam sempre a configuração própria deles. Esses três levam o formato deles porque neles o formato é o ponto — veja [A corrida de calibração](PT-The-Calibration-Race), [Testes de avaliação](PT-Tryouts) e [Eventos especiais](PT-Special-Events). O bloco de clima tem a própria fronteira, um pouco mais abaixo. Os multiplicadores e o safety car não têm fronteira nenhuma: valem para toda corrida que o mod lança para você.
 
 ## Auto or Inherited
 
@@ -51,7 +51,7 @@ Um contrato de fábrica **não** é uma delas, e um evento especial também não
 
 ### Sprint, Feature, Endurance
 
-Cada cartão do calendário nomeia o formato ao lado do circuito: **Sprint**, **Feature** ou **Endurance**. Não é enfeite, é o que edita as regras. Uma etapa de endurance ganha parada obrigatória e reabastecimento mesmo onde o regulamento da própria categoria proibia reabastecer, porque uma corrida de seis horas sem parada não é uma corrida. Uma etapa de sprint tira a parada obrigatória mesmo numa categoria que normalmente tem uma. Uma etapa feature roda as regras da categoria sem tocar em nada. Alguns cartões também trazem **(1/2 points)**, que é a outra consequência do formato — veja [[Championships]].
+Cada cartão do calendário nomeia o formato ao lado do circuito: **Sprint**, **Feature** ou **Endurance**. Não é enfeite, é o que edita as regras. Uma etapa de endurance ganha parada obrigatória e reabastecimento mesmo onde o regulamento da própria categoria proibia reabastecer, porque uma corrida de seis horas sem parada não é uma corrida. Uma etapa de sprint tira a parada obrigatória mesmo numa categoria que normalmente tem uma. Uma etapa feature roda as regras da categoria sem tocar em nada. Alguns cartões também trazem **(1/2 points)**, que é a outra consequência do formato — veja [Championships](PT-Championships).
 
 ## Desgaste de pneu e combustível
 
@@ -89,7 +89,7 @@ Uma etapa do calendário inteiro tem o clima escrito à mão, e ela ganha dos tr
 
 Quando há chuva no cartão, a IA carrega uma desvantagem de pista molhada que cresce conforme a chuva aperta, de pequena na **Drizzle** a grande na **Thunderstorm**. É isso que impede o pelotão de rodar na chuva como se a pista estivesse seca.
 
-Há um efeito colateral que vale conhecer. No **Random** o mod não tem como saber o que vai cair, então prepara o pelotão para a chuva de todo jeito. Se você quer a IA no ritmo cheio de pista seca, use o **Your picks** com climas secos marcados. O **Inherited** corta para o outro lado: o mod não escreve clima nenhum, então também não aplica desvantagem de chuva — coloque um dilúvio na sua Custom Race e o pelotão vai dirigir nele como se a pista estivesse seca. O número da dificuldade em si está em [[Difficulty-And-Adaptive-AI]].
+Há um efeito colateral que vale conhecer. No **Random** o mod não tem como saber o que vai cair, então prepara o pelotão para a chuva de todo jeito. Se você quer a IA no ritmo cheio de pista seca, use o **Your picks** com climas secos marcados. O **Inherited** corta para o outro lado: o mod não escreve clima nenhum, então também não aplica desvantagem de chuva — coloque um dilúvio na sua Custom Race e o pelotão vai dirigir nele como se a pista estivesse seca. O número da dificuldade em si está em [Dificuldade e IA adaptativa](PT-Difficulty-And-Adaptive-AI).
 
 ## O safety car
 
@@ -135,22 +135,22 @@ Se alguma coisa não pôde ser aplicada, o painel vira **CHECK THE SETUP** — n
 - **“O treino nunca aparece”** — o mod define a duração do treino, mas nunca o liga. Habilite o treino na configuração do seu fim de semana. A capa diz **if enabled** exatamente por isso.
 - **“A corrida foi três vezes mais longa do que eu esperava”** — o número grande embaixo de **RACE LENGTH** é a duração que você vai dirigir; a duração cheia da série não é mais mostrada. Qualquer coisa acima de uma hora aparece em horas e minutos.
 - **“O CHECK THE SETUP apontou WEATHER”** — um ou mais valores de clima não entraram na sessão do jogo. Saia da corrida e lance de novo, em vez de começar.
-- **“O painel de carregamento nunca some”** — esse é um problema de Shared Memory, não de formato. Nesse caso o painel diz **SHARED MEMORY OFF**, e [[Linking-With-AMS2]] traz a solução.
+- **“O painel de carregamento nunca some”** — esse é um problema de Shared Memory, não de formato. Nesse caso o painel diz **SHARED MEMORY OFF**, e [Conectar com o AMS2](PT-Linking-With-AMS2) traz a solução.
 
 ## Veja também
 
-- [[Pre-Race]]
-- [[Settings]]
-- [[Race]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Special-Events]]
-- [[Series-And-Eras]]
-- [[Championships]]
-- [[The-Calibration-Race]]
-- [[Tryouts]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Linking-With-AMS2]]
-- [[Glossary]]
+- [A tela de pré-corrida](PT-Pre-Race)
+- [Settings](PT-Settings)
+- [Race](PT-Race)
+- [Dificuldade e IA adaptativa](PT-Difficulty-And-Adaptive-AI)
+- [Eventos especiais](PT-Special-Events)
+- [Séries e eras](PT-Series-And-Eras)
+- [Championships](PT-Championships)
+- [A corrida de calibração](PT-The-Calibration-Race)
+- [Testes de avaliação](PT-Tryouts)
+- [Sua primeira corrida, do início ao fim](PT-Your-First-Race-Start-To-Finish)
+- [Conectar com o AMS2](PT-Linking-With-AMS2)
+- [Glossário](PT-Glossary)
 
 ---
 

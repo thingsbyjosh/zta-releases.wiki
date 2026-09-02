@@ -59,7 +59,7 @@ Así que un cambio de nombre no te cuesta puntos y no crea un segundo piloto. Si
 
 Tienes **₡ 20.000** en la esquina superior derecha para arrancar. El calendario se abre el 1 de enero de la primera temporada, lo que te deja en pretemporada, así que la ventana de fichajes está abierta desde el primer día y el **Mercado** ya tiene asientos de nivel de entrada en lugar de quedarse vacío hasta que cambie el año.
 
-Después la app va directa al mensaje de tu mánager sobre un asiento en la **Caterham Academy**. Esa es la carrera de calibración, y hasta que la corras —o cojas el enlace pequeño de **Saltar la medición (dificultad por defecto)** que hay bajo el botón— no aparece ninguna pestaña. Esa pantalla tiene un control que conviene leer antes de arrastrarlo, y [[The-Calibration-Race]] lo cubre.
+Después la app va directa al mensaje de tu mánager sobre un asiento en la **Caterham Academy**. Esa es la carrera de calibración, y hasta que la corras —o cojas el enlace pequeño de **Saltar la medición (dificultad por defecto)** que hay bajo el botón— no aparece ninguna pestaña. Esa pantalla tiene un control que conviene leer antes de arrastrarlo, y [La carrera de calibración](ES-The-Calibration-Race) lo cubre.
 
 A partir de tu fecha de nacimiento llega una cosa más cada año: una nota de cumpleaños de tu mánager en **Correos**, una vez al año y nunca dos.
 
@@ -75,7 +75,7 @@ Lo que no puedes cambiar después es el **Ritmo de carrera** ni la ranura en la 
 
 Bajo tu nombre, en la esquina superior derecha, la app escribe **REP** y un número de cuatro cifras. **Ese número es tu Rating, no tus puntos de reputación.** La etiqueta está mal puesta y se corregirá. Hasta entonces, lee esa esquina como tu Rating: arranca en 1250 y se mueve según a quién dejes por detrás.
 
-Tus puntos de reputación son un número distinto y mucho más pequeño, y viven en **Mercado**, bajo el encabezado **REPUTACIÓN**. [[Glossary]] pone los dos uno al lado del otro.
+Tus puntos de reputación son un número distinto y mucho más pequeño, y viven en **Mercado**, bajo el encabezado **REPUTACIÓN**. [Glosario](ES-Glossary) pone los dos uno al lado del otro.
 
 ## Escribir tu nombre con el casco puesto
 
@@ -98,16 +98,16 @@ No hay letras acentuadas ni Ñ, a propósito. Si tu nombre lleva alguna, escríb
 
 ## Ver también
 
-- [[The-Calibration-Race]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Glossary]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Money]]
-- [[Profile]]
-- [[Settings]]
-- [[Championships]]
-- [[Where-Your-Save-Lives]]
-- [[Playing-In-VR]]
+- [La carrera de calibración](ES-The-Calibration-Race)
+- [Tu primera carrera, de principio a fin](ES-Your-First-Race-Start-To-Finish)
+- [Glosario](ES-Glossary)
+- [Dificultad e IA adaptativa](ES-Difficulty-And-Adaptive-AI)
+- [Dinero](ES-Money)
+- [Perfil](ES-Profile)
+- [Ajustes](ES-Settings)
+- [Campeonatos](ES-Championships)
+- [Dónde vive tu partida](ES-Where-Your-Save-Lives)
+- [Jugar en VR](ES-Playing-In-VR)
 
 ---
 

@@ -73,9 +73,9 @@ Cambia l'aspetto delle macchine. Tutto qui.
 
 In pista, la griglia prende i nomi veri che quelle livree portano, e ogni pilota finisce nella macchina che porta il suo nome: niente più piloti trovati nei colori di una squadra rivale solo perché la casella di fabbrica capitava lì. Fanno eccezione i piloti che la tua carriera ha già spostato: quando il mercato mette qualcuno su un volante, quel qualcuno si tiene la macchina di quel volante, perché quel trasferimento è proprio la cosa che devi vedere.
 
-Non rinomina le squadre, non cambia chi ti si schiera accanto, non aggiunge né toglie macchine o livree, e non tocca i tuoi crediti, il tuo Rating o i tuoi punti di reputazione. Questi ultimi due sono la coppia che l'app rende facile confondere: il numero a quattro cifre dietro l'etichetta **REP** nell'angolo in alto a destra è il tuo **Rating**, non i punti di reputazione. L'etichetta è al posto sbagliato e verrà corretta; [[Glossary]] mette i due numeri uno accanto all'altro.
+Non rinomina le squadre, non cambia chi ti si schiera accanto, non aggiunge né toglie macchine o livree, e non tocca i tuoi crediti, il tuo Rating o i tuoi punti di reputazione. Questi ultimi due sono la coppia che l'app rende facile confondere: il numero a quattro cifre dietro l'etichetta **REP** nell'angolo in alto a destra è il tuo **Rating**, non i punti di reputazione. L'etichetta è al posto sbagliato e verrà corretta; [Glossario](IT-Glossary) mette i due numeri uno accanto all'altro.
 
-I pacchetti che hai installato a mano, fuori da questa schermata, valgono esattamente uguale. Il mod legge la cartella delle livree del gioco, non questo catalogo, quindi qualunque cosa stia lì dentro compare nelle foto e nei nomi in griglia. Quello che non farà è accendere una scheda qui, perché una scheda per quel pacchetto potrebbe non esistere. [[Skins-And-Liveries]] parla delle tue livree e di che cos'è una livrea dentro la carriera.
+I pacchetti che hai installato a mano, fuori da questa schermata, valgono esattamente uguale. Il mod legge la cartella delle livree del gioco, non questo catalogo, quindi qualunque cosa stia lì dentro compare nelle foto e nei nomi in griglia. Quello che non farà è accendere una scheda qui, perché una scheda per quel pacchetto potrebbe non esistere. [Livree e pacchetti di skin](IT-Skins-And-Liveries) parla delle tue livree e di che cos'è una livrea dentro la carriera.
 
 ## Che cosa controlla davvero il contrassegno INSTALLED
 
@@ -99,26 +99,26 @@ Qui non c'è nessun pulsante di disinstallazione. Cancella la cartella di quella
 - **«Ho due pacchetti per la stessa macchina e solo uno dice INSTALLED»** - il contrassegno va a quello che corrisponde a più livree fra le tue. È quello che il tuo gioco sta usando.
 - **«Dice che il file non sembra un pacchetto di skin per AMS2»** - dentro non c'è nessun albero `Overrides`. Certi download sono un file leggimi o un manuale, e certi hanno un secondo archivio dentro: scompatta quello a mano e trascina il file interno.
 - **«Per scompattare serve 7-Zip»** - premi **Get 7-Zip**, installalo, poi trascina di nuovo il pacchetto. Nel gioco non è stato scritto niente.
-- **«Couldn't install: game install path not configured»** - l'app non sa dove sta AMS2. Quella cartella si sceglie una volta sola, nella procedura di primo avvio. Vedi [[Linking-With-AMS2]].
+- **«Couldn't install: game install path not configured»** - l'app non sa dove sta AMS2. Quella cartella si sceglie una volta sola, nella procedura di primo avvio. Vedi [Agganciarsi ad AMS2](IT-Linking-With-AMS2).
 - **«Ho trascinato il file e non è successo niente»** - deve essere un **.zip**, un **.rar** o un **.7z**, e devi essere sulla scheda **Skins**. Le altre schede non lo ascoltano.
-- **«La scheda dice NO PREVIEW»** - sul tuo PC non esiste una foto di quella macchina. **Settings** → **Game assets** → **Regenerate** costruisce quelle che mancano dalla tua installazione di AMS2. Se la macchina è di un DLC che non possiedi, non c'è niente da cui costruirle: vedi [[DLC-And-Missing-Content]].
+- **«La scheda dice NO PREVIEW»** - sul tuo PC non esiste una foto di quella macchina. **Settings** → **Game assets** → **Regenerate** costruisce quelle che mancano dalla tua installazione di AMS2. Se la macchina è di un DLC che non possiedi, non c'è niente da cui costruirle: vedi [DLC e contenuti mancanti](IT-DLC-And-Missing-Content).
 - **«La scheda mostra una macchina che non è nel titolo»** - la foto è una vettura fra quelle del pacchetto, scelta perché ha un'immagine. Apri la pagina del pacchetto per vedere l'insieme completo.
 - **«L'etichetta dell'anno dice varios o ficticio»** - il pacchetto non è legato a una stagione sola: più anni, oppure livree di fantasia. Il catalogo porta quelle due parole non tradotte.
 - **«Tutta la griglia dice No results e non ho scritto niente»** - il catalogo non si è caricato. Premi **ALL** per azzerare il filtro delle classi; se resta vuota, segnalalo allegando il registro da **Settings** → **Support**.
-- **«Il fumetto del tutorial dice che qui posso comprare livree»** - il fumetto **Catalog** è sbagliato; in questa schermata non si compra niente. Scegliere che livrea porta la tua macchina è gratis, e si fa nella pre-gara. Quello che lì costa crediti è la macchina. Vedi [[Pre-Race]].
+- **«Il fumetto del tutorial dice che qui posso comprare livree»** - il fumetto **Catalog** è sbagliato; in questa schermata non si compra niente. Scegliere che livrea porta la tua macchina è gratis, e si fa nella pre-gara. Quello che lì costa crediti è la macchina. Vedi [La schermata di pre-gara](IT-Pre-Race).
 - **«La dicitura dice SETTINGS · CONTENT ma non sono in Settings»** - è un'etichetta rimasta indietro. Questa schermata stava lì.
-- **«Dopo aver installato un pacchetto i miei rivali sono usciti con nomi generici»** - il pacchetto ha rinominato caselle su cui la griglia contava, e il gioco ha lasciato cadere la voce di griglia di quella macchina senza dirlo. Che cosa farci sta in [[Rivals-And-Grids]].
+- **«Dopo aver installato un pacchetto i miei rivali sono usciti con nomi generici»** - il pacchetto ha rinominato caselle su cui la griglia contava, e il gioco ha lasciato cadere la voce di griglia di quella macchina senza dirlo. Che cosa farci sta in [Rivali e griglie](IT-Rivals-And-Grids).
 
 ## Vedi anche
 
-- [[Skins-And-Liveries]]
-- [[Garage]]
-- [[Pre-Race]]
-- [[Rivals-And-Grids]]
-- [[Glossary]]
-- [[Settings]]
-- [[Linking-With-AMS2]]
-- [[DLC-And-Missing-Content]]
+- [Livree e pacchetti di skin](IT-Skins-And-Liveries)
+- [Garage](IT-Garage)
+- [La schermata di pre-gara](IT-Pre-Race)
+- [Rivali e griglie](IT-Rivals-And-Grids)
+- [Glossario](IT-Glossary)
+- [Settings](IT-Settings)
+- [Agganciarsi ad AMS2](IT-Linking-With-AMS2)
+- [DLC e contenuti mancanti](IT-DLC-And-Missing-Content)
 
 ---
 

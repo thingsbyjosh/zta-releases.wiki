@@ -137,16 +137,16 @@ Auf diesem Bildschirm ist das wichtig, weil das Preisgeld eines Events echte Rep
 
 ## Siehe auch
 
-- [[Hub]]
-- [[Inbox]]
-- [[Pre-Race]]
-- [[Money]]
-- [[Reading-Your-Results]]
-- [[DLC-And-Missing-Content]]
-- [[Weather-And-Race-Format]]
-- [[Memories]]
-- [[Settings]]
-- [[Glossary]]
+- [Der Hub](DE-Hub)
+- [Inbox](DE-Inbox)
+- [Der Vorstartbildschirm](DE-Pre-Race)
+- [Geld](DE-Money)
+- [Dein Ergebnis lesen](DE-Reading-Your-Results)
+- [DLC und fehlende Inhalte](DE-DLC-And-Missing-Content)
+- [Wetter und Rennformat](DE-Weather-And-Race-Format)
+- [Memories](DE-Memories)
+- [Settings](DE-Settings)
+- [Glossar](DE-Glossary)
 
 ---
 

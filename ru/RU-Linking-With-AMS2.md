@@ -83,14 +83,14 @@ Zero to Apex работает внутри Automobilista 2. Пока эти дв
 
 ## См. также
 
-- [[Installing]]
-- [[Requirements-And-Compatibility]]
-- [[Required-AMS2-Settings]]
-- [[Playing-In-VR]]
-- [[VR-Troubleshooting]]
-- [[Troubleshooting]]
-- [[Reporting-A-Bug]]
-- [[Glossary]]
+- [Установка](RU-Installing)
+- [Требования и совместимость](RU-Requirements-And-Compatibility)
+- [Обязательные настройки AMS2](RU-Required-AMS2-Settings)
+- [Игра в VR](RU-Playing-In-VR)
+- [Решение проблем в VR](RU-VR-Troubleshooting)
+- [Решение проблем](RU-Troubleshooting)
+- [Как сообщить об ошибке](RU-Reporting-A-Bug)
+- [Словарь терминов](RU-Glossary)
 
 ---
 

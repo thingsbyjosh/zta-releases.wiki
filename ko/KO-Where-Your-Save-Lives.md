@@ -33,7 +33,7 @@ AMS2에 연결되기 전의 Play 창에는 **Driver profile** 아래에 슬롯 �
 
 커리어 폴더에는 돈, 구입 당시의 리버리를 입은 차, 목표와 남은 연수가 붙은 계약, 메일함, 진행 중인 협상, 시트 경쟁과 라이벌 관계, 마무리한 모든 시즌의 순위, 그리고 **Times** 뒤에 있는 레이스 기록이 들어 있습니다. 레이팅과 평판 점수도 여기 들어 있는데, 이 둘은 서로 다른 숫자입니다.
 
-그 둘을 찾으러 가기 전에 알아 둘 것이 있습니다. 앱 오른쪽 위 구석에는 **REP** 라벨과 네 자리 숫자가 있는데, **그 숫자는 레이팅이지 평판 점수가 아닙니다.** 라벨이 잘못된 자리에 붙어 있고 앞으로 고칩니다. 평판 점수는 **Market**의 **REPUTATION** 아래에 있는 더 작은 숫자입니다. 어느 쪽이 어느 쪽인지는 [[Glossary]]에 정리되어 있습니다.
+그 둘을 찾으러 가기 전에 알아 둘 것이 있습니다. 앱 오른쪽 위 구석에는 **REP** 라벨과 네 자리 숫자가 있는데, **그 숫자는 레이팅이지 평판 점수가 아닙니다.** 라벨이 잘못된 자리에 붙어 있고 앞으로 고칩니다. 평판 점수는 **Market**의 **REPUTATION** 아래에 있는 더 작은 숫자입니다. 어느 쪽이 어느 쪽인지는 [용어집](KO-Glossary)에 정리되어 있습니다.
 
 일부 설정도 커리어 안에 들어 있어서 세 커리어끼리 다를 수 있습니다. 카테고리별 적응형 난이도, **Weather source** 선택, 그리고 **Safety car / Full Course Yellow** 규칙입니다. 나머지 — 언어, AMS2 경로, 헤드셋 패널, **Most cars on track**, **Send race data** 응답, Patreon 연동 — 는 앱 전체에 적용되며 세 커리어가 공유합니다.
 
@@ -89,13 +89,13 @@ AMS2 설치 폴더와 AMS2 사용자 폴더입니다.
 
 ## 함께 보기
 
-- [[Installing]]
-- [[Updating-And-Uninstalling]]
-- [[Settings]]
-- [[Creating-Your-Driver]]
-- [[Glossary]]
-- [[Reporting-A-Bug]]
-- [[Troubleshooting]]
+- [설치](KO-Installing)
+- [업데이트와 제거](KO-Updating-And-Uninstalling)
+- [Settings](KO-Settings)
+- [드라이버 만들기](KO-Creating-Your-Driver)
+- [용어집](KO-Glossary)
+- [버그 신고하기](KO-Reporting-A-Bug)
+- [문제 해결](KO-Troubleshooting)
 
 ---
 

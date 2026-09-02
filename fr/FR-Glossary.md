@@ -241,18 +241,18 @@ Les remises sur les coûts ne s'appliquent qu'aux factures que vous payez réell
 
 ## Voir aussi
 
-- [[Profile]]
-- [[The-Ladder-And-Series-Access]]
-- [[The-Driver-Market]]
-- [[Contracts]]
-- [[Negotiating]]
-- [[Tryouts]]
-- [[Superlicenses]]
-- [[Season-Rollover]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Sponsor-Cards]]
-- [[Reading-Your-Results]]
-- [[Money]]
+- [**Profile**](FR-Profile)
+- [L'échelle et l'accès aux séries](FR-The-Ladder-And-Series-Access)
+- [Le marché des pilotes](FR-The-Driver-Market)
+- [Contrats](FR-Contracts)
+- [Négocier](FR-Negotiating)
+- [La course d'essai](FR-Tryouts)
+- [Superlicences](FR-Superlicenses)
+- [Le changement de saison](FR-Season-Rollover)
+- [Difficulté et IA adaptative](FR-Difficulty-And-Adaptive-AI)
+- [Les cartes de sponsors](FR-Sponsor-Cards)
+- [Lire vos résultats](FR-Reading-Your-Results)
+- [L'argent](FR-Money)
 
 ---
 

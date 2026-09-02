@@ -14,7 +14,7 @@ Te lo dicono in tre posti, e tutti e tre dicono la stessa cosa:
 - Nel gioco, prima che tu prema Start, la pillola in cima allo schermo diventa ambra: **SHARED MEMORY OFF** — *This race will NOT be scored: the mod cannot see it start or finish.*, questa gara NON verrà registrata perché il mod non può vederla né iniziare né finire. Questo messaggio ha la precedenza su qualsiasi altro che la pillola possa mostrare, perché è l'unico che rende inutile l'intera gara.
 - In VR, lo stesso avviso in ambra sul pannello dentro il visore, con sotto il percorso: *AMS2 > Options > System > Shared Memory = "Project CARS 2", then restart the game*.
 
-Se le gare continuano a non venire registrate dopo che l'hai impostato, apri **Settings** → **Support** → **View log**. La riga da cercare dice che il motore non è riuscito a leggere la memoria condivisa di Automobilista 2 per un certo numero di secondi mentre la tua gara di carriera era in corso, e che quindi quella gara non può essere registrata. Finisce chiedendoti di inviare il registro, ed è esattamente la cosa giusta da farne: l'impostazione è già attiva, e questo è un guasto ancora sotto indagine. [[Reporting-A-Bug]] spiega dove mandarlo.
+Se le gare continuano a non venire registrate dopo che l'hai impostato, apri **Settings** → **Support** → **View log**. La riga da cercare dice che il motore non è riuscito a leggere la memoria condivisa di Automobilista 2 per un certo numero di secondi mentre la tua gara di carriera era in corso, e che quindi quella gara non può essere registrata. Finisce chiedendoti di inviare il registro, ed è esattamente la cosa giusta da farne: l'impostazione è già attiva, e questo è un guasto ancora sotto indagine. [Segnalare un problema](IT-Reporting-A-Bug) spiega dove mandarlo.
 
 ## Senza bordi, non a schermo intero
 
@@ -108,16 +108,16 @@ Non devi indovinare quale programma sia. **Settings** → **Support** → **View
 
 ## Vedi anche
 
-- [[Installing]]
-- [[Linking-With-AMS2]]
-- [[Pre-Race]]
-- [[Reporting-A-Bug]]
-- [[Settings]]
-- [[Weather-And-Race-Format]]
-- [[Playing-In-VR]]
-- [[VR-Troubleshooting]]
-- [[Troubleshooting]]
-- [[Known-Limitations]]
+- [Installazione](IT-Installing)
+- [Agganciarsi ad AMS2](IT-Linking-With-AMS2)
+- [La schermata di pre-gara](IT-Pre-Race)
+- [Segnalare un problema](IT-Reporting-A-Bug)
+- [Settings](IT-Settings)
+- [Meteo e formato di gara](IT-Weather-And-Race-Format)
+- [Giocare in VR](IT-Playing-In-VR)
+- [Risoluzione dei problemi in VR](IT-VR-Troubleshooting)
+- [Risoluzione dei problemi](IT-Troubleshooting)
+- [Limiti noti](IT-Known-Limitations)
 
 ---
 

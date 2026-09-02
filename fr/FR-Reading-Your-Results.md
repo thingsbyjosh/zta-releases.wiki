@@ -126,17 +126,17 @@ Une pénalité ne rend pas non plus une course sale à elle seule. La ligne **Cl
 
 ## Voir aussi
 
-- [[Times]]
-- [[Championships]]
-- [[Money]]
-- [[Sponsor-Cards]]
-- [[Card-Shop]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Glossary]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Tryouts]]
-- [[Troubleshooting]]
-- [[Known-Limitations]]
+- [Temps de course](FR-Times)
+- [Championships](FR-Championships)
+- [L'argent](FR-Money)
+- [Les cartes de sponsors](FR-Sponsor-Cards)
+- [La boutique de sponsors](FR-Card-Shop)
+- [Difficulté et IA adaptative](FR-Difficulty-And-Adaptive-AI)
+- [Glossaire](FR-Glossary)
+- [Votre première course, du début à la fin](FR-Your-First-Race-Start-To-Finish)
+- [La course d'essai](FR-Tryouts)
+- [Dépannage](FR-Troubleshooting)
+- [Limites connues](FR-Known-Limitations)
 
 ---
 

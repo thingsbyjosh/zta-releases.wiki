@@ -48,7 +48,7 @@ El filtro **Disciplina** solo ofrece las disciplinas que estén presentes de ver
 
 Ahora está todo clasificado a mano. Si sigues viendo un Ginetta con el punto azul, o un Caterham con el rojo de GT en vez del verde de iniciación, estás en una versión antigua; actualiza la app y los colores caerán donde les toca.
 
-Sobrevive una discrepancia a propósito, y es entre pantallas, no dentro de una. Cinco categorías están en una fila del **Árbol** distinta de la disciplina que llevan sus campeonatos en **Carreras**: **Copa Truck** y **GTE** son GT en el Árbol, **Sprint Race** es Todoterreno ahí, **Garage 56 Le Mans 2023** es Resistencia ahí, y **Copa Uno** es Iniciación ahí. En [[Tree]] las tienes en una tabla con lo que se convierte cada una. Cuando las dos no coinciden, **Carreras** es la que decide en qué puedes entrar y cómo se comporta el filtro **Disciplina**.
+Sobrevive una discrepancia a propósito, y es entre pantallas, no dentro de una. Cinco categorías están en una fila del **Árbol** distinta de la disciplina que llevan sus campeonatos en **Carreras**: **Copa Truck** y **GTE** son GT en el Árbol, **Sprint Race** es Todoterreno ahí, **Garage 56 Le Mans 2023** es Resistencia ahí, y **Copa Uno** es Iniciación ahí. En [El Árbol](ES-Tree) las tienes en una tabla con lo que se convierte cada una. Cuando las dos no coinciden, **Carreras** es la que decide en qué puedes entrar y cómo se comporta el filtro **Disciplina**.
 
 ## Temporadas actuales y temporadas de época
 
@@ -89,7 +89,7 @@ Entras en una clase, puntúas en la clasificación de esa clase, y cada campeona
 
 ## Los números de los prototipos van a la baja
 
-La escalera brasileña de resistencia corre **P4**, **P3**, **P2**, **P1**, y el dígito se hace más pequeño según la categoría se hace más grande. P4 es el prototipo de entrada; P1 es la cúspide de la familia. La carrera los clasifica en ese orden — **L3**, **L4**, **L5**, **L6** — y el dinero dice lo mismo: cada escalón cuesta más de comprar y de alquilar, cobra una cuota de inscripción mayor y paga un premio de victoria y un bonus de título mayores. Las versiones antiguas tenían P3 y P4 del revés, en el Árbol y en los precios. Era un error de datos, está arreglado, y actualizar la app los mueve. En [[The-Ladder-And-Series-Access]] tienes los niveles en una tabla.
+La escalera brasileña de resistencia corre **P4**, **P3**, **P2**, **P1**, y el dígito se hace más pequeño según la categoría se hace más grande. P4 es el prototipo de entrada; P1 es la cúspide de la familia. La carrera los clasifica en ese orden — **L3**, **L4**, **L5**, **L6** — y el dinero dice lo mismo: cada escalón cuesta más de comprar y de alquilar, cobra una cuota de inscripción mayor y paga un premio de victoria y un bonus de título mayores. Las versiones antiguas tenían P3 y P4 del revés, en el Árbol y en los precios. Era un error de datos, está arreglado, y actualizar la app los mueve. En [La escalera y el acceso a las series](ES-The-Ladder-And-Series-Access) tienes los niveles en una tabla.
 
 Hay dos maneras de correrlos, y las dos existen a propósito:
 
@@ -100,20 +100,20 @@ Hay dos maneras de correrlos, y las dos existen a propósito:
 
 Cuatro barreras, y solo una de ellas es tu nivel.
 
-Tu **nivel de carrera**, de **L1** a **L7**, es lo que apaga fichas en el **Árbol** y lo que **Campeonatos** usa para decidir si una serie está disponible para ti. Ese nivel no tiene nada que ver con el número de cuatro cifras de la esquina superior derecha de la app. Esa esquina va etiquetada **REP**, pero el número que hay debajo es tu **Rating**, no tus puntos de reputación. Son dos números distintos en dos escalas distintas; la etiqueta está en el sitio equivocado y se corregirá. Hasta entonces, lee esa esquina como tu Rating y saca tus puntos de reputación de **Mercado**. En [[Glossary]] los separamos como toca.
+Tu **nivel de carrera**, de **L1** a **L7**, es lo que apaga fichas en el **Árbol** y lo que **Campeonatos** usa para decidir si una serie está disponible para ti. Ese nivel no tiene nada que ver con el número de cuatro cifras de la esquina superior derecha de la app. Esa esquina va etiquetada **REP**, pero el número que hay debajo es tu **Rating**, no tus puntos de reputación. Son dos números distintos en dos escalas distintas; la etiqueta está en el sitio equivocado y se corregirá. Hasta entonces, lee esa esquina como tu Rating y saca tus puntos de reputación de **Mercado**. En [Glosario](ES-Glossary) los separamos como toca.
 
 Luego vienen tres barreras que tu nivel no abre:
 
 - Una **parrilla cerrada** muestra **Por invitación** y no responde a los clics. Los equipos de esos campeonatos contratan desde **Mercado**; comprar o alquilar el coche tú mismo no te sirve de nada. Más o menos la mitad del catálogo funciona así, y no es solo la mitad cara: toda la escalera de fórmula, desde **Formula Vee Brasil** hacia arriba, está cerrada, y con ella las temporadas de Stock Car y NASCAR y los campeonatos de prototipos oficiales.
-- Una **superlicencia** encierra un puñado de los campeonatos más grandes detrás de una carrera suelta. Hay tres — **Test de superlicencia F1 (Rookie)**, **Test de superlicencia WEC (Prologue)** y **Test de superlicencia IMSA (GTP)** — y todas las fichas de cita que necesitan una llevan una etiqueta dorada **TEST DE SUPERLICENCIA** que te lleva directamente a ella. En [[Superlicenses]] están explicadas.
-- **Requiere DLC**, con el nombre del pack. Una cita cuyo circuito falta o bien se muda a un suplente del mismo tipo y época, marcada con un pequeño **⇄ sustituido** cuyo tooltip nombra el circuito al que suple, o bien se bloquea del todo. Una categoría que no tengas deja de ofrecerte asientos directamente. En [[DLC-And-Missing-Content]] está todo el asunto.
+- Una **superlicencia** encierra un puñado de los campeonatos más grandes detrás de una carrera suelta. Hay tres — **Test de superlicencia F1 (Rookie)**, **Test de superlicencia WEC (Prologue)** y **Test de superlicencia IMSA (GTP)** — y todas las fichas de cita que necesitan una llevan una etiqueta dorada **TEST DE SUPERLICENCIA** que te lleva directamente a ella. En [Superlicencias](ES-Superlicenses) están explicadas.
+- **Requiere DLC**, con el nombre del pack. Una cita cuyo circuito falta o bien se muda a un suplente del mismo tipo y época, marcada con un pequeño **⇄ sustituido** cuyo tooltip nombra el circuito al que suple, o bien se bloquea del todo. Una categoría que no tengas deja de ofrecerte asientos directamente. En [DLC y contenido que falta](ES-DLC-And-Missing-Content) está todo el asunto.
 
-Los recuerdos de época se saltan las cuatro. Un campeonato anterior al año 2000 te pide tener uno de sus coches y nada más: mira [[Memories]].
+Los recuerdos de época se saltan las cuatro. Un campeonato anterior al año 2000 te pide tener uno de sus coches y nada más: mira [Recuerdos](ES-Memories).
 
 ## Si algo parece raro
 
 - **«Un Caterham o un Ginetta muestran el punto azul de monoplaza»** - una versión antigua clasificaba como monoplaza todo lo que no reconocía. Actualiza la app.
-- **«Carreras llama a esto Turismos y el Árbol lo tenía en GT»** - etiquetan cosas distintas: una categoría en el **Árbol**, un campeonato en **Carreras**. **Carreras** decide en qué puedes entrar y qué encuentra el filtro **Disciplina**. En [[Tree]] están las cinco que no coinciden.
+- **«Carreras llama a esto Turismos y el Árbol lo tenía en GT»** - etiquetan cosas distintas: una categoría en el **Árbol**, un campeonato en **Carreras**. **Carreras** decide en qué puedes entrar y qué encuentra el filtro **Disciplina**. En [El Árbol](ES-Tree) están las cinco que no coinciden.
 - **«La esquina de la ficha es ámbar y el punto es rojo»** - la esquina se pone ámbar cuando esa cita choca con otra carrera en la que estás inscrito. El punto que hay junto a la clase es siempre el color de la disciplina; la esquina solo lleva ese color mientras no hay conflicto.
 - **«Esta serie corre coches de los años sesenta y no tiene la etiqueta de Tiempo libre»** - la clasificación va por la temporada que recrea el campeonato, no por la edad de los coches. Un campeonato inventado con coches antiguos es un campeonato actual, y gasta tiempo de reloj.
 - **«He encontrado dos campeonatos con exactamente los mismos coches»** - una categoría, varios campeonatos. Fíjate en el código de región que va delante del circuito; son temporadas separadas, con clasificaciones separadas y cuotas de inscripción separadas.
@@ -127,17 +127,17 @@ Los recuerdos de época se saltan las cuatro. Un campeonato anterior al año 200
 
 ## Ver también
 
-- [[Tree]]
-- [[The-Ladder-And-Series-Access]]
-- [[Championships]]
-- [[Race]]
-- [[Memories]]
-- [[Superlicenses]]
-- [[DLC-And-Missing-Content]]
-- [[The-Clock-And-The-Calendar]]
-- [[Rivals-And-Grids]]
-- [[The-Living-World]]
-- [[Glossary]]
+- [El Árbol](ES-Tree)
+- [La escalera y el acceso a las series](ES-The-Ladder-And-Series-Access)
+- [Campeonatos](ES-Championships)
+- [Carreras](ES-Race)
+- [Recuerdos](ES-Memories)
+- [Superlicencias](ES-Superlicenses)
+- [DLC y contenido que falta](ES-DLC-And-Missing-Content)
+- [El reloj y el calendario](ES-The-Clock-And-The-Calendar)
+- [Rivales y parrillas](ES-Rivals-And-Grids)
+- [El mundo vivo](ES-The-Living-World)
+- [Glosario](ES-Glossary)
 
 ---
 

@@ -98,13 +98,13 @@
 
 ## 함께 보기
 
-- [[Playing-In-VR]]
-- [[VR-Troubleshooting]]
-- [[Settings]]
-- [[Required-AMS2-Settings]]
-- [[Linking-With-AMS2]]
-- [[Reading-Your-Results]]
-- [[Troubleshooting]]
+- [VR로 플레이하기](KO-Playing-In-VR)
+- [VR 문제 해결](KO-VR-Troubleshooting)
+- [Settings](KO-Settings)
+- [필수 AMS2 설정](KO-Required-AMS2-Settings)
+- [AMS2와 연결하기](KO-Linking-With-AMS2)
+- [결과 화면 읽는 법](KO-Reading-Your-Results)
+- [문제 해결](KO-Troubleshooting)
 
 ---
 

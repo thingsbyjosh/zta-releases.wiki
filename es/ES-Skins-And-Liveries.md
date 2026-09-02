@@ -35,7 +35,7 @@ Esa etiqueta es la única excepción a la tabla de arriba. Lleva candado como la
 
 Los créditos salen cuando la carrera se liquida, no cuando pulsas el botón, y el coche y la pintura a los que te has cambiado pasan a ser los que te obligan durante el resto de la temporada. El golpe a tu imagen son puntos de reputación: el número pequeño de **Mercado**, bajo **REPUTACIÓN**. No se detalla nunca en pantalla; simplemente lees un número más bajo ahí después.
 
-No es el número de cuatro cifras de la esquina superior derecha de la app. Ese número está detrás de la etiqueta **REP**, pero es tu Rating. La etiqueta está en el sitio equivocado y se corregirá. En [[Glossary]] tienes los dos números uno al lado del otro.
+No es el número de cuatro cifras de la esquina superior derecha de la app. Ese número está detrás de la etiqueta **REP**, pero es tu Rating. La etiqueta está en el sitio equivocado y se corregirá. En [Glosario](ES-Glossary) tienes los dos números uno al lado del otro.
 
 Entre temporadas esto es gratis. Tu última pareja se queda preseleccionada por comodidad, y moverte de ella no cuesta nada hasta que hayas terminado una carrera con ella en la temporada nueva. Bajo contrato no hay nada que cambiar: decide el equipo.
 
@@ -43,7 +43,7 @@ Entre temporadas esto es gratis. Tu última pareja se queda preseleccionada por 
 
 Una pintura no es solo el aspecto de un coche. Cada ranura de pintura pertenece a un equipo, y ese nombre de equipo es el que lees en un asiento en **Paddock** y en una oferta en **Mercado**. El coche que sale en esa oferta es el coche al que pertenece esa pintura, así que es el coche que vas a conducir de verdad si firmas.
 
-Firma por un equipo real y coges uno de sus coches con sus colores, lo que significa que el piloto que iba en él deja de correrlo. En los campeonatos que vienen con una alineación fija, todos los rivales conservan su pintura y su número durante todo el año, así que el coche que tienes al lado no cambia de color entre citas. En [[Rivals-And-Grids]] está lo que eso le hace a la parrilla.
+Firma por un equipo real y coges uno de sus coches con sus colores, lo que significa que el piloto que iba en él deja de correrlo. En los campeonatos que vienen con una alineación fija, todos los rivales conservan su pintura y su número durante todo el año, así que el coche que tienes al lado no cambia de color entre citas. En [Rivales y parrillas](ES-Rivals-And-Grids) está lo que eso le hace a la parrilla.
 
 ## Qué cambia al instalar un pack, y qué no
 
@@ -91,7 +91,7 @@ Lo que hay que leer es el recuento, no el distintivo. **19/28** te está diciend
 
 Automobilista 2 asocia cada rival a un coche por el nombre de su pintura. Renombra la pintura a la que apuntaba la parrilla y el juego tira sin decir nada la entrada entera de ese coche y mete en él a uno de sus propios pilotos. La carrera se corre; lo que pasa es que la IA se siente rara.
 
-El mod comprueba esto en cada carrera y escribe lo que ha encontrado — incluido si el culpable es un pack o no — en el registro de soporte, que **Ajustes** te abre. El relato completo, y el arreglo, están en [[Rivals-And-Grids]].
+El mod comprueba esto en cada carrera y escribe lo que ha encontrado — incluido si el culpable es un pack o no — en el registro de soporte, que **Ajustes** te abre. El relato completo, y el arreglo, están en [Rivales y parrillas](ES-Rivals-And-Grids).
 
 ## Si algo parece raro
 
@@ -105,19 +105,19 @@ El mod comprueba esto en cada carrera y escribe lo que ha encontrado — incluid
 - **«La pintura que añadí no está en el selector»** - no va a ser una miniatura extra. Está en la ranura que sustituyó, en la posición de esa ranura.
 - **«El panel de instalación dice que el archivo no es un pack de skins de AMS2»** - dentro del archivo no hay árbol `Overrides`. Algunas descargas son un léeme o un manual, y algunas envuelven un segundo archivo; desempaquétalo tú y suelta el de dentro.
 - **«No está el panel de LIBREA»** - o el coche tiene una sola pintura, o el equipo lo pone sin fijar ninguna.
-- **«Mis rivales salieron con nombres genéricos después de instalar un pack»** - el pack renombró ranuras con las que contaba la parrilla. Mira [[Rivals-And-Grids]].
-- **«No se ha podido instalar: la ruta del juego no está configurada»** - la app no sabe dónde vive el juego. Mira [[Linking-With-AMS2]].
+- **«Mis rivales salieron con nombres genéricos después de instalar un pack»** - el pack renombró ranuras con las que contaba la parrilla. Mira [Rivales y parrillas](ES-Rivals-And-Grids).
+- **«No se ha podido instalar: la ruta del juego no está configurada»** - la app no sabe dónde vive el juego. Mira [Enlazar con AMS2](ES-Linking-With-AMS2).
 
 ## Ver también
 
-- [[Skins]]
-- [[Pre-Race]]
-- [[Garage]]
-- [[Rivals-And-Grids]]
-- [[Contracts]]
-- [[Memories]]
-- [[Glossary]]
-- [[Linking-With-AMS2]]
+- [Skins](ES-Skins)
+- [La pantalla de precarrera](ES-Pre-Race)
+- [Garaje](ES-Garage)
+- [Rivales y parrillas](ES-Rivals-And-Grids)
+- [Contratos](ES-Contracts)
+- [Recuerdos](ES-Memories)
+- [Glosario](ES-Glossary)
+- [Enlazar con AMS2](ES-Linking-With-AMS2)
 
 ---
 

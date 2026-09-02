@@ -139,19 +139,19 @@ Las citas que dejes atrás siguen entrando en la tabla del campeonato como ausen
 
 ## Ver también
 
-- [[The-Driver-Market]]
-- [[Negotiating]]
-- [[Paddock]]
-- [[Offers]]
-- [[Season-Rollover]]
-- [[Money]]
-- [[The-Clock-And-The-Calendar]]
-- [[The-Ladder-And-Series-Access]]
-- [[Superlicenses]]
-- [[Tryouts]]
-- [[Garage]]
-- [[Skins]]
-- [[Glossary]]
+- [El mercado de pilotos](ES-The-Driver-Market)
+- [Negociar](ES-Negotiating)
+- [Paddock](ES-Paddock)
+- [Ofertas](ES-Offers)
+- [Fin de temporada](ES-Season-Rollover)
+- [Dinero](ES-Money)
+- [El reloj y el calendario](ES-The-Clock-And-The-Calendar)
+- [La escalera y el acceso a las series](ES-The-Ladder-And-Series-Access)
+- [Superlicencias](ES-Superlicenses)
+- [Pruebas](ES-Tryouts)
+- [Garaje](ES-Garage)
+- [Skins](ES-Skins)
+- [Glosario](ES-Glossary)
 
 ---
 

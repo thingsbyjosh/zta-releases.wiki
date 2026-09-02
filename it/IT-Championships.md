@@ -63,7 +63,7 @@ Una serie sotto superlicenza aggiunge sopra un pannello, **ACCESS · 2 WAYS IN**
 - **WIN THE TEST**, seguito dal nome della gara di test e dalla data in cui compare per la prima volta nel tuo calendario. Se non ha ancora date, la riga dice **pending**.
 - **BY SEASON RESULT**, con il requisito sulla riga sotto, per esempio **Finish top-3 in a F3-class season**. Se stai già correndo quella classe, aggiunge la tua posizione, evidenziata a colori: **currently P2 in Formula Trainer**.
 
-Vincere il test comporta una tassa e assegna la licenza in modo permanente. Non te la toglie nulla. Il resto è in [[Superlicenses]].
+Vincere il test comporta una tassa e assegna la licenza in modo permanente. Non te la toglie nulla. Il resto è in [Superlicenze](IT-Superlicenses).
 
 ## Quando una stagione si chiude
 
@@ -87,16 +87,16 @@ Al cambio d'anno ogni tabella di questa schermata viene azzerata e le serie per 
 
 ## Vedi anche
 
-- [[The-Clock-And-The-Calendar]]
-- [[Race]]
-- [[Superlicenses]]
-- [[Season-Rollover]]
-- [[Reading-Your-Results]]
-- [[The-Ladder-And-Series-Access]]
-- [[Series-And-Eras]]
-- [[Contracts]]
-- [[Market]]
-- [[Glossary]]
+- [L'orologio e il calendario](IT-The-Clock-And-The-Calendar)
+- [Race](IT-Race)
+- [Superlicenze](IT-Superlicenses)
+- [Il cambio di stagione](IT-Season-Rollover)
+- [Leggere i tuoi risultati](IT-Reading-Your-Results)
+- [La scala e l'accesso alle serie](IT-The-Ladder-And-Series-Access)
+- [Serie ed epoche](IT-Series-And-Eras)
+- [Contratti](IT-Contracts)
+- [La schermata Market](IT-Market)
+- [Glossario](IT-Glossary)
 
 ---
 

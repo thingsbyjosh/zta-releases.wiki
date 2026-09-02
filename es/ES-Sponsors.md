@@ -129,13 +129,13 @@ Una cuota por carrera sale del premio de carrera, y las cartas nunca pueden deja
 
 ## Véase también
 
-- [[Card-Shop]]
-- [[Sponsor-Cards]]
-- [[Money]]
-- [[Reading-Your-Results]]
-- [[Negotiating]]
-- [[Glossary]]
-- [[The-Ladder-And-Series-Access]]
+- [La tienda de sponsors](ES-Card-Shop)
+- [Cartas de sponsor](ES-Sponsor-Cards)
+- [Dinero](ES-Money)
+- [Leer tus resultados](ES-Reading-Your-Results)
+- [Negociar](ES-Negotiating)
+- [Glosario](ES-Glossary)
+- [La escalera y el acceso a las series](ES-The-Ladder-And-Series-Access)
 
 ---
 

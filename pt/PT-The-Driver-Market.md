@@ -112,18 +112,18 @@ As ofertas também podem secar numa categoria que você já superou. Uma vaga fe
 
 ## Veja também
 
-- [[Paddock]]
-- [[Market]]
-- [[Offers]]
-- [[Contracts]]
-- [[Negotiating]]
-- [[Tryouts]]
-- [[Season-Rollover]]
-- [[Superlicenses]]
-- [[The-Ladder-And-Series-Access]]
-- [[The-Clock-And-The-Calendar]]
-- [[The-Living-World]]
-- [[Glossary]]
+- [Paddock](PT-Paddock)
+- [A tela **Market**](PT-Market)
+- [As ofertas](PT-Offers)
+- [Contratos](PT-Contracts)
+- [Negociar](PT-Negotiating)
+- [Testes de avaliação](PT-Tryouts)
+- [A virada de temporada](PT-Season-Rollover)
+- [Superlicenças](PT-Superlicenses)
+- [A escada e o acesso às séries](PT-The-Ladder-And-Series-Access)
+- [O relógio e o calendário](PT-The-Clock-And-The-Calendar)
+- [O mundo vivo](PT-The-Living-World)
+- [Glossário](PT-Glossary)
 
 ---
 

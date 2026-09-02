@@ -135,16 +135,16 @@
 
 ## Смотрите также
 
-- [[Hub]]
-- [[Inbox]]
-- [[Pre-Race]]
-- [[Money]]
-- [[Reading-Your-Results]]
-- [[DLC-And-Missing-Content]]
-- [[Weather-And-Race-Format]]
-- [[Memories]]
-- [[Settings]]
-- [[Glossary]]
+- [Главный экран](RU-Hub)
+- [Вкладка **Inbox**](RU-Inbox)
+- [Предгоночный экран](RU-Pre-Race)
+- [Деньги](RU-Money)
+- [Как читать итоги гонки](RU-Reading-Your-Results)
+- [DLC и недостающий контент](RU-DLC-And-Missing-Content)
+- [Погода и формат гонки](RU-Weather-And-Race-Format)
+- [Вкладка **Memories**](RU-Memories)
+- [Вкладка **Settings**](RU-Settings)
+- [Словарь терминов](RU-Glossary)
 
 ---
 

@@ -6,7 +6,7 @@ Cosa vuol dire il numero di versione nell'angolo, come arriva sul tuo PC uno pi�
 
 **Zero to Apex** ha il suo, e si legge come `0.6.5`. La schermata **Play** (quella da cui parte il gioco) lo stampa nell'angolo in basso a sinistra con una `v` davanti, e **Settings** (le impostazioni) → **Updates** stampa la stessa cosa come **Current version:**. È quello il numero che serve a una segnalazione.
 
-Anche **Automobilista 2** ne ha uno, ed è del gioco. Ogni versione del mod viene verificata contro build precise del gioco, e l'app le nomina quando serve: premi **Play** su una build che non è in quell'elenco e ti ritrovi l'avviso ambra **AMS2 version not supported**, con la versione letta dal tuo gioco e quelle supportate da questa build. Quel pannello non sta dicendo che la tua installazione del mod è rotta: di solito il gioco si è aggiornato e il mod non è ancora arrivato. [[Requirements-And-Compatibility]] spiega cosa farci.
+Anche **Automobilista 2** ne ha uno, ed è del gioco. Ogni versione del mod viene verificata contro build precise del gioco, e l'app le nomina quando serve: premi **Play** su una build che non è in quell'elenco e ti ritrovi l'avviso ambra **AMS2 version not supported**, con la versione letta dal tuo gioco e quelle supportate da questa build. Quel pannello non sta dicendo che la tua installazione del mod è rotta: di solito il gioco si è aggiornato e il mod non è ancora arrivato. [Requisiti e compatibilità](IT-Requirements-And-Compatibility) spiega cosa farci.
 
 ## Come ti arriva una nuova versione
 
@@ -45,7 +45,7 @@ Quando le note di una release non sono scritte in quella forma, non viene disegn
 
 ## Cosa fa un aggiornamento alla tua carriera
 
-Niente. Le tue carriere stanno in `%LOCALAPPDATA%\ZeroToApex\saves`, e installare una versione non tocca quella cartella. Una carriera scritta da una versione più vecchia viene portata al passo mentre si carica, mantenendo la sua difficoltà per categoria, la sua modalità meteo, la sua impostazione delle bandiere gialle e i suoi contratti, e resta nello stesso slot con gli stessi soldi, le stesse classifiche e lo stesso registro delle gare. Disinstallare è l'unica cosa che può rimuovere una carriera, e solo se spunti la casella che lo dice. [[Where-Your-Save-Lives]] ha il dettaglio della cartella, e copiare `saves\profiles\` da un'altra parte è la copia di sicurezza, se ne vuoi una comunque.
+Niente. Le tue carriere stanno in `%LOCALAPPDATA%\ZeroToApex\saves`, e installare una versione non tocca quella cartella. Una carriera scritta da una versione più vecchia viene portata al passo mentre si carica, mantenendo la sua difficoltà per categoria, la sua modalità meteo, la sua impostazione delle bandiere gialle e i suoi contratti, e resta nello stesso slot con gli stessi soldi, le stesse classifiche e lo stesso registro delle gare. Disinstallare è l'unica cosa che può rimuovere una carriera, e solo se spunti la casella che lo dice. [Dove vive il tuo salvataggio](IT-Where-Your-Save-Lives) ha il dettaglio della cartella, e copiare `saves\profiles\` da un'altra parte è la copia di sicurezza, se ne vuoi una comunque.
 
 Quello che un aggiornamento sostituisce sono i dati del mod: calendari, serie, la scala delle categorie, l'elenco delle livree consigliate. Arrivano al primo avvio dell'app dopo l'installazione, cioè al riavvio che l'aggiornamento fa già per te, quindi quando torni a guardare l'app è già successo. Riavvia anche Automobilista 2 prima della gara successiva, perché il gioco legge le griglie una volta sola, quando parte.
 
@@ -61,9 +61,9 @@ E se il mod non supporta ancora la build nuova, a **Play** ti accoglie l'avviso 
 
 Alcune cose sullo schermo sono notoriamente sbagliate e aspettano una versione futura. Sono scritte qui perché tu non passi una serata a decidere se l'errore è tuo.
 
-L'etichetta **REP** in alto a destra, sotto il tuo nome, mostra un numero di quattro cifre. **Quel numero è il tuo Rating, non i tuoi punti reputazione.** L'etichetta è nel posto sbagliato e verrà corretta. Fino ad allora leggi quell'angolo come il tuo Rating: il tuo livello sportivo, quello con cui si misurano i sedili e la tua posizione nel mondo. I punti reputazione sono il numero di due o tre cifre in **Market** (il mercato piloti), sotto l'intestazione **REPUTATION**. Dopo una gara, **Results** (i risultati) li mostra uno accanto all'altro, una scheda **ELO** e una scheda **REP**, ed è il modo più rapido per vedere che sono due numeri distinti. [[Glossary]] spiega cosa muove ciascuno.
+L'etichetta **REP** in alto a destra, sotto il tuo nome, mostra un numero di quattro cifre. **Quel numero è il tuo Rating, non i tuoi punti reputazione.** L'etichetta è nel posto sbagliato e verrà corretta. Fino ad allora leggi quell'angolo come il tuo Rating: il tuo livello sportivo, quello con cui si misurano i sedili e la tua posizione nel mondo. I punti reputazione sono il numero di due o tre cifre in **Market** (il mercato piloti), sotto l'intestazione **REPUTATION**. Dopo una gara, **Results** (i risultati) li mostra uno accanto all'altro, una scheda **ELO** e una scheda **REP**, ed è il modo più rapido per vedere che sono due numeri distinti. [Glossario](IT-Glossary) spiega cosa muove ciascuno.
 
-[[Known-Limitations]] contiene il resto di quello che questa versione ancora non fa.
+[Limiti noti](IT-Known-Limitations) contiene il resto di quello che questa versione ancora non fa.
 
 ## Se qualcosa non torna
 
@@ -82,13 +82,13 @@ L'etichetta **REP** in alto a destra, sotto il tuo nome, mostra un numero di qua
 
 ## Vedi anche
 
-- [[Updating-And-Uninstalling]]
-- [[Requirements-And-Compatibility]]
-- [[Where-Your-Save-Lives]]
-- [[Settings]]
-- [[Known-Limitations]]
-- [[Reporting-A-Bug]]
-- [[Glossary]]
+- [Aggiornare e disinstallare](IT-Updating-And-Uninstalling)
+- [Requisiti e compatibilità](IT-Requirements-And-Compatibility)
+- [Dove vive il tuo salvataggio](IT-Where-Your-Save-Lives)
+- [Settings](IT-Settings)
+- [Limiti noti](IT-Known-Limitations)
+- [Segnalare un problema](IT-Reporting-A-Bug)
+- [Glossario](IT-Glossary)
 
 ---
 

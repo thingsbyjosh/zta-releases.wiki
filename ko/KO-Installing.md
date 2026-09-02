@@ -87,16 +87,16 @@ Automobilista 2를 한 번 실행해 메뉴까지 들어가 두세요. 마법사
 
 ## 함께 보기
 
-- [[Requirements-And-Compatibility]]
-- [[Linking-With-AMS2]]
-- [[Required-AMS2-Settings]]
-- [[Creating-Your-Driver]]
-- [[Where-Your-Save-Lives]]
-- [[Updating-And-Uninstalling]]
-- [[Settings]]
-- [[Troubleshooting]]
-- [[Reporting-A-Bug]]
-- [[Glossary]]
+- [요구 사항과 호환성](KO-Requirements-And-Compatibility)
+- [AMS2와 연결하기](KO-Linking-With-AMS2)
+- [필수 AMS2 설정](KO-Required-AMS2-Settings)
+- [드라이버 만들기](KO-Creating-Your-Driver)
+- [세이브가 저장되는 곳](KO-Where-Your-Save-Lives)
+- [업데이트와 제거](KO-Updating-And-Uninstalling)
+- [Settings](KO-Settings)
+- [문제 해결](KO-Troubleshooting)
+- [버그 신고하기](KO-Reporting-A-Bug)
+- [용어집](KO-Glossary)
 
 ---
 

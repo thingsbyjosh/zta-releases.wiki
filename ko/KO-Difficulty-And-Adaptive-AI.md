@@ -139,16 +139,16 @@
 
 ## 함께 보기
 
-- [[Settings]]
-- [[The-Calibration-Race]]
-- [[Rivals-And-Grids]]
-- [[Reading-Your-Results]]
-- [[Superlicenses]]
-- [[Tryouts]]
-- [[Creating-Your-Driver]]
-- [[Weather-And-Race-Format]]
-- [[Glossary]]
-- [[Troubleshooting]]
+- [Settings](KO-Settings)
+- [측정 레이스](KO-The-Calibration-Race)
+- [라이벌과 그리드](KO-Rivals-And-Grids)
+- [결과 화면 읽는 법](KO-Reading-Your-Results)
+- [슈퍼라이선스](KO-Superlicenses)
+- [트라이아웃](KO-Tryouts)
+- [드라이버 만들기](KO-Creating-Your-Driver)
+- [날씨와 레이스 포맷](KO-Weather-And-Race-Format)
+- [용어집](KO-Glossary)
+- [문제 해결](KO-Troubleshooting)
 
 ---
 

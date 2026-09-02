@@ -18,7 +18,7 @@ Das Lesefenster wiederholt Art und Datum als **2026 · Season S14**, dann den Be
 
 Nichts trifft ein, während du auf einem Bildschirm sitzt. Neue Post wird zu zwei Zeitpunkten geschrieben: wenn ein Rennen verrechnet wird und wenn du die Uhr auf **Hub** oder **Race** vorstellst. Wartest du auf die Antwort eines Teams, stell die Uhr vor und sieh noch einmal nach.
 
-Für Vertragsangebote und Werbeschreiben gelten zwei zusätzliche Bedingungen: Sie werden erst geschrieben, nachdem du dein Einstufungsrennen absolviert hast, und nur, solange das Transferfenster offen ist. Stell die Uhr durch die geschlossenen Monate, und es kommt keine neue Angebotspost, so viele Teams dich auch beobachten. [[The-Clock-And-The-Calendar]] behandelt das Jahr, [[The-Driver-Market]] das Fenster, [[The-Calibration-Race]] das erste Rennen.
+Für Vertragsangebote und Werbeschreiben gelten zwei zusätzliche Bedingungen: Sie werden erst geschrieben, nachdem du dein Einstufungsrennen absolviert hast, und nur, solange das Transferfenster offen ist. Stell die Uhr durch die geschlossenen Monate, und es kommt keine neue Angebotspost, so viele Teams dich auch beobachten. [Die Uhr und der Kalender](DE-The-Clock-And-The-Calendar) behandelt das Jahr, [Der Fahrermarkt](DE-The-Driver-Market) das Fenster, [Das Kalibrierungsrennen](DE-The-Calibration-Race) das erste Rennen.
 
 Deine erste Nachricht liegt beim Start der Karriere schon da – deine Managerin Atenea Montero stellt sich unter dem Betreff **So this is real** vor. Danach schreibt sie dir einmal im Jahr zum Geburtstag, beim ersten Auto aus einer Epochenserie, wenn sich **Memories** für dich öffnet, zu jedem Meilenstein und zum Abschluss wie zum Beginn jeder Saison.
 
@@ -46,7 +46,7 @@ Vier Formen treten auf, und der Betreff unterscheidet sie.
 - **{team} wants to sign you** – ein Konkurrenzgebot, das zum Jahreswechsel neben deiner Verlängerung eintrifft. Gleiche Schaltflächen, und eine Unterschrift schließt jeweils die andere.
 - **We are watching you: {series}** – ein Werbeschreiben, ganz ohne Schaltflächen. Es liegt noch nichts auf dem Tisch. Das einzige Bedienelement ist **View in Market**, das dich zu **Paddock** → **OPPORTUNITIES** bringt.
 
-Ein Angebot mit **Requires tryout** zeigt nur **Decline**. Es gibt nichts anzunehmen, bevor du die Prüfung gefahren bist; starten kannst du sie aus dem Angebot heraus. Siehe [[Tryouts]].
+Ein Angebot mit **Requires tryout** zeigt nur **Decline**. Es gibt nichts anzunehmen, bevor du die Prüfung gefahren bist; starten kannst du sie aus dem Angebot heraus. Siehe [Tryouts](DE-Tryouts).
 
 Ein Chip unter der Nachricht, **4 weeks to reply**, zählt herunter, was noch bleibt. Er erscheint auf Angeboten mit Verhandlungsspielraum und auf Einladungen. Ein Angebot läuft vier Wochen nach seinem Erscheinen ab, ob der Chip darauf steht oder nicht.
 
@@ -72,7 +72,7 @@ Ein Gespräch ist ein Eintrag in der Liste, markiert mit **NEGO** und mit der An
 
 Deine eigenen Blasen werden aus der laufenden Verhandlung neu aufgebaut statt als Post gespeichert, sie verschwinden also mit dem Ende des Gesprächs. Die Nachrichten des Teams bleiben: **Counter-offer**, **We moved for you**, **We need an answer**, **Final offer**, **Agreement reached**, **Offer withdrawn**, **Seat filled**, **Reservation lapsed**. Zum Jahreswechsel schließt jedes offene Gespräch, und du bekommst **Season turnover: {series}**.
 
-Existiert die Verhandlung hinter einem Gespräch nicht mehr, bleibt das Gespräch lesbar, aber **Open negotiation** ist weg. Das ist der richtige Endzustand und keine kaputte Schaltfläche. [[Negotiating]] behandelt den Tisch selbst.
+Existiert die Verhandlung hinter einem Gespräch nicht mehr, bleibt das Gespräch lesbar, aber **Open negotiation** ist weg. Das ist der richtige Endzustand und keine kaputte Schaltfläche. [Verhandeln](DE-Negotiating) behandelt den Tisch selbst.
 
 ## Presseinterviews
 
@@ -90,7 +90,7 @@ Jeder Ton bewirkt etwas anderes, und keiner ist folgenlos.
 
 Nach deiner Antwort meldet sich der Journalist mit dem Text, den er eingereicht hat, und diese Zeile ersetzt die Schaltflächen.
 
-**Wo du die Wirkung siehst.** Antworten bewegt deine Reputationspunkte – den Wert in **Paddock** → **OPPORTUNITIES** unter **REPUTATION** und die Karte **REP** auf **Results**. Es bewegt *nicht* die vierstellige Zahl oben rechts in der App. Diese Ecke ist mit **REP** beschriftet, aber die Zahl darunter ist dein Rating, nicht deine Reputationspunkte. Die Beschriftung sitzt an der falschen Stelle und wird korrigiert; bis dahin lies die Ecke als dein Rating und erwarte, dass sie nach einem Interview stehen bleibt. [[Glossary]] trennt die beiden Zahlen.
+**Wo du die Wirkung siehst.** Antworten bewegt deine Reputationspunkte – den Wert in **Paddock** → **OPPORTUNITIES** unter **REPUTATION** und die Karte **REP** auf **Results**. Es bewegt *nicht* die vierstellige Zahl oben rechts in der App. Diese Ecke ist mit **REP** beschriftet, aber die Zahl darunter ist dein Rating, nicht deine Reputationspunkte. Die Beschriftung sitzt an der falschen Stelle und wird korrigiert; bis dahin lies die Ecke als dein Rating und erwarte, dass sie nach einem Interview stehen bleibt. [Glossar](DE-Glossary) trennt die beiden Zahlen.
 
 Wärme oder Kälte zeigen sich später: als **RELATIONSHIP** auf der Angebotskarte dieses Teams und, wenn du denselben Rivalen oft genug gestochen hast, als dein Nemesis in Rot auf **Profile**.
 
@@ -102,7 +102,7 @@ Betreff **You're invited: {title}**, von **Zero to Apex Events**, mit dem Preisg
 
 Eine Annehmen-Schaltfläche gibt es bewusst nicht. An einem Event teilzunehmen heißt, Klasse und Auto zu wählen, und das geschieht im Vorstartbildschirm, nicht in einer Mail. **Ignore** schließt die Einladung einfach und nimmt **Open event** mit.
 
-Der Countdown-Chip ist hier das Zeitfenster des Events, keine Antwortfrist für die Mail. Schließt das Fenster, schließt sich die Einladung von selbst. Siehe [[Special-Events]].
+Der Countdown-Chip ist hier das Zeitfenster des Events, keine Antwortfrist für die Mail. Schließt das Fenster, schließt sich die Einladung von selbst. Siehe [Special Events](DE-Special-Events).
 
 ### Ein Lauf im Auto eines anderen
 
@@ -110,7 +110,7 @@ Betreff **A seat for one round: {track}**, geschrieben von einem Teamchef, desse
 
 Diese Einladungen sind selten, und sie kommen nie für einen Lauf in wenigen Tagen oder für einen Termin, den dein eigener Kalender bereits belegt. Es ist immer nur eine gleichzeitig aktiv.
 
-**Decline** beendet sie und gibt den Platz für eine weitere Woche frei. **Accept the offer** antwortet mit *Das Auto gehört dir für diesen Lauf*, und von diesem Moment an trägt dieselbe Nachricht **Take the drive**, was das Rennen aufbaut. Du kannst sie an jedem Tag zwischen der Zusage und dem Tag des Laufs drücken; du musst die Uhr nicht genau auf das Datum stellen. Das Honorar wird nach dem Zieleinlauf gezahlt, unabhängig vom Ergebnis, und ein Platz in der vorderen Hälfte hinterlässt bei dem Team, für das du eingesprungen bist, einen guten Eindruck. [[Money]] zeigt, wo es auftaucht.
+**Decline** beendet sie und gibt den Platz für eine weitere Woche frei. **Accept the offer** antwortet mit *Das Auto gehört dir für diesen Lauf*, und von diesem Moment an trägt dieselbe Nachricht **Take the drive**, was das Rennen aufbaut. Du kannst sie an jedem Tag zwischen der Zusage und dem Tag des Laufs drücken; du musst die Uhr nicht genau auf das Datum stellen. Das Honorar wird nach dem Zieleinlauf gezahlt, unabhängig vom Ergebnis, und ein Platz in der vorderen Hälfte hinterlässt bei dem Team, für das du eingesprungen bist, einen guten Eindruck. [Geld](DE-Money) zeigt, wo es auftaucht.
 
 ## Das Abzeichen und was das Postfach behält
 
@@ -138,16 +138,16 @@ Das Postfach fasst rund sechzig Nachrichten, mit einer Obergrenze je Art, damit 
 
 ## Siehe auch
 
-- [[The-Driver-Market]]
-- [[Negotiating]]
-- [[Contracts]]
-- [[Tryouts]]
-- [[Special-Events]]
-- [[Season-Rollover]]
-- [[Glossary]]
-- [[Hub]]
-- [[Money]]
-- [[The-Clock-And-The-Calendar]]
+- [Der Fahrermarkt](DE-The-Driver-Market)
+- [Verhandeln](DE-Negotiating)
+- [Verträge](DE-Contracts)
+- [Tryouts](DE-Tryouts)
+- [Special Events](DE-Special-Events)
+- [Der Jahreswechsel](DE-Season-Rollover)
+- [Glossar](DE-Glossary)
+- [Der Hub](DE-Hub)
+- [Geld](DE-Money)
+- [Die Uhr und der Kalender](DE-The-Clock-And-The-Calendar)
 
 ---
 

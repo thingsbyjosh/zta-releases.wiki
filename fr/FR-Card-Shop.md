@@ -28,7 +28,7 @@ Certaines cartes de votre portefeuille modifient cet écran, mais seulement tant
 | **The shop shows a 4th card** | quatre cartes sont distribuées au lieu de trois |
 | **First reroll of every shop is free** | la première redistribution de chaque boutique affiche **↻ Reroll · FREE** |
 
-Mettez l'une d'elles au banc et la boutique redevient normale sur-le-champ. Voir [[Sponsor-Cards]].
+Mettez l'une d'elles au banc et la boutique redevient normale sur-le-champ. Voir [Les cartes de sponsors](FR-Sponsor-Cards).
 
 La première fois que vous arrivez ici, trois bulles vous guident : **Card shop**, **The offer** et **Reroll or leave**. Elles ne reviennent pas d'elles-mêmes. **Settings** (l'onglet des réglages) → **Interface tutorial** → **Show again** les rejoue.
 
@@ -36,7 +36,7 @@ La première fois que vous arrivez ici, trois bulles vous guident : **Card shop*
 
 Chaque face porte les mêmes éléments. En haut à gauche, la rareté — **Local**, **Regional**, **National**, **International** ou **Elite** — et en haut à droite la durée de vie, soit **∞ PERMANENT**, soit un décompte en **RACES** ou en **USES**. Puis la marque et sa signature. Puis le déclencheur, c'est-à-dire la condition que la carte attend avant d'agir, et en dessous l'effet : un multiplicateur sur le gain de la course, un versement fixe, un pourcentage de remise sur l'une de vos factures, ou un multiplicateur sur l'**XP** ou la **REP**. Une ★ à la place de ce nombre signifie que l'effet est écrit en toutes lettres — les trois cartes qui modifient cet écran-ci sont toutes des cartes ★.
 
-Une seconde ligne, plus petite, sous l'effet, est un inconvénient et non un bonus : des frais par course, ou un multiplicateur inférieur à 1. Une ligne ⚠ est une clause, et c'est la partie qui peut vous coûter de l'argent (**DNF → fine of…**) ou la carte elle-même (**No top-10 in … races → card is lost**). Les points du bord inférieur sont les niveaux jusqu'auxquels la carte pourra être améliorée plus tard. [[Sponsor-Cards]] explique tout cela en détail.
+Une seconde ligne, plus petite, sous l'effet, est un inconvénient et non un bonus : des frais par course, ou un multiplicateur inférieur à 1. Une ligne ⚠ est une clause, et c'est la partie qui peut vous coûter de l'argent (**DNF → fine of…**) ou la carte elle-même (**No top-10 in … races → card is lost**). Les points du bord inférieur sont les niveaux jusqu'auxquels la carte pourra être améliorée plus tard. [Les cartes de sponsors](FR-Sponsor-Cards) explique tout cela en détail.
 
 La rareté fixe le prix, et elle fixe la fréquence à laquelle une carte de ce genre apparaît dans un tirage. Elle ne dit pas à quel point la carte vous sera utile : une carte **Local** qui rogne une facture payée chaque week-end vaut mieux qu'une carte **Elite** dont vous remplissez le déclencheur deux fois par an.
 
@@ -44,13 +44,13 @@ Ce que la boutique a le droit de vous distribuer s'élargit avec votre niveau de
 
 ### La carte qui dit REP
 
-Une carte dont la ligne d'effet se termine par **REP** multiplie vos points de réputation — l'encadré **REP** de **Results**, le panneau **REPUTATION** du **Market**. Cela n'a rien à voir avec le nombre à quatre chiffres affiché à côté de **REP** dans le coin supérieur droit de l'app. Ce coin affiche votre **Rating**, sous une étiquette simplement mal placée, et qui sera corrigée. Deux nombres différents, une seule étiquette entre les deux. Voir [[Glossary]].
+Une carte dont la ligne d'effet se termine par **REP** multiplie vos points de réputation — l'encadré **REP** de **Results**, le panneau **REPUTATION** du **Market**. Cela n'a rien à voir avec le nombre à quatre chiffres affiché à côté de **REP** dans le coin supérieur droit de l'app. Ce coin affiche votre **Rating**, sous une étiquette simplement mal placée, et qui sera corrigée. Deux nombres différents, une seule étiquette entre les deux. Voir [Glossaire](FR-Glossary).
 
 ## Signer une carte
 
 Le bouton sous une carte affiche **Sign** avec le prix. Appuyez dessus et l'argent part aussitôt, la carte reçoit un tampon **SIGNED**, son bouton devient **✓ Signed**, la pastille tombe à **0/1 BUY**, et les autres cartes s'assombrissent, leurs boutons affichant **Shop max reached**. Une carte que vous ne pouvez pas payer affiche **No funds** avant même que vous n'y touchiez.
 
-La carte rejoint votre portefeuille immédiatement, dans le premier emplacement numéroté libre. Si tous les emplacements sont déjà pleins, elle atterrit au banc, où elle ne rapporte rien tant que vous ne la déplacez pas : il vaut donc la peine d'ouvrir **Sponsors** après un achat. Voir [[Sponsors]].
+La carte rejoint votre portefeuille immédiatement, dans le premier emplacement numéroté libre. Si tous les emplacements sont déjà pleins, elle atterrit au banc, où elle ne rapporte rien tant que vous ne la déplacez pas : il vaut donc la peine d'ouvrir **Sponsors** après un achat. Voir [**Sponsors**](FR-Sponsors).
 
 ## Redistribuer
 
@@ -83,12 +83,12 @@ Une fois la boutique fermée, **Sponsors** n'affiche plus le bouton d'attente, e
 
 ## Voir aussi
 
-- [[Sponsor-Cards]]
-- [[Sponsors]]
-- [[Reading-Your-Results]]
-- [[Money]]
-- [[Tryouts]]
-- [[Glossary]]
+- [Les cartes de sponsors](FR-Sponsor-Cards)
+- [**Sponsors**](FR-Sponsors)
+- [Lire vos résultats](FR-Reading-Your-Results)
+- [L'argent](FR-Money)
+- [La course d'essai](FR-Tryouts)
+- [Glossaire](FR-Glossary)
 
 ---
 

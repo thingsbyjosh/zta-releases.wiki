@@ -87,16 +87,16 @@ Die Stufe einer Serie ist nicht nur eine Schranke. Sie verankert das Geld – St
 
 ## Siehe auch
 
-- [[Glossary]]
-- [[Tree]]
-- [[Superlicenses]]
-- [[The-Driver-Market]]
-- [[Contracts]]
-- [[Championships]]
-- [[Memories]]
-- [[Series-And-Eras]]
-- [[DLC-And-Missing-Content]]
-- [[The-Clock-And-The-Calendar]]
+- [Glossar](DE-Glossary)
+- [Der Tree](DE-Tree)
+- [Superlizenzen](DE-Superlicenses)
+- [Der Fahrermarkt](DE-The-Driver-Market)
+- [Verträge](DE-Contracts)
+- [Championships](DE-Championships)
+- [Memories](DE-Memories)
+- [Serien und Epochen](DE-Series-And-Eras)
+- [DLC und fehlende Inhalte](DE-DLC-And-Missing-Content)
+- [Die Uhr und der Kalender](DE-The-Clock-And-The-Calendar)
 
 ---
 

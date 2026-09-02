@@ -130,12 +130,12 @@
 
 ## Смотри также
 
-- [[Card-Shop]]
-- [[Sponsors]]
-- [[Reading-Your-Results]]
-- [[Money]]
-- [[Negotiating]]
-- [[Glossary]]
+- [Спонсорский магазин](RU-Card-Shop)
+- [Вкладка **Sponsors**](RU-Sponsors)
+- [Как читать итоги гонки](RU-Reading-Your-Results)
+- [Деньги](RU-Money)
+- [Переговоры](RU-Negotiating)
+- [Словарь терминов](RU-Glossary)
 
 ---
 

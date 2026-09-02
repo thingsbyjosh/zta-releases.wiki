@@ -80,7 +80,7 @@ O sintoma é inconfundível: você clica dentro do Automobilista 2 e, alguns seg
 
 Isso é o jogo não estar em janela sem bordas. É uma exigência da tela plana, não do VR — o app cobre a janela do jogo no modo de gestão e devolve o foco quando uma corrida começa, e nenhuma das duas coisas funciona numa janela que o jogo detém com exclusividade. Quem joga em VR esbarra nisso com mais frequência mesmo assim, pelo motivo da seção anterior: a verificação do assistente sempre olhou só para o lado da janela de desktop, e uma partida em VR não lê esse ajuste.
 
-A verificação também roda uma vez, no assistente, e nunca mais. Volte para tela cheia meses depois e nada avisa; você descobre pelo ponteiro. A página [[Required-AMS2-Settings]] tem o lado do assistente, incluindo o **Fix it for me** e o **Re-check**.
+A verificação também roda uma vez, no assistente, e nunca mais. Volte para tela cheia meses depois e nada avisa; você descobre pelo ponteiro. A página [Ajustes obrigatórios no AMS2](PT-Required-AMS2-Settings) tem o lado do assistente, incluindo o **Fix it for me** e o **Re-check**.
 
 ## Shared Memory, lida de dentro do headset
 
@@ -124,15 +124,15 @@ O painel é uma cópia da janela do app, então a barra de cima vem junto, erro 
 
 ## Veja também
 
-- [[Playing-In-VR]]
-- [[Navigating-Without-A-Mouse]]
-- [[Required-AMS2-Settings]]
-- [[Linking-With-AMS2]]
-- [[Settings]]
-- [[Pre-Race]]
-- [[Known-Limitations]]
-- [[Troubleshooting]]
-- [[Reporting-A-Bug]]
+- [Jogando em VR](PT-Playing-In-VR)
+- [Navegando sem mouse](PT-Navigating-Without-A-Mouse)
+- [Ajustes obrigatórios no AMS2](PT-Required-AMS2-Settings)
+- [Conectar com o AMS2](PT-Linking-With-AMS2)
+- [Settings](PT-Settings)
+- [A tela de pré-corrida](PT-Pre-Race)
+- [Limitações conhecidas](PT-Known-Limitations)
+- [Resolvendo problemas](PT-Troubleshooting)
+- [Reportando um bug](PT-Reporting-A-Bug)
 
 ---
 

@@ -21,7 +21,7 @@ Si llegas a un asiento sobre el que no hay nada que hablar, la pantalla es una s
 
 A la derecha, dos números: **Tu rating** y **Relación**. Ambos van en escala de 0 a 100 y ambos son la lectura que este equipo hace de ti: lo bueno que te cree y lo bien que os habéis llevado. **Relación** se pone verde por encima de 60 y ámbar por debajo. Esta cabecera es el único sitio de la app que le pone número a una relación.
 
-**Tu rating** no es el número de cuatro cifras de la esquina de la app. Ya que los tienes delante: esa esquina muestra la etiqueta **REP** seguida de cuatro cifras, y **ese número es tu Rating, no tus puntos de reputación**. La etiqueta está en el sitio equivocado y se corregirá. Tus puntos de reputación son la cifra más pequeña de **Mercado**, bajo **REPUTACIÓN**. En [[Glossary]] los separamos como toca.
+**Tu rating** no es el número de cuatro cifras de la esquina de la app. Ya que los tienes delante: esa esquina muestra la etiqueta **REP** seguida de cuatro cifras, y **ese número es tu Rating, no tus puntos de reputación**. La etiqueta está en el sitio equivocado y se corregirá. Tus puntos de reputación son la cifra más pequeña de **Mercado**, bajo **REPUTACIÓN**. En [Glosario](ES-Glossary) los separamos como toca.
 
 ## Dos columnas
 
@@ -62,7 +62,7 @@ Cuántas filas puedes marcar a la vez lo decide el asiento, no tú. Unos permite
 
 Tres botones — **Más cobertura**, **Neutro 50/50**, **Más salario** — con el coste actual en porcentaje en la cabecera del panel y el reparto escrito debajo como **Cobertura** y **Salario**.
 
-El neutro no cuesta nada. **Más salario** gasta presupuesto y **Más cobertura** devuelve algo. Ninguno cambia la **Prima** ni el **Por carrera** que firmas: la cobertura va de cuánto asume el equipo de lo que cuesta rodar. En [[Contracts]] tienes lo que acaba dentro del contrato.
+El neutro no cuesta nada. **Más salario** gasta presupuesto y **Más cobertura** devuelve algo. Ninguno cambia la **Prima** ni el **Por carrera** que firmas: la cobertura va de cuánto asume el equipo de lo que cuesta rodar. En [Contratos](ES-Contracts) tienes lo que acaba dentro del contrato.
 
 ### Ofrecer un sponsor
 
@@ -70,7 +70,7 @@ El neutro no cuesta nada. **Más salario** gasta presupuesto y **Más cobertura*
 
 Elige una y aparece un porcentaje en la cabecera, verde o rojo. Una carta floja sale en rojo y añade un aviso: **Sponsor flojo: ofende al equipo**. Si pulsas la etiqueta que ya tenías elegida, vuelve a **Ninguno**.
 
-Lo de *ceder* es literal. Firma un acuerdo con una carta sobre la mesa y esa carta se va de **Sponsors** para siempre, sin devolución. Si te levantas, o si las conversaciones mueren, te la quedas. Las cartas en sí están en [[Sponsor-Cards]].
+Lo de *ceder* es literal. Firma un acuerdo con una carta sobre la mesa y esa carta se va de **Sponsors** para siempre, sin devolución. Si te levantas, o si las conversaciones mueren, te la quedas. Las cartas en sí están en [Cartas de sponsor](ES-Sponsor-Cards).
 
 ## La columna derecha
 
@@ -80,7 +80,7 @@ Dos etiquetas, siempre que la propuesta esté en tu mano para enviarla.
 
 La primera pone **Probable**, **Arriesgada** o **Muy arriesgada**: tu propuesta medida contra lo que tu agente cree que este equipo va a conceder. Es una franja, nunca una cifra, y se afina según avanza la conversación.
 
-La segunda es la paciencia del equipo: **Receptivo**, **Tenso** o **Al límite**. Es cosa aparte del presupuesto. Una propuesta **Probable** a un equipo **Al límite** puede acabar igualmente con las conversaciones, porque la paciencia se gasta en rondas y en silencios, no en dinero. En [[Negotiating]] se explica qué gasta cada cosa.
+La segunda es la paciencia del equipo: **Receptivo**, **Tenso** o **Al límite**. Es cosa aparte del presupuesto. Una propuesta **Probable** a un equipo **Al límite** puede acabar igualmente con las conversaciones, porque la paciencia se gasta en rondas y en silencios, no en dinero. En [Negociar](ES-Negotiating) se explica qué gasta cada cosa.
 
 ### Lo que muestra el panel, estado por estado
 
@@ -112,7 +112,7 @@ Rojo, con un motivo donde iría la marca de visto:
 - **Ya tienes contrato con esta serie para esa temporada** — un acuerdo por serie y temporada, y no más.
 - **Tu contrato en exclusiva impide firmar para esa temporada** — el asiento que ya ocupas prohíbe un segundo.
 - **No puedes cubrir la aportación de este asiento** — el asiento cobra al firmar y tu saldo no llega.
-- **Necesitas antes la superlicencia de este campeonato** — mira [[Superlicenses]].
+- **Necesitas antes la superlicencia de este campeonato** — mira [Superlicencias](ES-Superlicenses).
 - **La ventana de fichajes está cerrada** — solo se firma dentro de la ventana de fichajes.
 - **Esta oferta ya no está disponible** — ha caducado, o el asiento se ha ocupado mientras leías.
 - **Negociación cerrada** — este hilo ya no está abierto.
@@ -133,15 +133,15 @@ Rojo, con un motivo donde iría la marca de visto:
 
 ## Ver también
 
-- [[Negotiating]]
-- [[Offers]]
-- [[Market]]
-- [[Inbox]]
-- [[Contracts]]
-- [[Tryouts]]
-- [[Sponsor-Cards]]
-- [[The-Driver-Market]]
-- [[Glossary]]
+- [Negociar](ES-Negotiating)
+- [Ofertas](ES-Offers)
+- [La pantalla de Mercado](ES-Market)
+- [Correos](ES-Inbox)
+- [Contratos](ES-Contracts)
+- [Pruebas](ES-Tryouts)
+- [Cartas de sponsor](ES-Sponsor-Cards)
+- [El mercado de pilotos](ES-The-Driver-Market)
+- [Glosario](ES-Glossary)
 
 ---
 

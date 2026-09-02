@@ -59,7 +59,7 @@ Quindi un cambio di nome non ti costa punti e non crea un secondo pilota. Se una
 
 Ti trovi **₡ 20,000** nell'angolo in alto a destra come punto di partenza. Il calendario si apre al 1° gennaio della prima stagione, il che ti mette in preseason, quindi la finestra di mercato è aperta dal primo giorno e **Market** ha già dentro dei sedili di ingresso invece di restare vuoto fino al cambio d'anno.
 
-Poi l'app va dritta al messaggio del tuo manager su un sedile della **Caterham Academy**. Quella è la gara di calibrazione, e finché non la corri — o non usi il piccolo collegamento **Skip the measurement (default difficulty)** sotto il pulsante, che salta la misurazione lasciando la difficoltà predefinita — non compare nessuna scheda. Quella schermata ha un comando che vale la pena leggere prima di trascinarlo, e [[The-Calibration-Race]] lo spiega.
+Poi l'app va dritta al messaggio del tuo manager su un sedile della **Caterham Academy**. Quella è la gara di calibrazione, e finché non la corri — o non usi il piccolo collegamento **Skip the measurement (default difficulty)** sotto il pulsante, che salta la misurazione lasciando la difficoltà predefinita — non compare nessuna scheda. Quella schermata ha un comando che vale la pena leggere prima di trascinarlo, e [La gara di calibrazione](IT-The-Calibration-Race) lo spiega.
 
 Dalla tua data di nascita in poi arriva ogni anno un'altra cosa: un biglietto di auguri dal tuo manager in **Inbox**, una volta all'anno e mai due.
 
@@ -75,7 +75,7 @@ Quello che non puoi cambiare dopo è il **Career pace** e lo slot in cui vive la
 
 Sotto il tuo nome, nell'angolo in alto a destra, l'app stampa **REP** e un numero di quattro cifre. **Quel numero è il tuo Rating, non i tuoi punti reputazione.** L'etichetta è nel posto sbagliato e verrà corretta. Fino ad allora, leggi quell'angolo come il tuo Rating: parte da 1250 e si muove in base a chi ti lasci dietro.
 
-I punti reputazione sono un numero diverso e molto più piccolo, e vivono in **Market** sotto l'intestazione **REPUTATION**. [[Glossary]] li mette in fila uno accanto all'altro.
+I punti reputazione sono un numero diverso e molto più piccolo, e vivono in **Market** sotto l'intestazione **REPUTATION**. [Glossario](IT-Glossary) li mette in fila uno accanto all'altro.
 
 ## Scrivere il tuo nome con il visore addosso
 
@@ -98,16 +98,16 @@ Non ci sono lettere accentate e non c'è la Ñ, di proposito. Se il tuo nome ne 
 
 ## Vedi anche
 
-- [[The-Calibration-Race]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Glossary]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Money]]
-- [[Profile]]
-- [[Settings]]
-- [[Championships]]
-- [[Where-Your-Save-Lives]]
-- [[Playing-In-VR]]
+- [La gara di calibrazione](IT-The-Calibration-Race)
+- [La tua prima gara, dall'inizio alla fine](IT-Your-First-Race-Start-To-Finish)
+- [Glossario](IT-Glossary)
+- [Difficoltà e IA adattiva](IT-Difficulty-And-Adaptive-AI)
+- [Soldi](IT-Money)
+- [Profile](IT-Profile)
+- [Settings](IT-Settings)
+- [Championships](IT-Championships)
+- [Dove vive il tuo salvataggio](IT-Where-Your-Save-Lives)
+- [Giocare in VR](IT-Playing-In-VR)
 
 ---
 

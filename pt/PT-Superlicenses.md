@@ -102,15 +102,15 @@ O que ela não faz é colocar você dentro de um carro. Os três campeonatos sã
 
 ## Veja também
 
-- [[The-Ladder-And-Series-Access]]
-- [[Profile]]
-- [[Championships]]
-- [[Race]]
-- [[Pre-Race]]
-- [[The-Driver-Market]]
-- [[Contracts]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Glossary]]
+- [A escada e o acesso às séries](PT-The-Ladder-And-Series-Access)
+- [Profile](PT-Profile)
+- [Championships](PT-Championships)
+- [Race](PT-Race)
+- [A tela de pré-corrida](PT-Pre-Race)
+- [O mercado de pilotos](PT-The-Driver-Market)
+- [Contratos](PT-Contracts)
+- [Dificuldade e IA adaptativa](PT-Difficulty-And-Adaptive-AI)
+- [Glossário](PT-Glossary)
 
 ---
 

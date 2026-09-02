@@ -26,9 +26,9 @@ Vous pouvez lire tout ce petit monde sans rien lancer. **Paddock** (le paddock) 
 
 Chaque pilote entre dans le jeu avec un nom et un code de pays. Automobilista 2 jette sans un mot un code qu'il ne reconnaît pas, et le pilote court alors sous le mauvais drapeau. Chaque pays est donc vérifié avant l'écriture d'une grille, et les variantes d'orthographe courantes sont converties vers le code que le jeu comprend.
 
-Le classement affiché à côté du nom d'un rival dans **Profile** et dans le classement mondial est sur la même échelle que le vôtre. Une étiquette à garder en tête pendant la lecture : le coin en haut à droite affiche **REP** suivi d'un nombre à quatre chiffres, et ce nombre est votre Rating, pas vos points de réputation. L'étiquette est mal placée, et elle sera corrigée. Vos points de réputation sont le petit nombre de **Market** (le marché), sous **REPUTATION** — voir [[Glossary]].
+Le classement affiché à côté du nom d'un rival dans **Profile** et dans le classement mondial est sur la même échelle que le vôtre. Une étiquette à garder en tête pendant la lecture : le coin en haut à droite affiche **REP** suivi d'un nombre à quatre chiffres, et ce nombre est votre Rating, pas vos points de réputation. L'étiquette est mal placée, et elle sera corrigée. Vos points de réputation sont le petit nombre de **Market** (le marché), sous **REPUTATION** — voir [Glossaire](FR-Glossary).
 
-Si l'app vous montre un jour un code là où devrait figurer un nom, c'est un pilote inventé par le monde pour occuper un baquet vide, et la fabrication de son nom a échoué. Ces pilotes n'existent qu'à partir de votre deuxième saison, une fois les retraites commencées, et c'est pourquoi personne ne voit cela la première année. Cela vaut la peine d'être signalé : voir [[Reporting-A-Bug]].
+Si l'app vous montre un jour un code là où devrait figurer un nom, c'est un pilote inventé par le monde pour occuper un baquet vide, et la fabrication de son nom a échoué. Ces pilotes n'existent qu'à partir de votre deuxième saison, une fois les retraites commencées, et c'est pourquoi personne ne voit cela la première année. Cela vaut la peine d'être signalé : voir [Signaler un bug](FR-Reporting-A-Bug).
 
 ## Combien de voitures
 
@@ -52,7 +52,7 @@ Chaque catégorie a son propre étalement — l'écart au tour entre la dernièr
 
 La voiture compte aussi, et la voiture appartient à l'équipe, pas au pilote. Les deux voitures d'une équipe portent exactement le même matériel : votre coéquipier ne peut donc pas avoir la meilleure, et un pilote moyen dans une bonne voiture termine devant un meilleur pilote dans une mauvaise. Dans une série monotype — Carrera Cup, les Caterham, ARC Camaro —, cette différence est nulle par définition : toutes les voitures sont identiques et seul le pilote les sépare. Dans une époque à constructeurs libres, l'écart est énorme et les bonnes et les mauvaises voitures partagent la même grille. La fiabilité suit le même axe : la fréquence des abandons dépend donc de ce que pilote le plateau.
 
-Par-dessus tout cela se pose le chiffre de difficulté, et c'est lui qui déplace tout d'un coup : montez-le et le plateau entier est plus rapide et plus serré, baissez-le et la même grille s'étire. Ce chiffre vit dans **Settings** → **Difficulty** — voir [[Difficulty-And-Adaptive-AI]].
+Par-dessus tout cela se pose le chiffre de difficulté, et c'est lui qui déplace tout d'un coup : montez-le et le plateau entier est plus rapide et plus serré, baissez-le et la même grille s'étire. Ce chiffre vit dans **Settings** → **Difficulty** — voir [Difficulté et IA adaptative](FR-Difficulty-And-Adaptive-AI).
 
 ## Comment ils courent
 
@@ -72,7 +72,7 @@ Les drapeaux bleus suivent la voiture. Les monoplaces laissent passer plus tôt 
 
 L'IA vit sous les mêmes multiplicateurs d'usure et de consommation que vous. **Settings** → **Race setup** contient **Auto race multipliers** — *Scale tyre wear and fuel use to each race's length*. Ce réglage augmente **Tyre wear** et **Fuel usage** sur les courses courtes pour que la stratégie garde du sens, puis remet votre réglage global après chaque course.
 
-Le ravitaillement n'est interdit que là où le vrai règlement l'interdisait. La raison est brutale : interdire le ravitaillement est une règle dure qui lie aussi l'IA, et un rival en panne sèche s'arrête tout simplement en piste. Partout ailleurs il est autorisé, ce qui n'oblige personne à s'arrêter — un sprint sans arrêt obligatoire voit toujours personne entrer aux stands. L'existence d'un arrêt obligatoire, le nombre de pneus à changer et la limite de vitesse aux stands viennent de la série et du format de la manche : une manche d'endurance ajoute toujours l'arrêt et autorise le ravitaillement, un sprint supprime l'arrêt obligatoire. L'écran d'avant-course liste ce qui s'applique avant de partir — voir [[Weather-And-Race-Format]].
+Le ravitaillement n'est interdit que là où le vrai règlement l'interdisait. La raison est brutale : interdire le ravitaillement est une règle dure qui lie aussi l'IA, et un rival en panne sèche s'arrête tout simplement en piste. Partout ailleurs il est autorisé, ce qui n'oblige personne à s'arrêter — un sprint sans arrêt obligatoire voit toujours personne entrer aux stands. L'existence d'un arrêt obligatoire, le nombre de pneus à changer et la limite de vitesse aux stands viennent de la série et du format de la manche : une manche d'endurance ajoute toujours l'arrêt et autorise le ravitaillement, un sprint supprime l'arrêt obligatoire. L'écran d'avant-course liste ce qui s'applique avant de partir — voir [Météo et format de course](FR-Weather-And-Race-Format).
 
 ## Vos propres fichiers Custom AI
 
@@ -82,7 +82,7 @@ Si vous aviez déjà des fichiers dans `UserData\CustomAIDrivers`, l'app ne les 
 
 Il demande deux appuis : le bouton, puis **Confirm restore**. Automobilista 2 doit être fermé. Si le jeu tourne, vous obtenez *Close Automobilista 2 first — its files are in use while the game runs* et rien n'est touché ; et si l'app n'arrive pas à déterminer si le jeu tourne, elle refuse de la même manière plutôt que de deviner. Quand l'opération passe, elle indique combien de vos fichiers sont revenus et combien des nôtres ont été retirés.
 
-Deux choses surprennent à son sujet. La restauration ne tient que jusqu'au lancement suivant : appuyer sur **Play** réécrit les grilles, puisque c'est cela, préparer votre course. Et elle ne touche que les emplacements portant notre marque — un fichier de ce dossier que nous n'avons jamais écrit n'est jamais supprimé. Pour être définitivement débarrassé de ces grilles, désinstallez : voir [[Updating-And-Uninstalling]].
+Deux choses surprennent à son sujet. La restauration ne tient que jusqu'au lancement suivant : appuyer sur **Play** réécrit les grilles, puisque c'est cela, préparer votre course. Et elle ne touche que les emplacements portant notre marque — un fichier de ce dossier que nous n'avons jamais écrit n'est jamais supprimé. Pour être définitivement débarrassé de ces grilles, désinstallez : voir [Mise à jour et désinstallation](FR-Updating-And-Uninstalling).
 
 Un pack de livrées qui contient aussi des pilotes IA est traité de la même façon. Installez-le depuis **Skins** et seules les livrées entrent : *This pack also bundles AI drivers — only the skins are installed; your career manages the drivers.*
 
@@ -116,17 +116,17 @@ Le mod compare la grille réelle à ce qu'il a écrit, en piste, à chaque cours
 
 ## Voir aussi
 
-- [[Difficulty-And-Adaptive-AI]]
-- [[The-Living-World]]
-- [[Paddock]]
-- [[Times]]
-- [[Skins-And-Liveries]]
-- [[DLC-And-Missing-Content]]
-- [[Weather-And-Race-Format]]
-- [[Settings]]
-- [[Updating-And-Uninstalling]]
-- [[Troubleshooting]]
-- [[Glossary]]
+- [Difficulté et IA adaptative](FR-Difficulty-And-Adaptive-AI)
+- [Le monde vivant](FR-The-Living-World)
+- [**Paddock**](FR-Paddock)
+- [Temps de course](FR-Times)
+- [Les livrées et les packs de skins](FR-Skins-And-Liveries)
+- [Les DLC et le contenu manquant](FR-DLC-And-Missing-Content)
+- [Météo et format de course](FR-Weather-And-Race-Format)
+- [**Settings**](FR-Settings)
+- [Mise à jour et désinstallation](FR-Updating-And-Uninstalling)
+- [Dépannage](FR-Troubleshooting)
+- [Glossaire](FR-Glossary)
 
 ---
 

@@ -18,7 +18,7 @@ Le volet de lecture rappelle le type et la date sous la forme **2026 · Season S
 
 Rien ne tombe pendant que vous restez sur un écran. Le nouveau courrier s'écrit à deux moments : au règlement d'une course, et quand vous avancez l'horloge depuis **Hub** ou **Race**. Si vous attendez la réponse d'une équipe, faites avancer l'horloge et regardez de nouveau.
 
-Les offres de contrat et les messages d'approche ont deux conditions de plus : ils ne s'écrivent qu'une fois votre course d'étalonnage disputée, et seulement pendant la fenêtre des transferts. Traversez les mois de fermeture et aucune nouvelle offre n'arrivera, quel que soit le nombre d'équipes qui vous observent. [[The-Clock-And-The-Calendar]] traite de l'année ; [[The-Driver-Market]] de la fenêtre ; [[The-Calibration-Race]] de la première course.
+Les offres de contrat et les messages d'approche ont deux conditions de plus : ils ne s'écrivent qu'une fois votre course d'étalonnage disputée, et seulement pendant la fenêtre des transferts. Traversez les mois de fermeture et aucune nouvelle offre n'arrivera, quel que soit le nombre d'équipes qui vous observent. [L'horloge et le calendrier](FR-The-Clock-And-The-Calendar) traite de l'année ; [Le marché des pilotes](FR-The-Driver-Market) de la fenêtre ; [La course de calibration](FR-The-Calibration-Race) de la première course.
 
 Votre premier message est déjà là au démarrage de la carrière : votre manager, Atenea Montero, se présente sous l'objet **So this is real**. Ensuite, elle vous écrit une fois par an pour votre anniversaire, la première fois que vous possédez une voiture d'une série d'époque et que **Memories** s'ouvre à vous, à chaque étape marquante, et à la clôture comme à l'ouverture de chaque saison.
 
@@ -46,7 +46,7 @@ Quatre formes se présentent, et l'objet permet de les distinguer.
 - **{team} wants to sign you** — une offre concurrente, qui arrive en même temps que votre reconduction au changement d'année. Mêmes boutons, et signer l'une ferme l'autre.
 - **We are watching you: {series}** — un message d'approche, sans le moindre bouton. Rien n'est encore sur la table. Le seul contrôle est **View in Market**, qui vous emmène dans **Paddock** → **OPPORTUNITIES**.
 
-Une offre portant **Requires tryout** n'affiche que **Decline**. Il n'y a rien à accepter tant que vous n'avez pas passé l'essai ; lancez-le depuis l'offre elle-même. Voir [[Tryouts]].
+Une offre portant **Requires tryout** n'affiche que **Decline**. Il n'y a rien à accepter tant que vous n'avez pas passé l'essai ; lancez-le depuis l'offre elle-même. Voir [La course d'essai](FR-Tryouts).
 
 Une pastille sous le message, **4 weeks to reply**, décompte ce qu'il reste. Elle apparaît sur les offres négociables et sur les invitations. Une offre expire quatre semaines après son arrivée, que la pastille y figure ou non.
 
@@ -72,7 +72,7 @@ Un fil est une entrée de la liste, marquée **NEGO** et portant le nombre de me
 
 Vos propres bulles sont reconstruites à partir de la négociation en cours plutôt que stockées comme du courrier : quand un fil se termine, elles partent avec lui. Les messages de l'équipe, eux, restent : **Counter-offer**, **We moved for you**, **We need an answer**, **Final offer**, **Agreement reached**, **Offer withdrawn**, **Seat filled**, **Reservation lapsed**. Au changement d'année, tous les fils ouverts se ferment et vous recevez **Season turnover: {series}**.
 
-Si la négociation derrière un fil n'existe plus, le fil reste lisible mais **Open negotiation** disparaît. C'est l'état de fin correct, pas un bouton cassé. [[Negotiating]] traite de la table elle-même.
+Si la négociation derrière un fil n'existe plus, le fil reste lisible mais **Open negotiation** disparaît. C'est l'état de fin correct, pas un bouton cassé. [Négocier](FR-Negotiating) traite de la table elle-même.
 
 ## Les interviews de presse
 
@@ -90,7 +90,7 @@ Chaque ton produit un effet différent, et aucun n'est sans conséquence.
 
 Après votre réponse, le journaliste vous renvoie l'article qu'il a rendu, et cette ligne remplace les boutons.
 
-**Où observer l'effet.** Répondre fait bouger vos points de réputation — le chiffre affiché dans **Paddock** → **OPPORTUNITIES**, sous **REPUTATION**, et la carte **REP** sur **Results**. Cela ne fait *pas* bouger le nombre à quatre chiffres du coin supérieur droit de l'application. Ce coin est étiqueté **REP**, mais le nombre en dessous est votre **Rating**, pas vos points de réputation. L'étiquette est mal placée et elle sera corrigée ; en attendant, lisez ce coin comme votre **Rating** et attendez-vous à ce qu'il ne bouge pas après une interview. [[Glossary]] sépare les deux nombres.
+**Où observer l'effet.** Répondre fait bouger vos points de réputation — le chiffre affiché dans **Paddock** → **OPPORTUNITIES**, sous **REPUTATION**, et la carte **REP** sur **Results**. Cela ne fait *pas* bouger le nombre à quatre chiffres du coin supérieur droit de l'application. Ce coin est étiqueté **REP**, mais le nombre en dessous est votre **Rating**, pas vos points de réputation. L'étiquette est mal placée et elle sera corrigée ; en attendant, lisez ce coin comme votre **Rating** et attendez-vous à ce qu'il ne bouge pas après une interview. [Glossaire](FR-Glossary) sépare les deux nombres.
 
 La chaleur ou la froideur se voit plus tard : sous forme de **RELATIONSHIP** sur la carte d'offre de cette équipe, et, quand vous avez asticoté le même rival assez souvent, sous forme de bête noire en rouge sur **Profile**.
 
@@ -102,7 +102,7 @@ Objet **You're invited: {title}**, de la part de **Zero to Apex Events**, avec l
 
 Il n'y a délibérément pas de bouton d'acceptation. S'engager dans un événement, c'est choisir une classe et une voiture, et cela se passe sur l'écran de préparation, pas dans un courrier. **Ignore** ferme simplement l'invitation et emporte **Open event** avec elle.
 
-La pastille de compte à rebours est ici la fenêtre propre à l'événement, pas un délai de réponse. Quand la fenêtre se referme, l'invitation se ferme d'elle-même. Voir [[Special-Events]].
+La pastille de compte à rebours est ici la fenêtre propre à l'événement, pas un délai de réponse. Quand la fenêtre se referme, l'invitation se ferme d'elle-même. Voir [Les événements spéciaux](FR-Special-Events).
 
 ### Une manche dans la voiture d'un autre
 
@@ -110,7 +110,7 @@ Objet **A seat for one round: {track}**, écrit par un directeur d'équipe dont 
 
 Ces invitations sont rares, et elles n'arrivent jamais pour une manche à quelques jours près ni pour une date que votre propre calendrier occupe déjà. Une seule est active à la fois.
 
-**Decline** y met fin et libère la place pour une autre semaine. **Accept the offer** répond *The car is yours for the round* — la voiture est à vous pour la manche — et, à partir de là, le même message porte **Take the drive**, qui construit la course. Vous pouvez le presser n'importe quel jour entre l'acceptation et le jour de la manche ; vous n'êtes pas obligé de poser l'horloge sur la date. Le cachet est versé quand vous terminez la course, quel que soit le résultat, et une arrivée dans la première moitié laisse une bonne impression à l'équipe que vous avez dépannée. [[Money]] indique où cela apparaît.
+**Decline** y met fin et libère la place pour une autre semaine. **Accept the offer** répond *The car is yours for the round* — la voiture est à vous pour la manche — et, à partir de là, le même message porte **Take the drive**, qui construit la course. Vous pouvez le presser n'importe quel jour entre l'acceptation et le jour de la manche ; vous n'êtes pas obligé de poser l'horloge sur la date. Le cachet est versé quand vous terminez la course, quel que soit le résultat, et une arrivée dans la première moitié laisse une bonne impression à l'équipe que vous avez dépannée. [L'argent](FR-Money) indique où cela apparaît.
 
 ## Le badge, et ce que la boîte conserve
 
@@ -138,16 +138,16 @@ La boîte conserve environ soixante messages, avec une limite par type pour qu'a
 
 ## Voir aussi
 
-- [[The-Driver-Market]]
-- [[Negotiating]]
-- [[Contracts]]
-- [[Tryouts]]
-- [[Special-Events]]
-- [[Season-Rollover]]
-- [[Glossary]]
-- [[Hub]]
-- [[Money]]
-- [[The-Clock-And-The-Calendar]]
+- [Le marché des pilotes](FR-The-Driver-Market)
+- [Négocier](FR-Negotiating)
+- [Contrats](FR-Contracts)
+- [La course d'essai](FR-Tryouts)
+- [Les événements spéciaux](FR-Special-Events)
+- [Le changement de saison](FR-Season-Rollover)
+- [Glossaire](FR-Glossary)
+- [Le Hub](FR-Hub)
+- [L'argent](FR-Money)
+- [L'horloge et le calendrier](FR-The-Clock-And-The-Calendar)
 
 ---
 

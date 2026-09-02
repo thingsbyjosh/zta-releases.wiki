@@ -139,19 +139,19 @@ I round che a quel punto ti lasci alle spalle finiscono comunque nella tabella d
 
 ## Vedi anche
 
-- [[The-Driver-Market]]
-- [[Negotiating]]
-- [[Paddock]]
-- [[Offers]]
-- [[Season-Rollover]]
-- [[Money]]
-- [[The-Clock-And-The-Calendar]]
-- [[The-Ladder-And-Series-Access]]
-- [[Superlicenses]]
-- [[Tryouts]]
-- [[Garage]]
-- [[Skins]]
-- [[Glossary]]
+- [Il mercato piloti](IT-The-Driver-Market)
+- [Trattare](IT-Negotiating)
+- [Paddock](IT-Paddock)
+- [Le offerte](IT-Offers)
+- [Il cambio di stagione](IT-Season-Rollover)
+- [Soldi](IT-Money)
+- [L'orologio e il calendario](IT-The-Clock-And-The-Calendar)
+- [La scala e l'accesso alle serie](IT-The-Ladder-And-Series-Access)
+- [Superlicenze](IT-Superlicenses)
+- [I provini](IT-Tryouts)
+- [Garage](IT-Garage)
+- [Skins](IT-Skins)
+- [Glossario](IT-Glossary)
 
 ---
 

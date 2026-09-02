@@ -139,19 +139,19 @@ Läufe, die du danach liegen lässt, gehen weiterhin als Fernbleiben in die Meis
 
 ## Siehe auch
 
-- [[The-Driver-Market]]
-- [[Negotiating]]
-- [[Paddock]]
-- [[Offers]]
-- [[Season-Rollover]]
-- [[Money]]
-- [[The-Clock-And-The-Calendar]]
-- [[The-Ladder-And-Series-Access]]
-- [[Superlicenses]]
-- [[Tryouts]]
-- [[Garage]]
-- [[Skins]]
-- [[Glossary]]
+- [Der Fahrermarkt](DE-The-Driver-Market)
+- [Verhandeln](DE-Negotiating)
+- [Paddock](DE-Paddock)
+- [Angebote](DE-Offers)
+- [Der Jahreswechsel](DE-Season-Rollover)
+- [Geld](DE-Money)
+- [Die Uhr und der Kalender](DE-The-Clock-And-The-Calendar)
+- [Die Leiter und der Zugang zu den Serien](DE-The-Ladder-And-Series-Access)
+- [Superlizenzen](DE-Superlicenses)
+- [Tryouts](DE-Tryouts)
+- [Garage](DE-Garage)
+- [Skins](DE-Skins)
+- [Glossar](DE-Glossary)
 
 ---
 

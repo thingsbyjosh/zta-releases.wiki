@@ -12,7 +12,7 @@ Il numero grande è il tuo rating. Sotto, un'etichetta nomina la fascia: **Unran
 
 Accanto al numero, una cifra verde con la freccia in su o una rossa con la freccia in giù dice che cosa ha fatto al tuo rating l'ultima gara. C'è solo quando qualcosa si è mosso. Quella cifra non viene salvata insieme alla carriera: riavvia, o passa a un altro profilo pilota in **Settings** (le impostazioni), e il numero resta lì da solo fino alla gara successiva. **Hub** mostra la stessa freccia nel suo pannello **Rating** e la perde nello stesso momento.
 
-Il pannello stampa sotto la sua definizione: **Your sporting level (ELO): it rises when you beat rivals and falls when they beat you. Teams look at it when offering seats, and it sets your world rank.** Cioè: è il tuo livello sportivo, sale quando batti i rivali e scende quando ti battono, le squadre lo guardano quando offrono un volante, e da lì esce la tua posizione mondiale. In [[Glossary]] trovi che cosa lo muove.
+Il pannello stampa sotto la sua definizione: **Your sporting level (ELO): it rises when you beat rivals and falls when they beat you. Teams look at it when offering seats, and it sets your world rank.** Cioè: è il tuo livello sportivo, sale quando batti i rivali e scende quando ti battono, le squadre lo guardano quando offrono un volante, e da lì esce la tua posizione mondiale. In [Glossario](IT-Glossary) trovi che cosa lo muove.
 
 All'estrema destra del pannello, un grande **#12** sopra **WORLD RANK**. È la tua posizione nell'intero mondo attivo, e resta globale qualunque cosa tu imposti nel filtro del pannello della classifica.
 
@@ -91,7 +91,7 @@ Ognuna delle due strade basta da sola. Una riga che mostra solo **BY SEASON RESU
 
 Ogni riga in sospeso finisce con **Until earned: its calendar rounds stay locked and its market offers stay held.** — finché non la ottieni, le sue tappe restano chiuse e le sue offerte di mercato restano ferme. È la stessa regola che incontri in **Race**, dove le tappe chiuse dicono **Requires superlicense**, e in **Paddock**, dove la firma viene rifiutata con **You need this championship's superlicense first**.
 
-Il pannello sparisce del tutto quando l'app non riesce a farsi dare l'elenco dal mod, cosa che succede quando i due non sono alla stessa versione. Il resto lo trovi in [[Superlicenses]].
+Il pannello sparisce del tutto quando l'app non riesce a farsi dare l'elenco dal mod, cosa che succede quando i due non sono alla stessa versione. Il resto lo trovi in [Superlicenze](IT-Superlicenses).
 
 ## WORLD RANK
 
@@ -109,7 +109,7 @@ Il menu a tendina filtra la tabella per serie. **All series** è il valore prede
 
 - **«L'angolo dice REP ma quello è chiaramente il mio ELO»** - infatti lo è. L'etichetta è sbagliata e verrà corretta. Questa schermata mostra lo stesso numero nell'esagono e lo chiama **ELO** nella riga sotto. I tuoi punti di reputazione stanno in **Market**, nel pannello **REPUTATION**.
 - **«Accanto al mio rating non c'è nessuna freccia»** - la freccia è l'effetto dell'ultima gara. Non viene salvata, quindi dopo un riavvio o un cambio di profilo sparisce fino alla gara successiva. Ed è nascosta anche quando la gara non ha mosso di niente il tuo rating.
-- **«Il mio esagono dice Established e anche l'etichetta su Hub dice Established»** - sono due scale diverse che riusano la stessa parola. L'esagono è la fascia del rating; l'etichetta con la stella su **Hub** è la fascia di reputazione. [[Glossary]] le separa.
+- **«Il mio esagono dice Established e anche l'etichetta su Hub dice Established»** - sono due scale diverse che riusano la stessa parola. L'esagono è la fascia del rating; l'etichetta con la stella su **Hub** è la fascia di reputazione. [Glossario](IT-Glossary) le separa.
 - **«RACES dice 3 e io ho vinto dodici volte»** - **RACES** conta solo questa stagione e si azzera al cambio d'anno. **WINS**, **PODIUMS** e **TITLES** valgono per l'intera carriera. Il conteggio delle gare di tutta la vita è la cifra **RACES** sulla tua scheda pilota su **Hub**.
 - **«Gli XP qui non sono gli XP di Hub»** - è un numero diverso e non è il tuo avanzamento sulla scala. Guarda la barra nel pannello **Rating** su **Hub**, o il pannello **Next tier** su **Results**.
 - **«Il mio career arc ha meno punti del mio elenco in Times»** - una gara diventa un punto solo se alla chiusura è stato registrato un rating. Le gare più vecchie, e quelle in cui l'app non è riuscita a collocarti, restano fuori invece di essere disegnate a zero.
@@ -122,21 +122,21 @@ Il menu a tendina filtra la tabella per serie. **All series** è il valore prede
 - **«Un pilota contro cui ho corso non è in classifica»** - il tabellone tiene solo i piloti con un volante quest'anno in una serie moderna, vivi e non ritirati. I piloti delle epoche storiche non ci compaiono mai.
 - **«La posizione nel pannello dell'esagono non coincide con la mia riga nella tabella filtrata»** - non deve coincidere. Il **#** del pannello del rating è la tua posizione globale; il filtro cambia solo la tabella.
 - **«Non c'è nessun pulsante View all»** - lo spezzone sta già mostrando tutto quello che c'è per quel filtro.
-- **«Il pannello Superlicenses non c'è»** - l'app non è riuscita a farsi dare l'elenco dal mod. Controlla che app e mod siano alla stessa versione; vedi [[Updating-And-Uninstalling]].
+- **«Il pannello Superlicenses non c'è»** - l'app non è riuscita a farsi dare l'elenco dal mod. Controlla che app e mod siano alla stessa versione; vedi [Aggiornare e disinstallare](IT-Updating-And-Uninstalling).
 - **«La schermata dice No active career yet.»** - non è caricato nessun salvataggio. Apri **Settings** e guarda quale profilo pilota è attivo. Se invece dice **Loading…**, sta ancora aspettando che il mod risponda.
 
 ## Vedi anche
 
-- [[Glossary]]
-- [[Hub]]
-- [[Reading-Your-Results]]
-- [[Times]]
-- [[Superlicenses]]
-- [[The-Ladder-And-Series-Access]]
-- [[Rivals-And-Grids]]
-- [[The-Living-World]]
-- [[The-Driver-Market]]
-- [[Season-Rollover]]
+- [Glossario](IT-Glossary)
+- [Hub](IT-Hub)
+- [Leggere i tuoi risultati](IT-Reading-Your-Results)
+- [Tempi di gara](IT-Times)
+- [Superlicenze](IT-Superlicenses)
+- [La scala e l'accesso alle serie](IT-The-Ladder-And-Series-Access)
+- [Rivali e griglie](IT-Rivals-And-Grids)
+- [Il mondo vivo](IT-The-Living-World)
+- [Il mercato piloti](IT-The-Driver-Market)
+- [Il cambio di stagione](IT-Season-Rollover)
 
 ---
 

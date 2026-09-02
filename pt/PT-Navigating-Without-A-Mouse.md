@@ -98,13 +98,13 @@ Existe um momento em que você não deve trocar de janela na mão. Enquanto o av
 
 ## Veja também
 
-- [[Playing-In-VR]]
-- [[VR-Troubleshooting]]
-- [[Settings]]
-- [[Required-AMS2-Settings]]
-- [[Linking-With-AMS2]]
-- [[Reading-Your-Results]]
-- [[Troubleshooting]]
+- [Jogando em VR](PT-Playing-In-VR)
+- [Resolvendo problemas em VR](PT-VR-Troubleshooting)
+- [Settings](PT-Settings)
+- [Ajustes obrigatórios no AMS2](PT-Required-AMS2-Settings)
+- [Conectar com o AMS2](PT-Linking-With-AMS2)
+- [Como ler os seus resultados](PT-Reading-Your-Results)
+- [Resolvendo problemas](PT-Troubleshooting)
 
 ---
 

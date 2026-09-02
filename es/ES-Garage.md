@@ -8,7 +8,7 @@ La estantería: todos los coches que has comprado, en la pintura con la que los 
 
 A la derecha hay dos cosas. Tu rango de reputación, uno de **Desconocido**, **Promesa**, **Conocido**, **Consolidado**, **Estrella** o **Leyenda**, con un punto de color. Y tu saldo en una píldora, el mismo número que la barra superior lleva en todas las pantallas.
 
-Por encima de todo eso, en la esquina de la app, está tu nombre con la etiqueta **REP** y un número de cuatro cifras. **Ese número es tu Rating, no tus puntos de reputación.** Son dos cosas distintas que se mueven por motivos distintos, la etiqueta está en el sitio equivocado y se corregirá. Tus puntos de reputación son la cifra pequeña de **Mercado**, bajo **REPUTACIÓN**, y son de donde sale el distintivo de rango de esta pantalla. [[Glossary]] separa las dos como es debido.
+Por encima de todo eso, en la esquina de la app, está tu nombre con la etiqueta **REP** y un número de cuatro cifras. **Ese número es tu Rating, no tus puntos de reputación.** Son dos cosas distintas que se mueven por motivos distintos, la etiqueta está en el sitio equivocado y se corregirá. Tus puntos de reputación son la cifra pequeña de **Mercado**, bajo **REPUTACIÓN**, y son de donde sale el distintivo de rango de esta pantalla. [Glosario](ES-Glossary) separa las dos como es debido.
 
 Mientras la pantalla carga, dice **Cargando…**. Si no consigue cargar, o si todavía no tienes nada, verás **Necesitas un coche de esta clase**; en un garaje vacío ese mensaje es la manera que tiene la app de decir que la estantería está pelada.
 
@@ -31,15 +31,15 @@ Dos cosas que parecen propiedad y no lo son:
 - **Alquilar.** Un alquiler dura una carrera y no deja nada detrás.
 - **El coche del equipo.** Bajo contrato, el equipo te presta la máquina. Nunca aparece aquí; lo que aparece es el distintivo **Coche fijado por el equipo** en la tira del contrato.
 
-Un coche llega gratis. Termina tu tercera carrera y aterriza aquí un F1 de 1967, como regalo de bienvenida de [[Memories]].
+Un coche llega gratis. Termina tu tercera carrera y aterriza aquí un F1 de 1967, como regalo de bienvenida de [Recuerdos](ES-Memories).
 
-Cada pareja de coche y pintura es algo aparte que posees, así que comprar el mismo modelo con una segunda librea te da una segunda carta con el mismo nombre y otra foto. No es un duplicado. También es la razón por la que un coche que juras que tienes puede pedirte que lo compres otra vez en la pantalla de precarrera: la pintura que hay ahí en pantalla no es la de tu estantería. [[Skins-And-Liveries]] cubre el emparejamiento a fondo.
+Cada pareja de coche y pintura es algo aparte que posees, así que comprar el mismo modelo con una segunda librea te da una segunda carta con el mismo nombre y otra foto. No es un duplicado. También es la razón por la que un coche que juras que tienes puede pedirte que lo compres otra vez en la pantalla de precarrera: la pintura que hay ahí en pantalla no es la de tu estantería. [Libreas y packs de skins](ES-Skins-And-Liveries) cubre el emparejamiento a fondo.
 
 ## No se puede vender un coche
 
 Aquí no hay acción de vender, y tampoco la hay en ningún otro sitio. El **◆ Coleccionable** de todas las cartas es la app diciéndotelo: lo que compras te lo quedas para el resto de la carrera profesional.
 
-El dinero que metes en un coche se queda en el coche. Eso importa sobre todo en lo alto de la lista de precios, donde un coche puede costar más que varias temporadas de premios y nunca va a devolver su propio precio: lo compras tanto para la colección como para correr. Cuando tengas dudas, alquila: el panel de precarrera pone el alquiler y el precio de compra uno al lado del otro, y alquilar te compromete a una tarde en vez de a toda la carrera profesional. [[Money]] hace bien esa comparación.
+El dinero que metes en un coche se queda en el coche. Eso importa sobre todo en lo alto de la lista de precios, donde un coche puede costar más que varias temporadas de premios y nunca va a devolver su propio precio: lo compras tanto para la colección como para correr. Cuando tengas dudas, alquila: el panel de precarrera pone el alquiler y el precio de compra uno al lado del otro, y alquilar te compromete a una tarde en vez de a toda la carrera profesional. [Dinero](ES-Money) hace bien esa comparación.
 
 Lo único que puedes vender es una carta de patrocinio, en **Sponsors**, en **Vender por**.
 
@@ -60,7 +60,7 @@ Bajo las celdas, **Tipo** nombra el acuerdo —uno de **Autofinanciado**, **Pago
 
 Detrás pueden ir dos distintivos. **◈ Coche fijado por el equipo** significa que la máquina no la eliges tú, y nombra el coche. **✉ Renovación sobre la mesa** significa que el equipo ya ha dejado una prórroga en tus **Correos**: ve a leerla, porque no se firma sola.
 
-La tira muestra un contrato, el primero de los tuyos. Si tienes varios, **Paddock** → **MIS CONTRATOS** es la lista completa y la fuente fiable de lo que vas a correr después. Sin ningún contrato la tira sencillamente no se dibuja: eres piloto privado, eliges tu coche y tu pintura de esta estantería y lo pagas todo. [[Contracts]] repasa los seis tipos.
+La tira muestra un contrato, el primero de los tuyos. Si tienes varios, **Paddock** → **MIS CONTRATOS** es la lista completa y la fuente fiable de lo que vas a correr después. Sin ningún contrato la tira sencillamente no se dibuja: eres piloto privado, eliges tu coche y tu pintura de esta estantería y lo pagas todo. [Contratos](ES-Contracts) repasa los seis tipos.
 
 Un correo de **Correos** avisándote sobre tus finanzas lleva un botón **Ver garaje**, que te deja aquí.
 
@@ -70,7 +70,7 @@ Antes de que Automobilista 2 se haya ejecutado una sola vez junto a la app, la a
 
 No lo ha hecho. La propiedad vive en tu partida y no se toca. No se vende, no se reembolsa y no se olvida nada, y cuando el contenido vuelve, el coche está otra vez en la estantería, con la misma librea.
 
-**Ajustes** → **Contenido y DLC** → **Gestionar** es la pantalla que dice por qué. Hay tres respuestas: el pack dice **No detectado**, así que el juego no está listando ese contenido; la fila lleva **No está en tu cuenta de Steam**, así que los archivos están en tu disco pero la compra no está en tu cuenta; o pusiste ese pack en **Desactivado** tú mismo. [[DLC-And-Missing-Content]] repasa las tres.
+**Ajustes** → **Contenido y DLC** → **Gestionar** es la pantalla que dice por qué. Hay tres respuestas: el pack dice **No detectado**, así que el juego no está listando ese contenido; la fila lleva **No está en tu cuenta de Steam**, así que los archivos están en tu disco pero la compra no está en tu cuenta; o pusiste ese pack en **Desactivado** tú mismo. [DLC y contenido que falta](ES-DLC-And-Missing-Content) repasa las tres.
 
 El mismo filtro se aplica en la pantalla de precarrera, así que un coche que falta aquí también falta en **TU GARAJE** de allí. Un coche que está en esta estantería pero no en esa lista es otra cosa: la lista de precarrera solo muestra coches de la clase para la que se corre la ronda.
 
@@ -86,20 +86,20 @@ El mismo filtro se aplica en la pantalla de precarrera, así que un coche que fa
 - **«La carta muestra un guion en lugar de una clase»** - la app no tiene nombre visible para esa clase. El coche, su foto y sus datos no se ven afectados.
 - **«Dice Necesitas un coche de esta clase y tengo coches»** - ese mensaje hace también de estado vacío. Si aparece con coches que sabes que tienes, es que los ha filtrado la comprobación de contenido de más arriba.
 - **«La foto no es la pintura que compré»** - cuando la app no tiene imagen de esa pintura exacta, muestra el mismo coche con otra librea. Lo que sale a pista sigue siendo la pintura que tienes.
-- **«¿Un coche en la estantería me está costando algo?»** - no. Un coche se cobra en las carreras a las que lo llevas y en ningún otro sitio. Si entre carreras se va dinero, no sale de aquí; véase [[Money]].
+- **«¿Un coche en la estantería me está costando algo?»** - no. Un coche se cobra en las carreras a las que lo llevas y en ningún otro sitio. Si entre carreras se va dinero, no sale de aquí; véase [Dinero](ES-Money).
 
 ## Véase también
 
-- [[Pre-Race]]
-- [[Money]]
-- [[Contracts]]
-- [[Skins-And-Liveries]]
-- [[Skins]]
-- [[Memories]]
-- [[DLC-And-Missing-Content]]
-- [[Sponsor-Cards]]
-- [[Paddock]]
-- [[Glossary]]
+- [La pantalla de precarrera](ES-Pre-Race)
+- [Dinero](ES-Money)
+- [Contratos](ES-Contracts)
+- [Libreas y packs de skins](ES-Skins-And-Liveries)
+- [Skins](ES-Skins)
+- [Recuerdos](ES-Memories)
+- [DLC y contenido que falta](ES-DLC-And-Missing-Content)
+- [Cartas de sponsor](ES-Sponsor-Cards)
+- [Paddock](ES-Paddock)
+- [Glosario](ES-Glossary)
 
 ---
 

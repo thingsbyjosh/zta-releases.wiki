@@ -30,7 +30,7 @@ Una scheda accesa non è la promessa che tu possa andare a correrla. È **Race**
 - **Requires superlicense**. Al campionato serve un permesso che non hai ancora ottenuto. Quel fregio è cliccabile e ti porta al **SUPERLICENSE TEST** che lo apre.
 - **Requires DLC**, con il nome del pacchetto dopo. Non possiedi il contenuto su cui gira quel round.
 
-Le categorie storiche funzionano al contrario. Un campionato precedente al 2000 ignora del tutto il tuo livello e ti chiede invece di possedere una delle sue vetture — l'acquisto si fa in [[Memories]].
+Le categorie storiche funzionano al contrario. Un campionato precedente al 2000 ignora del tutto il tuo livello e ti chiede invece di possedere una delle sue vetture — l'acquisto si fa in [Memories](IT-Memories).
 
 Il vincolo DLC va tenuto distinto dall'etichetta sulla scheda. L'etichetta **DLC** su una scheda della Tree significa *questa categoria è contenuto a pagamento*. Non verifica mai se lo possiedi, quindi resta lì in ogni caso. Per sapere che cosa hai davvero, apri **Settings** → **Content & DLC** → **Manage**: ogni pacchetto è elencato come **Detected** o **Not detected**.
 
@@ -60,7 +60,7 @@ Anche i nomi differiscono per lo stesso motivo. Una scheda dice **Stock USA Gen 
 
 Accanto c'è un fregio etichettato **RATING TIER**, con un punto colorato e uno di sei nomi: **Unknown**, **Prospect**, **Known**, **Established**, **Star**, **Legend**. Quei sei nomi sono le fasce di reputazione — le stesse dell'etichetta con la ★ nell'**Hub** e del nome di fascia grande in **Market**. Quindi il fregio segue i tuoi punti reputazione, qualunque cosa dica l'etichetta.
 
-La barra in alto porta l'immagine speculare dello stesso errore. Sotto al tuo nome l'app stampa **REP** e un numero di quattro cifre, e **quel numero è il tuo Rating, non i tuoi punti reputazione**. Il Rating è il tuo livello sportivo e parte da 1250; la reputazione è la considerazione pubblica, si conta in punti e parte da 0. Si muovono per motivi diversi e non sono intercambiabili. Entrambe le etichette stanno sul numero sbagliato, e quella del **REP** verrà corretta. Fino ad allora, leggi l'angolo come il tuo Rating e questo fregio come la tua fascia di reputazione. [[Glossary]] separa i due numeri per esteso.
+La barra in alto porta l'immagine speculare dello stesso errore. Sotto al tuo nome l'app stampa **REP** e un numero di quattro cifre, e **quel numero è il tuo Rating, non i tuoi punti reputazione**. Il Rating è il tuo livello sportivo e parte da 1250; la reputazione è la considerazione pubblica, si conta in punti e parte da 0. Si muovono per motivi diversi e non sono intercambiabili. Entrambe le etichette stanno sul numero sbagliato, e quella del **REP** verrà corretta. Fino ad allora, leggi l'angolo come il tuo Rating e questo fregio come la tua fascia di reputazione. [Glossario](IT-Glossary) separa i due numeri per esteso.
 
 ## Se qualcosa non torna
 
@@ -77,13 +77,13 @@ La barra in alto porta l'immagine speculare dello stesso errore. Sotto al tuo no
 
 ## Vedi anche
 
-- [[The-Ladder-And-Series-Access]]
-- [[Race]]
-- [[Championships]]
-- [[Superlicenses]]
-- [[DLC-And-Missing-Content]]
-- [[Memories]]
-- [[Glossary]]
+- [La scala e l'accesso alle serie](IT-The-Ladder-And-Series-Access)
+- [Race](IT-Race)
+- [Championships](IT-Championships)
+- [Superlicenze](IT-Superlicenses)
+- [DLC e contenuti mancanti](IT-DLC-And-Missing-Content)
+- [Memories](IT-Memories)
+- [Glossario](IT-Glossary)
 
 ---
 

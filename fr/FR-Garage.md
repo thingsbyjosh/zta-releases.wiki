@@ -8,7 +8,7 @@ L'étagère : toutes les voitures que vous avez achetées, dans la peinture où 
 
 À droite figurent deux choses. Votre palier de réputation, parmi **Unknown**, **Prospect**, **Known**, **Established**, **Star** ou **Legend**, avec un point coloré. Et votre solde sous forme de pastille, le même nombre que la barre supérieure affiche sur tous les écrans.
 
-Au-dessus de tout cela, dans le coin de l'application, votre nom avec l'étiquette **REP** et un nombre à quatre chiffres. **Ce nombre est votre Rating, pas vos points de réputation.** Ce sont deux choses différentes qui bougent pour des raisons différentes, l'étiquette est mal placée, et elle sera corrigée. Vos points de réputation sont le petit chiffre affiché dans **Market**, sous **REPUTATION** — et c'est de là que vient la pastille de palier de cet écran. [[Glossary]] sépare les deux comme il faut.
+Au-dessus de tout cela, dans le coin de l'application, votre nom avec l'étiquette **REP** et un nombre à quatre chiffres. **Ce nombre est votre Rating, pas vos points de réputation.** Ce sont deux choses différentes qui bougent pour des raisons différentes, l'étiquette est mal placée, et elle sera corrigée. Vos points de réputation sont le petit chiffre affiché dans **Market**, sous **REPUTATION** — et c'est de là que vient la pastille de palier de cet écran. [Glossaire](FR-Glossary) sépare les deux comme il faut.
 
 Pendant le chargement, l'écran affiche **Loading…**. S'il ne peut pas charger du tout, ou si vous ne possédez encore rien, vous obtenez **You need a car in this class** — sur un garage vide, ce message est simplement la façon qu'a l'application de dire que l'étagère est nue.
 
@@ -31,15 +31,15 @@ Deux choses ressemblent à de la propriété sans en être :
 - **La location.** Une location dure une course et ne laisse rien derrière elle.
 - **Une voiture d'équipe.** Sous contrat, l'équipe vous prête la machine. Elle n'apparaît jamais ici ; ce qui apparaît, c'est la pastille **Car fixed by team** sur le bandeau de contrat.
 
-Une voiture arrive gratuitement. Terminez votre troisième course et une F1 1967 atterrit ici, en cadeau d'ouverture de [[Memories]].
+Une voiture arrive gratuitement. Terminez votre troisième course et une F1 1967 atterrit ici, en cadeau d'ouverture de [**Memories**](FR-Memories).
 
-Chaque couple voiture + peinture est un bien distinct : acheter le même modèle dans une seconde livrée vous donne donc une seconde carte, avec le même nom et une autre photo. Ce n'est pas un doublon. C'est aussi pour cela qu'une voiture que vous êtes certain de posséder peut vous demander de l'acheter à nouveau sur l'écran de préparation : la peinture affichée là-bas n'est pas celle qui est sur votre étagère. [[Skins-And-Liveries]] traite ce couple en détail.
+Chaque couple voiture + peinture est un bien distinct : acheter le même modèle dans une seconde livrée vous donne donc une seconde carte, avec le même nom et une autre photo. Ce n'est pas un doublon. C'est aussi pour cela qu'une voiture que vous êtes certain de posséder peut vous demander de l'acheter à nouveau sur l'écran de préparation : la peinture affichée là-bas n'est pas celle qui est sur votre étagère. [Les livrées et les packs de skins](FR-Skins-And-Liveries) traite ce couple en détail.
 
 ## On ne peut pas vendre une voiture
 
 Il n'y a pas d'action de vente ici, et il n'y en a nulle part ailleurs. Le **◆ Collectible** de chaque carte est la façon qu'a l'application de vous le dire : ce que vous achetez, vous le gardez pour le reste de la carrière.
 
-L'argent qui part dans une voiture reste dans la voiture. Cela compte surtout en haut de la grille tarifaire, où une voiture peut coûter plus que plusieurs saisons de gains et ne rentrera jamais dans ses frais — on l'achète pour la collection autant que pour la course. Dans le doute, louez : le panneau de préparation met le tarif de location et le prix d'achat côte à côte, et louer vous engage pour un après-midi au lieu de toute la carrière. [[Money]] fait cette comparaison sérieusement.
+L'argent qui part dans une voiture reste dans la voiture. Cela compte surtout en haut de la grille tarifaire, où une voiture peut coûter plus que plusieurs saisons de gains et ne rentrera jamais dans ses frais — on l'achète pour la collection autant que pour la course. Dans le doute, louez : le panneau de préparation met le tarif de location et le prix d'achat côte à côte, et louer vous engage pour un après-midi au lieu de toute la carrière. [L'argent](FR-Money) fait cette comparaison sérieusement.
 
 La seule chose que vous puissiez vendre est une carte de sponsor, dans **Sponsors**, via **Sell for**.
 
@@ -60,7 +60,7 @@ Sous les cases, **Type** nomme l'accord — parmi **Self-funded**, **Pay-per-eve
 
 Deux pastilles peuvent suivre. **◈ Car fixed by team** signifie que la machine n'est pas votre choix, et elle la nomme. **✉ Renewal on the table** signifie que l'équipe a déjà déposé une prolongation dans votre **Inbox** — allez la lire, car elle ne se signe pas toute seule.
 
-Le bandeau n'affiche qu'un contrat, le premier des vôtres. Si vous en détenez plusieurs, **Paddock** → **MY CONTRACTS** en donne la liste complète, et c'est là qu'il faut regarder pour savoir ce que vous courez ensuite. Sans aucun contrat, le bandeau n'est simplement pas dessiné : vous êtes pilote indépendant, vous choisissez votre voiture et votre peinture sur cette étagère, et vous payez tout. [[Contracts]] passe en revue les six types.
+Le bandeau n'affiche qu'un contrat, le premier des vôtres. Si vous en détenez plusieurs, **Paddock** → **MY CONTRACTS** en donne la liste complète, et c'est là qu'il faut regarder pour savoir ce que vous courez ensuite. Sans aucun contrat, le bandeau n'est simplement pas dessiné : vous êtes pilote indépendant, vous choisissez votre voiture et votre peinture sur cette étagère, et vous payez tout. [Contrats](FR-Contracts) passe en revue les six types.
 
 Un courrier dans **Inbox** vous alertant sur vos finances porte un bouton **View garage**, qui vous dépose ici.
 
@@ -70,7 +70,7 @@ Tant qu'Automobilista 2 n'a pas tourné une fois aux côtés de l'application, c
 
 Ce n'est pas le cas. La propriété vit dans votre sauvegarde de carrière et n'est pas touchée. Rien n'est vendu, remboursé ni oublié, et quand le contenu revient, la voiture est de nouveau sur l'étagère, dans la même livrée.
 
-**Settings** → **Content & DLC** → **Manage** est l'écran qui dit pourquoi. Il y a trois réponses : le pack affiche **Not detected**, donc le jeu ne liste pas ce contenu ; la ligne porte **Not in your Steam account**, donc les fichiers sont sur votre disque mais l'achat n'est pas sur votre compte ; ou bien vous avez vous-même mis ce pack sur **Off**. [[DLC-And-Missing-Content]] traite les trois cas.
+**Settings** → **Content & DLC** → **Manage** est l'écran qui dit pourquoi. Il y a trois réponses : le pack affiche **Not detected**, donc le jeu ne liste pas ce contenu ; la ligne porte **Not in your Steam account**, donc les fichiers sont sur votre disque mais l'achat n'est pas sur votre compte ; ou bien vous avez vous-même mis ce pack sur **Off**. [Les DLC et le contenu manquant](FR-DLC-And-Missing-Content) traite les trois cas.
 
 Le même filtre s'applique sur l'écran de préparation : une voiture absente ici est aussi absente de **YOUR GARAGE** là-bas. Une voiture présente sur cette étagère mais absente de cette liste-là, c'est autre chose : la liste de préparation ne montre que les voitures de la classe pour laquelle la manche se court.
 
@@ -86,20 +86,20 @@ Le même filtre s'applique sur l'écran de préparation : une voiture absente ic
 - **« La carte affiche un tiret au lieu d'une classe »** - l'application n'a pas de nom d'affichage pour cette classe. La voiture, sa photo et sa fiche technique n'en souffrent pas.
 - **« Il dit You need a car in this class alors que je possède des voitures »** - ce message sert aussi d'état vide. S'il apparaît alors que vous savez posséder des voitures, c'est qu'elles ont été écartées par le contrôle de contenu décrit plus haut.
 - **« La photo n'est pas la peinture que j'ai achetée »** - quand l'application n'a pas d'image pour la peinture exacte, elle montre la même voiture dans une autre livrée. Ce qui va en piste reste la peinture que vous possédez.
-- **« Est-ce qu'une voiture sur l'étagère me coûte quelque chose ? »** - non. Une voiture n'est facturée que sur les courses où vous l'emmenez, et nulle part ailleurs. Si de l'argent part entre deux courses, il ne vient pas d'ici — voir [[Money]].
+- **« Est-ce qu'une voiture sur l'étagère me coûte quelque chose ? »** - non. Une voiture n'est facturée que sur les courses où vous l'emmenez, et nulle part ailleurs. Si de l'argent part entre deux courses, il ne vient pas d'ici — voir [L'argent](FR-Money).
 
 ## Voir aussi
 
-- [[Pre-Race]]
-- [[Money]]
-- [[Contracts]]
-- [[Skins-And-Liveries]]
-- [[Skins]]
-- [[Memories]]
-- [[DLC-And-Missing-Content]]
-- [[Sponsor-Cards]]
-- [[Paddock]]
-- [[Glossary]]
+- [L'écran de préparation de course](FR-Pre-Race)
+- [L'argent](FR-Money)
+- [Contrats](FR-Contracts)
+- [Les livrées et les packs de skins](FR-Skins-And-Liveries)
+- [**Skins**](FR-Skins)
+- [**Memories**](FR-Memories)
+- [Les DLC et le contenu manquant](FR-DLC-And-Missing-Content)
+- [Les cartes de sponsors](FR-Sponsor-Cards)
+- [**Paddock**](FR-Paddock)
+- [Glossaire](FR-Glossary)
 
 ---
 

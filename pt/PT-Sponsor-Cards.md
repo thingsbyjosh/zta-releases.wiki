@@ -130,12 +130,12 @@ Se o acordo se fechar, a carta some da sua carteira. Não há reembolso: você a
 
 ## Veja também
 
-- [[Card-Shop]]
-- [[Sponsors]]
-- [[Reading-Your-Results]]
-- [[Money]]
-- [[Negotiating]]
-- [[Glossary]]
+- [A loja de patrocínio](PT-Card-Shop)
+- [Sponsors](PT-Sponsors)
+- [Como ler os seus resultados](PT-Reading-Your-Results)
+- [Dinheiro](PT-Money)
+- [Negociar](PT-Negotiating)
+- [Glossário](PT-Glossary)
 
 ---
 

@@ -73,13 +73,13 @@
 
 ## 함께 보기
 
-- [[Series-And-Eras]]
-- [[Garage]]
-- [[Pre-Race]]
-- [[The-Clock-And-The-Calendar]]
-- [[Skins-And-Liveries]]
-- [[Special-Events]]
-- [[DLC-And-Missing-Content]]
+- [시리즈와 시대](KO-Series-And-Eras)
+- [Garage](KO-Garage)
+- [레이스 전 화면](KO-Pre-Race)
+- [시계와 달력](KO-The-Clock-And-The-Calendar)
+- [리버리와 스킨 팩](KO-Skins-And-Liveries)
+- [스페셜 이벤트](KO-Special-Events)
+- [DLC와 없는 콘텐츠](KO-DLC-And-Missing-Content)
 
 ---
 

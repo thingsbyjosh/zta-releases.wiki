@@ -38,7 +38,7 @@ Clicca una squadra per aprirla. Ogni sua macchina mostra il pilota, l'età tra p
 
 Sopra il mondo c'è **IN PLAY**: i volanti che questa finestra ha messo sul tavolo, raggruppati per serie con **TIER {n}** accanto, dalla categoria più alta in giù. Fuori dalla finestra non ce n'è nessuno, e il blocco spiega perché invece di restare vuoto: **No seats in play — the window opens later in the year.** Non è rotto niente, semplicemente non è il momento.
 
-Non tutti i volanti liberi del mondo arrivano in questo elenco. Le serie d'epoca, quelle che corri come [[Memories]] invece di iscriverti, non aprono mai una finestra. Nemmeno le serie di cui non hai installato macchine o piste, né le categorie molto sotto il livello che hai raggiunto. Restano comunque tutte lì sotto, da sfogliare.
+Non tutti i volanti liberi del mondo arrivano in questo elenco. Le serie d'epoca, quelle che corri come [Memories](IT-Memories) invece di iscriverti, non aprono mai una finestra. Nemmeno le serie di cui non hai installato macchine o piste, né le categorie molto sotto il livello che hai raggiunto. Restano comunque tutte lì sotto, da sfogliare.
 
 Ogni riga di un volante mostra la squadra, poi il pilota che lo occupa adesso con **until {year}**, poi un'etichetta di stato:
 
@@ -164,7 +164,7 @@ Firmare sposta un pilota vero fuori da una macchina vera, e AMS2 legge le grigli
 - **«Una squadra ha chiesto di me e poi il volante è andato a un altro»** - **THEY ASKED ABOUT YOU** è un invito, non una candidatura. Un volante a cui non ti sei mai candidato non viene nemmeno valutato per te.
 - **«La scheda THE PADDOCK sembra vuota»** - se dice **No seats in play — the window opens later in the year**, sei nella fase **SEASON** e non c'è ancora niente in ballo. **No seats in play right now.** vuol dire invece che la finestra è aperta ma quest'anno non ha liberato niente vicino a te. In entrambi i casi il mondo lì sotto resta sfogliabile.
 - **«Il volante della mia squadra è nell'elenco e non ha Apply»** - è il tuo rinnovo. Nell'ultima stagione di contratto il tuo volante passa dalla finestra come tutti gli altri, e la decision week lo giudica sul tuo **AGREED OBJECTIVE** invece che su una shortlist.
-- **«Una serie che voglio non è proprio nella finestra»** - le serie d'epoca non ne aprono mai una: quelle si corrono come [[Memories]]. Nemmeno le serie di cui non hai installato macchine o piste, né le categorie molto sotto il punto in cui sei arrivato. Vedi [[DLC-And-Missing-Content]].
+- **«Una serie che voglio non è proprio nella finestra»** - le serie d'epoca non ne aprono mai una: quelle si corrono come [Memories](IT-Memories). Nemmeno le serie di cui non hai installato macchine o piste, né le categorie molto sotto il punto in cui sei arrivato. Vedi [DLC e contenuti mancanti](IT-DLC-And-Missing-Content).
 - **«La scheda del contratto mostra un obiettivo ma né ON TARGET né AT RISK»** - quest'anno per quella serie non c'è ancora una classifica. Corri una tappa e il verdetto compare.
 - **«Sul mio contratto non c'è la riga TEAMMATE»** - in quella serie la tua squadra schiera una macchina sola. Fuori dalle categorie grandi è normale.
 - **«Ho firmato e in pista ci sono i piloti vecchi»** - riavvia AMS2. Le griglie le legge solo all'avvio.
@@ -172,18 +172,18 @@ Firmare sposta un pilota vero fuori da una macchina vera, e AMS2 legge le grigli
 
 ## Vedi anche
 
-- [[The-Driver-Market]]
-- [[Market]]
-- [[Offers]]
-- [[Contracts]]
-- [[Negotiating]]
-- [[Season-Rollover]]
-- [[The-Clock-And-The-Calendar]]
-- [[The-Ladder-And-Series-Access]]
-- [[Superlicenses]]
-- [[The-Living-World]]
-- [[Profile]]
-- [[Glossary]]
+- [Il mercato piloti](IT-The-Driver-Market)
+- [La schermata Market](IT-Market)
+- [Le offerte](IT-Offers)
+- [Contratti](IT-Contracts)
+- [Trattare](IT-Negotiating)
+- [Il cambio di stagione](IT-Season-Rollover)
+- [L'orologio e il calendario](IT-The-Clock-And-The-Calendar)
+- [La scala e l'accesso alle serie](IT-The-Ladder-And-Series-Access)
+- [Superlicenze](IT-Superlicenses)
+- [Il mondo vivo](IT-The-Living-World)
+- [Profile](IT-Profile)
+- [Glossario](IT-Glossary)
 
 ---
 

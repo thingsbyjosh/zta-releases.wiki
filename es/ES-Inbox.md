@@ -18,7 +18,7 @@ El panel de lectura repite el tipo y la fecha como **2026 · Temporada S14**, de
 
 No aterriza nada mientras estás parado en una pantalla. El correo nuevo se escribe en dos momentos: cuando se liquida una carrera y cuando avanzas el reloj desde **Inicio** o **Carreras**. Si estás esperando la respuesta de un equipo, mueve el reloj y vuelve a mirar.
 
-Las ofertas de contrato y las notas de cortejo llevan dos condiciones extra: solo se escriben cuando has corrido tu carrera de calibración, y solo con la ventana de fichajes abierta. Avanza por los meses cerrados y no aparece ningún correo de oferta nuevo, por muchos equipos que te estén siguiendo. [[The-Clock-And-The-Calendar]] cubre el año; [[The-Driver-Market]] cubre la ventana; [[The-Calibration-Race]] cubre la primera carrera.
+Las ofertas de contrato y las notas de cortejo llevan dos condiciones extra: solo se escriben cuando has corrido tu carrera de calibración, y solo con la ventana de fichajes abierta. Avanza por los meses cerrados y no aparece ningún correo de oferta nuevo, por muchos equipos que te estén siguiendo. [El reloj y el calendario](ES-The-Clock-And-The-Calendar) cubre el año; [El mercado de pilotos](ES-The-Driver-Market) cubre la ventana; [La carrera de calibración](ES-The-Calibration-Race) cubre la primera carrera.
 
 Tu primer mensaje ya está ahí cuando empieza la carrera profesional: tu mánager, Atenea Montero, presentándose con el asunto **Así que esto va en serio**. A partir de ahí te escribe por tu cumpleaños una vez al año, la primera vez que tienes un coche de una serie de época y **Recuerdos** se te abre, en cada hito, y al cierre y al comienzo de cada temporada.
 
@@ -46,7 +46,7 @@ Aparecen cuatro formas, y el asunto las distingue.
 - **{equipo} quiere ficharte** — una puja rival, que llega junto a tu renovación en el cambio de año. Los mismos botones, y firmar una cierra la otra.
 - **Te estamos siguiendo: {serie}** — una nota de cortejo, sin ningún botón. Todavía no hay nada sobre la mesa. El único control es **Ver en Mercado**, que te lleva a **Paddock** → **OPORTUNIDADES**.
 
-Una oferta que lleva **Requiere prueba** muestra solo **Rechazar**. No hay nada que aceptar hasta que hayas corrido la audición; se empieza desde la propia oferta. Véase [[Tryouts]].
+Una oferta que lleva **Requiere prueba** muestra solo **Rechazar**. No hay nada que aceptar hasta que hayas corrido la audición; se empieza desde la propia oferta. Véase [Pruebas](ES-Tryouts).
 
 Un distintivo bajo el mensaje, **4 semanas para responder**, cuenta lo que queda. Aparece en las ofertas con margen de negociación y en las invitaciones. Una oferta caduca cuatro semanas después de aparecer, lleve o no el distintivo.
 
@@ -72,7 +72,7 @@ Un hilo es un elemento de la lista, marcado **NEGO** y con el número de mensaje
 
 Tus burbujas se reconstruyen desde la negociación viva en vez de guardarse como correo, así que cuando un hilo termina se van con él. Los mensajes del equipo se quedan: **Contraoferta**, **Nos hemos movido por ti**, **Necesitamos una respuesta**, **Oferta final**, **Acuerdo alcanzado**, **Oferta retirada**, **Asiento ocupado**, **Reserva caducada**. En el cambio de año se cierran todos los hilos abiertos y recibes **Cambio de temporada: {serie}**.
 
-Si la negociación que había detrás de un hilo ya no existe, el hilo se queda legible pero **Abrir negociación** desaparece. Ese es el final correcto, no un botón roto. [[Negotiating]] cubre la mesa en sí.
+Si la negociación que había detrás de un hilo ya no existe, el hilo se queda legible pero **Abrir negociación** desaparece. Ese es el final correcto, no un botón roto. [Negociar](ES-Negotiating) cubre la mesa en sí.
 
 ## Entrevistas de prensa
 
@@ -90,7 +90,7 @@ Cada tono hace algo distinto, y ninguno sale gratis.
 
 Cuando contestas, el periodista te responde con la pieza que publicó, y esa línea sustituye a los botones.
 
-**Dónde ver el efecto.** Contestar mueve tus puntos de reputación: la cifra de **Paddock** → **OPORTUNIDADES**, bajo **REPUTACIÓN**, y la tarjeta **REP** de **Resultados**. *No* mueve el número de cuatro cifras de la esquina superior derecha de la app. Esa esquina está etiquetada como **REP**, pero el número de debajo es tu Rating, no tus puntos de reputación. La etiqueta está en el sitio equivocado y se corregirá; hasta entonces, lee esa esquina como tu Rating y no esperes que se mueva tras una entrevista. [[Glossary]] separa los dos números.
+**Dónde ver el efecto.** Contestar mueve tus puntos de reputación: la cifra de **Paddock** → **OPORTUNIDADES**, bajo **REPUTACIÓN**, y la tarjeta **REP** de **Resultados**. *No* mueve el número de cuatro cifras de la esquina superior derecha de la app. Esa esquina está etiquetada como **REP**, pero el número de debajo es tu Rating, no tus puntos de reputación. La etiqueta está en el sitio equivocado y se corregirá; hasta entonces, lee esa esquina como tu Rating y no esperes que se mueva tras una entrevista. [Glosario](ES-Glossary) separa los dos números.
 
 El calor o el frío se ven más tarde: como **RELACIÓN** en la carta de oferta de ese equipo y, cuando has picado al mismo rival suficientes veces, como tu némesis en rojo en **Perfil**.
 
@@ -102,7 +102,7 @@ Asunto **Estás invitado: {título}**, de **Zero to Apex Events**, nombrando el 
 
 Deliberadamente no hay botón de aceptar. Entrar en un evento significa elegir clase y coche, y eso pasa en la pantalla de precarrera, no en un correo. **Ignorar** simplemente cierra la invitación y se lleva con ella **Abrir evento**.
 
-El distintivo de cuenta atrás de este correo es la ventana del propio evento, no un plazo de respuesta. Cuando la ventana se cierra, la invitación se cierra sola. Véase [[Special-Events]].
+El distintivo de cuenta atrás de este correo es la ventana del propio evento, no un plazo de respuesta. Cuando la ventana se cierra, la invitación se cierra sola. Véase [Eventos especiales](ES-Special-Events).
 
 ### Una ronda en el coche de otro
 
@@ -110,7 +110,7 @@ Asunto **Un asiento para una ronda: {circuito}**, escrito por un jefe de equipo 
 
 Son raras, y nunca llegan para una ronda a pocos días vista ni para una fecha que tu propio calendario ya ocupa. Solo hay una viva a la vez.
 
-**Rechazar** la termina y libera el hueco para otra semana. **Aceptar la oferta** responde *El coche es tuyo para esa ronda*, y desde ese momento el mismo mensaje lleva **Coger el volante**, que monta la carrera. Puedes pulsarlo cualquier día entre la aceptación y el día de la ronda; no hace falta que dejes el reloj justo en esa fecha. El caché se paga cuando terminas esa carrera, sea cual sea el resultado, y acabar en la mitad delantera deja buena impresión en el equipo al que cubriste. [[Money]] cubre dónde aparece.
+**Rechazar** la termina y libera el hueco para otra semana. **Aceptar la oferta** responde *El coche es tuyo para esa ronda*, y desde ese momento el mismo mensaje lleva **Coger el volante**, que monta la carrera. Puedes pulsarlo cualquier día entre la aceptación y el día de la ronda; no hace falta que dejes el reloj justo en esa fecha. El caché se paga cuando terminas esa carrera, sea cual sea el resultado, y acabar en la mitad delantera deja buena impresión en el equipo al que cubriste. [Dinero](ES-Money) cubre dónde aparece.
 
 ## El aviso, y qué guarda la bandeja
 
@@ -138,16 +138,16 @@ La bandeja guarda unos sesenta mensajes, con un límite por tipo para que ningú
 
 ## Véase también
 
-- [[The-Driver-Market]]
-- [[Negotiating]]
-- [[Contracts]]
-- [[Tryouts]]
-- [[Special-Events]]
-- [[Season-Rollover]]
-- [[Glossary]]
-- [[Hub]]
-- [[Money]]
-- [[The-Clock-And-The-Calendar]]
+- [El mercado de pilotos](ES-The-Driver-Market)
+- [Negociar](ES-Negotiating)
+- [Contratos](ES-Contracts)
+- [Pruebas](ES-Tryouts)
+- [Eventos especiales](ES-Special-Events)
+- [Fin de temporada](ES-Season-Rollover)
+- [Glosario](ES-Glossary)
+- [Inicio](ES-Hub)
+- [Dinero](ES-Money)
+- [El reloj y el calendario](ES-The-Clock-And-The-Calendar)
 
 ---
 

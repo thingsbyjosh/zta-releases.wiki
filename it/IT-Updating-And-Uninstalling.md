@@ -100,13 +100,13 @@ I tuoi file IA, che è tutto il senso del passo di ripristino. Dopo una disinsta
 
 ## Vedi anche
 
-- [[Installing]]
-- [[Where-Your-Save-Lives]]
-- [[Requirements-And-Compatibility]]
-- [[Skins-And-Liveries]]
-- [[Rivals-And-Grids]]
-- [[Versions-And-Updates]]
-- [[Troubleshooting]]
+- [Installazione](IT-Installing)
+- [Dove vive il tuo salvataggio](IT-Where-Your-Save-Lives)
+- [Requisiti e compatibilità](IT-Requirements-And-Compatibility)
+- [Livree e pacchetti di skin](IT-Skins-And-Liveries)
+- [Rivali e griglie](IT-Rivals-And-Grids)
+- [Versioni e aggiornamenti](IT-Versions-And-Updates)
+- [Risoluzione dei problemi](IT-Troubleshooting)
 
 ---
 

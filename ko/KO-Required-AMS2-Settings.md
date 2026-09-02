@@ -14,7 +14,7 @@ AMS2에서 **Options** → **System**을 열고 **Shared Memory**를 **Project C
 - 게임에서는 Start를 누르기 전에 화면 위쪽 알약 표시가 호박색으로 바뀝니다. **SHARED MEMORY OFF** — *This race will NOT be scored: the mod cannot see it start or finish.* 이 표시는 그 알약이 띄울 수 있는 다른 모든 메시지보다 우선합니다. 레이스 전체를 무의미하게 만드는 유일한 메시지이기 때문입니다.
 - VR에서는 같은 경고가 헤드셋 안 패널에 호박색으로 뜨고, 아래에 경로가 붙습니다. *AMS2 > Options > System > Shared Memory = "Project CARS 2", then restart the game*.
 
-설정을 마쳤는데도 레이스가 계속 채점되지 않는다면 **Settings**(설정) → **Support** → **View log**를 여세요. 찾아야 할 줄은, 커리어 레이스가 진행되는 동안 엔진이 몇 초 동안 Automobilista 2의 공유 메모리를 읽지 못해 그 레이스를 채점할 수 없다는 내용입니다. 그 줄은 로그를 보내 달라는 말로 끝나고, 실제로 그렇게 하는 것이 맞습니다. 설정은 이미 켜져 있고, 이 경우는 아직 원인을 쫓고 있는 문제입니다. 어디로 보낼지는 [[Reporting-A-Bug]]에 있습니다.
+설정을 마쳤는데도 레이스가 계속 채점되지 않는다면 **Settings**(설정) → **Support** → **View log**를 여세요. 찾아야 할 줄은, 커리어 레이스가 진행되는 동안 엔진이 몇 초 동안 Automobilista 2의 공유 메모리를 읽지 못해 그 레이스를 채점할 수 없다는 내용입니다. 그 줄은 로그를 보내 달라는 말로 끝나고, 실제로 그렇게 하는 것이 맞습니다. 설정은 이미 켜져 있고, 이 경우는 아직 원인을 쫓고 있는 문제입니다. 어디로 보낼지는 [버그 신고하기](KO-Reporting-A-Bug)에 있습니다.
 
 ## 전체 화면이 아니라 테두리 없는 창
 
@@ -108,16 +108,16 @@ NVIDIA의 Smooth Motion이 알려진 사례입니다. NVIDIA App에서 **Graphic
 
 ## 함께 보기
 
-- [[Installing]]
-- [[Linking-With-AMS2]]
-- [[Pre-Race]]
-- [[Reporting-A-Bug]]
-- [[Settings]]
-- [[Weather-And-Race-Format]]
-- [[Playing-In-VR]]
-- [[VR-Troubleshooting]]
-- [[Troubleshooting]]
-- [[Known-Limitations]]
+- [설치](KO-Installing)
+- [AMS2와 연결하기](KO-Linking-With-AMS2)
+- [레이스 전 화면](KO-Pre-Race)
+- [버그 신고하기](KO-Reporting-A-Bug)
+- [Settings](KO-Settings)
+- [날씨와 레이스 포맷](KO-Weather-And-Race-Format)
+- [VR로 플레이하기](KO-Playing-In-VR)
+- [VR 문제 해결](KO-VR-Troubleshooting)
+- [문제 해결](KO-Troubleshooting)
+- [알려진 한계](KO-Known-Limitations)
 
 ---
 

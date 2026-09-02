@@ -61,7 +61,7 @@
 - **WIN THE TEST**. 뒤에 시험 경기의 이름과 그것이 캘린더에 처음 나타나는 날짜가 붙습니다. 아직 날짜가 없으면 **pending**이라고 나옵니다.
 - **BY SEASON RESULT**. 바로 아래 줄에 조건이 붙습니다. **Finish top-3 in a F3-class season** 같은 식이죠. 그 클래스를 이미 뛰고 있다면 현재 순위가 색으로 강조되어 덧붙습니다. **currently P2 in Formula Trainer**.
 
-시험에서 이기면 수수료가 부과되고 자격증이 영구히 주어집니다. 무엇도 그것을 되가져가지 않습니다. 나머지는 [[Superlicenses]]에 있습니다.
+시험에서 이기면 수수료가 부과되고 자격증이 영구히 주어집니다. 무엇도 그것을 되가져가지 않습니다. 나머지는 [슈퍼라이선스](KO-Superlicenses)에 있습니다.
 
 ## 시즌이 닫힐 때
 
@@ -85,16 +85,16 @@
 
 ## 함께 보기
 
-- [[The-Clock-And-The-Calendar]]
-- [[Race]]
-- [[Superlicenses]]
-- [[Season-Rollover]]
-- [[Reading-Your-Results]]
-- [[The-Ladder-And-Series-Access]]
-- [[Series-And-Eras]]
-- [[Contracts]]
-- [[Market]]
-- [[Glossary]]
+- [시계와 달력](KO-The-Clock-And-The-Calendar)
+- [Race](KO-Race)
+- [슈퍼라이선스](KO-Superlicenses)
+- [시즌 전환](KO-Season-Rollover)
+- [결과 화면 읽는 법](KO-Reading-Your-Results)
+- [사다리와 시리즈 출전 조건](KO-The-Ladder-And-Series-Access)
+- [시리즈와 시대](KO-Series-And-Eras)
+- [계약](KO-Contracts)
+- [Market 화면](KO-Market)
+- [용어집](KO-Glossary)
 
 ---
 

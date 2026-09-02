@@ -16,7 +16,7 @@ Landest du auf einer Verhandlung, die sich nicht öffnen lässt, sagt der Bildsc
 
 Oben steht **NEGOTIATION WITH** und der Name des Teams, rechts zwei Zahlen: **Your rating** und **Relationship**. Beide auf einer Skala von 0 bis 100. **Your rating** ist, wie dein sportliches Niveau sich für dieses Team liest, nicht die vierstellige Zahl in der Ecke der App. **Relationship** ist, wie gut ihr bislang miteinander ausgekommen seid; diese Kopfzeile ist die einzige Stelle in der App, die dafür eine Zahl nennt.
 
-Die Zahl in der Ecke sollten wir bei der Gelegenheit klären. Oben rechts zeigt die App das Kürzel **REP** und dahinter vier Stellen. **Diese Zahl ist dein Rating, nicht dein Reputationspunktestand.** Das Kürzel steht an der falschen Stelle und wird korrigiert. Deine Reputationspunkte sind der kleine Wert in **Market** unter **REPUTATION**. [[Glossary]] zeigt das ganze Bild, welche Zahl welche ist.
+Die Zahl in der Ecke sollten wir bei der Gelegenheit klären. Oben rechts zeigt die App das Kürzel **REP** und dahinter vier Stellen. **Diese Zahl ist dein Rating, nicht dein Reputationspunktestand.** Das Kürzel steht an der falschen Stelle und wird korrigiert. Deine Reputationspunkte sind der kleine Wert in **Market** unter **REPUTATION**. [Glossar](DE-Glossary) zeigt das ganze Bild, welche Zahl welche ist.
 
 ## Der Ausgangspunkt
 
@@ -69,7 +69,7 @@ Der erste stellt deinen Vorschlag dem gegenüber, was dein Agent dem Team an Zug
 
 Der zweite ist die Geduld: **Receptive**, **Tense** oder **At the limit**. Geduld ist nicht dasselbe wie Budget. Eine Runde abzuschicken kostet am meisten; ihren Gegenvorschlag liegen zu lassen kostet mit jeder Woche etwas mehr; ein Vorschlag weit jenseits ihrer Schmerzgrenze kostet zusätzlich zur Runde. Spät im Leben eines Angebots – unter drei Wochen bei **Expires in {n} wk** – kostet jede Runde das Doppelte. Ist die Geduld aufgebraucht, zieht das Team zurück, selbst bei einem Vorschlag, den es hätte annehmen können. Greifst du in einem Zug weit genug über ihre Grenze hinaus, nehmen sie es als Beleidigung und steigen auf der Stelle aus, auch schon in der ersten Runde.
 
-Du hast mehr zu verteilen, wenn andere Teams dich mit unbeantworteten Angeboten unter **They want you at** umwerben, wenn dieses Team dich wirklich will, wenn du den verlangten Probeeinsatz bestanden hast und wenn du während der Gespräche gut fährst. Eine Sponsorenkarte, deren **Special effect** **+10 leverage in contract talks** lautet, kommt ebenfalls dazu, aber nur solange diese Karte in einem Slot steckt. [[Glossary]] führt das Ganze unter Verhandlungsspielraum auf.
+Du hast mehr zu verteilen, wenn andere Teams dich mit unbeantworteten Angeboten unter **They want you at** umwerben, wenn dieses Team dich wirklich will, wenn du den verlangten Probeeinsatz bestanden hast und wenn du während der Gespräche gut fährst. Eine Sponsorenkarte, deren **Special effect** **+10 leverage in contract talks** lautet, kommt ebenfalls dazu, aber nur solange diese Karte in einem Slot steckt. [Glossar](DE-Glossary) führt das Ganze unter Verhandlungsspielraum auf.
 
 ## Abschicken und warten
 
@@ -115,7 +115,7 @@ Der Grund erscheint in Rot dort, wo du gedrückt hast, und jeder bedeutet etwas 
 - **You already have a contract with this series for that season** – ein Vertrag je Serie und Saison.
 - **Your exclusive contract blocks signing for that season** – dein aktuelles Cockpit verbietet ein zweites.
 - **You can't cover this seat's buy-in** – ein Pay-Driver-Cockpit verlangt bei der Unterschrift Geld, und dein Guthaben reicht nicht.
-- **You need this championship's superlicense first** – siehe [[Superlicenses]].
+- **You need this championship's superlicense first** – siehe [Superlizenzen](DE-Superlicenses).
 - **The signing window is closed** – unterschrieben wird nur im Transferfenster.
 - **This offer is no longer available** – es ist abgelaufen, oder das Cockpit wurde besetzt, während du gelesen hast.
 - **Negotiation closed** – der Verlauf ist beendet, meist zurückgezogen oder durch eine Unterschrift anderswo geschlossen.
@@ -136,17 +136,17 @@ Der Grund erscheint in Rot dort, wo du gedrückt hast, und jeder bedeutet etwas 
 
 ## Siehe auch
 
-- [[Negotiation]]
-- [[Offers]]
-- [[The-Driver-Market]]
-- [[Contracts]]
-- [[Tryouts]]
-- [[Sponsor-Cards]]
-- [[Season-Rollover]]
-- [[Money]]
-- [[Inbox]]
-- [[Market]]
-- [[Glossary]]
+- [Der Verhandlungsbildschirm](DE-Negotiation)
+- [Angebote](DE-Offers)
+- [Der Fahrermarkt](DE-The-Driver-Market)
+- [Verträge](DE-Contracts)
+- [Tryouts](DE-Tryouts)
+- [Sponsorenkarten](DE-Sponsor-Cards)
+- [Der Jahreswechsel](DE-Season-Rollover)
+- [Geld](DE-Money)
+- [Inbox](DE-Inbox)
+- [Der Market-Bildschirm](DE-Market)
+- [Glossar](DE-Glossary)
 
 ---
 

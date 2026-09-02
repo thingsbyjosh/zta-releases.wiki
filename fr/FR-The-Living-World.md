@@ -72,21 +72,21 @@ Il reçoit aussi son propre plafond, et ces plafonds sont très déséquilibrés
 
 Il ne vous prendra pas un baquet sous contrat. Aucune retraite, aucune promotion, aucun débutant et aucun départ du sport ne peut y toucher. Chaque étape de la bascule saute volontairement vos baquets.
 
-Ce qui peut encore vous coûter ce baquet, c'est vous. Manquez trois manches contractuelles et le contrat se rompt de lui-même, en pleine saison, avec les mêmes frais et la même perte de réputation qu'un départ volontaire — l'avertissement affiché avant un saut dans le temps le dit : *Miss enough and you risk losing your seat before the season ends.* En deçà de cela, le baquet change de mains lors de la décision de renouvellement à la fin de votre contrat, que vous lisez sur **Season end** et à laquelle vous répondez depuis votre courrier de renouvellement. Voir [[Contracts]] et [[Season-Rollover]].
+Ce qui peut encore vous coûter ce baquet, c'est vous. Manquez trois manches contractuelles et le contrat se rompt de lui-même, en pleine saison, avec les mêmes frais et la même perte de réputation qu'un départ volontaire — l'avertissement affiché avant un saut dans le temps le dit : *Miss enough and you risk losing your seat before the season ends.* En deçà de cela, le baquet change de mains lors de la décision de renouvellement à la fin de votre contrat, que vous lisez sur **Season end** et à laquelle vous répondez depuis votre courrier de renouvellement. Voir [Contrats](FR-Contracts) et [Le changement de saison](FR-Season-Rollover).
 
-Les époques historiques ne tournent pas non plus. Une série située dans une époque passée est un Souvenir : sa grille est un instantané de sa période, si bien que personne n'y vieillit, n'y prend sa retraite ni n'y change de baquet. Voir [[Memories]].
+Les époques historiques ne tournent pas non plus. Une série située dans une époque passée est un Souvenir : sa grille est un instantané de sa période, si bien que personne n'y vieillit, n'y prend sa retraite ni n'y change de baquet. Voir [**Memories**](FR-Memories).
 
 ## Les classements bougent même les week-ends où vous n'avez pas couru
 
 **Profile** place votre **World rank** à côté de l'hexagone de votre classement, et **View all** ouvre **Full world ranking** avec **{{n}} drivers** et un filtre par série qui démarre sur **All series**.
 
-Ce tableau bouge sans vous, parce qu'un classement se règle sur un ordre d'arrivée complet et que ce qu'un pilote gagne, le reste de la grille le perd. Vos propres courses le font bouger. Les manches de vos propres championnats que vous avez sautées aussi : elles se déroulent quand même, les pilotes IA les disputent, le tableau du championnat encaisse leurs points et leurs classements se règlent — vous entrez simplement en dernier avec un **DNF**. Voir [[The-Clock-And-The-Calendar]] pour ce que cela vous coûte.
+Ce tableau bouge sans vous, parce qu'un classement se règle sur un ordre d'arrivée complet et que ce qu'un pilote gagne, le reste de la grille le perd. Vos propres courses le font bouger. Les manches de vos propres championnats que vous avez sautées aussi : elles se déroulent quand même, les pilotes IA les disputent, le tableau du championnat encaisse leurs points et leurs classements se règlent — vous entrez simplement en dernier avec un **DNF**. Voir [L'horloge et le calendrier](FR-The-Clock-And-The-Calendar) pour ce que cela vous coûte.
 
 Le tableau ne liste que l'échelle moderne. Les pilotes retraités en disparaissent, les grilles d'époque n'y figurent jamais, et les pilotes sortis de la fenêtre d'âge de la compétition en sortent aussi. Un nom que vous affrontiez la saison dernière peut donc en être absent sans que rien ne soit cassé.
 
 ### L'étiquette du coin est fausse, et voici le nombre qu'elle désigne
 
-Sous votre nom, sur tous les écrans, l'app affiche **REP** et un nombre à quatre chiffres. **Ce nombre est votre Rating, pas vos points de réputation.** C'est l'échelle dont parle toute cette page : celle sur laquelle est mesuré chaque pilote du monde, celle qui fixe votre **World rank**, et celle que lit une équipe quand elle vous propose un baquet. Vos points de réputation sont un nombre distinct, bien plus petit : lisez-les dans **Market** (le marché) sous l'intitulé **REPUTATION**, et après chaque course sur la carte **REP** de **Results**, juste à côté de la carte **ELO** qui porte, elle, le nombre dont parle cette page. L'étiquette du coin est mal placée. Elle sera corrigée ; en attendant, lisez ce coin comme votre Rating. [[Glossary]] démêle les deux nombres en détail.
+Sous votre nom, sur tous les écrans, l'app affiche **REP** et un nombre à quatre chiffres. **Ce nombre est votre Rating, pas vos points de réputation.** C'est l'échelle dont parle toute cette page : celle sur laquelle est mesuré chaque pilote du monde, celle qui fixe votre **World rank**, et celle que lit une équipe quand elle vous propose un baquet. Vos points de réputation sont un nombre distinct, bien plus petit : lisez-les dans **Market** (le marché) sous l'intitulé **REPUTATION**, et après chaque course sur la carte **REP** de **Results**, juste à côté de la carte **ELO** qui porte, elle, le nombre dont parle cette page. L'étiquette du coin est mal placée. Elle sera corrigée ; en attendant, lisez ce coin comme votre Rating. [Glossaire](FR-Glossary) démêle les deux nombres en détail.
 
 ## Votre génération
 
@@ -102,17 +102,17 @@ Les équipes ne forment pas une liste plate. Elles ont des marques sœurs, des p
 
 Sur une offre, le panneau **Relations** détaille ce que signer là fait au reste du paddock : **Opens a path toward: {{list}}**, **Signing here warms {{list}} to you**, et **...and cools {{list}}**. La carte d'offre porte une version courte de la première ligne, sous forme de pastille. Sur la fiche d'un baquet dans **Paddock**, une barre **RELATION** montre ce que l'équipe pense de vous en particulier, et c'est ce qui décide si elle viendra vous chercher.
 
-Chaque équipe a aussi un caractère, imprimé sur la fiche du baquet sous **WHAT THEY ASK, OUT LOUD**, en une ligne : **They pick on merit**, **They build around youth**, **They want a safe pair of hands**, **They follow the money**, **They race under their own flag**, ou **They reward loyalty to the brand**. Les lignes du dessous montrent ce que cette équipe pèse et la note que vous obtenez sur chaque critère. Deux équipes avec le même baquet libre peuvent classer les mêmes candidats dans des ordres opposés. Voir [[The-Driver-Market]] et [[Negotiating]].
+Chaque équipe a aussi un caractère, imprimé sur la fiche du baquet sous **WHAT THEY ASK, OUT LOUD**, en une ligne : **They pick on merit**, **They build around youth**, **They want a safe pair of hands**, **They follow the money**, **They race under their own flag**, ou **They reward loyalty to the brand**. Les lignes du dessous montrent ce que cette équipe pèse et la note que vous obtenez sur chaque critère. Deux équipes avec le même baquet libre peuvent classer les mêmes candidats dans des ordres opposés. Voir [Le marché des pilotes](FR-The-Driver-Market) et [Négocier](FR-Negotiating).
 
 ## La voiture appartient à l'équipe, pas au pilote
 
-Une équipe engage toujours le même matériel pour ses deux voitures. Il n'existe aucune version d'une saison où votre coéquipier reçoit la meilleure : un bon ensemble vous rend rapides tous les deux, un ensemble fragile casse sous vous deux. Cela signifie aussi qu'un pilote de milieu de tableau dans du bon matériel bat un meilleur pilote dans du mauvais, et c'est l'essentiel de ce que vous lisez quand un nom familier n'est nulle part devant. Voir [[Rivals-And-Grids]].
+Une équipe engage toujours le même matériel pour ses deux voitures. Il n'existe aucune version d'une saison où votre coéquipier reçoit la meilleure : un bon ensemble vous rend rapides tous les deux, un ensemble fragile casse sous vous deux. Cela signifie aussi qu'un pilote de milieu de tableau dans du bon matériel bat un meilleur pilote dans du mauvais, et c'est l'essentiel de ce que vous lisez quand un nom familier n'est nulle part devant. Voir [Rivaux et grilles](FR-Rivals-And-Grids).
 
 ## Les baquets ne se libèrent pas qu'en décembre
 
 Le paddock continue de bouger pendant la saison. À l'approche de l'ouverture de sa propre année, une série lâche une partie du fond de sa grille : des lignes **open seat** apparaissent donc dans **THE PADDOCK** à des moments différents selon les championnats. La signature reste conditionnée à la fenêtre de transferts ; ce qui change entre-temps, c'est le tableau sur lequel vous bâtissez vos plans.
 
-La décision du marché elle-même a lieu à sa date, que vous soyez présent ou non. Si vous sautez par-dessus la semaine où les équipes décident, l'affaire est jugée à la date où elle aurait dû l'être, avec les résultats que vous aviez alors, et vous lisez le verdict à votre arrivée. Voir [[The-Clock-And-The-Calendar]] et [[The-Driver-Market]].
+La décision du marché elle-même a lieu à sa date, que vous soyez présent ou non. Si vous sautez par-dessus la semaine où les équipes décident, l'affaire est jugée à la date où elle aurait dû l'être, avec les résultats que vous aviez alors, et vous lisez le verdict à votre arrivée. Voir [L'horloge et le calendrier](FR-The-Clock-And-The-Calendar) et [Le marché des pilotes](FR-The-Driver-Market).
 
 ## Quand le monde bouge, les grilles en piste se périment
 
@@ -148,21 +148,21 @@ Les vrais mouvements de votre monde arrivent par courrier, et ils citent des nom
 - **« Un pilote a perdu deux catégories entières en un hiver »** - deux niveaux, c'est la limite, pas un bug. Il a gardé le baquet le plus haut qu'il pouvait encore tenir, et l'autre solution était de quitter le sport.
 - **« Quelqu'un que j'ai affronté l'an dernier a disparu du classement mondial »** - le tableau ne couvre que l'échelle moderne, et il écarte les pilotes retraités ainsi que les grilles d'époque.
 - **« Un débutant est apparu dans une série de pointe »** - il a atteint le niveau de cette catégorie par lui-même. C'est censé être rare, et c'est bien pour cela que la chronique de presse en fait son ouverture.
-- **« J'ai perdu un baquet que je croyais à moi »** - rien dans les mouvements du monde ne peut prendre un baquet sous contrat. Soit trois manches contractuelles sont passées sans vous et le contrat s'est rompu tout seul, soit il est arrivé à la décision de renouvellement de fin d'année. Voir [[Contracts]].
+- **« J'ai perdu un baquet que je croyais à moi »** - rien dans les mouvements du monde ne peut prendre un baquet sous contrat. Soit trois manches contractuelles sont passées sans vous et le contrat s'est rompu tout seul, soit il est arrivé à la décision de renouvellement de fin d'année. Voir [Contrats](FR-Contracts).
 
 ## Voir aussi
 
-- [[Paddock]]
-- [[The-Driver-Market]]
-- [[Season-Rollover]]
-- [[Contracts]]
-- [[Profile]]
-- [[Rivals-And-Grids]]
-- [[The-Clock-And-The-Calendar]]
-- [[Inbox]]
-- [[Memories]]
-- [[The-Ladder-And-Series-Access]]
-- [[Glossary]]
+- [**Paddock**](FR-Paddock)
+- [Le marché des pilotes](FR-The-Driver-Market)
+- [Le changement de saison](FR-Season-Rollover)
+- [Contrats](FR-Contracts)
+- [**Profile**](FR-Profile)
+- [Rivaux et grilles](FR-Rivals-And-Grids)
+- [L'horloge et le calendrier](FR-The-Clock-And-The-Calendar)
+- [**Inbox**](FR-Inbox)
+- [**Memories**](FR-Memories)
+- [L'échelle et l'accès aux séries](FR-The-Ladder-And-Series-Access)
+- [Glossaire](FR-Glossary)
 
 ---
 

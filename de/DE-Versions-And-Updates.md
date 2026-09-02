@@ -6,7 +6,7 @@ Was die Versionsnummer in der Ecke bedeutet, wie eine neuere auf deinen PC kommt
 
 **Zero to Apex** hat eine eigene, und sie liest sich wie `0.6.5`. Der **Play**-Bildschirm druckt sie unten links mit einem `v` davor, und **Settings** → **Updates** (Einstellungen → Updates) druckt dasselbe als **Current version:**. Das ist die Nummer, die eine Fehlermeldung braucht.
 
-**Automobilista 2** hat ebenfalls eine, und die gehört dem Spiel. Jede Veröffentlichung des Mods wird gegen bestimmte Builds des Spiels geprüft, und die App nennt sie, wenn es sein muss: Drückst du **Play** auf einem Build, der nicht auf dieser Liste steht, bekommst du das gelbe **AMS2 version not supported**, mit der Version, die es aus deinem Spiel gelesen hat, und denen, die dieser Build unterstützt. Dieses Fenster sagt nicht, dass deine Mod-Installation kaputt ist – meist wurde das Spiel aktualisiert und der Mod ist noch nicht nachgezogen. [[Requirements-And-Compatibility]] behandelt, was dagegen zu tun ist.
+**Automobilista 2** hat ebenfalls eine, und die gehört dem Spiel. Jede Veröffentlichung des Mods wird gegen bestimmte Builds des Spiels geprüft, und die App nennt sie, wenn es sein muss: Drückst du **Play** auf einem Build, der nicht auf dieser Liste steht, bekommst du das gelbe **AMS2 version not supported**, mit der Version, die es aus deinem Spiel gelesen hat, und denen, die dieser Build unterstützt. Dieses Fenster sagt nicht, dass deine Mod-Installation kaputt ist – meist wurde das Spiel aktualisiert und der Mod ist noch nicht nachgezogen. [Voraussetzungen und Kompatibilität](DE-Requirements-And-Compatibility) behandelt, was dagegen zu tun ist.
 
 ## Wie eine neue Version zu dir kommt
 
@@ -45,7 +45,7 @@ Sind die Hinweise einer Veröffentlichung nicht in dieser Form geschrieben, wird
 
 ## Was ein Update mit deiner Karriere macht
 
-Nichts. Deine Karrieren liegen in `%LOCALAPPDATA%\ZeroToApex\saves`, und eine Version zu installieren fasst diesen Ordner nicht an. Eine von einem älteren Build geschriebene Karriere wird beim Laden auf den neuen Stand gebracht und behält dabei ihre Schwierigkeit je Kategorie, ihren Wettermodus, ihre Einstellung zu gelben Flaggen und ihre Verträge, und sie bleibt im selben Steckplatz mit demselben Geld, derselben Wertung und demselben Rennprotokoll. Nur eine Deinstallation kann eine Karriere entfernen, und auch nur, wenn du das entsprechende Kästchen setzt. [[Where-Your-Save-Lives]] hat den Ordner im Detail, und `saves\profiles\` woandershin zu kopieren ist die Sicherung, falls du trotzdem eine willst.
+Nichts. Deine Karrieren liegen in `%LOCALAPPDATA%\ZeroToApex\saves`, und eine Version zu installieren fasst diesen Ordner nicht an. Eine von einem älteren Build geschriebene Karriere wird beim Laden auf den neuen Stand gebracht und behält dabei ihre Schwierigkeit je Kategorie, ihren Wettermodus, ihre Einstellung zu gelben Flaggen und ihre Verträge, und sie bleibt im selben Steckplatz mit demselben Geld, derselben Wertung und demselben Rennprotokoll. Nur eine Deinstallation kann eine Karriere entfernen, und auch nur, wenn du das entsprechende Kästchen setzt. [Wo dein Speicherstand liegt](DE-Where-Your-Save-Lives) hat den Ordner im Detail, und `saves\profiles\` woandershin zu kopieren ist die Sicherung, falls du trotzdem eine willst.
 
 Was ein Update ersetzt, sind die eigenen Daten des Mods: Kalender, Serien, die Leiter, die Liste empfohlener Lackierungen. Das landet beim ersten Start der App nach der Installation – also bei dem Neustart, den das Update ohnehin für dich macht, sodass es schon geschehen ist, wenn du wieder auf die App schaust. Starte vor deinem nächsten Rennen auch Automobilista 2 neu, denn das Spiel liest die Startfelder einmal, beim Start.
 
@@ -61,9 +61,9 @@ Und wenn der Mod den neuen Build noch nicht unterstützt, begegnet dir bei **Pla
 
 Manches auf dem Bildschirm ist nachweislich falsch und wartet auf eine künftige Version. Es steht hier, damit du keinen Abend damit verbringst zu entscheiden, ob der Fehler bei dir liegt.
 
-Die Beschriftung **REP** oben rechts in der Ecke, unter deinem Namen, zeigt eine vierstellige Zahl. **Diese Zahl ist dein Rating, nicht dein Ruf.** Die Beschriftung sitzt an der falschen Stelle und wird korrigiert. Bis dahin lies diese Ecke als dein Rating: dein sportliches Niveau, das, woran Cockpits und dein Weltranglistenplatz gemessen werden. Deine Ruf-Punkte sind die zwei- oder dreistellige Zahl in **Market** (dem Fahrermarkt), unter der Überschrift **REPUTATION**. Nach einem Rennen zeigt **Results** (Ergebnisse) beide nebeneinander, als **ELO**-Karte und **REP**-Karte, und das ist der schnellste Weg zu sehen, dass es zwei verschiedene Zahlen sind. [[Glossary]] legt dar, was jede davon bewegt.
+Die Beschriftung **REP** oben rechts in der Ecke, unter deinem Namen, zeigt eine vierstellige Zahl. **Diese Zahl ist dein Rating, nicht dein Ruf.** Die Beschriftung sitzt an der falschen Stelle und wird korrigiert. Bis dahin lies diese Ecke als dein Rating: dein sportliches Niveau, das, woran Cockpits und dein Weltranglistenplatz gemessen werden. Deine Ruf-Punkte sind die zwei- oder dreistellige Zahl in **Market** (dem Fahrermarkt), unter der Überschrift **REPUTATION**. Nach einem Rennen zeigt **Results** (Ergebnisse) beide nebeneinander, als **ELO**-Karte und **REP**-Karte, und das ist der schnellste Weg zu sehen, dass es zwei verschiedene Zahlen sind. [Glossar](DE-Glossary) legt dar, was jede davon bewegt.
 
-[[Known-Limitations]] trägt den Rest dessen, was diese Version noch nicht kann.
+[Bekannte Grenzen](DE-Known-Limitations) trägt den Rest dessen, was diese Version noch nicht kann.
 
 ## Wenn etwas nicht stimmt
 
@@ -82,13 +82,13 @@ Die Beschriftung **REP** oben rechts in der Ecke, unter deinem Namen, zeigt eine
 
 ## Siehe auch
 
-- [[Updating-And-Uninstalling]]
-- [[Requirements-And-Compatibility]]
-- [[Where-Your-Save-Lives]]
-- [[Settings]]
-- [[Known-Limitations]]
-- [[Reporting-A-Bug]]
-- [[Glossary]]
+- [Aktualisieren und deinstallieren](DE-Updating-And-Uninstalling)
+- [Voraussetzungen und Kompatibilität](DE-Requirements-And-Compatibility)
+- [Wo dein Speicherstand liegt](DE-Where-Your-Save-Lives)
+- [Settings](DE-Settings)
+- [Bekannte Grenzen](DE-Known-Limitations)
+- [Einen Fehler melden](DE-Reporting-A-Bug)
+- [Glossar](DE-Glossary)
 
 ---
 

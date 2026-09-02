@@ -87,16 +87,16 @@ Il livello di una serie non è solo un cancello. È lui a fissare i soldi: quote
 
 ## Vedi anche
 
-- [[Glossary]]
-- [[Tree]]
-- [[Superlicenses]]
-- [[The-Driver-Market]]
-- [[Contracts]]
-- [[Championships]]
-- [[Memories]]
-- [[Series-And-Eras]]
-- [[DLC-And-Missing-Content]]
-- [[The-Clock-And-The-Calendar]]
+- [Glossario](IT-Glossary)
+- [Tree](IT-Tree)
+- [Superlicenze](IT-Superlicenses)
+- [Il mercato piloti](IT-The-Driver-Market)
+- [Contratti](IT-Contracts)
+- [Championships](IT-Championships)
+- [Memories](IT-Memories)
+- [Serie ed epoche](IT-Series-And-Eras)
+- [DLC e contenuti mancanti](IT-DLC-And-Missing-Content)
+- [L'orologio e il calendario](IT-The-Clock-And-The-Calendar)
 
 ---
 

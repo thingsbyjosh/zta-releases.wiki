@@ -59,18 +59,18 @@ Automobilista 2에서 돌아가는 것은 진짜 레이스이고, 다만 짧습�
 - **"AI가 평소 레이스와 전혀 달랐어요"** — 시험 주행은 내 난이도 설정과 무관하게 80으로 돌아갑니다. 그래서 평소 높은 난이도로 뛰는 카테고리에서는 쉽게, 낮게 뛰는 카테고리에서는 어렵게 느껴집니다. 적응형 수치는 어느 쪽으로도 움직이지 않습니다.
 - **"차도, 리버리도, 레이스 길이도 못 고르겠어요"** — 여기서는 셋 다 팀의 몫입니다. 헤더의 **Tryout — team car** 칩이 뜻하는 바가 그것입니다.
 - **"5랩에 상대 네 대라니, 제가 지원한 시리즈와 다른데요"** — 시험 주행은 일부러 짧고 단일 차종입니다. 내 주행 말고는 나를 상대와 갈라놓는 것이 없게 하려는 것입니다. 자리 자체는 전체 캘린더를 뜁니다.
-- **"Free audition이라던 레이스 뒤에 잔고가 움직였어요"** — **Free audition**은 주행을 가리킵니다. 팀이 차를 내주므로 살 것도, 빌릴 것도, 나가기 전에 낼 비용도 없습니다. 그런데도 크레딧이 빠져나갔다면 알려 주실 값어치가 있습니다. [[Reporting-A-Bug]]를 보십시오.
+- **"Free audition이라던 레이스 뒤에 잔고가 움직였어요"** — **Free audition**은 주행을 가리킵니다. 팀이 차를 내주므로 살 것도, 빌릴 것도, 나가기 전에 낼 비용도 없습니다. 그런데도 크레딧이 빠져나갔다면 알려 주실 값어치가 있습니다. [버그 신고하기](KO-Reporting-A-Bug)를 보십시오.
 
 ## 함께 보기
 
-- [[Offers]]
-- [[Market]]
-- [[Paddock]]
-- [[Negotiating]]
-- [[Contracts]]
-- [[Pre-Race]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Glossary]]
+- [오퍼](KO-Offers)
+- [Market 화면](KO-Market)
+- [Paddock](KO-Paddock)
+- [협상](KO-Negotiating)
+- [계약](KO-Contracts)
+- [레이스 전 화면](KO-Pre-Race)
+- [난이도와 적응형 AI](KO-Difficulty-And-Adaptive-AI)
+- [용어집](KO-Glossary)
 
 ---
 

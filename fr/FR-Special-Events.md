@@ -135,16 +135,16 @@ Cela compte sur cet écran, parce que la dotation d'un événement paie de vrais
 
 ## Voir aussi
 
-- [[Hub]]
-- [[Inbox]]
-- [[Pre-Race]]
-- [[Money]]
-- [[Reading-Your-Results]]
-- [[DLC-And-Missing-Content]]
-- [[Weather-And-Race-Format]]
-- [[Memories]]
-- [[Settings]]
-- [[Glossary]]
+- [Le Hub](FR-Hub)
+- [**Inbox**](FR-Inbox)
+- [L'écran de préparation de course](FR-Pre-Race)
+- [L'argent](FR-Money)
+- [Lire vos résultats](FR-Reading-Your-Results)
+- [Les DLC et le contenu manquant](FR-DLC-And-Missing-Content)
+- [Météo et format de course](FR-Weather-And-Race-Format)
+- [**Memories**](FR-Memories)
+- [**Settings**](FR-Settings)
+- [Glossaire](FR-Glossary)
 
 ---
 

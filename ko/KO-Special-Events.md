@@ -135,16 +135,16 @@ AI는 그 클래스의 내 적응형 수치로 돌아갑니다. 같은 카테고
 
 ## 함께 보기
 
-- [[Hub]]
-- [[Inbox]]
-- [[Pre-Race]]
-- [[Money]]
-- [[Reading-Your-Results]]
-- [[DLC-And-Missing-Content]]
-- [[Weather-And-Race-Format]]
-- [[Memories]]
-- [[Settings]]
-- [[Glossary]]
+- [Hub](KO-Hub)
+- [Inbox](KO-Inbox)
+- [레이스 전 화면](KO-Pre-Race)
+- [돈](KO-Money)
+- [결과 화면 읽는 법](KO-Reading-Your-Results)
+- [DLC와 없는 콘텐츠](KO-DLC-And-Missing-Content)
+- [날씨와 레이스 포맷](KO-Weather-And-Race-Format)
+- [Memories](KO-Memories)
+- [Settings](KO-Settings)
+- [용어집](KO-Glossary)
 
 ---
 

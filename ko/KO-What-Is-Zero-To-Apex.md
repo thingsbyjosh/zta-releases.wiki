@@ -45,23 +45,23 @@ AMS2 쪽에서 맞아야 하는 것이 둘 있고, 앱이 둘 다 확인합니�
 
 | 탭 | 무엇을 위한 곳인가 |
 |---|---|
-| [[Hub]] | 커리어 한눈에 보기. 계약, 크레딧, 레이팅, 앞으로 있을 일. |
-| [[Race]] | 전체 캘린더. 레이스는 여기서 시작합니다. |
-| [[Tree]] | 사다리 전체를 하나의 표로, 분야별로. 잠긴 시리즈마다 필요한 조건이 붙습니다. |
-| [[Championships]] | 등록된 시즌, 들어갈 수 있는 시즌, 그리고 순위표. |
-| [[Times]] | 지금까지 달린 모든 레이스. 전체 그리드와 랩 타임까지. |
-| [[Paddock]] | 제안, 누가 어디서 언제까지 타는지, 그리고 내가 무엇에 서명했는지. 하위 탭 세 개: **OPPORTUNITIES**, **THE PADDOCK**, **MY CONTRACTS**. |
-| [[Sponsors]] | 스폰서 카드. 돈이 들어오는 카드와 대기 중인 카드. |
-| [[Memories]] | 역사적인 시대들. 그 시대의 차를 가지면 들어갈 수 있습니다. |
-| [[Profile]] | 전체 전적. 레이팅 구간, 세계 랭킹, 커리어 궤적, 슈퍼라이선스. |
-| [[Inbox]] | 매니저 Atenea의 편지, 그리고 제안·재계약·언론 인터뷰. |
-| [[Garage]] | 보유 차량. 팀 시트는 차를 빌려주고, 차를 가지고 있으면 혼자서도 출전할 수 있습니다. |
-| [[Skins]] | 내 차의 리버리, 그리고 게임에 설치할 수 있는 팩. |
-| [[Settings]] | 난이도, 앱 환경설정, 프로필, 게임 파일과 이미지, 계정, 지원 로그. |
+| [Hub](KO-Hub) | 커리어 한눈에 보기. 계약, 크레딧, 레이팅, 앞으로 있을 일. |
+| [Race](KO-Race) | 전체 캘린더. 레이스는 여기서 시작합니다. |
+| [Tree](KO-Tree) | 사다리 전체를 하나의 표로, 분야별로. 잠긴 시리즈마다 필요한 조건이 붙습니다. |
+| [Championships](KO-Championships) | 등록된 시즌, 들어갈 수 있는 시즌, 그리고 순위표. |
+| [Race Times](KO-Times) | 지금까지 달린 모든 레이스. 전체 그리드와 랩 타임까지. |
+| [Paddock](KO-Paddock) | 제안, 누가 어디서 언제까지 타는지, 그리고 내가 무엇에 서명했는지. 하위 탭 세 개: **OPPORTUNITIES**, **THE PADDOCK**, **MY CONTRACTS**. |
+| [Sponsors](KO-Sponsors) | 스폰서 카드. 돈이 들어오는 카드와 대기 중인 카드. |
+| [Memories](KO-Memories) | 역사적인 시대들. 그 시대의 차를 가지면 들어갈 수 있습니다. |
+| [Profile](KO-Profile) | 전체 전적. 레이팅 구간, 세계 랭킹, 커리어 궤적, 슈퍼라이선스. |
+| [Inbox](KO-Inbox) | 매니저 Atenea의 편지, 그리고 제안·재계약·언론 인터뷰. |
+| [Garage](KO-Garage) | 보유 차량. 팀 시트는 차를 빌려주고, 차를 가지고 있으면 혼자서도 출전할 수 있습니다. |
+| [Skins](KO-Skins) | 내 차의 리버리, 그리고 게임에 설치할 수 있는 팩. |
+| [Settings](KO-Settings) | 난이도, 앱 환경설정, 프로필, 게임 파일과 이미지, 계정, 지원 로그. |
 
-Market 탭은 없습니다. 드라이버 마켓은 **Paddock** 안, 첫 번째 하위 탭인 **OPPORTUNITIES**에 있습니다. 제안이 도착하는 곳이자, 앱의 다른 화면이 "제안을 보러 가라"고 할 때 데려가는 곳입니다. [[Market]]에서 다룹니다.
+Market 탭은 없습니다. 드라이버 마켓은 **Paddock** 안, 첫 번째 하위 탭인 **OPPORTUNITIES**에 있습니다. 제안이 도착하는 곳이자, 앱의 다른 화면이 "제안을 보러 가라"고 할 때 데려가는 곳입니다. [Market 화면](KO-Market)에서 다룹니다.
 
-탭이 아니라 때가 되어야 나타나는 화면도 있습니다. 출전 직전의 [[Pre-Race]], 제안에 답할 때의 [[Negotiation]], 팀이 먼저 주행을 보고 싶어 할 때의 [[Tryouts]], 포디움 뒤의 [[Card-Shop]], 그리고 12월 말의 [[Season-Rollover]]입니다.
+탭이 아니라 때가 되어야 나타나는 화면도 있습니다. 출전 직전의 [레이스 전 화면](KO-Pre-Race), 제안에 답할 때의 [협상 화면](KO-Negotiation), 팀이 먼저 주행을 보고 싶어 할 때의 [트라이아웃](KO-Tryouts), 포디움 뒤의 [스폰서십 상점](KO-Card-Shop), 그리고 12월 말의 [시즌 전환](KO-Season-Rollover)입니다.
 
 ## 레이팅과 평판, 그리고 거짓말하는 라벨 하나
 
@@ -69,7 +69,7 @@ Market 탭은 없습니다. 드라이버 마켓은 **Paddock** 안, 첫 번째 �
 
 **레이팅**은 경기력 수준입니다. 1250에서 시작하고, 언제나 네 자리이며, 누구보다 앞에서 끝냈는지에 따라 움직입니다. **평판**은 얼마나 알려져 있는지를 점수로 센 것입니다. 0에서 시작해 한참 동안 작게 머물고, 최종 순위와 언론에 무슨 말을 했는지에 따라 움직입니다.
 
-앱 오른쪽 위 구석, 이름 아래에는 **REP**라는 라벨과 네 자리 숫자가 있습니다. **그 숫자는 레이팅이지 평판 점수가 아닙니다.** 라벨이 잘못된 자리에 붙어 있고, 앞으로 고칩니다. 그때까지는 그 구석을 레이팅으로 읽으세요. 평판 점수는 **Paddock** → **OPPORTUNITIES**의 **REPUTATION** 항목 아래에 있는 작은 값입니다. [[Glossary]]는 두 척도를 나란히 놓고, 여기에 **XP**까지 더합니다. XP는 또 다른 세 번째 숫자이며, 커리어 레벨을 올리는 유일한 값입니다.
+앱 오른쪽 위 구석, 이름 아래에는 **REP**라는 라벨과 네 자리 숫자가 있습니다. **그 숫자는 레이팅이지 평판 점수가 아닙니다.** 라벨이 잘못된 자리에 붙어 있고, 앞으로 고칩니다. 그때까지는 그 구석을 레이팅으로 읽으세요. 평판 점수는 **Paddock** → **OPPORTUNITIES**의 **REPUTATION** 항목 아래에 있는 작은 값입니다. [용어집](KO-Glossary)는 두 척도를 나란히 놓고, 여기에 **XP**까지 더합니다. XP는 또 다른 세 번째 숫자이며, 커리어 레벨을 올리는 유일한 값입니다.
 
 ## 하지 않는 일
 
@@ -92,17 +92,17 @@ Market 탭은 없습니다. 드라이버 마켓은 **Paddock** 안, 첫 번째 �
 
 ## 함께 보기
 
-- [[Requirements-And-Compatibility]]
-- [[Installing]]
-- [[Linking-With-AMS2]]
-- [[Required-AMS2-Settings]]
-- [[Creating-Your-Driver]]
-- [[The-Calibration-Race]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Glossary]]
-- [[The-Ladder-And-Series-Access]]
-- [[Where-Your-Save-Lives]]
-- [[Known-Limitations]]
+- [요구 사항과 호환성](KO-Requirements-And-Compatibility)
+- [설치](KO-Installing)
+- [AMS2와 연결하기](KO-Linking-With-AMS2)
+- [필수 AMS2 설정](KO-Required-AMS2-Settings)
+- [드라이버 만들기](KO-Creating-Your-Driver)
+- [측정 레이스](KO-The-Calibration-Race)
+- [첫 레이스, 처음부터 끝까지](KO-Your-First-Race-Start-To-Finish)
+- [용어집](KO-Glossary)
+- [사다리와 시리즈 출전 조건](KO-The-Ladder-And-Series-Access)
+- [세이브가 저장되는 곳](KO-Where-Your-Save-Lives)
+- [알려진 한계](KO-Known-Limitations)
 
 ---
 

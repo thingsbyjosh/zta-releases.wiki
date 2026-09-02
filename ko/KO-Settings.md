@@ -4,7 +4,7 @@
 
 ## 어떻게 들어가나
 
-**Settings**는 마지막 탭이고, 탭 자체는 앱이 Automobilista 2에 연결되어 있을 때만 존재합니다. 그 전에는 Play 화면뿐이므로, 찾지 못하는 설정은 그냥 한 화면 뒤에 있는 것일 수 있습니다. [[Linking-With-AMS2]]를 보십시오.
+**Settings**는 마지막 탭이고, 탭 자체는 앱이 Automobilista 2에 연결되어 있을 때만 존재합니다. 그 전에는 Play 화면뿐이므로, 찾지 못하는 설정은 그냥 한 화면 뒤에 있는 것일 수 있습니다. [AMS2와 연결하기](KO-Linking-With-AMS2)를 보십시오.
 
 화면은 길게 스크롤되는 한 열이고, 제목 **SETTINGS** 위에 작은 글씨 **Difficulty**와 *Sets the overall challenge*(전체 난이도를 정합니다)가 붙습니다. 어디에도 저장 버튼은 없습니다. 모든 버튼은 누르는 순간 기록됩니다.
 
@@ -27,7 +27,7 @@
 | **Updates** | 현재 버전과 다음 버전 설치 | — |
 | **Account** | Patreon 연동 | 설치 |
 
-*커리어*로 표시된 것은 세이브의 일부라서 커리어 셋이 각자의 값을 가질 수 있습니다. *설치*로 표시된 것은 셋이 공유하며, 커리어를 전부 지워도 남습니다. 어느 파일에 들어가는지는 [[Where-Your-Save-Lives]]에 나옵니다.
+*커리어*로 표시된 것은 세이브의 일부라서 커리어 셋이 각자의 값을 가질 수 있습니다. *설치*로 표시된 것은 셋이 공유하며, 커리어를 전부 지워도 남습니다. 어느 파일에 들어가는지는 [세이브가 저장되는 곳](KO-Where-Your-Save-Lives)에 나옵니다.
 
 블록 두 개는 통째로 사라질 수 있습니다. **Share race data**와 **Content & DLC**는 게임 안에서 도는 모드가 앱만큼 최신일 때만 나타납니다. 앱은 갱신했는데 AMS2가 여전히 옛 빌드를 물고 있다면, 게임을 닫고 다시 켜십시오.
 
@@ -37,7 +37,7 @@
 
 **Adaptive**에서 그 숫자에 마우스를 올리면 카테고리별로 한 줄씩인 **BY CATEGORY**가 열립니다. **See more**는 **Difficulty by category** 옆 패널을 여는데, 70에서 120까지의 레일과 줄마다 붙은 자물쇠, 그리고 맨 위의 **Lock all** 스위치가 있습니다. Esc나 바깥 클릭으로 닫힙니다.
 
-이 블록 전체는 [[Difficulty-And-Adaptive-AI]]의 몫입니다. 어느 모드가 어디에 앉는지, 레이스가 적응형 모드에 무엇을 가르치는지, 잠금이 무엇을 얼리고 무엇을 얼리지 않는지가 거기 있습니다.
+이 블록 전체는 [난이도와 적응형 AI](KO-Difficulty-And-Adaptive-AI)의 몫입니다. 어느 모드가 어디에 앉는지, 레이스가 적응형 모드에 무엇을 가르치는지, 잠금이 무엇을 얼리고 무엇을 얼리지 않는지가 거기 있습니다.
 
 카드 설명에는 보조 장치와 손상과 페널티 이야기가 나옵니다. 그 부분은 무시하십시오. 모드는 어떤 모드에서도 그 값들을 쓰지 않습니다. AMS2 자체 옵션에서 당신이 설정해 둔 그대로 남습니다.
 
@@ -45,13 +45,13 @@
 
 버튼 다섯 개입니다. **Auto**, **Low**, **Medium**, **High**, **Max**이고, 위에 *How hard rivals attack and defend*(라이벌이 얼마나 세게 공격하고 방어하는지)라고 적혀 있습니다.
 
-**Auto**는 사다리의 어느 단계에서도 **Medium**을 넘지 않습니다. 의도된 것입니다. **Medium** 위로 가면 게임이 라이벌 각자의 성격을 지우고 필드 전체에 하나의 값을 씌워서, 그리드가 개별 인격들의 집합처럼 굴지 않게 됩니다. **Superlicense Test**는 예외이고, 앱도 그렇게 말합니다. *gate qualifiers always run at maximum*(관문 시험은 언제나 최대치로 진행됩니다). 근거는 [[Difficulty-And-Adaptive-AI]]에 있습니다.
+**Auto**는 사다리의 어느 단계에서도 **Medium**을 넘지 않습니다. 의도된 것입니다. **Medium** 위로 가면 게임이 라이벌 각자의 성격을 지우고 필드 전체에 하나의 값을 씌워서, 그리드가 개별 인격들의 집합처럼 굴지 않게 됩니다. **Superlicense Test**는 예외이고, 앱도 그렇게 말합니다. *gate qualifiers always run at maximum*(관문 시험은 언제나 최대치로 진행됩니다). 근거는 [난이도와 적응형 AI](KO-Difficulty-And-Adaptive-AI)에 있습니다.
 
 ## Race setup
 
 **Open** 버튼이 달린 한 줄이고, 누르면 화면을 덮습니다. 안에 블록이 넷 있습니다. 항목별 **Auto or Inherited**(**Start time**, **Time progression**, **Start type**, **Pit rules**, **AI difficulty**, **Practice & qualifying**), 타이어 마모와 연료의 **Auto race multipliers**, **On**·**Off**·**Inherited** 중에서 고르는 **Safety car / Full Course Yellow**, 그리고 **Weather source**와 허용할 날씨 그림 격자가 들어 있는 **Weather**입니다. 왼쪽 위의 **← SETTINGS**로 돌아옵니다.
 
-그 안의 모든 것은 [[Weather-And-Race-Format]]에서 다룹니다. 챙겨 갈 만한 문장은 첫 블록 아래의 안내입니다. *캘린더 레이스에 적용됩니다. 캘리브레이션 레이스, 계약 시험 주행, 특별 이벤트는 언제나 자체 설정을 씁니다. Inherited는 그 항목을 Custom Race에서 마지막으로 설정한 값 그대로 둔다는 뜻입니다.*
+그 안의 모든 것은 [날씨와 레이스 포맷](KO-Weather-And-Race-Format)에서 다룹니다. 챙겨 갈 만한 문장은 첫 블록 아래의 안내입니다. *캘린더 레이스에 적용됩니다. 캘리브레이션 레이스, 계약 시험 주행, 특별 이벤트는 언제나 자체 설정을 씁니다. Inherited는 그 항목을 Custom Race에서 마지막으로 설정한 값 그대로 둔다는 뜻입니다.*
 
 ### Career pace는 읽기 전용입니다
 
@@ -63,7 +63,7 @@
 
 그 줄이 말하는 REP은 평판 점수입니다. **Market**의 **REPUTATION** 아래에 있는 작은 수치 말입니다.
 
-앱 오른쪽 위 구석, 이름 아래에 **REP**이라고 적힌 네 자리 숫자가 **아닙니다**. 그 숫자는 **Rating**입니다. 표시가 잘못 붙어 있고 바로잡을 예정입니다. 그때까지는 구석을 Rating으로 읽고, 평판 점수는 **Market**에서 읽으십시오. [[Glossary]]가 두 숫자를 나란히 놓고, "REP 1400"을 요구하는 제안과 "REP 400"을 요구하는 좌석이 왜 서로 다른 것을 요구하는지 설명합니다.
+앱 오른쪽 위 구석, 이름 아래에 **REP**이라고 적힌 네 자리 숫자가 **아닙니다**. 그 숫자는 **Rating**입니다. 표시가 잘못 붙어 있고 바로잡을 예정입니다. 그때까지는 구석을 Rating으로 읽고, 평판 점수는 **Market**에서 읽으십시오. [용어집](KO-Glossary)가 두 숫자를 나란히 놓고, "REP 1400"을 요구하는 제안과 "REP 400"을 요구하는 좌석이 왜 서로 다른 것을 요구하는지 설명합니다.
 
 ## Share race data
 
@@ -84,7 +84,7 @@
 | **Race simulation (debug)** | **On** / **Off** | 아래를 보십시오. |
 | **Interface tutorial** | **Show again** | 모든 화면의 안내 말풍선을 처음부터 다시 재생합니다. 설치 단위로 기억되므로, 새 커리어를 만든다고 저절로 다시 나오지는 않습니다. |
 
-**SteamVR**과 **Oculus VR**은 같은 것의 두 이름이 아닙니다. 하나는 게임의 OpenVR 모드를, 다른 하나는 네이티브 Meta/Oculus 모드를 띄웁니다. 어느 쪽이 맞는지는 헤드셋의 연결 방식에 달려 있습니다. **Choose in Steam**은 Steam 자체의 실행 방식 선택창을 여는데, 게임의 OpenXR 항목으로 가는 유일한 길입니다. 헤드셋 안에 뜨는 패널과 그 크기, 거리, 확인 키는 여기 없습니다. **Play** 버튼 옆에 있습니다. [[Playing-In-VR]]을 보십시오.
+**SteamVR**과 **Oculus VR**은 같은 것의 두 이름이 아닙니다. 하나는 게임의 OpenVR 모드를, 다른 하나는 네이티브 Meta/Oculus 모드를 띄웁니다. 어느 쪽이 맞는지는 헤드셋의 연결 방식에 달려 있습니다. **Choose in Steam**은 Steam 자체의 실행 방식 선택창을 여는데, 게임의 OpenXR 항목으로 가는 유일한 길입니다. 헤드셋 안에 뜨는 패널과 그 크기, 거리, 확인 키는 여기 없습니다. **Play** 버튼 옆에 있습니다. [VR로 플레이하기](KO-Playing-In-VR)을 보십시오.
 
 ### Race simulation (debug)
 
@@ -106,7 +106,7 @@
 
 한 줄과 **Edit profile** 버튼이 있고, 누르면 드라이버를 만들 때 채운 것과 같은 카드가 열립니다. 이름, 성별, 국적, 생년월일입니다. 국적 칸은 검색창이며, 국가 코드나 영어 또는 스페인어 이름을 받습니다.
 
-수정은 파괴적이지 않습니다. *크레딧, 캘린더, 커리어 진행 상황은 그대로입니다.* 이미 그리드의 드라이버가 쓰고 있는 이름은 거부되고 **That name belongs to a driver on the grid. Pick another one.**이 뜹니다. [[Creating-Your-Driver]]를 보십시오.
+수정은 파괴적이지 않습니다. *크레딧, 캘린더, 커리어 진행 상황은 그대로입니다.* 이미 그리드의 드라이버가 쓰고 있는 이름은 거부되고 **That name belongs to a driver on the grid. Pick another one.**이 뜹니다. [드라이버 만들기](KO-Creating-Your-Driver)를 보십시오.
 
 ## Profiles
 
@@ -129,7 +129,7 @@
 
 **Auto**는 모드가 당신의 설치에서 찾아낸 결과를 따르고, 팩 이름 아래 줄이 그 결과를 알려 줍니다. **Detected** 또는 **Not detected**가 나오고 이어서 **on by detection** 또는 **off by detection**이 붙습니다. **On**과 **Off**는 당신의 판단이며, 게임이 갱신되거나 재탐지가 일어나도 그대로 유지됩니다.
 
-팩을 **Off**로 두면 모드 전체가 당신이 그 팩을 가지고 있지 않은 것처럼 움직입니다. 그 팩의 차는 그리드에 나오지 않고, 그 시리즈는 잠기며, 그 팩의 트랙에서 열릴 라운드는 대체 서킷으로 옮겨집니다. 이 기능은 그러라고 있는 것입니다. 그 팩이 없는 친구에게 무엇이 보이는지 확인하거나, 더 마음에 드는 대체를 강제할 때 씁니다. 그 대체가 캘린더에서 어떻게 보이는지는 [[DLC-And-Missing-Content]]에서 다룹니다.
+팩을 **Off**로 두면 모드 전체가 당신이 그 팩을 가지고 있지 않은 것처럼 움직입니다. 그 팩의 차는 그리드에 나오지 않고, 그 시리즈는 잠기며, 그 팩의 트랙에서 열릴 라운드는 대체 서킷으로 옮겨집니다. 이 기능은 그러라고 있는 것입니다. 그 팩이 없는 친구에게 무엇이 보이는지 확인하거나, 더 마음에 드는 대체를 강제할 때 씁니다. 그 대체가 캘린더에서 어떻게 보이는지는 [DLC와 없는 콘텐츠](KO-DLC-And-Missing-Content)에서 다룹니다.
 
 Steam 계정에 없는 팩에는 호박색 **Not in your Steam account**가 붙고 **On** 버튼을 누를 수 없습니다. 모드는 계정이 구매하지 않은 콘텐츠로 달리지 않습니다. **Off**와 **Auto**는 그대로 작동합니다.
 
@@ -147,7 +147,7 @@ Steam 계정에 없는 팩에는 호박색 **Not in your Steam account**가 붙�
 
 장치마다 자기 설정을 따로 보관하고 전부 동시에 작동하므로, 한 PC의 휠과 패드가 서로 활성 자리를 두고 다투지 않습니다. 자체 설정이 있는 장치는 목록에서 **custom**으로 표시되고, **Reset to defaults**는 선택한 장치 하나만 초기화합니다.
 
-키보드는 별개이며 스위치와 무관하게 언제나 켜져 있습니다. 방향키로 포커스를 옮기고, Enter로 실행하고, Esc로 돌아가고, Q와 E로 탭을 바꿉니다. 탭은 일부러 방향키로 닿지 않게 해 두었습니다. [[Navigating-Without-A-Mouse]]를 보십시오.
+키보드는 별개이며 스위치와 무관하게 언제나 켜져 있습니다. 방향키로 포커스를 옮기고, Enter로 실행하고, Esc로 돌아가고, Q와 E로 탭을 바꿉니다. 탭은 일부러 방향키로 닿지 않게 해 두었습니다. [마우스 없이 조작하기](KO-Navigating-Without-A-Mouse)를 보십시오.
 
 ## Performance
 
@@ -155,7 +155,7 @@ Steam 계정에 없는 팩에는 호박색 **Not in your Steam account**가 붙�
 
 *더 큰 그리드는 이 숫자로 잘립니다. 더 작은 그리드는 그대로 두고, 멀티클래스 주말에는 클래스들이 이 한도를 나눠 씁니다.* 커리어가 아니라 PC에 관한 설정이라, 커리어 셋이 함께 씁니다.
 
-허공에서 적용되지는 않습니다. 작은 글씨에 **Applies the next time you launch the game**이라고 적혀 있고, 값을 바꾸는 순간 줄이 호박색으로 바뀌며 함정을 그대로 알려 줍니다. **New limit saved. AMS2 reads it when it starts — if the game is open right now, restart it to race with this limit.** 그 숫자까지 그리드를 어떻게 채우는지는 [[Rivals-And-Grids]]에서 다룹니다.
+허공에서 적용되지는 않습니다. 작은 글씨에 **Applies the next time you launch the game**이라고 적혀 있고, 값을 바꾸는 순간 줄이 호박색으로 바뀌며 함정을 그대로 알려 줍니다. **New limit saved. AMS2 reads it when it starts — if the game is open right now, restart it to race with this limit.** 그 숫자까지 그리드를 어떻게 채우는지는 [라이벌과 그리드](KO-Rivals-And-Grids)에서 다룹니다.
 
 ## Game assets
 
@@ -167,7 +167,7 @@ Steam 계정에 없는 팩에는 호박색 **Not in your Steam account**가 붙�
 
 **Activity log**와 **View log** 버튼이 있고, 누르면 탐색기로 `%LOCALAPPDATA%\ZeroToApex\logs`가 열립니다. 문제를 신고할 때 첨부할 파일이 그 폴더에 있습니다. 레이스, 구매, 난이도 변경, 앱 동작, 그리고 불러오지 못한 이미지의 정확한 경로까지 담겨 있습니다.
 
-아직 아무것도 기록되지 않았을 때도 버튼은 폴더를 열어 줍니다. 어느 파일이 무엇이고 무엇을 보내야 하는지는 [[Reporting-A-Bug]]에 있습니다.
+아직 아무것도 기록되지 않았을 때도 버튼은 폴더를 열어 줍니다. 어느 파일이 무엇이고 무엇을 보내야 하는지는 [버그 신고하기](KO-Reporting-A-Bug)에 있습니다.
 
 ## Updates
 
@@ -182,7 +182,7 @@ Steam 계정에 없는 팩에는 호박색 **Not in your Steam account**가 붙�
 | **Restarting to apply the update…** | **Check for updates**, 비활성 |
 | **Update error:**와 사유 | **Check for updates** |
 
-업데이트가 있으면 그 아래로 **What's new** 요약이 열립니다. 변경마다 표제 한 줄과 변경 개수 표시가 붙고, **Show the detail**이 표제 뒤의 문단을 펼치며 **Headlines only**가 다시 접습니다. 앱이 시작할 때 보여 주는 것과 같은 요약입니다. **Install now**는 내려받은 뒤 앱을 다시 시작해 적용합니다. [[Updating-And-Uninstalling]]을 보십시오.
+업데이트가 있으면 그 아래로 **What's new** 요약이 열립니다. 변경마다 표제 한 줄과 변경 개수 표시가 붙고, **Show the detail**이 표제 뒤의 문단을 펼치며 **Headlines only**가 다시 접습니다. 앱이 시작할 때 보여 주는 것과 같은 요약입니다. **Install now**는 내려받은 뒤 앱을 다시 시작해 적용합니다. [업데이트와 제거](KO-Updating-And-Uninstalling)을 보십시오.
 
 ## Account
 
@@ -190,7 +190,7 @@ Patreon이 연동되어 있는지와, 그것을 바꾸는 버튼입니다. 줄�
 
 **Connect Patreon**은 브라우저에서 Patreon을 열고, 줄은 대기 상태로 바뀌며 옆에 **Cancel**이 붙습니다. 연동되면 버튼이 **Disconnect**로 바뀝니다. 연동은 실행 사이에도 유지되므로, 앱을 열 때마다가 아니라 한 번만 묻습니다.
 
-등급은 후원자용 특별 이벤트를 실제로 뛸 수 있는지, 아니면 잠긴 예고편으로만 보이는지를 결정합니다. 연동하거나 해제하면 앱을 다시 켜지 않아도 그 자리에서 잠기고 풀립니다. 세션이 만료되면 알아서 **Free**로 내려가고 이벤트도 함께 다시 잠깁니다. [[Special-Events]]를 보십시오.
+등급은 후원자용 특별 이벤트를 실제로 뛸 수 있는지, 아니면 잠긴 예고편으로만 보이는지를 결정합니다. 연동하거나 해제하면 앱을 다시 켜지 않아도 그 자리에서 잠기고 풀립니다. 세션이 만료되면 알아서 **Free**로 내려가고 이벤트도 함께 다시 잠깁니다. [스페셜 이벤트](KO-Special-Events)를 보십시오.
 
 ## Settings에 없는 것
 
@@ -220,18 +220,18 @@ Patreon이 연동되어 있는지와, 그것을 바꾸는 버튼입니다. 줄�
 
 ## 함께 보기
 
-- [[Difficulty-And-Adaptive-AI]]
-- [[Weather-And-Race-Format]]
-- [[Where-Your-Save-Lives]]
-- [[DLC-And-Missing-Content]]
-- [[Rivals-And-Grids]]
-- [[Navigating-Without-A-Mouse]]
-- [[Playing-In-VR]]
-- [[Special-Events]]
-- [[Updating-And-Uninstalling]]
-- [[Reporting-A-Bug]]
-- [[Glossary]]
-- [[Troubleshooting]]
+- [난이도와 적응형 AI](KO-Difficulty-And-Adaptive-AI)
+- [날씨와 레이스 포맷](KO-Weather-And-Race-Format)
+- [세이브가 저장되는 곳](KO-Where-Your-Save-Lives)
+- [DLC와 없는 콘텐츠](KO-DLC-And-Missing-Content)
+- [라이벌과 그리드](KO-Rivals-And-Grids)
+- [마우스 없이 조작하기](KO-Navigating-Without-A-Mouse)
+- [VR로 플레이하기](KO-Playing-In-VR)
+- [스페셜 이벤트](KO-Special-Events)
+- [업데이트와 제거](KO-Updating-And-Uninstalling)
+- [버그 신고하기](KO-Reporting-A-Bug)
+- [용어집](KO-Glossary)
+- [문제 해결](KO-Troubleshooting)
 
 ---
 

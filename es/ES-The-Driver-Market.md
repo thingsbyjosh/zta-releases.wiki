@@ -112,18 +112,18 @@ Las ofertas también pueden secarse en una categoría que ya se te ha quedado pe
 
 ## Ver también
 
-- [[Paddock]]
-- [[Market]]
-- [[Offers]]
-- [[Contracts]]
-- [[Negotiating]]
-- [[Tryouts]]
-- [[Season-Rollover]]
-- [[Superlicenses]]
-- [[The-Ladder-And-Series-Access]]
-- [[The-Clock-And-The-Calendar]]
-- [[The-Living-World]]
-- [[Glossary]]
+- [Paddock](ES-Paddock)
+- [La pantalla de Mercado](ES-Market)
+- [Ofertas](ES-Offers)
+- [Contratos](ES-Contracts)
+- [Negociar](ES-Negotiating)
+- [Pruebas](ES-Tryouts)
+- [Fin de temporada](ES-Season-Rollover)
+- [Superlicencias](ES-Superlicenses)
+- [La escalera y el acceso a las series](ES-The-Ladder-And-Series-Access)
+- [El reloj y el calendario](ES-The-Clock-And-The-Calendar)
+- [El mundo vivo](ES-The-Living-World)
+- [Glosario](ES-Glossary)
 
 ---
 

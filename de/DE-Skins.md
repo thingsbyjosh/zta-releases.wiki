@@ -73,9 +73,9 @@ Es ändert das Aussehen von Autos. Mehr nicht.
 
 Auf der Strecke übernimmt das Feld die echten Namen, die diese Lackierungen tragen, und jeder Fahrer landet in dem Auto, das seinen Namen trägt – kein Fahrer mehr in den Farben eines Konkurrenten, nur weil der Werksplatz zufällig dort lag. Fahrer, die deine Karriere bereits versetzt hat, sind die Ausnahme: Hat der Markt jemanden in ein Cockpit gesetzt, behält er dessen Auto, denn genau diesen Wechsel sollst du sehen.
 
-Es benennt keine Teams um, ändert nicht, wer neben dir steht, fügt weder Autos noch Lackierungen hinzu oder entfernt sie, und rührt weder deine Credits noch dein Rating noch deine Reputationspunkte an. Die letzten beiden sind das Paar, das die App leicht verwechseln lässt: Die vierstellige Zahl hinter dem Kürzel **REP** oben rechts ist dein **Rating**, nicht deine Reputationspunkte. Die Beschriftung sitzt an der falschen Stelle und wird korrigiert – [[Glossary]] stellt beide Zahlen nebeneinander.
+Es benennt keine Teams um, ändert nicht, wer neben dir steht, fügt weder Autos noch Lackierungen hinzu oder entfernt sie, und rührt weder deine Credits noch dein Rating noch deine Reputationspunkte an. Die letzten beiden sind das Paar, das die App leicht verwechseln lässt: Die vierstellige Zahl hinter dem Kürzel **REP** oben rechts ist dein **Rating**, nicht deine Reputationspunkte. Die Beschriftung sitzt an der falschen Stelle und wird korrigiert – [Glossar](DE-Glossary) stellt beide Zahlen nebeneinander.
 
-Pakete, die du von Hand außerhalb dieses Bildschirms installiert hast, zählen genauso. Der Mod liest den Lackierungsordner des Spiels, nicht diesen Katalog, also taucht alles, was dort liegt, in den Fotos und in den Namen im Feld auf. Nur eine Karte hier lässt es nicht aufleuchten, weil es dafür womöglich gar keine Karte gibt. [[Skins-And-Liveries]] behandelt deine eigenen Lackierungen und was eine Lackierung innerhalb deiner Karriere ist.
+Pakete, die du von Hand außerhalb dieses Bildschirms installiert hast, zählen genauso. Der Mod liest den Lackierungsordner des Spiels, nicht diesen Katalog, also taucht alles, was dort liegt, in den Fotos und in den Namen im Feld auf. Nur eine Karte hier lässt es nicht aufleuchten, weil es dafür womöglich gar keine Karte gibt. [Lackierungen und Skin-Packs](DE-Skins-And-Liveries) behandelt deine eigenen Lackierungen und was eine Lackierung innerhalb deiner Karriere ist.
 
 ## Was das Abzeichen INSTALLED tatsächlich prüft
 
@@ -99,26 +99,26 @@ Eine Deinstallations-Schaltfläche gibt es hier nicht. Lösch den Ordner des Aut
 - **„Ich habe zwei Pakete für ein Auto, und nur eines sagt INSTALLED“** – das Abzeichen geht an das, das mehr deiner Lackierungen trifft. Das ist das, welches dein Spiel benutzt.
 - **„Es sagt, die Datei sehe nicht nach einem AMS2-Lackierungspaket aus“** – darin steckt kein `Overrides`-Zweig. Manche Downloads sind ein Readme oder eine Anleitung, und manche verpacken ein zweites Archiv darin; entpack dieses selbst und leg die innere Datei ab.
 - **„Unpacking the file needs 7-Zip“** – drück **Get 7-Zip**, installier es und zieh das Paket erneut hinein. In dein Spiel wurde nichts geschrieben.
-- **„Couldn't install: game install path not configured“** – die App weiß nicht, wo AMS2 liegt. Dieser Ordner wird einmal ausgewählt, im Assistenten beim ersten Start. Siehe [[Linking-With-AMS2]].
+- **„Couldn't install: game install path not configured“** – die App weiß nicht, wo AMS2 liegt. Dieser Ordner wird einmal ausgewählt, im Assistenten beim ersten Start. Siehe [Die Verbindung mit AMS2](DE-Linking-With-AMS2).
 - **„Ich habe die Datei abgelegt, und nichts ist passiert“** – es muss eine **.zip**, **.rar** oder **.7z** sein, und du musst auf dem Reiter **Skins** stehen. Andere Reiter horchen nicht darauf.
-- **„Die Karte sagt NO PREVIEW“** – für dieses Auto existiert auf deinem PC kein Foto. **Settings** → **Game assets** → **Regenerate** baut die fehlenden aus deiner eigenen AMS2-Installation. Ist das Auto ein DLC, das dir nicht gehört, gibt es nichts, woraus gebaut werden könnte: siehe [[DLC-And-Missing-Content]].
+- **„Die Karte sagt NO PREVIEW“** – für dieses Auto existiert auf deinem PC kein Foto. **Settings** → **Game assets** → **Regenerate** baut die fehlenden aus deiner eigenen AMS2-Installation. Ist das Auto ein DLC, das dir nicht gehört, gibt es nichts, woraus gebaut werden könnte: siehe [DLC und fehlende Inhalte](DE-DLC-And-Missing-Content).
 - **„Die Karte zeigt ein Auto, das nicht im Titel steht“** – das Foto ist ein Auto aus dem Paket, ausgewählt, weil es ein Bild hat. Öffne den Eintrag des Pakets, um den ganzen Satz zu sehen.
 - **„Der Jahres-Chip sagt varios oder ficticio“** – das Paket ist nicht an eine Saison gebunden: mehrere Jahre („varios“) oder erfundene Lackierungen („ficticio“). Der Katalog führt diese beiden Wörter unübersetzt.
 - **„Das ganze Raster sagt No results, und ich habe nichts eingetippt“** – der Katalog wurde nicht geladen. Drück **ALL**, um den Klassenfilter zu leeren; bleibt es leer, meld es mit dem Protokoll aus **Settings** → **Support**.
-- **„Die Tutorial-Sprechblase sagt, ich könne hier Lackierungen kaufen“** – die Sprechblase **Catalog** ist falsch; auf diesem Bildschirm wird nichts gekauft. Zu wählen, welche Lackierung dein Auto trägt, ist kostenlos und geschieht auf dem Vorstartbildschirm. Credits kostet dort das Auto. Siehe [[Pre-Race]].
+- **„Die Tutorial-Sprechblase sagt, ich könne hier Lackierungen kaufen“** – die Sprechblase **Catalog** ist falsch; auf diesem Bildschirm wird nichts gekauft. Zu wählen, welche Lackierung dein Auto trägt, ist kostenlos und geschieht auf dem Vorstartbildschirm. Credits kostet dort das Auto. Siehe [Der Vorstartbildschirm](DE-Pre-Race).
 - **„Die Zeile sagt SETTINGS · CONTENT, aber ich bin nicht in Settings“** – veraltete Beschriftung. Dieser Bildschirm lag früher dort.
-- **„Meine Rivalen kamen nach der Installation eines Pakets mit generischen Namen heraus“** – das Paket hat Plätze umbenannt, auf die sich das Startfeld verlassen hat, und das Spiel hat den Feldeintrag dieses Autos kommentarlos verworfen. Was dagegen zu tun ist, steht in [[Rivals-And-Grids]].
+- **„Meine Rivalen kamen nach der Installation eines Pakets mit generischen Namen heraus“** – das Paket hat Plätze umbenannt, auf die sich das Startfeld verlassen hat, und das Spiel hat den Feldeintrag dieses Autos kommentarlos verworfen. Was dagegen zu tun ist, steht in [Gegner und Startfelder](DE-Rivals-And-Grids).
 
 ## Siehe auch
 
-- [[Skins-And-Liveries]]
-- [[Garage]]
-- [[Pre-Race]]
-- [[Rivals-And-Grids]]
-- [[Glossary]]
-- [[Settings]]
-- [[Linking-With-AMS2]]
-- [[DLC-And-Missing-Content]]
+- [Lackierungen und Skin-Packs](DE-Skins-And-Liveries)
+- [Garage](DE-Garage)
+- [Der Vorstartbildschirm](DE-Pre-Race)
+- [Gegner und Startfelder](DE-Rivals-And-Grids)
+- [Glossar](DE-Glossary)
+- [Settings](DE-Settings)
+- [Die Verbindung mit AMS2](DE-Linking-With-AMS2)
+- [DLC und fehlende Inhalte](DE-DLC-And-Missing-Content)
 
 ---
 

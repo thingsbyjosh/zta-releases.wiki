@@ -8,7 +8,7 @@ Una carriera nuova parte con 20.000. Una carriera creata in modalità **Sandbox*
 
 La barra in alto se lo porta dietro in ogni schermata, sotto forma di pillola: **₡ 20,000**. Si aggiorna da sola qualche secondo dopo ogni addebito, e subito dopo qualunque pulsante tu prema. Così una macchina appena comprata o una carta appena firmata compaiono lì senza bisogno di uscire dalla schermata.
 
-A destra della pillola, oltre i pulsanti della finestra, c'è il tuo nome con l'etichetta **REP** e sotto un numero di quattro cifre. **Quel numero non è denaro, e non sono nemmeno i tuoi punti reputazione: è il tuo Rating.** L'etichetta sta nel posto sbagliato e verrà corretta. I tuoi punti reputazione sono la cifra piccola in **Paddock** (la scheda del paddock) → **OPPORTUNITIES** (la prima sotto-scheda, quella delle offerte), sotto **REPUTATION**. [[Glossary]] separa i due numeri come si deve.
+A destra della pillola, oltre i pulsanti della finestra, c'è il tuo nome con l'etichetta **REP** e sotto un numero di quattro cifre. **Quel numero non è denaro, e non sono nemmeno i tuoi punti reputazione: è il tuo Rating.** L'etichetta sta nel posto sbagliato e verrà corretta. I tuoi punti reputazione sono la cifra piccola in **Paddock** (la scheda del paddock) → **OPPORTUNITIES** (la prima sotto-scheda, quella delle offerte), sotto **REPUTATION**. [Glossario](IT-Glossary) separa i due numeri come si deve.
 
 | Dove | Che cosa mostra |
 |---|---|
@@ -62,11 +62,11 @@ Qualche dettaglio da conoscere prima che ti sorprenda:
 - **Season entry** compare alla tua prima gara di una serie in un dato anno e in quell'anno non torna più, quindi il round d'apertura di una stagione costa più di tutti gli altri.
 - **Tyres**, **Fuel** e **Fluids** crescono con la lunghezza della gara. Un round da quaranta giri costa più di uno da diciotto con la stessa macchina.
 - **Tyres** e **Fuel** vengono poi calcolati su quanto la gara ha davvero tolto alla macchina. Trattala bene e il conto scende; maltrattala e sale. **Fluids** e **Insurance** non si muovono. Niente di tutto questo vale per un noleggio, che è tutto compreso a prezzo fisso.
-- **Travel** è la tratta dall'ultimo circuito che hai corso a questo. Dentro lo stesso paese è poca cosa, un altro paese dello stesso continente costa di più, e il salto fra continenti costa il massimo. La prima tratta di una carriera parte dalla nazionalità sulla tua scheda pilota. I circuiti di fantasia vengono conteggiati come il posto vero che rappresentano: una gara ad Azure Circuit è un viaggio a Monaco — vedi [[Fictional-Tracks]].
+- **Travel** è la tratta dall'ultimo circuito che hai corso a questo. Dentro lo stesso paese è poca cosa, un altro paese dello stesso continente costa di più, e il salto fra continenti costa il massimo. La prima tratta di una carriera parte dalla nazionalità sulla tua scheda pilota. I circuiti di fantasia vengono conteggiati come il posto vero che rappresentano: una gara ad Azure Circuit è un viaggio a Monaco — vedi [I circuiti inventati](IT-Fictional-Tracks).
 - **Coverage** non può mai essere più grande delle spese di iscrizione e di vettura che ti sono state davvero addebitate: rimborsa un conto, non diventa mai denaro in più sopra al conto.
 - Lo sconto di una carta sponsor taglia solo una riga che ti è stata davvero addebitata. Un sedile ufficiale non paga nessun costo vettura, quindi uno sconto su gomme o carburante lì non trova niente da tagliare; un noleggio è addebitato con la sola riga **Car rental (all-in)**, che tocca soltanto un **Rental discount**.
 
-Cambiare macchina o livrea a stagione in corso costa in più: la schermata di pre-gara dichiara la cifra e avverte *Switching colours mid-season costs −Cr N, settled after the race, and your image with sponsors takes the hit.* — si regola dopo la gara, e la tua immagine con gli sponsor ne esce ammaccata. Fra una stagione e l'altra il cambio è gratis. Stracciare un contratto costa un indennizzo oltre che reputazione, e **Paddock** stampa il prezzo sul tuo sedile prima che tu tocchi qualunque cosa: **Walking out costs ₡ N**. [[Contracts]] copre tutte e due le cose.
+Cambiare macchina o livrea a stagione in corso costa in più: la schermata di pre-gara dichiara la cifra e avverte *Switching colours mid-season costs −Cr N, settled after the race, and your image with sponsors takes the hit.* — si regola dopo la gara, e la tua immagine con gli sponsor ne esce ammaccata. Fra una stagione e l'altra il cambio è gratis. Stracciare un contratto costa un indennizzo oltre che reputazione, e **Paddock** stampa il prezzo sul tuo sedile prima che tu tocchi qualunque cosa: **Walking out costs ₡ N**. [Contratti](IT-Contracts) copre tutte e due le cose.
 
 ## Danni, franchigia e premio assicurativo
 
@@ -74,7 +74,7 @@ I danni arrivano al tuo conto due volte, in due punti diversi, ed è facile conf
 
 La riga **Deductible** su **Results** è quella della singola gara. È la tua franchigia sul conto delle riparazioni di quel weekend, e cresce con quanto la macchina si è fatta male davvero: chiudi una gara pulita ed è zero o quasi, e più duro è stato il colpo più sale. Quello che la macchina incassa lo misura il gioco stesso, componente per componente, ed è il componente messo peggio a fissare la cifra.
 
-La franchigia è sempre in parte tua. Il pannello **Includes** di un'offerta ha una riga **Damage** che riporta **Covered by the team** oppure **You pay**. Anche quando dice che è coperta, su **Results** una riga **Deductible** compare lo stesso: molto più piccola di quella di un privato, ma mai zero se ci sono danni. Quella riga governa il conto delle riparazioni; la franchigia è un'altra cosa, e nessun contratto la toglie del tutto. L'unica cosa che la riduce ancora è la richiesta sulla responsabilità dei danni al tavolo delle trattative, che dimezza quello che paghi dopo un colpo. Vedi [[Negotiating]].
+La franchigia è sempre in parte tua. Il pannello **Includes** di un'offerta ha una riga **Damage** che riporta **Covered by the team** oppure **You pay**. Anche quando dice che è coperta, su **Results** una riga **Deductible** compare lo stesso: molto più piccola di quella di un privato, ma mai zero se ci sono danni. Quella riga governa il conto delle riparazioni; la franchigia è un'altra cosa, e nessun contratto la toglie del tutto. L'unica cosa che la riduce ancora è la richiesta sulla responsabilità dei danni al tavolo delle trattative, che dimezza quello che paghi dopo un colpo. Vedi [Trattare](IT-Negotiating).
 
 Riavviare una gara azzera tutto. I danni di un tentativo che hai abbandonato non finiscono nella liquidazione del tentativo che porti a termine: un incidente, un restart e una seconda uscita pulita non ti costano niente in riparazioni.
 
@@ -92,7 +92,7 @@ Comprare passa sempre da una conferma. **Buy this car?** nomina la macchina, il 
 
 **Una macchina non si può vendere.** **Garage** marca tutto quello che possiedi con **◆ Collectible** e non offre nessuna azione di vendita, da nessuna parte. I soldi che entrano in una macchina restano nella macchina. Pianifica gli acquisti di conseguenza, soprattutto quelli cari: una macchina molto costosa la compri tanto per la collezione quanto per correrci, e il suo prezzo non te lo restituirà correndo.
 
-Quello che si può vendere sono le carte sponsor. **Sponsors** (la scheda degli sponsor) mostra **Sell for** su ogni carta, e la nota sulla schermata dichiara il tasso: *sell at 40% of price paid*. È l'unico bene liquido della carriera, ed è il fondo d'emergenza dell'ultima ora. Consegnare una carta a una squadra durante una trattativa la distrugge senza darti niente in cambio: se ti servono contanti, vendi invece di regalare. Vedi [[Sponsor-Cards]].
+Quello che si può vendere sono le carte sponsor. **Sponsors** (la scheda degli sponsor) mostra **Sell for** su ogni carta, e la nota sulla schermata dichiara il tasso: *sell at 40% of price paid*. È l'unico bene liquido della carriera, ed è il fondo d'emergenza dell'ultima ora. Consegnare una carta a una squadra durante una trattativa la distrugge senza darti niente in cambio: se ti servono contanti, vendi invece di regalare. Vedi [Carte sponsor](IT-Sponsor-Cards).
 
 Le macchine d'epoca sono l'eccezione a tutta l'economia. La prima volta che apri **Memories** (la scheda dei ricordi) te ne viene regalata una — *Your first period car: a 1967 F1. It is yours, no charge* — e ogni epoca successiva si apre comprandone la macchina una volta, con il prezzo indicato sulla barra laterale ed eventi a rotazione che mettono quelle macchine in sconto.
 
@@ -114,13 +114,13 @@ Due cose al riguardo colgono in contropiede.
 
 Il montepremi viene tagliato nella stessa proporzione della lunghezza gara che scegli. L'intestazione si aggiorna mentre muovi il selettore — **50% · winner** — e la nota sotto i pulsanti lo dice chiaro e tondo: *Shorter duration → proportionally smaller reward*. Il noleggio con lui non si accorcia. Un noleggio è una quota del valore della macchina e costa uguale sia che tu corra la distanza intera sia che ne corra un quarto, quindi una gara accorciata con una macchina costosa può facilmente costare più di quanto paga il montepremi ridotto.
 
-Anche sulla distanza intera i conti non tornano sempre. Gli eventi aprono all'acquisto e al noleggio l'intero elenco macchine, compresa roba che sta molto sopra il montepremi: prima di impegnarti, confronta la *estimated total race cost* sotto i pulsanti con il **PRIZE** nell'intestazione. Quella cifra è il costo di correre la gara, quindi se stai comprando aggiungici sopra il prezzo scritto sul pulsante **Buy**. Quasi tutti gli eventi portano una targhetta **BUY & RENT −N% THIS EVENT**, e quello sconto è già applicato ai prezzi che vedi. Se hai già qualcosa di adatto, entrarci con una macchina tua è quasi sempre la strada che rende. Vedi [[Special-Events]].
+Anche sulla distanza intera i conti non tornano sempre. Gli eventi aprono all'acquisto e al noleggio l'intero elenco macchine, compresa roba che sta molto sopra il montepremi: prima di impegnarti, confronta la *estimated total race cost* sotto i pulsanti con il **PRIZE** nell'intestazione. Quella cifra è il costo di correre la gara, quindi se stai comprando aggiungici sopra il prezzo scritto sul pulsante **Buy**. Quasi tutti gli eventi portano una targhetta **BUY & RENT −N% THIS EVENT**, e quello sconto è già applicato ai prezzi che vedi. Se hai già qualcosa di adatto, entrarci con una macchina tua è quasi sempre la strada che rende. Vedi [Gli eventi speciali](IT-Special-Events).
 
 ## Restare senza soldi
 
 Essere al verde non chiude una carriera. Ogni punto in cui scegli di spendere si rifiuta, invece di lasciarti sforare.
 
-Prima di una gara che non puoi permetterti, il pulsante di lancio diventa **Need · Cr N**, con la cifra esatta, e premuto non fa niente. Il negozio degli sponsor marca le carte **No funds**. Il premio assicurativo di stagione viene saltato invece che addebitato. Un'offerta di cui non puoi coprire la quota d'ingresso rifiuta la firma, con **You can't cover this seat's buy-in**. E il test di superlicenza incassa la sua quota solo quando lo superi: perdere non costa niente, e vincerlo da spiantato lascia semplicemente la licenza non aperta senza prenderti nulla, così puoi tornare con i soldi e rivincerlo. Vedi [[Superlicenses]].
+Prima di una gara che non puoi permetterti, il pulsante di lancio diventa **Need · Cr N**, con la cifra esatta, e premuto non fa niente. Il negozio degli sponsor marca le carte **No funds**. Il premio assicurativo di stagione viene saltato invece che addebitato. Un'offerta di cui non puoi coprire la quota d'ingresso rifiuta la firma, con **You can't cover this seat's buy-in**. E il test di superlicenza incassa la sua quota solo quando lo superi: perdere non costa niente, e vincerlo da spiantato lascia semplicemente la licenza non aperta senza prenderti nulla, così puoi tornare con i soldi e rivincerlo. Vedi [Superlicenze](IT-Superlicenses).
 
 Vieni anche avvisato. Quando si avvicina una gara a cui sei atteso e il suo costo minimo supera quello che hai, il tuo manager ti scrive: **Money check before {track}**, con il costo e il tuo saldo.
 
@@ -131,7 +131,7 @@ Come si risale:
 - Scendi di categoria. Iscrizioni e noleggi delle serie d'ingresso sono una frazione di quello che chiedono le classi veloci, e il pannello di pre-gara ti mostra il numero prima che tu ti impegni.
 - Noleggia invece di comprare. Un noleggio costa una frazione di un acquisto e ti mette in griglia questo weekend.
 - Vendi una carta sponsor. **Sell for** ti restituisce subito il 40% di quello che ci hai messo dentro.
-- Prenditi un contratto che copra il sedile. Su un sedile coperto o ufficiale il pannello di pre-gara mostra uno stipendio al posto di un conto: sei pagato per presentarti, invece che addebitato. **Garage** elenca esattamente cosa copre l'accordo che hai in corso — **seat**, **consumables**, **repairs**, **travel** — contro quello che paghi tu. Vedi [[Contracts]].
+- Prenditi un contratto che copra il sedile. Su un sedile coperto o ufficiale il pannello di pre-gara mostra uno stipendio al posto di un conto: sei pagato per presentarti, invece che addebitato. **Garage** elenca esattamente cosa copre l'accordo che hai in corso — **seat**, **consumables**, **repairs**, **travel** — contro quello che paghi tu. Vedi [Contratti](IT-Contracts).
 - Corri quelle gratis. Un provino non costa niente e la macchina la mette la squadra.
 
 ## Se qualcosa non torna
@@ -149,20 +149,20 @@ Come si risale:
 
 ## Vedi anche
 
-- [[Pre-Race]]
-- [[Reading-Your-Results]]
-- [[Contracts]]
-- [[Negotiating]]
-- [[Sponsor-Cards]]
-- [[Card-Shop]]
-- [[Garage]]
-- [[Memories]]
-- [[Special-Events]]
-- [[Season-Rollover]]
-- [[Superlicenses]]
-- [[Series-And-Eras]]
-- [[Fictional-Tracks]]
-- [[Glossary]]
+- [La schermata di pre-gara](IT-Pre-Race)
+- [Leggere i tuoi risultati](IT-Reading-Your-Results)
+- [Contratti](IT-Contracts)
+- [Trattare](IT-Negotiating)
+- [Carte sponsor](IT-Sponsor-Cards)
+- [Il negozio degli sponsor](IT-Card-Shop)
+- [Garage](IT-Garage)
+- [Memories](IT-Memories)
+- [Gli eventi speciali](IT-Special-Events)
+- [Il cambio di stagione](IT-Season-Rollover)
+- [Superlicenze](IT-Superlicenses)
+- [Serie ed epoche](IT-Series-And-Eras)
+- [I circuiti inventati](IT-Fictional-Tracks)
+- [Glossario](IT-Glossary)
 
 ---
 

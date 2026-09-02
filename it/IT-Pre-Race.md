@@ -28,7 +28,7 @@ Scegliere una macchina riempie la parte destra con la foto di quella vettura pre
 
 Tre casi sostituiscono l'elenco di netto. Un provino dice **Free audition** — *No cost — the team provides the car. Finish inside the target to earn the seat.*: nessun costo, la macchina la mette la squadra, e il volante te lo guadagni chiudendo dentro l'obiettivo. La gara di calibrazione dice **Free (calibration)**. Un volante ufficiale sotto contratto dice il contrario: un **Factory salary / race** verde e *seat costs covered by the team*.
 
-Quelle cifre sono una stima per la tappa. Quando la gara viene chiusa, **Tyres** e **Fuel** vengono corretti su quanto hai davvero consumato, quindi un pomeriggio punitivo costa più di quanto diceva la schermata e uno accorto costa meno. [[Money]] passa in rassegna la liquidazione riga per riga.
+Quelle cifre sono una stima per la tappa. Quando la gara viene chiusa, **Tyres** e **Fuel** vengono corretti su quanto hai davvero consumato, quindi un pomeriggio punitivo costa più di quanto diceva la schermata e uno accorto costa meno. [Soldi](IT-Money) passa in rassegna la liquidazione riga per riga.
 
 ## Livree
 
@@ -89,9 +89,9 @@ Quale pulsante ti tocca dipende da che cosa hai selezionato.
 - **Need · Cr n** — non riesci a coprire la spesa. Il pulsante è morto e il numero è il totale che ti costerebbe la gara, non quanto ti manca.
 - **Requires Title reputation (REP 400)** — una macchina ufficiale sopra il tuo standing. Quel vincolo legge i punti di reputazione, e 400 è la cifra di punti che chiede. I tuoi punti sono il numero piccolo in **Market** sotto **REPUTATION**, non la cifra a quattro cifre nell'angolo in alto a destra.
 
-Quell'angolo merita un paragrafo a sé. Mostra l'etichetta **REP** seguita da un numero a quattro cifre, e **quel numero è il tuo Rating, non i tuoi punti di reputazione**. Sono due scale separate che per caso condividono un'etichetta: il Rating parte da 1250 e si muove con chi ti lasci dietro, i punti partono da 0 e si muovono con dove arrivi. L'etichetta è al posto sbagliato e verrà corretta. Fino ad allora, leggi l'angolo come il tuo Rating e leggi **Market** per la reputazione. [[Glossary]] li mette uno accanto all'altro.
+Quell'angolo merita un paragrafo a sé. Mostra l'etichetta **REP** seguita da un numero a quattro cifre, e **quel numero è il tuo Rating, non i tuoi punti di reputazione**. Sono due scale separate che per caso condividono un'etichetta: il Rating parte da 1250 e si muove con chi ti lasci dietro, i punti partono da 0 e si muovono con dove arrivi. L'etichetta è al posto sbagliato e verrà corretta. Fino ad allora, leggi l'angolo come il tuo Rating e leggi **Market** per la reputazione. [Glossario](IT-Glossary) li mette uno accanto all'altro.
 
-Sotto i pulsanti può comparire un'altra riga, con un **−Cr n** corrispondente dentro il pulsante stesso. Se corri con i tuoi soldi e in questa stagione ti sei già assestato su una macchina e una livrea, cambiare l'una o l'altra viene addebitato: *Switching colours mid-season costs −Cr n, settled after the race, and your image with sponsors takes the hit. The new car & livery become your ride.* Cambiare colori a stagione in corso costa quella cifra, viene regolato dopo la gara, la tua immagine con gli sponsor ne esce ammaccata, e macchina e livrea nuove diventano la tua dotazione. Fra una stagione e l'altra il cambio è gratis. L'abbinamento è spiegato in [[Glossary]] alla voce **Privateer**.
+Sotto i pulsanti può comparire un'altra riga, con un **−Cr n** corrispondente dentro il pulsante stesso. Se corri con i tuoi soldi e in questa stagione ti sei già assestato su una macchina e una livrea, cambiare l'una o l'altra viene addebitato: *Switching colours mid-season costs −Cr n, settled after the race, and your image with sponsors takes the hit. The new car & livery become your ride.* Cambiare colori a stagione in corso costa quella cifra, viene regolato dopo la gara, la tua immagine con gli sponsor ne esce ammaccata, e macchina e livrea nuove diventano la tua dotazione. Fra una stagione e l'altra il cambio è gratis. L'abbinamento è spiegato in [Glossario](IT-Glossary) alla voce **Privateer**.
 
 ## Premere Race, e i secondi dopo
 
@@ -107,9 +107,9 @@ Quando si alza, una piccola pillola in cima alla schermata ti dice com'è andata
 |---|---|
 | **ALL SET** | È andato tutto a posto. *Some of it will not show here until the race loads, so do not worry if something looks wrong: leave it and hit Start.* Una parte non si vedrà qui finché la gara non carica, quindi non preoccuparti se qualcosa sembra sbagliato: lascia stare e premi Start. |
 | **CHECK THE SETUP** | *We could not apply everything. Check this before hitting Start:* Non è stato possibile applicare tutto; una seconda riga dice che cosa. |
-| **SHARED MEMORY OFF** | La gara non verrà proprio conteggiata. Sistemalo prima di ogni altra cosa: vedi [[Required-AMS2-Settings]]. |
+| **SHARED MEMORY OFF** | La gara non verrà proprio conteggiata. Sistemalo prima di ogni altra cosa: vedi [Impostazioni obbligatorie di AMS2](IT-Required-AMS2-Settings). |
 
-In VR niente di tutto questo arriva al visore, quindi l'app disegna gli stessi tre stati sul proprio pannello. Vedi [[Playing-In-VR]].
+In VR niente di tutto questo arriva al visore, quindi l'app disegna gli stessi tre stati sul proprio pannello. Vedi [Giocare in VR](IT-Playing-In-VR).
 
 ## CHECK THE SETUP
 
@@ -146,13 +146,13 @@ Una gara che esce con metà delle tue impostazioni, o con nessuna, ha quasi semp
 
 **Un campo impostato su Inherited.** **Settings** → **Race setup** → **Auto or Inherited** decide campo per campo chi comanda: *Auto = the career sets it for you; Inherited = we leave it alone and your own Custom Race setup applies.* I sei campi sono **Start time**, **Time progression**, **Start type**, **Pit rules**, **AI difficulty** e **Practice & qualifying**. Il meteo ha il suo comando nella sezione **Weather**, e la safety car la sua riga sotto **Auto race multipliers**. Tutto ciò che è su **Inherited** compare nella copertura come **Your setup** e non si muoverà mai, per progetto: è la prima cosa da controllare e di gran lunga la risposta più frequente.
 
-**Un preset lasciato attivo nel gioco.** Un preset scrive le proprie regole nella stessa schermata di gara personalizzata in cui scrive il mod, e un campo su **Inherited** erediterà volentieri quello che il preset ci ha lasciato. [[Required-AMS2-Settings]] spiega come riconoscerne uno e spegnerlo.
+**Un preset lasciato attivo nel gioco.** Un preset scrive le proprie regole nella stessa schermata di gara personalizzata in cui scrive il mod, e un campo su **Inherited** erediterà volentieri quello che il preset ci ha lasciato. [Impostazioni obbligatorie di AMS2](IT-Required-AMS2-Settings) spiega come riconoscerne uno e spegnerlo.
 
 **Qualcosa toccato durante il conto alla rovescia.** Un clic, un tasto o un Alt+Tab dato a mano mentre è su **Hands off for a few seconds** finisce nei menù in cui il mod sta digitando. Aspetta **ALL SET**.
 
 **La schermata della gara personalizzata modificata a mano dopo.** Una volta che la copertura si è alzata, la gara è scritta. Cambiare da solo la macchina, il circuito o gli avversari ne sostituisce dei pezzi, e l'app non ha modo di saperlo.
 
-**La finestra del gioco non a schermo mentre gira la configurazione.** Il mod guida la finestra desktop del gioco. Se è ridotta a icona o nascosta, le scritture arrivano a metà. È la causa abituale in VR: vedi [[Playing-In-VR]].
+**La finestra del gioco non a schermo mentre gira la configurazione.** Il mod guida la finestra desktop del gioco. Se è ridotta a icona o nascosta, le scritture arrivano a metà. È la causa abituale in VR: vedi [Giocare in VR](IT-Playing-In-VR).
 
 **Le prove libere.** Il mod non le accende mai; ne imposta solo la durata. La copertura lo dice, stampando **Off** oppure i minuti seguiti da *if enabled*. Le qualifiche sono un'altra cosa: ogni gara che l'app lancia ne ha una, e non è facoltativa.
 
@@ -162,7 +162,7 @@ Una gara che esce con metà delle tue impostazioni, o con nessuna, ha quasi semp
 
 Gli eventi da **Hub** e le sostituzioni che accetti in **Inbox** aprono una versione dall'aspetto diverso di questa schermata: un'immagine di copertina con **CONDITIONS** — meteo, ora di partenza, griglia, distanza — un contrassegno **SPECIAL EVENT**, i giorni che restano, le schede delle classi su un evento multiclasse, e lo stesso elenco di macchine, striscia delle livree e pulsanti della lunghezza sotto **YOUR ENTRY**. Contano due differenze. Lì ogni macchina è acquistabile o noleggiabile, contratto o non contratto, e un'etichetta **BUY & RENT −n% THIS EVENT** le sconta finché l'evento dura. E la lunghezza divide il premio: *Shorter duration → proportionally smaller reward*.
 
-Al posto dell'elenco delle macchine puoi anche ricevere un messaggio secco, che è la schermata che ti spiega perché non si aprirà invece di lasciarti su una rotellina: **This event hasn't started yet**, **This event is over**, **You need {product}** per contenuti che non possiedi, **Missing content**, oppure **Couldn't set this event up**. Vedi [[Special-Events]] e [[DLC-And-Missing-Content]].
+Al posto dell'elenco delle macchine puoi anche ricevere un messaggio secco, che è la schermata che ti spiega perché non si aprirà invece di lasciarti su una rotellina: **This event hasn't started yet**, **This event is over**, **You need {product}** per contenuti che non possiedi, **Missing content**, oppure **Couldn't set this event up**. Vedi [Gli eventi speciali](IT-Special-Events) e [DLC e contenuti mancanti](IT-DLC-And-Missing-Content).
 
 ## Se qualcosa sembra sbagliato
 
@@ -182,20 +182,20 @@ Al posto dell'elenco delle macchine puoi anche ricevere un messaggio secco, che 
 
 ## Vedi anche
 
-- [[Your-First-Race-Start-To-Finish]]
-- [[Race]]
-- [[Money]]
-- [[Weather-And-Race-Format]]
-- [[Required-AMS2-Settings]]
-- [[Settings]]
-- [[Skins]]
-- [[Garage]]
-- [[Special-Events]]
-- [[Tryouts]]
-- [[The-Calibration-Race]]
-- [[Playing-In-VR]]
-- [[Glossary]]
-- [[Troubleshooting]]
+- [La tua prima gara, dall'inizio alla fine](IT-Your-First-Race-Start-To-Finish)
+- [Race](IT-Race)
+- [Soldi](IT-Money)
+- [Meteo e formato di gara](IT-Weather-And-Race-Format)
+- [Impostazioni obbligatorie di AMS2](IT-Required-AMS2-Settings)
+- [Settings](IT-Settings)
+- [Skins](IT-Skins)
+- [Garage](IT-Garage)
+- [Gli eventi speciali](IT-Special-Events)
+- [I provini](IT-Tryouts)
+- [La gara di calibrazione](IT-The-Calibration-Race)
+- [Giocare in VR](IT-Playing-In-VR)
+- [Glossario](IT-Glossary)
+- [Risoluzione dei problemi](IT-Troubleshooting)
 
 ---
 

@@ -104,15 +104,15 @@ Quello che non fa è metterti in macchina. Tutti e tre questi campionati sono **
 
 ## Vedi anche
 
-- [[The-Ladder-And-Series-Access]]
-- [[Profile]]
-- [[Championships]]
-- [[Race]]
-- [[Pre-Race]]
-- [[The-Driver-Market]]
-- [[Contracts]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Glossary]]
+- [La scala e l'accesso alle serie](IT-The-Ladder-And-Series-Access)
+- [Profile](IT-Profile)
+- [Championships](IT-Championships)
+- [Race](IT-Race)
+- [La schermata di pre-gara](IT-Pre-Race)
+- [Il mercato piloti](IT-The-Driver-Market)
+- [Contratti](IT-Contracts)
+- [Difficoltà e IA adattiva](IT-Difficulty-And-Adaptive-AI)
+- [Glossario](IT-Glossary)
 
 ---
 

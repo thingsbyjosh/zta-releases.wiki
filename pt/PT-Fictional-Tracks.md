@@ -58,7 +58,7 @@ Pôr o pacote em **Off** em **Settings** → **Content & DLC** faz a carreira se
 
 O tráfego corre no outro sentido também. Azure, Buskerud e os quatro traçados de Kansai são conteúdo básico do AMS2, então estão sempre disponíveis para substituir um circuito que esteja faltando. No caso de Buskerud, essa é a única razão pela qual você algum dia vai carregá-lo.
 
-Uma etapa que perdeu o circuito se muda para outro do mesmo tipo, um circuito de rua para um circuito de rua e uma pista mista para uma pista mista. Só com o jogo básico, os circuitos de rua que você tem são o **Azure Circuit** e o **Salvador Street Circuit**, então uma etapa de **Long Beach** ou de **Cleveland GP** sem o pacote dela cai em um desses dois. Quando isso acontece, o card no **Race** traz um pequeno **⇄ swapped** ao lado do nome do circuito, e passar o mouse diz *Runs here instead of {original} — that circuit belongs to {pack}, which is not on your Steam account.* As regras completas estão em [[DLC-And-Missing-Content]].
+Uma etapa que perdeu o circuito se muda para outro do mesmo tipo, um circuito de rua para um circuito de rua e uma pista mista para uma pista mista. Só com o jogo básico, os circuitos de rua que você tem são o **Azure Circuit** e o **Salvador Street Circuit**, então uma etapa de **Long Beach** ou de **Cleveland GP** sem o pacote dela cai em um desses dois. Quando isso acontece, o card no **Race** traz um pequeno **⇄ swapped** ao lado do nome do circuito, e passar o mouse diz *Runs here instead of {original} — that circuit belongs to {pack}, which is not on your Steam account.* As regras completas estão em [DLC e conteúdo que falta](PT-DLC-And-Missing-Content).
 
 **Kansai West**, os dois traçados de **Buskerud**, **Tykki Dirt 1**, **Ortona Kart Dos** e **Ortona Kart Cuatro** não têm etapa escrita em lugar nenhum. Uma substituição é o único jeito de um deles aparecer no seu calendário.
 
@@ -66,7 +66,7 @@ Uma etapa que perdeu o circuito se muda para outro do mesmo tipo, um circuito de
 
 A linha **Travel** dos custos de pré-corrida é o trecho do circuito em que você correu por último até este, e ela é precificada pelo lugar em que a carreira coloca o circuito, não pelo fato de o circuito ser inventado. O mesmo país sai barato, outro país no mesmo continente custa mais, outro continente custa mais ainda. O primeiro trecho de uma carreira parte da nacionalidade do seu card de piloto.
 
-Então Azure é cobrado como uma viagem europeia e Kansai, como a viagem longa: partindo de uma temporada que vive na Europa ou nas Américas, a etapa japonesa costuma ser a maior conta de **Travel** que você paga no ano. Tykki, Buskerud, Speedland e Ortona são cobrados como etapas comuns na Finlândia, na Noruega, no Brasil e na Itália. Se você paga ou não depende do acordo, e o painel **Includes** de uma oferta mostra o **Travel** como **Covered by the team** ou como **You pay**. [[Money]] tem o resto.
+Então Azure é cobrado como uma viagem europeia e Kansai, como a viagem longa: partindo de uma temporada que vive na Europa ou nas Américas, a etapa japonesa costuma ser a maior conta de **Travel** que você paga no ano. Tykki, Buskerud, Speedland e Ortona são cobrados como etapas comuns na Finlândia, na Noruega, no Brasil e na Itália. Se você paga ou não depende do acordo, e o painel **Includes** de uma oferta mostra o **Travel** como **Covered by the team** ou como **You pay**. [Dinheiro](PT-Money) tem o resto.
 
 ## O traçado no card é o dele mesmo
 
@@ -90,14 +90,14 @@ Os mapas são gerados a partir da sua própria cópia do AMS2 quando você confi
 
 ## Veja também
 
-- [[DLC-And-Missing-Content]]
-- [[Race]]
-- [[The-Clock-And-The-Calendar]]
-- [[Championships]]
-- [[Money]]
-- [[Memories]]
-- [[Series-And-Eras]]
-- [[Settings]]
+- [DLC e conteúdo que falta](PT-DLC-And-Missing-Content)
+- [Race](PT-Race)
+- [O relógio e o calendário](PT-The-Clock-And-The-Calendar)
+- [Championships](PT-Championships)
+- [Dinheiro](PT-Money)
+- [Memories](PT-Memories)
+- [Séries e eras](PT-Series-And-Eras)
+- [Settings](PT-Settings)
 
 ---
 

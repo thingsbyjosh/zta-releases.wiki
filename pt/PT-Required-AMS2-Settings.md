@@ -14,7 +14,7 @@ Você é avisado em três lugares, e os três dizem a mesma coisa:
 - No jogo, antes de você apertar Start, o selo no alto da tela fica âmbar: **SHARED MEMORY OFF** — *This race will NOT be scored: the mod cannot see it start or finish.*, esta corrida NÃO será apurada, o mod não consegue ver o início nem o fim dela. Esse aviso passa na frente de todos os outros que o selo pode mostrar, porque é o único que torna a corrida inteira inútil.
 - Em VR, o mesmo aviso em âmbar no painel dentro do headset, com o caminho embaixo: *AMS2 > Options > System > Shared Memory = "Project CARS 2", then restart the game*.
 
-Se as corridas continuarem sem ser apuradas depois de você acertar isso, abra **Settings** → **Support** → **View log**. A linha a procurar diz que o motor não conseguiu ler a memória compartilhada do Automobilista 2 durante tantos segundos enquanto a sua corrida de carreira estava acontecendo, e que por isso ela não pode ser apurada. Ela termina pedindo que você envie o registro, e é exatamente isso que se deve fazer com ele: o ajuste já está ligado, e essa é uma falha ainda em investigação. [[Reporting-A-Bug]] diz para onde mandar.
+Se as corridas continuarem sem ser apuradas depois de você acertar isso, abra **Settings** → **Support** → **View log**. A linha a procurar diz que o motor não conseguiu ler a memória compartilhada do Automobilista 2 durante tantos segundos enquanto a sua corrida de carreira estava acontecendo, e que por isso ela não pode ser apurada. Ela termina pedindo que você envie o registro, e é exatamente isso que se deve fazer com ele: o ajuste já está ligado, e essa é uma falha ainda em investigação. [Reportando um bug](PT-Reporting-A-Bug) diz para onde mandar.
 
 ## Sem bordas, não em tela cheia
 
@@ -108,16 +108,16 @@ Você não precisa adivinhar qual é o programa. **Settings** → **Support** �
 
 ## Veja também
 
-- [[Installing]]
-- [[Linking-With-AMS2]]
-- [[Pre-Race]]
-- [[Reporting-A-Bug]]
-- [[Settings]]
-- [[Weather-And-Race-Format]]
-- [[Playing-In-VR]]
-- [[VR-Troubleshooting]]
-- [[Troubleshooting]]
-- [[Known-Limitations]]
+- [Instalação](PT-Installing)
+- [Conectar com o AMS2](PT-Linking-With-AMS2)
+- [A tela de pré-corrida](PT-Pre-Race)
+- [Reportando um bug](PT-Reporting-A-Bug)
+- [Settings](PT-Settings)
+- [Clima e formato de corrida](PT-Weather-And-Race-Format)
+- [Jogando em VR](PT-Playing-In-VR)
+- [Resolvendo problemas em VR](PT-VR-Troubleshooting)
+- [Resolvendo problemas](PT-Troubleshooting)
+- [Limitações conhecidas](PT-Known-Limitations)
 
 ---
 

@@ -87,16 +87,16 @@ L1에서 시작하고, 레벨을 올리는 것은 XP뿐입니다. 레벨을 빼�
 
 ## 함께 보기
 
-- [[Glossary]]
-- [[Tree]]
-- [[Superlicenses]]
-- [[The-Driver-Market]]
-- [[Contracts]]
-- [[Championships]]
-- [[Memories]]
-- [[Series-And-Eras]]
-- [[DLC-And-Missing-Content]]
-- [[The-Clock-And-The-Calendar]]
+- [용어집](KO-Glossary)
+- [Tree](KO-Tree)
+- [슈퍼라이선스](KO-Superlicenses)
+- [드라이버 시장](KO-The-Driver-Market)
+- [계약](KO-Contracts)
+- [Championships](KO-Championships)
+- [Memories](KO-Memories)
+- [시리즈와 시대](KO-Series-And-Eras)
+- [DLC와 없는 콘텐츠](KO-DLC-And-Missing-Content)
+- [시계와 달력](KO-The-Clock-And-The-Calendar)
 
 ---
 

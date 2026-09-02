@@ -66,15 +66,15 @@ Se o nível em que ela deixou você estiver errado, é para isso que serve o **S
 
 ## Veja também
 
-- [[Creating-Your-Driver]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Pre-Race]]
-- [[Reading-Your-Results]]
-- [[Settings]]
-- [[Required-AMS2-Settings]]
-- [[Glossary]]
-- [[Troubleshooting]]
+- [Criar o seu piloto](PT-Creating-Your-Driver)
+- [Sua primeira corrida, do início ao fim](PT-Your-First-Race-Start-To-Finish)
+- [Dificuldade e IA adaptativa](PT-Difficulty-And-Adaptive-AI)
+- [A tela de pré-corrida](PT-Pre-Race)
+- [Como ler os seus resultados](PT-Reading-Your-Results)
+- [Settings](PT-Settings)
+- [Ajustes obrigatórios no AMS2](PT-Required-AMS2-Settings)
+- [Glossário](PT-Glossary)
+- [Resolvendo problemas](PT-Troubleshooting)
 
 ---
 

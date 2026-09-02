@@ -16,7 +16,7 @@ Se atterri su una trattativa che non si può aprire, la schermata dice **This of
 
 In cima alla schermata c'è **NEGOTIATION WITH** e il nome della squadra, e a destra due numeri: **Your rating** e **Relationship**. Sono tutti e due su una scala da 0 a 100. **Your rating** è come il tuo livello sportivo appare a questa squadra, non il numero di quattro cifre nell'angolo dell'app. **Relationship** è quanto tu e questa squadra siete andati d'accordo finora; questa intestazione è l'unico posto dell'app che ci mette sopra un numero.
 
-Su quel numero nell'angolo conviene fare chiarezza già che ci siamo. In alto a destra l'app mostra l'etichetta **REP** seguita da quattro cifre. **Quel numero è il tuo Rating, non i tuoi punti reputazione.** L'etichetta è nel posto sbagliato e verrà corretta. I tuoi punti reputazione sono la cifra piccola in **Market**, sotto **REPUTATION**. [[Glossary]] spiega per intero quale è quale.
+Su quel numero nell'angolo conviene fare chiarezza già che ci siamo. In alto a destra l'app mostra l'etichetta **REP** seguita da quattro cifre. **Quel numero è il tuo Rating, non i tuoi punti reputazione.** L'etichetta è nel posto sbagliato e verrà corretta. I tuoi punti reputazione sono la cifra piccola in **Market**, sotto **REPUTATION**. [Glossario](IT-Glossary) spiega per intero quale è quale.
 
 ## Il punto di partenza
 
@@ -69,7 +69,7 @@ La prima confronta la tua proposta con quello che secondo il tuo agente la squad
 
 La seconda è la pazienza: **Receptive**, **Tense** o **At the limit**. La pazienza non è la stessa cosa del budget. Inviare un giro di trattativa è quello che costa di più; lasciare lì la loro controproposta costa un po' di più ogni settimana; una proposta molto oltre quello che pagheranno costa un extra sopra il giro. A vita ormai avanzata di un'offerta — sotto le tre settimane su **Expires in {n} wk** — ogni giro costa il doppio. Quando la pazienza è finita la squadra si ritira, anche da una proposta che avrebbe potuto accettare. Sfonda abbastanza il loro limite in un colpo solo e lo prendono come un insulto e se ne vanno sul momento, anche al primo giro.
 
-Hai più margine da spendere quando altre squadre ti stanno inseguendo con offerte senza risposta archiviate sotto **They want you at**, quando questa squadra ti vuole davvero, quando hai superato il provino che ti aveva chiesto, e quando corri bene mentre le trattative sono aperte. Anche una carta sponsor il cui **Special effect** riporta **+10 leverage in contract talks** ci aggiunge qualcosa, ma solo mentre quella carta sta in una casella. [[Glossary]] elenca tutto l'insieme alla voce sul potere contrattuale.
+Hai più margine da spendere quando altre squadre ti stanno inseguendo con offerte senza risposta archiviate sotto **They want you at**, quando questa squadra ti vuole davvero, quando hai superato il provino che ti aveva chiesto, e quando corri bene mentre le trattative sono aperte. Anche una carta sponsor il cui **Special effect** riporta **+10 leverage in contract talks** ci aggiunge qualcosa, ma solo mentre quella carta sta in una casella. [Glossario](IT-Glossary) elenca tutto l'insieme alla voce sul potere contrattuale.
 
 ## Inviare, e aspettare
 
@@ -115,7 +115,7 @@ Il motivo compare in rosso dove hai premuto, e ciascuno significa una cosa preci
 - **You already have a contract with this series for that season** — un accordo per serie per stagione.
 - **Your exclusive contract blocks signing for that season** — il tuo sedile attuale ne vieta un secondo.
 - **You can't cover this seat's buy-in** — un sedile da pay driver incassa alla firma e il tuo saldo non basta.
-- **You need this championship's superlicense first** — vedi [[Superlicenses]].
+- **You need this championship's superlicense first** — vedi [Superlicenze](IT-Superlicenses).
 - **The signing window is closed** — le firme avvengono solo dentro la finestra di mercato.
 - **This offer is no longer available** — è scaduta, oppure il sedile è stato riempito mentre leggevi.
 - **Negotiation closed** — il filo si è chiuso, di solito per ritiro o perché hai firmato altrove.
@@ -136,17 +136,17 @@ Il motivo compare in rosso dove hai premuto, e ciascuno significa una cosa preci
 
 ## Vedi anche
 
-- [[Negotiation]]
-- [[Offers]]
-- [[The-Driver-Market]]
-- [[Contracts]]
-- [[Tryouts]]
-- [[Sponsor-Cards]]
-- [[Season-Rollover]]
-- [[Money]]
-- [[Inbox]]
-- [[Market]]
-- [[Glossary]]
+- [La schermata Negotiation](IT-Negotiation)
+- [Le offerte](IT-Offers)
+- [Il mercato piloti](IT-The-Driver-Market)
+- [Contratti](IT-Contracts)
+- [I provini](IT-Tryouts)
+- [Carte sponsor](IT-Sponsor-Cards)
+- [Il cambio di stagione](IT-Season-Rollover)
+- [Soldi](IT-Money)
+- [Inbox](IT-Inbox)
+- [La schermata Market](IT-Market)
+- [Glossario](IT-Glossary)
 
 ---
 

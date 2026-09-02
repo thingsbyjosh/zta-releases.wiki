@@ -98,13 +98,13 @@ Hay un momento en el que no deberías cambiar a mano en absoluto. Mientras está
 
 ## Ver también
 
-- [[Playing-In-VR]]
-- [[VR-Troubleshooting]]
-- [[Settings]]
-- [[Required-AMS2-Settings]]
-- [[Linking-With-AMS2]]
-- [[Reading-Your-Results]]
-- [[Troubleshooting]]
+- [Jugar en VR](ES-Playing-In-VR)
+- [Problemas en VR](ES-VR-Troubleshooting)
+- [Ajustes](ES-Settings)
+- [Ajustes necesarios en AMS2](ES-Required-AMS2-Settings)
+- [Enlazar con AMS2](ES-Linking-With-AMS2)
+- [Leer tus resultados](ES-Reading-Your-Results)
+- [Resolución de problemas](ES-Troubleshooting)
 
 ---
 

@@ -73,13 +73,13 @@ Iscriverti alla tappa 5 di un campionato che non hai mai corso registra le tappe
 
 ## Vedi anche
 
-- [[Series-And-Eras]]
-- [[Garage]]
-- [[Pre-Race]]
-- [[The-Clock-And-The-Calendar]]
-- [[Skins-And-Liveries]]
-- [[Special-Events]]
-- [[DLC-And-Missing-Content]]
+- [Serie ed epoche](IT-Series-And-Eras)
+- [Garage](IT-Garage)
+- [La schermata di pre-gara](IT-Pre-Race)
+- [L'orologio e il calendario](IT-The-Clock-And-The-Calendar)
+- [Livree e pacchetti di skin](IT-Skins-And-Liveries)
+- [Gli eventi speciali](IT-Special-Events)
+- [DLC e contenuti mancanti](IT-DLC-And-Missing-Content)
 
 ---
 

@@ -64,13 +64,13 @@ Un fichier nommé `zta_crash_<date>_<heure>.dmp` peut aussi apparaître à côt�
 
 Signaler ces points à nouveau vous coûte du temps et ne nous apprend rien de neuf.
 
-**Le nombre REP du coin supérieur droit.** Sous votre nom, l'application affiche l'étiquette **REP** suivie d'un nombre à quatre chiffres. Ce nombre est votre Rating, pas vos points de réputation. Ce sont deux choses différentes : le Rating est votre niveau sportif et fait toujours quatre chiffres, tandis que les points de réputation partent de zéro et restent petits longtemps. L'étiquette est au mauvais endroit et elle sera corrigée. D'ici là, lisez ce coin comme votre Rating, et lisez vos points de réputation dans **Market** (l'onglet du marché des pilotes), sous **REPUTATION**. [[Glossary]] expose lequel est lequel et où chacun s'affiche.
+**Le nombre REP du coin supérieur droit.** Sous votre nom, l'application affiche l'étiquette **REP** suivie d'un nombre à quatre chiffres. Ce nombre est votre Rating, pas vos points de réputation. Ce sont deux choses différentes : le Rating est votre niveau sportif et fait toujours quatre chiffres, tandis que les points de réputation partent de zéro et restent petits longtemps. L'étiquette est au mauvais endroit et elle sera corrigée. D'ici là, lisez ce coin comme votre Rating, et lisez vos points de réputation dans **Market** (l'onglet du marché des pilotes), sous **REPUTATION**. [Glossaire](FR-Glossary) expose lequel est lequel et où chacun s'affiche.
 
 **Safe mode: this AMS2 build is not supported; game actions are disabled.** et l'avis **AMS2 version not supported** sont le mod qui refuse de tourner contre une version d'AMS2 contre laquelle il n'a pas été vérifié. C'est un garde-fou, pas une panne. Ce qui vaut la peine d'être dit, c'est sur quelle version d'AMS2 vous êtes.
 
 **Requires DLC** sur une série, et une manche verrouillée sur un circuit que vous ne possédez pas, sont du contenu que vous ne possédez pas plutôt qu'un défaut. Le journal nomme le pack.
 
-[[Known-Limitations]] porte le reste de la liste.
+[Limites connues](FR-Known-Limitations) porte le reste de la liste.
 
 ## Où l'envoyer
 
@@ -92,13 +92,13 @@ Partager des données de course est autre chose. **Settings** → **Send race da
 
 ## Voir aussi
 
-- [[Troubleshooting]]
-- [[Known-Limitations]]
-- [[Where-Your-Save-Lives]]
-- [[Settings]]
-- [[Glossary]]
-- [[Versions-And-Updates]]
-- [[VR-Troubleshooting]]
+- [Dépannage](FR-Troubleshooting)
+- [Limites connues](FR-Known-Limitations)
+- [Où vit votre sauvegarde](FR-Where-Your-Save-Lives)
+- [**Settings**](FR-Settings)
+- [Glossaire](FR-Glossary)
+- [Versions et mises à jour](FR-Versions-And-Updates)
+- [Dépannage de la VR](FR-VR-Troubleshooting)
 
 ---
 

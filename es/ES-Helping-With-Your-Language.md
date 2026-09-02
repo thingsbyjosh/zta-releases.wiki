@@ -6,7 +6,7 @@ La app viene en inglés y en español, y esta página cuenta cómo eliges uno, q
 
 Inglés y español. Esa es la lista entera. No hay otro idioma esperando detrás de un ajuste, ni nada que puedas dejar caer en tu carpeta para añadir uno: los dos están construidos dentro de la app.
 
-Si tu idioma no está, lo útil es decirlo en los canales de [[Reporting-A-Bug]], nombrando el idioma. Es el mismo sitio al que va una línea mal escrita, y una línea mal escrita vale más de lo que parece.
+Si tu idioma no está, lo útil es decirlo en los canales de [Reportar un fallo](ES-Reporting-A-Bug), nombrando el idioma. Es el mismo sitio al que va una línea mal escrita, y una línea mal escrita vale más de lo que parece.
 
 La app no lee el idioma en el que está Windows. Abre en inglés y ahí se queda hasta que digas otra cosa. Si tu máquina está en español y la app te salió en inglés, no está roto nada.
 
@@ -66,13 +66,13 @@ Hay un mensaje que se comporta distinto del resto. Una invitación a un evento e
 
 ## Esta wiki, en español
 
-Esta versión de la wiki está adaptada al español y cita cada etiqueta como la muestra la app en español, que es lo que ves si la dejaste en **ES**. La tabla de arriba es la equivalencia de las pestañas con sus nombres ingleses, por si juegas con la app en **EN**; [[Glossary]] lleva el resto del vocabulario de la carrera profesional.
+Esta versión de la wiki está adaptada al español y cita cada etiqueta como la muestra la app en español, que es lo que ves si la dejaste en **ES**. La tabla de arriba es la equivalencia de las pestañas con sus nombres ingleses, por si juegas con la app en **EN**; [Glosario](ES-Glossary) lleva el resto del vocabulario de la carrera profesional.
 
 ## Una etiqueta que está mal en los dos idiomas
 
 La esquina superior derecha, debajo de tu nombre, imprime **REP** y un número de cuatro cifras. Ese número es tu Rating, no tus puntos de reputación. Esto no es un desliz de traducción: la etiqueta en sí está en el sitio equivocado, y pone **REP** tanto en inglés como en español, porque esas tres letras se dejan tal cual en los dos.
 
-Se corregirá. Hasta entonces, lee esa esquina como tu Rating. Tus puntos de reputación son el número pequeño que hay bajo el epígrafe **REPUTACIÓN**, en **Paddock** → **OPORTUNIDADES**, y después de una carrera **Resultados** pone los dos uno al lado del otro como una tarjeta **ELO** y una tarjeta **REP** para que los veas separarse. [[Glossary]] los separa como es debido.
+Se corregirá. Hasta entonces, lee esa esquina como tu Rating. Tus puntos de reputación son el número pequeño que hay bajo el epígrafe **REPUTACIÓN**, en **Paddock** → **OPORTUNIDADES**, y después de una carrera **Resultados** pone los dos uno al lado del otro como una tarjeta **ELO** y una tarjeta **REP** para que los veas separarse. [Glosario](ES-Glossary) los separa como es debido.
 
 ## Cuando una línea esté mal, mándala
 
@@ -100,13 +100,13 @@ Manda la pantalla en la que está, en qué idioma estabas y una captura. Para un
 
 ## Ver también
 
-- [[Installing]]
-- [[Settings]]
-- [[Inbox]]
-- [[Glossary]]
-- [[Reporting-A-Bug]]
-- [[Known-Limitations]]
-- [[Special-Events]]
+- [Instalación](ES-Installing)
+- [Ajustes](ES-Settings)
+- [Correos](ES-Inbox)
+- [Glosario](ES-Glossary)
+- [Reportar un fallo](ES-Reporting-A-Bug)
+- [Limitaciones conocidas](ES-Known-Limitations)
+- [Eventos especiales](ES-Special-Events)
 
 ---
 

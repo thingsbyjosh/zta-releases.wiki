@@ -10,7 +10,7 @@ L'onglet **Race** (le calendrier de la barre latérale) déroule votre saison jo
 
 Si vous êtes déjà engagé dans une autre course ce week-end-là, **Schedule conflict** s'affiche d'abord : *You already have {series} that day. Racing this will mark that race as a DNF.* Autrement dit, courir celle-ci transforme l'autre en abandon. **Race anyway** passe outre et l'autre course est comptée comme un DNF. Annuler laisse les deux en place.
 
-Votre toute première manche, elle, ne se choisit pas : vous n'atteignez même pas le calendrier. Un profil neuf s'ouvre directement sur un message plein écran, sous le titre **MESSAGE FROM YOUR MANAGER**, sans onglets et sans rien d'autre à l'écran : un curseur **AI level for this run**, un bouton **Take the shot →** en dessous, et un petit lien **Skip the measurement (default difficulty)** encore en dessous. Le bouton vous dépose sur l'écran d'avant-course, tout étant déjà fixé. Voir [[The-Calibration-Race]].
+Votre toute première manche, elle, ne se choisit pas : vous n'atteignez même pas le calendrier. Un profil neuf s'ouvre directement sur un message plein écran, sous le titre **MESSAGE FROM YOUR MANAGER**, sans onglets et sans rien d'autre à l'écran : un curseur **AI level for this run**, un bouton **Take the shot →** en dessous, et un petit lien **Skip the measurement (default difficulty)** encore en dessous. Le bouton vous dépose sur l'écran d'avant-course, tout étant déjà fixé. Voir [La course de calibration](FR-The-Calibration-Race).
 
 ## L'écran d'avant-course
 
@@ -54,7 +54,7 @@ Quand l'habillage se lève, vous avez sous les yeux Custom Race déjà rempli, e
 
 Ensuite, vous appuyez sur Start dans le jeu, comme d'habitude.
 
-En VR, les deux écrans côté jeu n'atteignent jamais le casque : l'app affiche donc la même chose sur son panneau, *Setting up your race…*, puis le même verdict pendant quelques secondes, avant de se rétracter et de vous laisser le cockpit. Voir [[Playing-In-VR]].
+En VR, les deux écrans côté jeu n'atteignent jamais le casque : l'app affiche donc la même chose sur son panneau, *Setting up your race…*, puis le même verdict pendant quelques secondes, avant de se rétracter et de vous laisser le cockpit. Voir [Jouer en VR](FR-Playing-In-VR).
 
 ## Pilotez, puis quittez la session
 
@@ -70,11 +70,11 @@ Quand l'app revient au premier plan, elle revient dans le mode d'affichage que v
 
 ## Results
 
-**Results** (l'écran de résultats) s'ouvre sur votre position finale en très gros caractères, ou sur **DNF**, avec la taille de la grille en dessous, et votre position au classement général en plus si la course était multiclasse. Puis, plus bas : **Timing**, l'argent détaillé ligne par ligne jusqu'à un **Net**, les cartes de sponsors qui se sont déclenchées ou qui ont expiré, et quatre encadrés — **ELO**, **REP**, **EXP** et **Balance** — chacun avec sa valeur avant, sa valeur après et l'écart. Si un championnat est rattaché à la course, son classement occupe la colonne de droite. [[Reading-Your-Results]] passe tout cela en revue.
+**Results** (l'écran de résultats) s'ouvre sur votre position finale en très gros caractères, ou sur **DNF**, avec la taille de la grille en dessous, et votre position au classement général en plus si la course était multiclasse. Puis, plus bas : **Timing**, l'argent détaillé ligne par ligne jusqu'à un **Net**, les cartes de sponsors qui se sont déclenchées ou qui ont expiré, et quatre encadrés — **ELO**, **REP**, **EXP** et **Balance** — chacun avec sa valeur avant, sa valeur après et l'écart. Si un championnat est rattaché à la course, son classement occupe la colonne de droite. [Lire vos résultats](FR-Reading-Your-Results) passe tout cela en revue.
 
-Deux panneaux vous demandent quelque chose, et ils n'existent que sur cet écran. **How was the AI pace in this race?** propose cinq boutons, de **Way too easy** à **Way too hard**, avec des motifs facultatifs en dessous ; cocher un bouton constitue déjà la réponse, et **Send** n'est qu'une confirmation, pas ce qui l'envoie. **Unusual gap** n'apparaît que si l'écart mesuré était trop grand pour être pris au pied de la lettre : il vous dit de combien vous avez tourné plus vite ou plus lentement que l'IA qui se battait pour le podium, et propose **Set it to** au niveau qu'il suggère, ou **It was a one off**. Quand il vous prévient que ne pas répondre revient à ne pas compter la course dans la difficulté adaptative, prenez-le au mot. Voir [[Difficulty-And-Adaptive-AI]].
+Deux panneaux vous demandent quelque chose, et ils n'existent que sur cet écran. **How was the AI pace in this race?** propose cinq boutons, de **Way too easy** à **Way too hard**, avec des motifs facultatifs en dessous ; cocher un bouton constitue déjà la réponse, et **Send** n'est qu'une confirmation, pas ce qui l'envoie. **Unusual gap** n'apparaît que si l'écart mesuré était trop grand pour être pris au pied de la lettre : il vous dit de combien vous avez tourné plus vite ou plus lentement que l'IA qui se battait pour le podium, et propose **Set it to** au niveau qu'il suggère, ou **It was a one off**. Quand il vous prévient que ne pas répondre revient à ne pas compter la course dans la difficulté adaptative, prenez-le au mot. Voir [Difficulté et IA adaptative](FR-Difficulty-And-Adaptive-AI).
 
-Un point à clarifier ici. Le coin supérieur droit de l'app affiche l'étiquette **REP** suivie d'un nombre à quatre chiffres. **Ce nombre est votre Rating, pas vos points de réputation.** L'étiquette est mal placée et sera corrigée. Vos points de réputation sont un nombre bien plus petit, et cet écran met les deux côte à côte : l'encadré **ELO** correspond au nombre du coin, l'encadré **REP** à votre réputation. Vous pouvez aussi lire la réputation seule dans **Market** (l'onglet du marché des pilotes), sous **REPUTATION**. Voir [[Glossary]].
+Un point à clarifier ici. Le coin supérieur droit de l'app affiche l'étiquette **REP** suivie d'un nombre à quatre chiffres. **Ce nombre est votre Rating, pas vos points de réputation.** L'étiquette est mal placée et sera corrigée. Vos points de réputation sont un nombre bien plus petit, et cet écran met les deux côte à côte : l'encadré **ELO** correspond au nombre du coin, l'encadré **REP** à votre réputation. Vous pouvez aussi lire la réputation seule dans **Market** (l'onglet du marché des pilotes), sous **REPUTATION**. Voir [Glossaire](FR-Glossary).
 
 Le bouton **Back**, en haut à gauche de **Results**, avance au lieu de reculer : c'est lui qui vous emmène à la boutique des sponsors.
 
@@ -86,7 +86,7 @@ Quand elle s'ouvre, vous obtenez **Post-race** / **Sponsorship shop** avec trois
 
 Une carte de sponsor peut relever ce plafond : la ligne devient alors **Max 2 buys per shop** et le compteur suit.
 
-Une boutique que vous n'avez jamais ouverte n'est pas perdue. Elle patiente autant de courses qu'il le faut : l'app la rouvre à votre prochaine connexion, et **Sponsors** (l'onglet des sponsors) affiche entre-temps un bouton **Shop pending from your last race — Open**. Voir [[Card-Shop]] et [[Sponsor-Cards]].
+Une boutique que vous n'avez jamais ouverte n'est pas perdue. Elle patiente autant de courses qu'il le faut : l'app la rouvre à votre prochaine connexion, et **Sponsors** (l'onglet des sponsors) affiche entre-temps un bouton **Shop pending from your last race — Open**. Voir [La boutique de sponsors](FR-Card-Shop) et [Les cartes de sponsors](FR-Sponsor-Cards).
 
 ## Uniquement la première fois
 
@@ -102,7 +102,7 @@ Enfin, votre première manche est la course d'étalonnage : gratuite, avec la vo
 
 Trois avertissements peuvent s'afficher par-dessus tout cela. Les deux premiers sont des bandeaux en haut de l'app ; le troisième est une question posée à la fermeture.
 
-**Shared Memory disabled in AMS2** est le plus grave : sans cela, le mod ne peut ni lire les résultats ni régler vos courses. Le bandeau donne le chemin exact pour corriger et vous demande de relancer le jeu. Voir [[Required-AMS2-Settings]].
+**Shared Memory disabled in AMS2** est le plus grave : sans cela, le mod ne peut ni lire les résultats ni régler vos courses. Le bandeau donne le chemin exact pour corriger et vous demande de relancer le jeu. Voir [Réglages AMS2 obligatoires](FR-Required-AMS2-Settings).
 
 **The grids on track are out of date** signifie que des pilotes ont changé de baquet depuis le lancement d'Automobilista 2, or le jeu ne lit les grilles qu'au démarrage. **Restart AMS2 now** fait tout le travail pour vous, afin que le plateau que vous affrontez soit bien celui que le paddock annonce. Le bandeau reste masqué une fois que vous êtes entré dans le déroulé d'une course, de l'écran d'avant-course jusqu'à la boutique.
 
@@ -123,18 +123,18 @@ Trois avertissements peuvent s'afficher par-dessus tout cela. Les deux premiers 
 
 ## Voir aussi
 
-- [[The-Calibration-Race]]
-- [[Race]]
-- [[Pre-Race]]
-- [[Reading-Your-Results]]
-- [[Card-Shop]]
-- [[Money]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Required-AMS2-Settings]]
-- [[Playing-In-VR]]
-- [[Special-Events]]
-- [[Glossary]]
-- [[Troubleshooting]]
+- [La course de calibration](FR-The-Calibration-Race)
+- [Race](FR-Race)
+- [L'écran de préparation de course](FR-Pre-Race)
+- [Lire vos résultats](FR-Reading-Your-Results)
+- [La boutique de sponsors](FR-Card-Shop)
+- [L'argent](FR-Money)
+- [Difficulté et IA adaptative](FR-Difficulty-And-Adaptive-AI)
+- [Réglages AMS2 obligatoires](FR-Required-AMS2-Settings)
+- [Jouer en VR](FR-Playing-In-VR)
+- [Les événements spéciaux](FR-Special-Events)
+- [Glossaire](FR-Glossary)
+- [Dépannage](FR-Troubleshooting)
 
 ---
 

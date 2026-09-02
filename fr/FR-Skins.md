@@ -73,9 +73,9 @@ Il change l'apparence des voitures. C'est tout.
 
 En piste, la grille reprend les vrais noms portés par ces peintures, et chaque pilote se retrouve dans la voiture qui porte son nom — fini le pilote découvert aux couleurs d'une équipe rivale parce que l'emplacement d'origine tombait là. Les pilotes que votre carrière a déjà déplacés font exception : dès que le marché installe quelqu'un dans un baquet, il conserve la voiture de ce baquet, parce que ce transfert est précisément ce que vous devez voir.
 
-Un pack ne renomme pas les équipes, ne change pas ceux qui s'alignent à côté de vous, n'ajoute ni ne retire de voitures ou de peintures, et ne touche ni à vos crédits, ni à votre **Rating**, ni à vos points de réputation. Ces deux derniers sont justement le duo que l'application rend facile à confondre : le nombre à quatre chiffres derrière l'étiquette **REP** du coin supérieur droit est votre **Rating**, pas vos points de réputation. L'étiquette est mal placée et elle sera corrigée — [[Glossary]] met les deux nombres côte à côte.
+Un pack ne renomme pas les équipes, ne change pas ceux qui s'alignent à côté de vous, n'ajoute ni ne retire de voitures ou de peintures, et ne touche ni à vos crédits, ni à votre **Rating**, ni à vos points de réputation. Ces deux derniers sont justement le duo que l'application rend facile à confondre : le nombre à quatre chiffres derrière l'étiquette **REP** du coin supérieur droit est votre **Rating**, pas vos points de réputation. L'étiquette est mal placée et elle sera corrigée — [Glossaire](FR-Glossary) met les deux nombres côte à côte.
 
-Les packs que vous avez installés à la main, hors de cet écran, comptent exactement pareil. Le mod lit le dossier de livrées du jeu, pas ce catalogue : tout ce qui s'y trouve apparaît donc dans les photos et dans les noms de la grille. Ce qu'il ne fera pas, c'est allumer une carte ici, car il n'existe peut-être pas de carte pour ce pack. [[Skins-And-Liveries]] traite de vos propres peintures et de ce qu'est une livrée à l'intérieur de votre carrière.
+Les packs que vous avez installés à la main, hors de cet écran, comptent exactement pareil. Le mod lit le dossier de livrées du jeu, pas ce catalogue : tout ce qui s'y trouve apparaît donc dans les photos et dans les noms de la grille. Ce qu'il ne fera pas, c'est allumer une carte ici, car il n'existe peut-être pas de carte pour ce pack. [Les livrées et les packs de skins](FR-Skins-And-Liveries) traite de vos propres peintures et de ce qu'est une livrée à l'intérieur de votre carrière.
 
 ## Ce que vérifie réellement le badge INSTALLED
 
@@ -99,26 +99,26 @@ Il n'y a pas de bouton de désinstallation ici. Supprimez le dossier de la voitu
 - **« J'ai deux packs pour une voiture et un seul dit INSTALLED »** - le badge va à celui qui correspond au plus grand nombre de vos peintures. C'est celui que votre jeu utilise.
 - **« Il dit que le fichier ne ressemble pas à un pack de skins AMS2 »** - il n'y a pas d'arborescence `Overrides` à l'intérieur. Certains téléchargements ne sont qu'un « lisez-moi » ou un manuel, et d'autres emballent une seconde archive ; décompressez celle-là vous-même et déposez le fichier intérieur.
 - **« Unpacking the file needs 7-Zip »** - pressez **Get 7-Zip**, installez-le, puis faites glisser le pack à nouveau. Rien n'a été écrit dans votre jeu.
-- **« Couldn't install: game install path not configured »** - l'application ne sait pas où vit AMS2. Ce dossier se choisit une fois, dans l'assistant de premier lancement. Voir [[Linking-With-AMS2]].
+- **« Couldn't install: game install path not configured »** - l'application ne sait pas où vit AMS2. Ce dossier se choisit une fois, dans l'assistant de premier lancement. Voir [Se raccrocher à AMS2](FR-Linking-With-AMS2).
 - **« J'ai déposé le fichier et rien ne s'est passé »** - il doit s'agir d'un **.zip**, d'un **.rar** ou d'un **.7z**, et vous devez être sur l'onglet **Skins**. Les autres onglets n'écoutent pas.
-- **« La carte affiche NO PREVIEW »** - aucune photo de cette voiture n'existe sur votre PC. **Settings** → **Game assets** → **Regenerate** construit celles qui manquent à partir de votre propre installation d'AMS2. Si la voiture appartient à un DLC que vous n'avez pas, il n'y a rien à construire : voir [[DLC-And-Missing-Content]].
+- **« La carte affiche NO PREVIEW »** - aucune photo de cette voiture n'existe sur votre PC. **Settings** → **Game assets** → **Regenerate** construit celles qui manquent à partir de votre propre installation d'AMS2. Si la voiture appartient à un DLC que vous n'avez pas, il n'y a rien à construire : voir [Les DLC et le contenu manquant](FR-DLC-And-Missing-Content).
 - **« La carte montre une voiture qui n'est pas dans le titre »** - la photo est une voiture du pack parmi d'autres, choisie parce qu'elle a une image. Ouvrez la fiche du pack pour voir l'ensemble.
 - **« La pastille d'année indique varios ou ficticio »** - le pack n'est pas rattaché à une seule saison : plusieurs années (*varios*), ou des livrées fictives (*ficticio*). Le catalogue porte ces deux mots sans les traduire.
 - **« Toute la grille affiche No results alors que je n'ai rien tapé »** - le catalogue ne s'est pas chargé. Pressez **ALL** pour effacer le filtre de classe ; s'il reste vide, signalez-le avec le journal issu de **Settings** → **Support**.
-- **« La bulle du tutoriel dit que je peux acheter des livrées ici »** - la bulle **Catalog** se trompe ; rien ne s'achète sur cet écran. Choisir la peinture que porte votre voiture est gratuit, sur l'écran de préparation. Ce qui coûte des crédits là-bas, c'est la voiture. Voir [[Pre-Race]].
+- **« La bulle du tutoriel dit que je peux acheter des livrées ici »** - la bulle **Catalog** se trompe ; rien ne s'achète sur cet écran. Choisir la peinture que porte votre voiture est gratuit, sur l'écran de préparation. Ce qui coûte des crédits là-bas, c'est la voiture. Voir [L'écran de préparation de course](FR-Pre-Race).
 - **« La légende dit SETTINGS · CONTENT alors que je ne suis pas dans Settings »** - étiquette périmée. Cet écran vivait autrefois là-bas.
-- **« Mes rivaux sont sortis avec des noms génériques après l'installation d'un pack »** - le pack a renommé des emplacements sur lesquels la grille comptait, et le jeu a supprimé l'entrée de grille de cette voiture sans rien dire. [[Rivals-And-Grids]] explique quoi faire.
+- **« Mes rivaux sont sortis avec des noms génériques après l'installation d'un pack »** - le pack a renommé des emplacements sur lesquels la grille comptait, et le jeu a supprimé l'entrée de grille de cette voiture sans rien dire. [Rivaux et grilles](FR-Rivals-And-Grids) explique quoi faire.
 
 ## Voir aussi
 
-- [[Skins-And-Liveries]]
-- [[Garage]]
-- [[Pre-Race]]
-- [[Rivals-And-Grids]]
-- [[Glossary]]
-- [[Settings]]
-- [[Linking-With-AMS2]]
-- [[DLC-And-Missing-Content]]
+- [Les livrées et les packs de skins](FR-Skins-And-Liveries)
+- [**Garage**](FR-Garage)
+- [L'écran de préparation de course](FR-Pre-Race)
+- [Rivaux et grilles](FR-Rivals-And-Grids)
+- [Glossaire](FR-Glossary)
+- [**Settings**](FR-Settings)
+- [Se raccrocher à AMS2](FR-Linking-With-AMS2)
+- [Les DLC et le contenu manquant](FR-DLC-And-Missing-Content)
 
 ---
 

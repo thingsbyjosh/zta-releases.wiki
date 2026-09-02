@@ -28,7 +28,7 @@ Algumas cartas da sua carteira mudam esta tela, mas só enquanto estiverem num s
 | **The shop shows a 4th card** | são distribuídas quatro cartas em vez de três |
 | **First reroll of every shop is free** | a primeira redistribuição de cada loja aparece como **↻ Reroll · FREE** |
 
-Mande qualquer uma delas para o banco e a loja volta ao normal na hora. Veja [[Sponsor-Cards]].
+Mande qualquer uma delas para o banco e a loja volta ao normal na hora. Veja [Cartas de patrocinador](PT-Sponsor-Cards).
 
 Na primeira vez que você chega aqui, três balões explicam o funcionamento: **Card shop**, **The offer** e **Reroll or leave**. Eles não voltam sozinhos. **Settings** → **Interface tutorial** → **Show again** passa tudo de novo.
 
@@ -36,7 +36,7 @@ Na primeira vez que você chega aqui, três balões explicam o funcionamento: **
 
 Toda face traz as mesmas coisas. No alto à esquerda, a raridade — **Local**, **Regional**, **National**, **International** ou **Elite** — e no alto à direita, a validade, seja **∞ PERMANENT** ou uma contagem em **RACES** ou **USES**. Depois a marca e o slogan dela. Depois o gatilho, que é a condição de que a carta precisa para fazer qualquer coisa, e embaixo o efeito: um multiplicador sobre o prêmio da corrida, um pagamento fixo, uma porcentagem de desconto em alguma das suas contas, ou um multiplicador de **XP** ou **REP**. Um ★ no lugar desse número quer dizer que o efeito está escrito por extenso — as três cartas que mudam esta tela aqui são todas cartas ★.
 
-Uma segunda linha, menor, embaixo do efeito é uma desvantagem, não um bônus: uma **per-race fee** ou um multiplicador abaixo de um. Uma linha com ⚠ é uma cláusula, e é a parte que pode custar dinheiro (**DNF → fine of…**) ou a própria carta (**No top-10 in … races → card is lost**). Os pontinhos na borda de baixo são os níveis pelos quais a carta pode ser evoluída depois. [[Sponsor-Cards]] explica tudo isso por inteiro.
+Uma segunda linha, menor, embaixo do efeito é uma desvantagem, não um bônus: uma **per-race fee** ou um multiplicador abaixo de um. Uma linha com ⚠ é uma cláusula, e é a parte que pode custar dinheiro (**DNF → fine of…**) ou a própria carta (**No top-10 in … races → card is lost**). Os pontinhos na borda de baixo são os níveis pelos quais a carta pode ser evoluída depois. [Cartas de patrocinador](PT-Sponsor-Cards) explica tudo isso por inteiro.
 
 A raridade define o preço e define com que frequência uma carta daquele tipo aparece num sorteio. Ela não diz o quanto a carta vai ser útil para você: uma carta **Local** que corta uma conta que você paga todo fim de semana vale mais do que uma **Elite** cujo gatilho você cumpre duas vezes por ano.
 
@@ -44,13 +44,13 @@ O que a loja pode te oferecer se amplia conforme o seu nível de carreira. No co
 
 ### A carta que diz REP
 
-Uma carta cujo efeito termina em **REP** multiplica os seus pontos de reputação — o card **REP** do **Results**, o painel **REPUTATION** do **Market**. Ela não tem nada a ver com o número de quatro dígitos ao lado de **REP** no canto superior direito do app. Aquele canto mostra o seu **Rating**, embaixo de um rótulo que simplesmente está no lugar errado, e isso será corrigido. Dois números diferentes, um rótulo só entre eles. Veja [[Glossary]].
+Uma carta cujo efeito termina em **REP** multiplica os seus pontos de reputação — o card **REP** do **Results**, o painel **REPUTATION** do **Market**. Ela não tem nada a ver com o número de quatro dígitos ao lado de **REP** no canto superior direito do app. Aquele canto mostra o seu **Rating**, embaixo de um rótulo que simplesmente está no lugar errado, e isso será corrigido. Dois números diferentes, um rótulo só entre eles. Veja [Glossário](PT-Glossary).
 
 ## Assinando uma carta
 
 O botão embaixo da carta diz **Sign** com o preço. Aperte e o dinheiro sai na hora, a carta ganha um carimbo **SIGNED**, o botão dela vira **✓ Signed**, a etiqueta cai para **0/1 BUY** e as outras cartas escurecem com os botões dizendo **Shop max reached**. Uma carta que você não tem como pagar já diz **No funds** antes de qualquer clique.
 
-A carta entra na sua carteira na hora, no primeiro slot numerado livre. Com todos os slots ocupados, ela vai para o banco, onde não rende nada até você movê-la, então vale a pena abrir **Sponsors** depois de uma compra. Veja [[Sponsors]].
+A carta entra na sua carteira na hora, no primeiro slot numerado livre. Com todos os slots ocupados, ela vai para o banco, onde não rende nada até você movê-la, então vale a pena abrir **Sponsors** depois de uma compra. Veja [Sponsors](PT-Sponsors).
 
 ## Redistribuindo
 
@@ -83,12 +83,12 @@ Depois que a loja fecha, o **Sponsors** deixa de mostrar o botão de pendência,
 
 ## Veja também
 
-- [[Sponsor-Cards]]
-- [[Sponsors]]
-- [[Reading-Your-Results]]
-- [[Money]]
-- [[Tryouts]]
-- [[Glossary]]
+- [Cartas de patrocinador](PT-Sponsor-Cards)
+- [Sponsors](PT-Sponsors)
+- [Como ler os seus resultados](PT-Reading-Your-Results)
+- [Dinheiro](PT-Money)
+- [Testes de avaliação](PT-Tryouts)
+- [Glossário](PT-Glossary)
 
 ---
 

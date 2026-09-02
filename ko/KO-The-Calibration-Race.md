@@ -66,15 +66,15 @@ Brands Hatch Indy에서 달리는 4랩짜리 레이스로, 여러분의 페이�
 
 ## 함께 보기
 
-- [[Creating-Your-Driver]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Pre-Race]]
-- [[Reading-Your-Results]]
-- [[Settings]]
-- [[Required-AMS2-Settings]]
-- [[Glossary]]
-- [[Troubleshooting]]
+- [드라이버 만들기](KO-Creating-Your-Driver)
+- [첫 레이스, 처음부터 끝까지](KO-Your-First-Race-Start-To-Finish)
+- [난이도와 적응형 AI](KO-Difficulty-And-Adaptive-AI)
+- [레이스 전 화면](KO-Pre-Race)
+- [결과 화면 읽는 법](KO-Reading-Your-Results)
+- [Settings](KO-Settings)
+- [필수 AMS2 설정](KO-Required-AMS2-Settings)
+- [용어집](KO-Glossary)
+- [문제 해결](KO-Troubleshooting)
 
 ---
 

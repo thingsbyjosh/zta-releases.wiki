@@ -12,7 +12,7 @@ Zero to Apex가 PC에서 필요로 하는 것, 어떤 버전의 Automobilista 2�
 | Windows가 임시 파일에 쓰는 드라이브에 약 10GB의 여유 공간, 그리고 이후 남는 약 450MB | 첫 실행 때 여러분의 설치본에서 차량 사진과 서킷 지도를 만듭니다. 10GB는 임시로 쓰이며 단계가 끝나면 자동으로 회수됩니다. |
 | 64비트 Windows용 .NET 런타임 | 이미지 단계에만 필요합니다. 없으면 다운로드 페이지를 안내하는 메시지가 뜨고, 단계를 건너뛰고 임시 이미지로 플레이할 수 있습니다. |
 
-AMS2 안쪽 설정 두 가지도 맞아야 합니다. **Shared Memory**를 **Project CARS 2**로, 그리고 테두리 없는 창 모드입니다. [[Required-AMS2-Settings]]에서 둘 다 다루며, 창 모드 쪽은 첫 실행 마법사가 대신 확인해 줍니다.
+AMS2 안쪽 설정 두 가지도 맞아야 합니다. **Shared Memory**를 **Project CARS 2**로, 그리고 테두리 없는 창 모드입니다. [필수 AMS2 설정](KO-Required-AMS2-Settings)에서 둘 다 다루며, 창 모드 쪽은 첫 실행 마법사가 대신 확인해 줍니다.
 
 모드가 하는 모든 일은 싱글플레이어입니다. 레이스를 게임 자체의 **Custom Race**에 써 넣고 결과를 읽어 올 뿐, 온라인 로비와는 아무 관계가 없습니다.
 
@@ -101,16 +101,16 @@ VR은 지원하며 별도 페이지가 있습니다. 요약하면, **Play** 화�
 
 ## 함께 보기
 
-- [[Installing]]
-- [[Linking-With-AMS2]]
-- [[Required-AMS2-Settings]]
-- [[Updating-And-Uninstalling]]
-- [[Playing-In-VR]]
-- [[DLC-And-Missing-Content]]
-- [[Where-Your-Save-Lives]]
-- [[Versions-And-Updates]]
-- [[Troubleshooting]]
-- [[Known-Limitations]]
+- [설치](KO-Installing)
+- [AMS2와 연결하기](KO-Linking-With-AMS2)
+- [필수 AMS2 설정](KO-Required-AMS2-Settings)
+- [업데이트와 제거](KO-Updating-And-Uninstalling)
+- [VR로 플레이하기](KO-Playing-In-VR)
+- [DLC와 없는 콘텐츠](KO-DLC-And-Missing-Content)
+- [세이브가 저장되는 곳](KO-Where-Your-Save-Lives)
+- [버전과 업데이트](KO-Versions-And-Updates)
+- [문제 해결](KO-Troubleshooting)
+- [알려진 한계](KO-Known-Limitations)
 
 ---
 

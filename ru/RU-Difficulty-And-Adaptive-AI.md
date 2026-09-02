@@ -139,16 +139,16 @@
 
 ## Смотрите также
 
-- [[Settings]]
-- [[The-Calibration-Race]]
-- [[Rivals-And-Grids]]
-- [[Reading-Your-Results]]
-- [[Superlicenses]]
-- [[Tryouts]]
-- [[Creating-Your-Driver]]
-- [[Weather-And-Race-Format]]
-- [[Glossary]]
-- [[Troubleshooting]]
+- [Вкладка **Settings**](RU-Settings)
+- [Замерочная гонка](RU-The-Calibration-Race)
+- [Соперники и стартовые решётки](RU-Rivals-And-Grids)
+- [Как читать итоги гонки](RU-Reading-Your-Results)
+- [Суперлицензии](RU-Superlicenses)
+- [Отборочные заезды](RU-Tryouts)
+- [Создание пилота](RU-Creating-Your-Driver)
+- [Погода и формат гонки](RU-Weather-And-Race-Format)
+- [Словарь терминов](RU-Glossary)
+- [Решение проблем](RU-Troubleshooting)
 
 ---
 

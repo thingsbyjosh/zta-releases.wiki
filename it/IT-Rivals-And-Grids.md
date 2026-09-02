@@ -28,9 +28,9 @@ Tutto il gruppo lo puoi leggere senza lanciare niente. **Paddock** (la mappa dei
 
 Ogni pilota entra nel gioco con un nome e un codice di nazione. Automobilista 2 butta via senza dire nulla un codice che non riconosce, e da lì in poi quel pilota corre sotto la bandiera sbagliata. Perciò ogni nazione viene verificata prima che una griglia venga scritta, e le grafie alternative più comuni di un paese vengono tradotte nel codice che il gioco capisce davvero.
 
-Il punteggio accanto al nome di un rivale in **Profile** e nella classifica mondiale è sulla stessa scala del tuo. Un'etichetta da tenere a mente mentre lo leggi: l'angolo in alto a destra mostra **REP** seguito da un numero di quattro cifre, e quel numero è il tuo Rating, non i tuoi punti reputazione. L'etichetta è nel posto sbagliato e verrà corretta. I punti reputazione sono la cifra piccola in **Market**, sotto **REPUTATION** — vedi [[Glossary]].
+Il punteggio accanto al nome di un rivale in **Profile** e nella classifica mondiale è sulla stessa scala del tuo. Un'etichetta da tenere a mente mentre lo leggi: l'angolo in alto a destra mostra **REP** seguito da un numero di quattro cifre, e quel numero è il tuo Rating, non i tuoi punti reputazione. L'etichetta è nel posto sbagliato e verrà corretta. I punti reputazione sono la cifra piccola in **Market**, sotto **REPUTATION** — vedi [Glossario](IT-Glossary).
 
-Se l'app ti mostra un codice dove dovrebbe esserci un nome, è un pilota che il mondo ha inventato per coprire un sedile vuoto e a cui la costruzione del nome è fallita. Esistono solo dalla tua seconda stagione in poi, quando cominciano i ritiri, ed è per questo che nessuno lo vede al primo anno. Vale la pena segnalarlo: vedi [[Reporting-A-Bug]].
+Se l'app ti mostra un codice dove dovrebbe esserci un nome, è un pilota che il mondo ha inventato per coprire un sedile vuoto e a cui la costruzione del nome è fallita. Esistono solo dalla tua seconda stagione in poi, quando cominciano i ritiri, ed è per questo che nessuno lo vede al primo anno. Vale la pena segnalarlo: vedi [Segnalare un problema](IT-Reporting-A-Bug).
 
 ## Quante vetture
 
@@ -54,7 +54,7 @@ Ogni classe ha il suo ventaglio, cioè di quanto l'ultima vettura gira più lent
 
 Conta anche la macchina, e la macchina è del team, non del pilota. Le due vetture di un team hanno esattamente lo stesso materiale, quindi non esiste il compagno di squadra che si prende quella buona, e un pilota medio con materiale forte finisce davanti a uno migliore con materiale scarso. In un monomarca — Carrera Cup, le Caterham, ARC Camaro — quella differenza è zero per definizione: le vetture sono identiche e a separarle c'è solo il pilota. In un'epoca di costruttori liberi il divario è enorme e macchine buone e pessime condividono la stessa griglia. L'affidabilità corre sullo stesso asse, quindi la frequenza dei ritiri che vedi dipende da che cosa guida il gruppo.
 
-Sopra a tutto questo c'è il numero della difficoltà, ed è quello che muove ogni cosa insieme: alzalo e tutto il gruppo diventa più veloce e più compatto, abbassalo e la stessa griglia si sgrana. Quel numero vive in **Settings** → **Difficulty** — vedi [[Difficulty-And-Adaptive-AI]].
+Sopra a tutto questo c'è il numero della difficoltà, ed è quello che muove ogni cosa insieme: alzalo e tutto il gruppo diventa più veloce e più compatto, abbassalo e la stessa griglia si sgrana. Quel numero vive in **Settings** → **Difficulty** — vedi [Difficoltà e IA adattiva](IT-Difficulty-And-Adaptive-AI).
 
 ## Come corrono
 
@@ -74,7 +74,7 @@ Le bandiere blu seguono la vettura. Le monoposto lasciano strada prima di quanto
 
 L'IA vive sotto gli stessi moltiplicatori di consumo e usura che hai tu. **Settings** → **Race setup** contiene **Auto race multipliers**, che scala usura gomme e consumo alla lunghezza reale di ogni gara. Alza **Tyre wear** e **Fuel usage** nelle gare corte perché la strategia continui a contare, e a fine gara rimette a posto la tua impostazione globale.
 
-Il rifornimento è vietato solo dove lo vietava il regolamento vero. Il motivo è brutale: vietare il rifornimento è una regola rigida che vincola anche l'IA, e un rivale che resta a secco si ferma in pista e basta. Altrove è consentito, il che non obbliga nessuno a fermarsi — in uno sprint senza sosta obbligatoria in pit lane non entra comunque nessuno. Se ci sia una sosta obbligatoria, quante gomme vadano cambiate e quale sia il limite in corsia dei box dipendono dalla serie e dal formato del round: un round di durata aggiunge sempre la sosta e consente il rifornimento, uno sprint toglie la sosta obbligatoria. La schermata pre-gara elenca che cosa vale prima che tu scenda in pista — vedi [[Weather-And-Race-Format]].
+Il rifornimento è vietato solo dove lo vietava il regolamento vero. Il motivo è brutale: vietare il rifornimento è una regola rigida che vincola anche l'IA, e un rivale che resta a secco si ferma in pista e basta. Altrove è consentito, il che non obbliga nessuno a fermarsi — in uno sprint senza sosta obbligatoria in pit lane non entra comunque nessuno. Se ci sia una sosta obbligatoria, quante gomme vadano cambiate e quale sia il limite in corsia dei box dipendono dalla serie e dal formato del round: un round di durata aggiunge sempre la sosta e consente il rifornimento, uno sprint toglie la sosta obbligatoria. La schermata pre-gara elenca che cosa vale prima che tu scenda in pista — vedi [Meteo e formato di gara](IT-Weather-And-Race-Format).
 
 ## I tuoi file Custom AI
 
@@ -84,7 +84,7 @@ Se avevi già dei file in `UserData\CustomAIDrivers`, l'app non li distrugge. La
 
 Servono due pressioni: il pulsante, poi **Confirm restore**. Automobilista 2 deve essere chiuso. Con il gioco aperto ti dice di chiuderlo prima, perché i suoi file sono in uso mentre gira, e non tocca niente; e se l'app non riesce a stabilire se il gioco è in esecuzione, si rifiuta allo stesso modo invece di tirare a indovinare. Quando va a buon fine riporta quanti dei tuoi file sono tornati e quanti dei nostri sono stati rimossi.
 
-Due cose sorprendono. Il ripristino dura fino al lancio successivo: premere **Play** riscrive le griglie, perché preparare la tua gara vuol dire questo. E tocca solo gli slot che portano il nostro marchio: un file in quella cartella che non abbiamo scritto noi non viene mai cancellato. Per liberarsi delle griglie in modo definitivo bisogna disinstallare: vedi [[Updating-And-Uninstalling]].
+Due cose sorprendono. Il ripristino dura fino al lancio successivo: premere **Play** riscrive le griglie, perché preparare la tua gara vuol dire questo. E tocca solo gli slot che portano il nostro marchio: un file in quella cartella che non abbiamo scritto noi non viene mai cancellato. Per liberarsi delle griglie in modo definitivo bisogna disinstallare: vedi [Aggiornare e disinstallare](IT-Updating-And-Uninstalling).
 
 Un pacchetto di livree che porta con sé anche piloti IA viene trattato allo stesso modo. Installalo da **Skins** ed entrano solo le skin: il pacchetto include anche piloti IA, ma vengono installate solo le skin, perché i piloti li gestisce la tua carriera.
 
@@ -118,17 +118,17 @@ Il mod confronta la griglia reale con quella che ha scritto, in pista, a ogni ga
 
 ## Vedi anche
 
-- [[Difficulty-And-Adaptive-AI]]
-- [[The-Living-World]]
-- [[Paddock]]
-- [[Times]]
-- [[Skins-And-Liveries]]
-- [[DLC-And-Missing-Content]]
-- [[Weather-And-Race-Format]]
-- [[Settings]]
-- [[Updating-And-Uninstalling]]
-- [[Troubleshooting]]
-- [[Glossary]]
+- [Difficoltà e IA adattiva](IT-Difficulty-And-Adaptive-AI)
+- [Il mondo vivo](IT-The-Living-World)
+- [Paddock](IT-Paddock)
+- [Tempi di gara](IT-Times)
+- [Livree e pacchetti di skin](IT-Skins-And-Liveries)
+- [DLC e contenuti mancanti](IT-DLC-And-Missing-Content)
+- [Meteo e formato di gara](IT-Weather-And-Race-Format)
+- [Settings](IT-Settings)
+- [Aggiornare e disinstallare](IT-Updating-And-Uninstalling)
+- [Risoluzione dei problemi](IT-Troubleshooting)
+- [Glossario](IT-Glossary)
 
 ---
 

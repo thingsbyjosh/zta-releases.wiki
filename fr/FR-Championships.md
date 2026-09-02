@@ -61,7 +61,7 @@ Une série sous superlicence ajoute un panneau au-dessus, **ACCESS · 2 WAYS IN*
 - **WIN THE TEST**, suivi du nom de la course-test et de la date à laquelle elle apparaît pour la première fois sur votre calendrier. Si elle n'a pas encore de date, la ligne affiche **pending**.
 - **BY SEASON RESULT**, avec la condition sur la ligne du dessous, par exemple **Finish top-3 in a F3-class season**. Si vous courez déjà dans cette catégorie, la ligne ajoute votre position, mise en couleur : **currently P2 in Formula Trainer**.
 
-Gagner le test prélève des frais et accorde la licence à titre définitif. Rien ne la reprend. [[Superlicenses]] traite du reste.
+Gagner le test prélève des frais et accorde la licence à titre définitif. Rien ne la reprend. [Superlicences](FR-Superlicenses) traite du reste.
 
 ## Quand une saison se clôt
 
@@ -85,16 +85,16 @@ Au changement d'année, tous les tableaux de cet écran sont effacés et les sé
 
 ## Voir aussi
 
-- [[The-Clock-And-The-Calendar]]
-- [[Race]]
-- [[Superlicenses]]
-- [[Season-Rollover]]
-- [[Reading-Your-Results]]
-- [[The-Ladder-And-Series-Access]]
-- [[Series-And-Eras]]
-- [[Contracts]]
-- [[Market]]
-- [[Glossary]]
+- [L'horloge et le calendrier](FR-The-Clock-And-The-Calendar)
+- [Race](FR-Race)
+- [Superlicences](FR-Superlicenses)
+- [Le changement de saison](FR-Season-Rollover)
+- [Lire vos résultats](FR-Reading-Your-Results)
+- [L'échelle et l'accès aux séries](FR-The-Ladder-And-Series-Access)
+- [Séries et époques](FR-Series-And-Eras)
+- [Contrats](FR-Contracts)
+- [L'écran **Market**](FR-Market)
+- [Glossaire](FR-Glossary)
 
 ---
 

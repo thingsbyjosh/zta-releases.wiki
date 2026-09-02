@@ -129,13 +129,13 @@ Eine Gebühr pro Rennen geht vom Preisgeld ab, und Karten können ein Preisgeld 
 
 ## Siehe auch
 
-- [[Card-Shop]]
-- [[Sponsor-Cards]]
-- [[Money]]
-- [[Reading-Your-Results]]
-- [[Negotiating]]
-- [[Glossary]]
-- [[The-Ladder-And-Series-Access]]
+- [Der Sponsorenshop](DE-Card-Shop)
+- [Sponsorenkarten](DE-Sponsor-Cards)
+- [Geld](DE-Money)
+- [Dein Ergebnis lesen](DE-Reading-Your-Results)
+- [Verhandeln](DE-Negotiating)
+- [Glossar](DE-Glossary)
+- [Die Leiter und der Zugang zu den Serien](DE-The-Ladder-And-Series-Access)
 
 ---
 

@@ -28,7 +28,7 @@ Eine helle, freigeschaltete Karte ist kein Versprechen, dass du dort auch fahren
 - **Requires superlicense**. Die Meisterschaft verlangt eine Erlaubnis, die du nicht erworben hast. Dieses Abzeichen ist anklickbar und springt zum **SUPERLICENSE TEST**, der sie öffnet.
 - **Requires DLC**, mit dem Namen des Pakets dahinter. Dir fehlt der Inhalt, auf dem der Lauf läuft.
 
-Heritage-Kategorien funktionieren umgekehrt. Eine Meisterschaft vor dem Jahr 2000 ignoriert deine Stufe vollständig und verlangt stattdessen, dass dir eines ihrer Autos gehört — in [[Memories]] kaufst du dich ein.
+Heritage-Kategorien funktionieren umgekehrt. Eine Meisterschaft vor dem Jahr 2000 ignoriert deine Stufe vollständig und verlangt stattdessen, dass dir eines ihrer Autos gehört — in [Memories](DE-Memories) kaufst du dich ein.
 
 Die DLC-Hürde ist vom Kennzeichen auf der Karte zu trennen. Das **DLC**-Kennzeichen auf einer Tree-Karte heißt *diese Kategorie ist kostenpflichtiger Inhalt*. Es prüft nie, ob du sie besitzt, und bleibt deshalb so oder so auf der Karte. Was du tatsächlich hast, erfährst du unter **Settings** → **Content & DLC** → **Manage**: Dort ist jedes Paket als **Detected** oder **Not detected** aufgeführt.
 
@@ -58,7 +58,7 @@ Die Namen weichen aus demselben Grund ab. Eine Karte sagt **Stock USA Gen 3**; *
 
 Daneben sitzt ein Abzeichen mit der Bezeichnung **RATING TIER**, mit einem farbigen Punkt und einem von sechs Namen: **Unknown**, **Prospect**, **Known**, **Established**, **Star**, **Legend**. Diese sechs Namen sind die Reputationsstufen — dieselben wie der ★-Chip im **Hub** und der große Stufenname im **Market**. Das Abzeichen folgt also deinen Reputationspunkten, was auch immer die Bezeichnung sagt.
 
-Die obere Leiste trägt das Spiegelbild desselben Fehlers. Unter deinem Namen druckt die App **REP** und eine vierstellige Zahl, und **diese Zahl ist dein Rating, nicht deine Reputationspunkte**. Das Rating ist dein sportliches Niveau und startet bei 1250; die Reputation ist dein öffentliches Ansehen, wird in Punkten gezählt und startet bei 0. Sie bewegen sich aus unterschiedlichen Gründen und sind nicht austauschbar. Beide Bezeichnungen sitzen auf der falschen Zahl, und die **REP**-Bezeichnung wird korrigiert. Bis dahin lies die Ecke als dein Rating und dieses Abzeichen als deine Reputationsstufe. [[Glossary]] nimmt die beiden Zahlen vollständig auseinander.
+Die obere Leiste trägt das Spiegelbild desselben Fehlers. Unter deinem Namen druckt die App **REP** und eine vierstellige Zahl, und **diese Zahl ist dein Rating, nicht deine Reputationspunkte**. Das Rating ist dein sportliches Niveau und startet bei 1250; die Reputation ist dein öffentliches Ansehen, wird in Punkten gezählt und startet bei 0. Sie bewegen sich aus unterschiedlichen Gründen und sind nicht austauschbar. Beide Bezeichnungen sitzen auf der falschen Zahl, und die **REP**-Bezeichnung wird korrigiert. Bis dahin lies die Ecke als dein Rating und dieses Abzeichen als deine Reputationsstufe. [Glossar](DE-Glossary) nimmt die beiden Zahlen vollständig auseinander.
 
 ## Wenn etwas nicht stimmt
 
@@ -75,13 +75,13 @@ Die obere Leiste trägt das Spiegelbild desselben Fehlers. Unter deinem Namen dr
 
 ## Siehe auch
 
-- [[The-Ladder-And-Series-Access]]
-- [[Race]]
-- [[Championships]]
-- [[Superlicenses]]
-- [[DLC-And-Missing-Content]]
-- [[Memories]]
-- [[Glossary]]
+- [Die Leiter und der Zugang zu den Serien](DE-The-Ladder-And-Series-Access)
+- [Race](DE-Race)
+- [Championships](DE-Championships)
+- [Superlizenzen](DE-Superlicenses)
+- [DLC und fehlende Inhalte](DE-DLC-And-Missing-Content)
+- [Memories](DE-Memories)
+- [Glossar](DE-Glossary)
 
 ---
 

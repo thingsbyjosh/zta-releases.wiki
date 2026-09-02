@@ -6,7 +6,7 @@ El cambio de año: todo lo que el mod liquida en cuanto tu reloj cruza el 31 de 
 
 Nada de la app inicia un cambio de año, y nada lo aplaza. Que la fecha de tu carrera cruce el 31 de diciembre lo ejecuta en el acto. Un salto de varios años ejecuta un cambio por cada año cruzado.
 
-Se te avisa antes. El diálogo **Saltar en el tiempo** imprime **Eso cruza a una temporada nueva.** bajo la línea del destino, y solo el segundo clic mueve el reloj. Correr una cita que cae en el año siguiente también cruza el año, porque terminar una cita lleva tu fecha al día de esa cita. Ver [[The-Clock-And-The-Calendar]].
+Se te avisa antes. El diálogo **Saltar en el tiempo** imprime **Eso cruza a una temporada nueva.** bajo la línea del destino, y solo el segundo clic mueve el reloj. Correr una cita que cae en el año siguiente también cruza el año, porque terminar una cita lleva tu fecha al día de esa cita. Ver [El reloj y el calendario](ES-The-Clock-And-The-Calendar).
 
 Todo lo que viene a continuación ya ha ocurrido cuando lo lees. Eso incluye la pantalla **Fin de temporada**, que es un repaso, no un punto de decisión.
 
@@ -14,7 +14,7 @@ Todo lo que viene a continuación ya ha ocurrido cuando lo lees. Eso incluye la 
 
 **Tus campeonatos se cierran y pagan.** Todas las temporadas en las que estuvieras inscrito se cierran y se archivan con tu posición final, y el pago entra en créditos, XP y puntos de reputación. Un pago grande de XP puede subirte de nivel de carrera, a veces más de uno. Ganar cuenta como título. El panel **TEMPORADA COMPLETADA** —**Posición final** P n / parrilla, con las tres cifras debajo— solo te sale si terminas tú mismo la última cita; una temporada que te cierre el cambio de año paga exactamente lo mismo, sin panel. En cualquiera de los dos casos aparece una tarjeta **RESULTADO DE TEMPORADA** abajo a la izquierda de **Carreras** con **Tu resultado**, y llega un correo **Temporada cerrada** con tus victorias, tus podios y lo que el año le ha hecho a tu saldo.
 
-Un apunte sobre ese pago, porque la app se presta a leerlo mal. El panel **TEMPORADA COMPLETADA** paga **+n REP**, y eso son *puntos de reputación*: el número pequeño de **Paddock** → **OPORTUNIDADES**, bajo **REPUTACIÓN**. El número de cuatro cifras de la esquina superior derecha de la app, etiquetado también **REP**, no es ese número: es tu Rating. La etiqueta está en el sitio equivocado y se corregirá. Hasta entonces, lee la esquina como tu Rating y busca tu reputación en **OPORTUNIDADES**. En [[Glossary]] está la separación completa.
+Un apunte sobre ese pago, porque la app se presta a leerlo mal. El panel **TEMPORADA COMPLETADA** paga **+n REP**, y eso son *puntos de reputación*: el número pequeño de **Paddock** → **OPORTUNIDADES**, bajo **REPUTACIÓN**. El número de cuatro cifras de la esquina superior derecha de la app, etiquetado también **REP**, no es ese número: es tu Rating. La etiqueta está en el sitio equivocado y se corregirá. Hasta entonces, lee la esquina como tu Rating y busca tu reputación en **OPORTUNIDADES**. En [Glosario](ES-Glossary) está la separación completa.
 
 **Tus contratos gastan una temporada.** Cada acuerdo que tengas quema una de sus temporadas. Un acuerdo al que le quede temporada sigue vigente y vuelve a inscribirte en esa serie para el año nuevo, con la inscripción cubierta. Un acuerdo que llega al final de su plazo se juzga por la temporada que acabas de hacer: cumple el **OBJETIVO ACORDADO** y llega una renovación; quédate muy corto y no llega ninguna, tu asiento queda libre, vuelve al mercado y **No te renuevan** aterriza en **Correos**. Un asiento garantizado o una cláusula antisustitución negociados se imponen a ese juicio: el equipo está obligado a mantenerte y la renovación llega igualmente, con tus condiciones actuales. Termina en el podio la última temporada de un contrato y los equipos rivales de tu propia serie pujarán contra la renovación, cada uno llegando como **{equipo} quiere ficharte**. Firmar con cualquiera de ellos apaga los botones de todos los demás.
 
@@ -117,16 +117,16 @@ Cuando pasa, aparece un aviso: **Las parrillas en pista están desfasadas** —*
 
 ## Ver también
 
-- [[Contracts]]
-- [[The-Clock-And-The-Calendar]]
-- [[Paddock]]
-- [[The-Driver-Market]]
-- [[Offers]]
-- [[Inbox]]
-- [[Championships]]
-- [[Money]]
-- [[The-Living-World]]
-- [[Glossary]]
+- [Contratos](ES-Contracts)
+- [El reloj y el calendario](ES-The-Clock-And-The-Calendar)
+- [Paddock](ES-Paddock)
+- [El mercado de pilotos](ES-The-Driver-Market)
+- [Ofertas](ES-Offers)
+- [Correos](ES-Inbox)
+- [Campeonatos](ES-Championships)
+- [Dinero](ES-Money)
+- [El mundo vivo](ES-The-Living-World)
+- [Glosario](ES-Glossary)
 
 ---
 

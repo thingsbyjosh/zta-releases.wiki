@@ -58,7 +58,7 @@ Mettre le pack sur **Off** dans **Settings** → **Content & DLC** fait se compo
 
 Le trafic va aussi dans l'autre sens. Azure, Buskerud et les quatre tracés de Kansai font partie du contenu de base d'AMS2 : ils sont donc toujours disponibles pour remplacer un circuit qui vous manque. Dans le cas de Buskerud, c'est même la seule raison pour laquelle vous le chargerez un jour.
 
-Une manche dont le circuit manque se déplace vers un autre circuit du même genre, un circuit urbain pour un circuit urbain et un tracé routier pour un tracé routier. Avec le seul jeu de base, les circuits urbains que vous possédez sont **Azure Circuit** et **Salvador Street Circuit** : une manche de **Long Beach** ou de **Cleveland GP** privée de son pack atterrit donc sur l'un des deux. Quand cela arrive, la carte dans **Race** porte un petit **⇄ swapped** à côté du nom du circuit, et le survol indique *Runs here instead of {original} — that circuit belongs to {pack}, which is not on your Steam account.* Les règles complètes sont sur [[DLC-And-Missing-Content]].
+Une manche dont le circuit manque se déplace vers un autre circuit du même genre, un circuit urbain pour un circuit urbain et un tracé routier pour un tracé routier. Avec le seul jeu de base, les circuits urbains que vous possédez sont **Azure Circuit** et **Salvador Street Circuit** : une manche de **Long Beach** ou de **Cleveland GP** privée de son pack atterrit donc sur l'un des deux. Quand cela arrive, la carte dans **Race** porte un petit **⇄ swapped** à côté du nom du circuit, et le survol indique *Runs here instead of {original} — that circuit belongs to {pack}, which is not on your Steam account.* Les règles complètes sont sur [Les DLC et le contenu manquant](FR-DLC-And-Missing-Content).
 
 **Kansai West**, les deux tracés de **Buskerud**, **Tykki Dirt 1**, **Ortona Kart Dos** et **Ortona Kart Cuatro** n'ont aucune manche écrite nulle part. Un remplacement est la seule façon d'en voir un apparaître à votre calendrier.
 
@@ -66,7 +66,7 @@ Une manche dont le circuit manque se déplace vers un autre circuit du même gen
 
 La ligne **Travel** des coûts d'avant-course correspond au trajet depuis le circuit de votre dernière course jusqu'à celui-ci, et elle est chiffrée d'après l'endroit où la carrière place le circuit, non d'après le fait que ce circuit soit inventé. Le même pays coûte peu, un autre pays du même continent coûte davantage, un autre continent coûte le plus. Le premier trajet d'une carrière part de la nationalité inscrite sur votre fiche de pilote.
 
-Azure se facture donc comme un déplacement européen et Kansai comme le long-courrier : depuis une saison qui vit en Europe ou sur le continent américain, la manche japonaise est généralement le plus gros **Travel** que vous payiez de l'année. Tykki, Buskerud, Speedland et Ortona se facturent comme des manches ordinaires en Finlande, en Norvège, au Brésil et en Italie. Que vous le payiez ou non dépend de l'accord : le panneau **Includes** d'une offre indique **Travel** comme **Covered by the team** ou **You pay**. [[Money]] traite du reste.
+Azure se facture donc comme un déplacement européen et Kansai comme le long-courrier : depuis une saison qui vit en Europe ou sur le continent américain, la manche japonaise est généralement le plus gros **Travel** que vous payiez de l'année. Tykki, Buskerud, Speedland et Ortona se facturent comme des manches ordinaires en Finlande, en Norvège, au Brésil et en Italie. Que vous le payiez ou non dépend de l'accord : le panneau **Includes** d'une offre indique **Travel** comme **Covered by the team** ou **You pay**. [L'argent](FR-Money) traite du reste.
 
 ## Le plan de la carte est le sien
 
@@ -90,14 +90,14 @@ Les plans sont générés depuis votre propre copie d'AMS2 lors de la première 
 
 ## Voir aussi
 
-- [[DLC-And-Missing-Content]]
-- [[Race]]
-- [[The-Clock-And-The-Calendar]]
-- [[Championships]]
-- [[Money]]
-- [[Memories]]
-- [[Series-And-Eras]]
-- [[Settings]]
+- [Les DLC et le contenu manquant](FR-DLC-And-Missing-Content)
+- [Race](FR-Race)
+- [L'horloge et le calendrier](FR-The-Clock-And-The-Calendar)
+- [Championships](FR-Championships)
+- [L'argent](FR-Money)
+- [**Memories**](FR-Memories)
+- [Séries et époques](FR-Series-And-Eras)
+- [**Settings**](FR-Settings)
 
 ---
 

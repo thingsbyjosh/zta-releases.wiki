@@ -85,16 +85,16 @@ Sobald du verbunden bist und die App ihre Reiter zeigt, sieh oben rechts in die 
 
 ## Siehe auch
 
-- [[Requirements-And-Compatibility]]
-- [[Linking-With-AMS2]]
-- [[Required-AMS2-Settings]]
-- [[Creating-Your-Driver]]
-- [[Where-Your-Save-Lives]]
-- [[Updating-And-Uninstalling]]
-- [[Settings]]
-- [[Troubleshooting]]
-- [[Reporting-A-Bug]]
-- [[Glossary]]
+- [Voraussetzungen und Kompatibilität](DE-Requirements-And-Compatibility)
+- [Die Verbindung mit AMS2](DE-Linking-With-AMS2)
+- [Erforderliche AMS2-Einstellungen](DE-Required-AMS2-Settings)
+- [Deinen Fahrer anlegen](DE-Creating-Your-Driver)
+- [Wo dein Speicherstand liegt](DE-Where-Your-Save-Lives)
+- [Aktualisieren und deinstallieren](DE-Updating-And-Uninstalling)
+- [Settings](DE-Settings)
+- [Fehlersuche](DE-Troubleshooting)
+- [Einen Fehler melden](DE-Reporting-A-Bug)
+- [Glossar](DE-Glossary)
 
 ---
 

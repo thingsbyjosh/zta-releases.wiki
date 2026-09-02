@@ -21,7 +21,7 @@ Si vous arrivez sur un baquet dont il n'y a rien à discuter, l'écran se rédui
 
 À droite, deux nombres : **Your rating** et **Relationship**. Tous deux sont sur une échelle de 0 à 100 et tous deux traduisent la lecture que cette équipe fait de vous — ce qu'elle pense de votre niveau, et la qualité de vos rapports. **Relationship** passe au vert au-dessus de 60 et reste ambre en dessous. Cet en-tête est le seul endroit de l'app qui mette un chiffre sur une relation.
 
-**Your rating** n'est pas ici le nombre à quatre chiffres du coin de l'app. Tant que vous avez les deux sous les yeux : ce coin affiche l'étiquette **REP** suivie de quatre chiffres, et **ce nombre est votre Rating, pas vos points de réputation**. L'étiquette est mal placée et sera corrigée. Vos points de réputation sont le petit nombre affiché dans **Market**, sous **REPUTATION**. [[Glossary]] sépare proprement les deux.
+**Your rating** n'est pas ici le nombre à quatre chiffres du coin de l'app. Tant que vous avez les deux sous les yeux : ce coin affiche l'étiquette **REP** suivie de quatre chiffres, et **ce nombre est votre Rating, pas vos points de réputation**. L'étiquette est mal placée et sera corrigée. Vos points de réputation sont le petit nombre affiché dans **Market**, sous **REPUTATION**. [Glossaire](FR-Glossary) sépare proprement les deux.
 
 ## Deux colonnes
 
@@ -62,7 +62,7 @@ Le nombre de lignes que vous pouvez cocher à la fois est fixé par le baquet, p
 
 Trois boutons — **More coverage**, **Neutral 50/50**, **More salary** — avec le coût en cours affiché en pourcentage dans l'en-tête du panneau, et la répartition écrite en dessous sous **Coverage** et **Salary**.
 
-Le neutre ne coûte rien. **More salary** dépense du budget, **More coverage** en rend. Ni l'un ni l'autre ne change le **Bonus** ou le **Per race** que vous signez : la couverture porte sur la part des frais de roulage que l'équipe prend à sa charge. [[Contracts]] détaille ce qui atterrit ensuite dans le contrat.
+Le neutre ne coûte rien. **More salary** dépense du budget, **More coverage** en rend. Ni l'un ni l'autre ne change le **Bonus** ou le **Per race** que vous signez : la couverture porte sur la part des frais de roulage que l'équipe prend à sa charge. [Contrats](FR-Contracts) détaille ce qui atterrit ensuite dans le contrat.
 
 ### Offer a sponsor
 
@@ -70,7 +70,7 @@ Le neutre ne coûte rien. **More salary** dépense du budget, **More coverage** 
 
 Choisissez une pastille et un pourcentage apparaît dans l'en-tête, vert ou rouge. Une carte faible ressort en rouge et ajoute un avertissement : **Weak sponsor: offends the team**. Recliquez sur la pastille déjà choisie et vous revenez à **None**.
 
-Prenez le mot *hand* au pied de la lettre. Signez un accord avec une carte sur la table et cette carte quitte **Sponsors** définitivement, sans rien en retour. Renoncez, ou laissez les discussions s'éteindre, et vous la gardez. [[Sponsor-Cards]] traite des cartes elles-mêmes.
+Prenez le mot *hand* au pied de la lettre. Signez un accord avec une carte sur la table et cette carte quitte **Sponsors** définitivement, sans rien en retour. Renoncez, ou laissez les discussions s'éteindre, et vous la gardez. [Les cartes de sponsors](FR-Sponsor-Cards) traite des cartes elles-mêmes.
 
 ## La colonne de droite
 
@@ -80,7 +80,7 @@ Deux pastilles, affichées chaque fois qu'une proposition vous appartient et res
 
 La première indique **Likely**, **Risky** ou **Very risky** : votre proposition mesurée à ce que votre agent pense que cette équipe concédera. C'est une fourchette, jamais un chiffre, et elle se resserre à mesure que la conversation avance.
 
-La seconde est la patience de l'équipe : **Receptive**, **Tense** ou **At the limit**. C'est autre chose que le budget. Une proposition **Likely** adressée à une équipe **At the limit** peut tout de même mettre fin aux discussions, parce que la patience s'épuise au fil des tours et des silences, pas sur l'argent. [[Negotiating]] détaille ce qui dépense l'un et l'autre.
+La seconde est la patience de l'équipe : **Receptive**, **Tense** ou **At the limit**. C'est autre chose que le budget. Une proposition **Likely** adressée à une équipe **At the limit** peut tout de même mettre fin aux discussions, parce que la patience s'épuise au fil des tours et des silences, pas sur l'argent. [Négocier](FR-Negotiating) détaille ce qui dépense l'un et l'autre.
 
 ### Ce qu'affiche le panneau, état par état
 
@@ -112,7 +112,7 @@ Rouge, avec un motif là où la coche aurait dû se trouver :
 - **You already have a contract with this series for that season** — un seul accord par série et par saison.
 - **Your exclusive contract blocks signing for that season** — le baquet que vous détenez déjà en interdit un second.
 - **You can't cover this seat's buy-in** — ce baquet se paie à la signature et votre solde est insuffisant.
-- **You need this championship's superlicense first** — voir [[Superlicenses]].
+- **You need this championship's superlicense first** — voir [Superlicences](FR-Superlicenses).
 - **The signing window is closed** — on ne signe qu'à l'intérieur de la période des transferts.
 - **This offer is no longer available** — elle a expiré, ou le baquet a été pourvu pendant votre lecture.
 - **Negotiation closed** — ce fil n'est plus ouvert.
@@ -133,15 +133,15 @@ Rouge, avec un motif là où la coche aurait dû se trouver :
 
 ## Voir aussi
 
-- [[Negotiating]]
-- [[Offers]]
-- [[Market]]
-- [[Inbox]]
-- [[Contracts]]
-- [[Tryouts]]
-- [[Sponsor-Cards]]
-- [[The-Driver-Market]]
-- [[Glossary]]
+- [Négocier](FR-Negotiating)
+- [Les offres](FR-Offers)
+- [L'écran **Market**](FR-Market)
+- [**Inbox**](FR-Inbox)
+- [Contrats](FR-Contracts)
+- [La course d'essai](FR-Tryouts)
+- [Les cartes de sponsors](FR-Sponsor-Cards)
+- [Le marché des pilotes](FR-The-Driver-Market)
+- [Glossaire](FR-Glossary)
 
 ---
 

@@ -135,16 +135,16 @@ Aquí importa porque la bolsa de un evento paga puntos de reputación de verdad,
 
 ## Ver también
 
-- [[Hub]]
-- [[Inbox]]
-- [[Pre-Race]]
-- [[Money]]
-- [[Reading-Your-Results]]
-- [[DLC-And-Missing-Content]]
-- [[Weather-And-Race-Format]]
-- [[Memories]]
-- [[Settings]]
-- [[Glossary]]
+- [Inicio](ES-Hub)
+- [Correos](ES-Inbox)
+- [La pantalla de precarrera](ES-Pre-Race)
+- [Dinero](ES-Money)
+- [Leer tus resultados](ES-Reading-Your-Results)
+- [DLC y contenido que falta](ES-DLC-And-Missing-Content)
+- [Clima y formato de carrera](ES-Weather-And-Race-Format)
+- [Recuerdos](ES-Memories)
+- [Ajustes](ES-Settings)
+- [Glosario](ES-Glossary)
 
 ---
 

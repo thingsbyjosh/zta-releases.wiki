@@ -112,18 +112,18 @@ Les offres peuvent aussi se tarir dans une catégorie que vous avez dépassée. 
 
 ## Voir aussi
 
-- [[Paddock]]
-- [[Market]]
-- [[Offers]]
-- [[Contracts]]
-- [[Negotiating]]
-- [[Tryouts]]
-- [[Season-Rollover]]
-- [[Superlicenses]]
-- [[The-Ladder-And-Series-Access]]
-- [[The-Clock-And-The-Calendar]]
-- [[The-Living-World]]
-- [[Glossary]]
+- [**Paddock**](FR-Paddock)
+- [L'écran **Market**](FR-Market)
+- [Les offres](FR-Offers)
+- [Contrats](FR-Contracts)
+- [Négocier](FR-Negotiating)
+- [La course d'essai](FR-Tryouts)
+- [Le changement de saison](FR-Season-Rollover)
+- [Superlicences](FR-Superlicenses)
+- [L'échelle et l'accès aux séries](FR-The-Ladder-And-Series-Access)
+- [L'horloge et le calendrier](FR-The-Clock-And-The-Calendar)
+- [Le monde vivant](FR-The-Living-World)
+- [Glossaire](FR-Glossary)
 
 ---
 

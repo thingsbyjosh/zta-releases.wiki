@@ -135,16 +135,16 @@ Su questa schermata la cosa conta, perché il montepremi di un evento paga punti
 
 ## Vedi anche
 
-- [[Hub]]
-- [[Inbox]]
-- [[Pre-Race]]
-- [[Money]]
-- [[Reading-Your-Results]]
-- [[DLC-And-Missing-Content]]
-- [[Weather-And-Race-Format]]
-- [[Memories]]
-- [[Settings]]
-- [[Glossary]]
+- [Hub](IT-Hub)
+- [Inbox](IT-Inbox)
+- [La schermata di pre-gara](IT-Pre-Race)
+- [Soldi](IT-Money)
+- [Leggere i tuoi risultati](IT-Reading-Your-Results)
+- [DLC e contenuti mancanti](IT-DLC-And-Missing-Content)
+- [Meteo e formato di gara](IT-Weather-And-Race-Format)
+- [Memories](IT-Memories)
+- [Settings](IT-Settings)
+- [Glossario](IT-Glossary)
 
 ---
 

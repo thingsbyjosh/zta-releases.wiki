@@ -66,15 +66,15 @@ Wenn die Stufe, die sie dir hinterlassen hat, falsch ist, ist genau dafür **Set
 
 ## Siehe auch
 
-- [[Creating-Your-Driver]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Pre-Race]]
-- [[Reading-Your-Results]]
-- [[Settings]]
-- [[Required-AMS2-Settings]]
-- [[Glossary]]
-- [[Troubleshooting]]
+- [Deinen Fahrer anlegen](DE-Creating-Your-Driver)
+- [Dein erstes Rennen, von Anfang bis Ende](DE-Your-First-Race-Start-To-Finish)
+- [Schwierigkeit und adaptive KI](DE-Difficulty-And-Adaptive-AI)
+- [Der Vorstartbildschirm](DE-Pre-Race)
+- [Dein Ergebnis lesen](DE-Reading-Your-Results)
+- [Settings](DE-Settings)
+- [Erforderliche AMS2-Einstellungen](DE-Required-AMS2-Settings)
+- [Glossar](DE-Glossary)
+- [Fehlersuche](DE-Troubleshooting)
 
 ---
 

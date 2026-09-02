@@ -38,7 +38,7 @@ Cliquez sur une équipe pour la déplier. Chacune de ses voitures affiche le pil
 
 Au-dessus du monde se trouve **IN PLAY** : les baquets que cette fenêtre a mis sur la table, regroupés par série avec **TIER {n}** à côté de chacune, du palier le plus haut au plus bas. Hors de la fenêtre, il n'y en a aucun, et le bloc dit pourquoi au lieu de rester vide : **No seats in play — the window opens later in the year.** Rien n'est cassé ; ce n'est pas le moment.
 
-Tous les baquets libres du monde n'atteignent pas cette liste. Les séries d'époque, celles que l'on court comme des [[Memories]] au lieu de les rejoindre, n'ouvrent jamais de fenêtre. Pas davantage les séries dont vous n'avez pas installé les voitures ou les circuits, ni les catégories très en dessous du niveau que vous avez atteint. Toutes restent consultables en dessous.
+Tous les baquets libres du monde n'atteignent pas cette liste. Les séries d'époque, celles que l'on court comme des [**Memories**](FR-Memories) au lieu de les rejoindre, n'ouvrent jamais de fenêtre. Pas davantage les séries dont vous n'avez pas installé les voitures ou les circuits, ni les catégories très en dessous du niveau que vous avez atteint. Toutes restent consultables en dessous.
 
 Chaque ligne de baquet montre l'équipe, puis le pilote qui l'occupe aujourd'hui avec **until {year}**, puis une pastille de statut :
 
@@ -164,7 +164,7 @@ Signer déplace un vrai pilote hors d'une vraie voiture, et AMS2 ne lit les gril
 - **« Une équipe s'est renseignée sur moi et le baquet est parti à quelqu'un d'autre »** - **THEY ASKED ABOUT YOU** est une invitation, pas une candidature. Un baquet auquel vous n'avez jamais postulé n'est pas jugé pour vous du tout.
 - **« L'onglet THE PADDOCK semble vide »** - s'il affiche **No seats in play — the window opens later in the year**, c'est la phase **SEASON** et rien n'est encore en jeu. **No seats in play right now.** signifie que la fenêtre est ouverte mais que rien ne s'est libéré près de vous cette année. Dans les deux cas, le monde en dessous reste consultable.
 - **« Le baquet de ma propre équipe est dans la liste et il n'y a pas d'Apply dessus »** - c'est votre reconduction. Lors de la dernière saison de votre contrat, votre baquet passe par la fenêtre comme les autres, et la semaine des décisions le juge sur votre **AGREED OBJECTIVE** plutôt que sur une liste de candidats.
-- **« Une série qui m'intéresse n'est pas du tout dans la fenêtre »** - les séries d'époque n'en ouvrent jamais ; celles-là se courent comme des [[Memories]]. Idem pour les séries dont vous n'avez pas installé les voitures ou les circuits, et pour les catégories très en dessous de votre niveau. Voir [[DLC-And-Missing-Content]].
+- **« Une série qui m'intéresse n'est pas du tout dans la fenêtre »** - les séries d'époque n'en ouvrent jamais ; celles-là se courent comme des [**Memories**](FR-Memories). Idem pour les séries dont vous n'avez pas installé les voitures ou les circuits, et pour les catégories très en dessous de votre niveau. Voir [Les DLC et le contenu manquant](FR-DLC-And-Missing-Content).
 - **« Ma carte de contrat affiche un objectif mais ni ON TARGET ni AT RISK »** - il n'y a pas encore de classement pour cette série cette année. Courez-y une manche et le verdict apparaît.
 - **« Il n'y a pas de ligne TEAMMATE sur mon contrat »** - votre équipe n'aligne qu'une voiture dans cette série. En dehors des grandes catégories, c'est normal.
 - **« J'ai signé et les pilotes en piste sont les anciens »** - relancez AMS2. Il ne lit les grilles qu'au démarrage.
@@ -172,18 +172,18 @@ Signer déplace un vrai pilote hors d'une vraie voiture, et AMS2 ne lit les gril
 
 ## Voir aussi
 
-- [[The-Driver-Market]]
-- [[Market]]
-- [[Offers]]
-- [[Contracts]]
-- [[Negotiating]]
-- [[Season-Rollover]]
-- [[The-Clock-And-The-Calendar]]
-- [[The-Ladder-And-Series-Access]]
-- [[Superlicenses]]
-- [[The-Living-World]]
-- [[Profile]]
-- [[Glossary]]
+- [Le marché des pilotes](FR-The-Driver-Market)
+- [L'écran **Market**](FR-Market)
+- [Les offres](FR-Offers)
+- [Contrats](FR-Contracts)
+- [Négocier](FR-Negotiating)
+- [Le changement de saison](FR-Season-Rollover)
+- [L'horloge et le calendrier](FR-The-Clock-And-The-Calendar)
+- [L'échelle et l'accès aux séries](FR-The-Ladder-And-Series-Access)
+- [Superlicences](FR-Superlicenses)
+- [Le monde vivant](FR-The-Living-World)
+- [**Profile**](FR-Profile)
+- [Glossaire](FR-Glossary)
 
 ---
 

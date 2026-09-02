@@ -6,7 +6,7 @@ Der Wechsel ins neue Jahr: alles, was der Mod in dem Moment abrechnet, in dem de
 
 Nichts in der App startet einen Jahreswechsel, und nichts schiebt einen auf. Dein Karrieredatum überschreitet den 31. Dezember, und er läuft auf der Stelle. Ein Sprung über mehrere Jahre führt einen Jahreswechsel pro überschrittenem Jahr aus.
 
-Du wirst vorher gewarnt. Der Dialog **Jump forward in time** setzt unter die Zielzeile den Satz **That crosses into a new season.**, und erst der zweite Klick bewegt die Uhr. Auch ein Lauf, der im nächsten Jahr liegt, überschreitet das Jahr, denn mit dem Abschluss eines Laufs rückt dein Datum auf dessen Tag. Siehe [[The-Clock-And-The-Calendar]].
+Du wirst vorher gewarnt. Der Dialog **Jump forward in time** setzt unter die Zielzeile den Satz **That crosses into a new season.**, und erst der zweite Klick bewegt die Uhr. Auch ein Lauf, der im nächsten Jahr liegt, überschreitet das Jahr, denn mit dem Abschluss eines Laufs rückt dein Datum auf dessen Tag. Siehe [Die Uhr und der Kalender](DE-The-Clock-And-The-Calendar).
 
 Alles Folgende ist längst geschehen, wenn du davon liest. Das gilt auch für den Bildschirm **Season end**: Er ist ein Rückblick, kein Entscheidungspunkt.
 
@@ -14,7 +14,7 @@ Alles Folgende ist längst geschehen, wenn du davon liest. Das gilt auch für de
 
 **Deine Meisterschaften werden geschlossen und ausgezahlt.** Jede Saison, für die du gemeldet warst, wird mit deiner Endposition geschlossen und archiviert, und die Auszahlung kommt als Credits, XP und Reputationspunkte. Eine große XP-Auszahlung kann dich eine Karrierestufe hochschieben, manchmal auch mehr als eine. Ein Sieg zählt als Titel. Das Feld **SEASON COMPLETE** – **Final position** P n / Feldgröße, mit den drei Zahlen darunter – bekommst du nur, wenn du den letzten Lauf selbst gefahren hast; eine Saison, die der Jahreswechsel für dich schließt, zahlt exakt dasselbe, nur ohne dieses Feld. So oder so erscheint unten links in **Race**, deinem Kalender, eine Karte **SEASON RESULT** mit **Your finish**, und eine Mail **Season closed** trifft ein, mit deinen Siegen, Podien und dem, was das Jahr mit deinem Kontostand gemacht hat.
 
-Ein Wort zu dieser Auszahlung, denn die App macht es leicht, sie falsch zu lesen. Das Feld **SEASON COMPLETE** zahlt **+n REP**, und das sind *Reputationspunkte*: die kleine Zahl in **Paddock** (dem Fahrerlager) → **OPPORTUNITIES**, der ersten Unterregisterkarte dort, unter **REPUTATION**. Die vierstellige Zahl oben rechts in der Ecke der App, ebenfalls mit **REP** beschriftet, ist nicht diese Zahl – sie ist dein Rating. Das Kürzel sitzt an der falschen Stelle und wird korrigiert. Bis dahin gilt: Die Ecke ist dein Rating, deine Reputation liest du in **Paddock** → **OPPORTUNITIES**. [[Glossary]] trennt beides vollständig auf.
+Ein Wort zu dieser Auszahlung, denn die App macht es leicht, sie falsch zu lesen. Das Feld **SEASON COMPLETE** zahlt **+n REP**, und das sind *Reputationspunkte*: die kleine Zahl in **Paddock** (dem Fahrerlager) → **OPPORTUNITIES**, der ersten Unterregisterkarte dort, unter **REPUTATION**. Die vierstellige Zahl oben rechts in der Ecke der App, ebenfalls mit **REP** beschriftet, ist nicht diese Zahl – sie ist dein Rating. Das Kürzel sitzt an der falschen Stelle und wird korrigiert. Bis dahin gilt: Die Ecke ist dein Rating, deine Reputation liest du in **Paddock** → **OPPORTUNITIES**. [Glossar](DE-Glossary) trennt beides vollständig auf.
 
 **Deine Verträge verbrauchen eine Saison.** Jeder Vertrag, den du hältst, verbraucht eine seiner Saisons. Ein Vertrag mit noch offener Saison läuft weiter und meldet dich für das neue Jahr wieder in dieser Serie an, Startgeld gedeckt. Ein Vertrag, der ausläuft, wird an der gerade gefahrenen Saison gemessen: Erfüllst du das **AGREED OBJECTIVE**, kommt eine Verlängerung; verfehlst du es deutlich, kommt keine. Dein Cockpit wird frei, geht zurück auf den Markt, und **They're not renewing** landet in **Inbox**, deinem Postfach. Ein verhandeltes Cockpit mit Bestandsgarantie oder eine Anti-Austausch-Klausel setzt dieses Urteil außer Kraft; das Team muss dich halten, und die Verlängerung kommt trotzdem, zu deinen bisherigen Bedingungen. Beendest du die letzte Saison eines Vertrags auf dem Podium, bieten rivalisierende Teams aus deiner eigenen Serie gegen die Verlängerung mit, jedes als **{team} wants to sign you**. Unterschreibst du bei einem davon, gehen bei allen anderen die Knöpfe aus.
 
@@ -117,16 +117,16 @@ Wenn das passiert, erscheint ein Banner: **The grids on track are out of date** 
 
 ## Siehe auch
 
-- [[Contracts]]
-- [[The-Clock-And-The-Calendar]]
-- [[Paddock]]
-- [[The-Driver-Market]]
-- [[Offers]]
-- [[Inbox]]
-- [[Championships]]
-- [[Money]]
-- [[The-Living-World]]
-- [[Glossary]]
+- [Verträge](DE-Contracts)
+- [Die Uhr und der Kalender](DE-The-Clock-And-The-Calendar)
+- [Paddock](DE-Paddock)
+- [Der Fahrermarkt](DE-The-Driver-Market)
+- [Angebote](DE-Offers)
+- [Inbox](DE-Inbox)
+- [Championships](DE-Championships)
+- [Geld](DE-Money)
+- [Die lebende Welt](DE-The-Living-World)
+- [Glossar](DE-Glossary)
 
 ---
 

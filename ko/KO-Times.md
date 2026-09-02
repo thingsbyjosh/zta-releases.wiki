@@ -89,14 +89,14 @@
 
 ## 함께 보기
 
-- [[Reading-Your-Results]]
-- [[Championships]]
-- [[Hub]]
-- [[Profile]]
-- [[Glossary]]
-- [[Where-Your-Save-Lives]]
-- [[Troubleshooting]]
-- [[Known-Limitations]]
+- [결과 화면 읽는 법](KO-Reading-Your-Results)
+- [Championships](KO-Championships)
+- [Hub](KO-Hub)
+- [Profile](KO-Profile)
+- [용어집](KO-Glossary)
+- [세이브가 저장되는 곳](KO-Where-Your-Save-Lives)
+- [문제 해결](KO-Troubleshooting)
+- [알려진 한계](KO-Known-Limitations)
 
 ---
 

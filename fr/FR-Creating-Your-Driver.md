@@ -59,7 +59,7 @@ Un changement de nom ne vous coûte donc aucun point et ne crée aucun second pi
 
 Vous recevez **₡ 20,000** dans le coin supérieur droit pour démarrer. Le calendrier s'ouvre au 1er janvier de la première saison, ce qui vous place en intersaison : la période de transferts est donc ouverte dès le premier jour et le **Market** contient déjà des baquets d'entrée de gamme au lieu de rester vide jusqu'au changement d'année.
 
-L'application passe ensuite directement au message de votre manager au sujet d'un baquet en **Caterham Academy**. C'est la course de calibration, et tant que vous ne l'avez pas disputée — ou que vous n'avez pas cliqué le petit lien **Skip the measurement (default difficulty)** sous le bouton — aucun onglet n'apparaît. Cet écran comporte une commande qui mérite d'être lue avant qu'on ne la déplace, et [[The-Calibration-Race]] en traite.
+L'application passe ensuite directement au message de votre manager au sujet d'un baquet en **Caterham Academy**. C'est la course de calibration, et tant que vous ne l'avez pas disputée — ou que vous n'avez pas cliqué le petit lien **Skip the measurement (default difficulty)** sous le bouton — aucun onglet n'apparaît. Cet écran comporte une commande qui mérite d'être lue avant qu'on ne la déplace, et [La course de calibration](FR-The-Calibration-Race) en traite.
 
 À partir de votre date de naissance, une chose de plus arrive chaque année : un mot d'anniversaire de votre manager dans **Inbox**, une fois par an et jamais deux.
 
@@ -75,7 +75,7 @@ Ce que vous ne pouvez pas changer après coup, c'est le **Career pace** et l'emp
 
 Sous votre nom, dans le coin supérieur droit, l'application affiche **REP** et un nombre à quatre chiffres. **Ce nombre est votre Rating, pas vos points de réputation.** L'étiquette est mal placée, et elle sera corrigée. En attendant, lisez ce coin comme votre Rating : il part de 1250 et bouge selon les pilotes que vous devancez.
 
-Vos points de réputation sont un autre nombre, bien plus petit, et ils vivent dans **Market** sous le titre **REPUTATION**. [[Glossary]] pose les deux côte à côte.
+Vos points de réputation sont un autre nombre, bien plus petit, et ils vivent dans **Market** sous le titre **REPUTATION**. [Glossaire](FR-Glossary) pose les deux côte à côte.
 
 ## Taper votre nom avec un casque sur la tête
 
@@ -98,16 +98,16 @@ Il n'y a ni lettres accentuées ni Ñ dessus, et c'est délibéré. Si votre nom
 
 ## Voir aussi
 
-- [[The-Calibration-Race]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Glossary]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Money]]
-- [[Profile]]
-- [[Settings]]
-- [[Championships]]
-- [[Where-Your-Save-Lives]]
-- [[Playing-In-VR]]
+- [La course de calibration](FR-The-Calibration-Race)
+- [Votre première course, du début à la fin](FR-Your-First-Race-Start-To-Finish)
+- [Glossaire](FR-Glossary)
+- [Difficulté et IA adaptative](FR-Difficulty-And-Adaptive-AI)
+- [L'argent](FR-Money)
+- [**Profile**](FR-Profile)
+- [**Settings**](FR-Settings)
+- [Championships](FR-Championships)
+- [Où vit votre sauvegarde](FR-Where-Your-Save-Lives)
+- [Jouer en VR](FR-Playing-In-VR)
 
 ---
 

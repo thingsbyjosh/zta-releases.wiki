@@ -241,18 +241,18 @@ Kostenrabatte greifen nur bei Rechnungen, die du tatsächlich zahlst. Auf einem 
 
 ## Siehe auch
 
-- [[Profile]]
-- [[The-Ladder-And-Series-Access]]
-- [[The-Driver-Market]]
-- [[Contracts]]
-- [[Negotiating]]
-- [[Tryouts]]
-- [[Superlicenses]]
-- [[Season-Rollover]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Sponsor-Cards]]
-- [[Reading-Your-Results]]
-- [[Money]]
+- [Profile](DE-Profile)
+- [Die Leiter und der Zugang zu den Serien](DE-The-Ladder-And-Series-Access)
+- [Der Fahrermarkt](DE-The-Driver-Market)
+- [Verträge](DE-Contracts)
+- [Verhandeln](DE-Negotiating)
+- [Tryouts](DE-Tryouts)
+- [Superlizenzen](DE-Superlicenses)
+- [Der Jahreswechsel](DE-Season-Rollover)
+- [Schwierigkeit und adaptive KI](DE-Difficulty-And-Adaptive-AI)
+- [Sponsorenkarten](DE-Sponsor-Cards)
+- [Dein Ergebnis lesen](DE-Reading-Your-Results)
+- [Geld](DE-Money)
 
 ---
 

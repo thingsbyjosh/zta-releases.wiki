@@ -126,17 +126,17 @@ Eine Strafe allein macht ein Rennen außerdem nicht unsauber. Über die Zeile **
 
 ## Siehe auch
 
-- [[Times]]
-- [[Championships]]
-- [[Money]]
-- [[Sponsor-Cards]]
-- [[Card-Shop]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Glossary]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Tryouts]]
-- [[Troubleshooting]]
-- [[Known-Limitations]]
+- [Rennzeiten](DE-Times)
+- [Championships](DE-Championships)
+- [Geld](DE-Money)
+- [Sponsorenkarten](DE-Sponsor-Cards)
+- [Der Sponsorenshop](DE-Card-Shop)
+- [Schwierigkeit und adaptive KI](DE-Difficulty-And-Adaptive-AI)
+- [Glossar](DE-Glossary)
+- [Dein erstes Rennen, von Anfang bis Ende](DE-Your-First-Race-Start-To-Finish)
+- [Tryouts](DE-Tryouts)
+- [Fehlersuche](DE-Troubleshooting)
+- [Bekannte Grenzen](DE-Known-Limitations)
 
 ---
 

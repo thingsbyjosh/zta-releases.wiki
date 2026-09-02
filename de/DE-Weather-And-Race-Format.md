@@ -12,7 +12,7 @@ Jedes Rennen, das du startest, wird für dich in Automobilista 2 hineingeschrieb
 | **Auto race multipliers** | Reifenverschleiß und Spritverbrauch, skaliert auf die tatsächliche Renndauer. Der Schalter **Safety car / Full Course Yellow** sitzt in der letzten Zeile dieses Blocks |
 | **Weather** | Woher das Wetter kommt und welche Sorten auftauchen dürfen |
 
-Die Zeile unter dem ersten Block zieht dessen Grenze: *Applies to calendar races. The calibration race, contract trials and special events always use their own setup.* Diese drei bringen ihr eigenes Format mit, weil bei ihnen das Format der Punkt ist — siehe [[The-Calibration-Race]], [[Tryouts]] und [[Special-Events]]. Der Wetterblock hat seine eigene Grenzzeile, etwas weiter unten. Die Multiplikatoren und das Safety Car sind gar nicht eingegrenzt: Sie gelten für jedes Rennen, das der Mod für dich startet.
+Die Zeile unter dem ersten Block zieht dessen Grenze: *Applies to calendar races. The calibration race, contract trials and special events always use their own setup.* Diese drei bringen ihr eigenes Format mit, weil bei ihnen das Format der Punkt ist — siehe [Das Kalibrierungsrennen](DE-The-Calibration-Race), [Tryouts](DE-Tryouts) und [Special Events](DE-Special-Events). Der Wetterblock hat seine eigene Grenzzeile, etwas weiter unten. Die Multiplikatoren und das Safety Car sind gar nicht eingegrenzt: Sie gelten für jedes Rennen, das der Mod für dich startet.
 
 ## Auto or Inherited
 
@@ -51,7 +51,7 @@ Ein Werksvertrag gehört **nicht** dazu, und ein Special Event auch nicht. **SET
 
 ### Sprint, Feature, Endurance
 
-Jede Kalenderkarte nennt ihr Format neben der Strecke: **Sprint**, **Feature** oder **Endurance** (Sprint, Hauptrennen, Langstrecke). Das ist keine Verzierung, es ändert die Regeln. Ein Langstreckenlauf bekommt einen Pflichtstopp und Nachtanken, selbst dort, wo das Reglement der Kategorie das Nachtanken verboten hat, denn ein Sechsstundenrennen ohne Stopp ist kein Rennen. Ein Sprintlauf lässt den Pflichtstopp weg, selbst in einer Kategorie, die normalerweise einen hat. Ein Feature-Lauf fährt die Regeln der Kategorie unverändert. Manche Karten tragen zusätzlich **(1/2 points)**, die andere Folge des Formats — siehe [[Championships]].
+Jede Kalenderkarte nennt ihr Format neben der Strecke: **Sprint**, **Feature** oder **Endurance** (Sprint, Hauptrennen, Langstrecke). Das ist keine Verzierung, es ändert die Regeln. Ein Langstreckenlauf bekommt einen Pflichtstopp und Nachtanken, selbst dort, wo das Reglement der Kategorie das Nachtanken verboten hat, denn ein Sechsstundenrennen ohne Stopp ist kein Rennen. Ein Sprintlauf lässt den Pflichtstopp weg, selbst in einer Kategorie, die normalerweise einen hat. Ein Feature-Lauf fährt die Regeln der Kategorie unverändert. Manche Karten tragen zusätzlich **(1/2 points)**, die andere Folge des Formats — siehe [Championships](DE-Championships).
 
 ## Reifenverschleiß und Sprit
 
@@ -89,7 +89,7 @@ Ein einziger Lauf im gesamten Kalender hat sein Wetter von Hand eingetragen, und
 
 Steht Regen auf der Karte, trägt die KI ein Regenhandicap, das mit der Stärke des Niederschlags wächst — von klein bei **Drizzle** bis groß bei **Thunderstorm**. Das ist es, was das Feld daran hindert, im Nassen Runden zu fahren, als wäre die Strecke trocken.
 
-Das hat eine Nebenwirkung, die man kennen sollte. Auf **Random** kann der Mod nicht wissen, was kommt, also bereitet er das Feld ohnehin auf Regen vor. Willst du die KI mit ihrem vollen Trockentempo, nimm **Your picks** und hake trockenes Wetter an. **Inherited** wirkt andersherum: Der Mod schreibt kein Wetter, also wendet er auch kein Regenhandicap an — stell in deinem eigenen Custom Race einen Wolkenbruch ein, und das Feld fährt ihn, als wäre die Strecke trocken. [[Difficulty-And-Adaptive-AI]] behandelt die Schwierigkeitszahl selbst.
+Das hat eine Nebenwirkung, die man kennen sollte. Auf **Random** kann der Mod nicht wissen, was kommt, also bereitet er das Feld ohnehin auf Regen vor. Willst du die KI mit ihrem vollen Trockentempo, nimm **Your picks** und hake trockenes Wetter an. **Inherited** wirkt andersherum: Der Mod schreibt kein Wetter, also wendet er auch kein Regenhandicap an — stell in deinem eigenen Custom Race einen Wolkenbruch ein, und das Feld fährt ihn, als wäre die Strecke trocken. [Schwierigkeit und adaptive KI](DE-Difficulty-And-Adaptive-AI) behandelt die Schwierigkeitszahl selbst.
 
 ## Das Safety Car
 
@@ -135,22 +135,22 @@ Konnte etwas nicht angewendet werden, wird aus dem Panel **CHECK THE SETUP** —
 - **„Ein Training taucht nie auf"** — der Mod setzt die Länge des Trainings, schaltet es aber nie ein. Aktiviere das Training in deinem eigenen Wochenend-Setup. Genau deshalb sagt die Ladeanzeige **if enabled**.
 - **„Das Rennen war dreimal so lang wie erwartet"** — die große Zahl unter **RACE LENGTH** ist die Länge, die du fahren wirst; die volle Länge der Serie wird nicht mehr angezeigt. Alles über einer Stunde wird als Stunden und Minuten dargestellt.
 - **„CHECK THE SETUP hat WEATHER genannt"** — ein oder mehrere Wetterwerte sind nicht in der Session des Spiels angekommen. Geh aus dem Rennen heraus und starte es neu, statt es zu beginnen.
-- **„Das Ladepanel verschwindet nie"** — das ist ein Problem mit Shared Memory, nicht mit dem Format. Das Panel sagt in diesem Fall **SHARED MEMORY OFF**, und [[Linking-With-AMS2]] hat die Lösung.
+- **„Das Ladepanel verschwindet nie"** — das ist ein Problem mit Shared Memory, nicht mit dem Format. Das Panel sagt in diesem Fall **SHARED MEMORY OFF**, und [Die Verbindung mit AMS2](DE-Linking-With-AMS2) hat die Lösung.
 
 ## Siehe auch
 
-- [[Pre-Race]]
-- [[Settings]]
-- [[Race]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Special-Events]]
-- [[Series-And-Eras]]
-- [[Championships]]
-- [[The-Calibration-Race]]
-- [[Tryouts]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Linking-With-AMS2]]
-- [[Glossary]]
+- [Der Vorstartbildschirm](DE-Pre-Race)
+- [Settings](DE-Settings)
+- [Race](DE-Race)
+- [Schwierigkeit und adaptive KI](DE-Difficulty-And-Adaptive-AI)
+- [Special Events](DE-Special-Events)
+- [Serien und Epochen](DE-Series-And-Eras)
+- [Championships](DE-Championships)
+- [Das Kalibrierungsrennen](DE-The-Calibration-Race)
+- [Tryouts](DE-Tryouts)
+- [Dein erstes Rennen, von Anfang bis Ende](DE-Your-First-Race-Start-To-Finish)
+- [Die Verbindung mit AMS2](DE-Linking-With-AMS2)
+- [Glossar](DE-Glossary)
 
 ---
 

@@ -139,16 +139,16 @@ Aucune des quatre n'apprend quoi que ce soit à vos catégories.
 
 ## Voir aussi
 
-- [[Settings]]
-- [[The-Calibration-Race]]
-- [[Rivals-And-Grids]]
-- [[Reading-Your-Results]]
-- [[Superlicenses]]
-- [[Tryouts]]
-- [[Creating-Your-Driver]]
-- [[Weather-And-Race-Format]]
-- [[Glossary]]
-- [[Troubleshooting]]
+- [**Settings**](FR-Settings)
+- [La course de calibration](FR-The-Calibration-Race)
+- [Rivaux et grilles](FR-Rivals-And-Grids)
+- [Lire vos résultats](FR-Reading-Your-Results)
+- [Superlicences](FR-Superlicenses)
+- [La course d'essai](FR-Tryouts)
+- [Créer votre pilote](FR-Creating-Your-Driver)
+- [Météo et format de course](FR-Weather-And-Race-Format)
+- [Glossaire](FR-Glossary)
+- [Dépannage](FR-Troubleshooting)
 
 ---
 

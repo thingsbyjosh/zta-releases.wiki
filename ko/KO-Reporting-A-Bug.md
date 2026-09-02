@@ -64,13 +64,13 @@ AMS2가 우리 그리드를 버려서 일반 드라이버들과 달리게 되면
 
 아래 항목을 다시 신고하면 여러분의 시간만 들고 새로 알려 주는 것은 없습니다.
 
-**오른쪽 위 모서리의 REP 숫자.** 이름 아래에 앱이 **REP**라는 이름표와 네 자리 숫자를 보여 줍니다. 그 숫자는 평판 점수가 아니라 레이팅입니다. 둘은 서로 다른 것입니다. 레이팅은 경기력 수준이고 언제나 네 자리인 반면, 평판 점수는 0에서 시작해 한동안 작게 유지됩니다. 이름표가 잘못된 자리에 붙어 있고 앞으로 고칠 예정입니다. 그때까지는 그 모서리를 레이팅으로 읽고, 평판 점수는 **Market**(이적 시장 탭)의 **REPUTATION**에서 읽으세요. 어느 숫자가 무엇이고 각각 어디에 표시되는지는 [[Glossary]]에 정리되어 있습니다.
+**오른쪽 위 모서리의 REP 숫자.** 이름 아래에 앱이 **REP**라는 이름표와 네 자리 숫자를 보여 줍니다. 그 숫자는 평판 점수가 아니라 레이팅입니다. 둘은 서로 다른 것입니다. 레이팅은 경기력 수준이고 언제나 네 자리인 반면, 평판 점수는 0에서 시작해 한동안 작게 유지됩니다. 이름표가 잘못된 자리에 붙어 있고 앞으로 고칠 예정입니다. 그때까지는 그 모서리를 레이팅으로 읽고, 평판 점수는 **Market**(이적 시장 탭)의 **REPUTATION**에서 읽으세요. 어느 숫자가 무엇이고 각각 어디에 표시되는지는 [용어집](KO-Glossary)에 정리되어 있습니다.
 
 **Safe mode: this AMS2 build is not supported; game actions are disabled.**와 **AMS2 version not supported** 안내는, 검증되지 않은 AMS2 버전에서 모드가 동작을 거부하는 것입니다. 실패가 아니라 안전장치입니다. 알려 주시면 좋은 것은 어떤 AMS2 버전을 쓰고 있는지입니다.
 
 시리즈의 **Requires DLC**와 보유하지 않은 서킷에 묶인 라운드는 결함이 아니라 보유하지 않은 콘텐츠입니다. 로그가 팩 이름을 알려 줍니다.
 
-나머지 목록은 [[Known-Limitations]]에 있습니다.
+나머지 목록은 [알려진 한계](KO-Known-Limitations)에 있습니다.
 
 ## 어디로 보내나요
 
@@ -92,13 +92,13 @@ AMS2가 우리 그리드를 버려서 일반 드라이버들과 달리게 되면
 
 ## 함께 보기
 
-- [[Troubleshooting]]
-- [[Known-Limitations]]
-- [[Where-Your-Save-Lives]]
-- [[Settings]]
-- [[Glossary]]
-- [[Versions-And-Updates]]
-- [[VR-Troubleshooting]]
+- [문제 해결](KO-Troubleshooting)
+- [알려진 한계](KO-Known-Limitations)
+- [세이브가 저장되는 곳](KO-Where-Your-Save-Lives)
+- [Settings](KO-Settings)
+- [용어집](KO-Glossary)
+- [버전과 업데이트](KO-Versions-And-Updates)
+- [VR 문제 해결](KO-VR-Troubleshooting)
 
 ---
 

@@ -6,7 +6,7 @@ O app vem em inglês e espanhol, e esta página cobre como você escolhe um dele
 
 Inglês e espanhol. Essa é a lista inteira. Não há outro idioma esperando atrás de um ajuste, e não há nada que você possa largar na sua pasta para acrescentar um: os dois são embutidos no app.
 
-Se o seu idioma não está aí, o mais útil a fazer é dizer isso nos canais que a página [[Reporting-A-Bug]] indica, nomeando o idioma. É o mesmo lugar para onde vai uma frase mal escrita, e uma frase mal escrita vale mais do que parece.
+Se o seu idioma não está aí, o mais útil a fazer é dizer isso nos canais que a página [Reportando um bug](PT-Reporting-A-Bug) indica, nomeando o idioma. É o mesmo lugar para onde vai uma frase mal escrita, e uma frase mal escrita vale mais do que parece.
 
 O app não lê o idioma em que o Windows está. Ele abre em inglês e fica assim até você dizer o contrário. Se a sua máquina está em espanhol e o app abriu em inglês, não há nada quebrado.
 
@@ -66,13 +66,13 @@ Uma mensagem se comporta diferente das outras. O convite para um evento especial
 
 ## Esta wiki cita os rótulos em inglês
 
-A wiki é escrita em inglês e cita todo rótulo em inglês, inclusive nas páginas que você leria com o app em espanhol. A tabela acima é o mapeamento das abas; a página [[Glossary]] traz o resto do vocabulário da carreira.
+A wiki é escrita em inglês e cita todo rótulo em inglês, inclusive nas páginas que você leria com o app em espanhol. A tabela acima é o mapeamento das abas; a página [Glossário](PT-Glossary) traz o resto do vocabulário da carreira.
 
 ## Um rótulo que está errado nos dois idiomas
 
 O canto superior direito, embaixo do seu nome, escreve **REP** e um número de quatro dígitos. Esse número é o seu Rating, não os seus pontos de reputação. Isso não é um escorregão de tradução: o rótulo em si está no lugar errado, e ele aparece como **REP** tanto em inglês quanto em espanhol, porque essas três letras são deixadas como estão nos dois.
 
-Vai ser corrigido. Até lá, leia aquele canto como o seu Rating. Seus pontos de reputação são o número pequeno embaixo do título **REPUTATION**, em **Paddock** → **OPPORTUNITIES**, e depois de uma corrida a tela **Results** põe os dois lado a lado, como um cartão **ELO** e um cartão **REP**, para você ver os dois se afastando. A página [[Glossary]] separa os dois direito.
+Vai ser corrigido. Até lá, leia aquele canto como o seu Rating. Seus pontos de reputação são o número pequeno embaixo do título **REPUTATION**, em **Paddock** → **OPPORTUNITIES**, e depois de uma corrida a tela **Results** põe os dois lado a lado, como um cartão **ELO** e um cartão **REP**, para você ver os dois se afastando. A página [Glossário](PT-Glossary) separa os dois direito.
 
 ## Quando uma frase estiver errada, mande
 
@@ -100,13 +100,13 @@ Mande a tela em que aquilo está, em qual idioma você estava, e uma captura de 
 
 ## Veja também
 
-- [[Installing]]
-- [[Settings]]
-- [[Inbox]]
-- [[Glossary]]
-- [[Reporting-A-Bug]]
-- [[Known-Limitations]]
-- [[Special-Events]]
+- [Instalação](PT-Installing)
+- [Settings](PT-Settings)
+- [Inbox](PT-Inbox)
+- [Glossário](PT-Glossary)
+- [Reportando um bug](PT-Reporting-A-Bug)
+- [Limitações conhecidas](PT-Known-Limitations)
+- [Eventos especiais](PT-Special-Events)
 
 ---
 

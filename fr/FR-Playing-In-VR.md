@@ -121,14 +121,14 @@ Ce que vous pouvez choisir, c'est la façon dont il démarre. **Choose in Steam*
 
 ## Voir aussi
 
-- [[VR-Troubleshooting]]
-- [[Navigating-Without-A-Mouse]]
-- [[Linking-With-AMS2]]
-- [[Required-AMS2-Settings]]
-- [[Settings]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Glossary]]
-- [[Troubleshooting]]
+- [Dépannage de la VR](FR-VR-Troubleshooting)
+- [Naviguer sans souris](FR-Navigating-Without-A-Mouse)
+- [Se raccrocher à AMS2](FR-Linking-With-AMS2)
+- [Réglages AMS2 obligatoires](FR-Required-AMS2-Settings)
+- [**Settings**](FR-Settings)
+- [Votre première course, du début à la fin](FR-Your-First-Race-Start-To-Finish)
+- [Glossaire](FR-Glossary)
+- [Dépannage](FR-Troubleshooting)
 
 ---
 

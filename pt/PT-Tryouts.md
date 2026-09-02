@@ -59,18 +59,18 @@ Se a tela do teste abrir sem veredito para mostrar, ela mostra o briefing. **The
 - **"A IA não pareceu nada com as minhas corridas normais"** - uma avaliação roda a 80, qualquer que seja a sua dificuldade, então ela parece fácil numa categoria em que você corre alto e difícil numa em que você corre baixo. Seu nível adaptativo não é tocado de um jeito nem de outro.
 - **"Não consigo escolher o carro, a pintura nem a duração da corrida"** - os três são da equipe aqui, e é isso que a etiqueta **Tryout — team car** do cabeçalho quer dizer.
 - **"Cinco voltas e quatro rivais não é a série a que eu me candidatei"** - a avaliação é curta e monomarca de propósito, para que nada além da sua pilotagem separe você do grid. A vaga em si corre o calendário inteiro.
-- **"Meu saldo mexeu depois de uma corrida que dizia Free audition"** - **Free audition** cobre a ida à pista: a equipe entrega o carro, então não há o que comprar, o que alugar nem taxa cobrada antes de você ir. Se ainda assim saírem créditos da sua conta depois, isso vale um relato — veja [[Reporting-A-Bug]].
+- **"Meu saldo mexeu depois de uma corrida que dizia Free audition"** - **Free audition** cobre a ida à pista: a equipe entrega o carro, então não há o que comprar, o que alugar nem taxa cobrada antes de você ir. Se ainda assim saírem créditos da sua conta depois, isso vale um relato — veja [Reportando um bug](PT-Reporting-A-Bug).
 
 ## Veja também
 
-- [[Offers]]
-- [[Market]]
-- [[Paddock]]
-- [[Negotiating]]
-- [[Contracts]]
-- [[Pre-Race]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Glossary]]
+- [As ofertas](PT-Offers)
+- [A tela **Market**](PT-Market)
+- [Paddock](PT-Paddock)
+- [Negociar](PT-Negotiating)
+- [Contratos](PT-Contracts)
+- [A tela de pré-corrida](PT-Pre-Race)
+- [Dificuldade e IA adaptativa](PT-Difficulty-And-Adaptive-AI)
+- [Glossário](PT-Glossary)
 
 ---
 

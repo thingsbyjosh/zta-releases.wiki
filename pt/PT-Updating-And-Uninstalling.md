@@ -100,13 +100,13 @@ Os seus próprios arquivos de IA, que é o objetivo do passo de restauração. D
 
 ## Veja também
 
-- [[Installing]]
-- [[Where-Your-Save-Lives]]
-- [[Requirements-And-Compatibility]]
-- [[Skins-And-Liveries]]
-- [[Rivals-And-Grids]]
-- [[Versions-And-Updates]]
-- [[Troubleshooting]]
+- [Instalação](PT-Installing)
+- [Onde fica o seu save](PT-Where-Your-Save-Lives)
+- [Requisitos e compatibilidade](PT-Requirements-And-Compatibility)
+- [Pinturas e pacotes de skins](PT-Skins-And-Liveries)
+- [Rivais e grids](PT-Rivals-And-Grids)
+- [Versões e atualizações](PT-Versions-And-Updates)
+- [Resolvendo problemas](PT-Troubleshooting)
 
 ---
 

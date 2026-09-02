@@ -112,18 +112,18 @@ Angebote können auch in einer Kategorie versiegen, der du entwachsen bist. Ein 
 
 ## Siehe auch
 
-- [[Paddock]]
-- [[Market]]
-- [[Offers]]
-- [[Contracts]]
-- [[Negotiating]]
-- [[Tryouts]]
-- [[Season-Rollover]]
-- [[Superlicenses]]
-- [[The-Ladder-And-Series-Access]]
-- [[The-Clock-And-The-Calendar]]
-- [[The-Living-World]]
-- [[Glossary]]
+- [Paddock](DE-Paddock)
+- [Der Market-Bildschirm](DE-Market)
+- [Angebote](DE-Offers)
+- [Verträge](DE-Contracts)
+- [Verhandeln](DE-Negotiating)
+- [Tryouts](DE-Tryouts)
+- [Der Jahreswechsel](DE-Season-Rollover)
+- [Superlizenzen](DE-Superlicenses)
+- [Die Leiter und der Zugang zu den Serien](DE-The-Ladder-And-Series-Access)
+- [Die Uhr und der Kalender](DE-The-Clock-And-The-Calendar)
+- [Die lebende Welt](DE-The-Living-World)
+- [Glossar](DE-Glossary)
 
 ---
 

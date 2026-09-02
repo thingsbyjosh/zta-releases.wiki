@@ -38,7 +38,7 @@ Clique numa equipe para abri-la. Cada carro dela mostra o piloto, a idade entre 
 
 Acima do mundo fica **IN PLAY**: as vagas que esta janela colocou na mesa, agrupadas por categoria com **TIER {n}** ao lado de cada uma, do nível mais alto para o mais baixo. Fora da janela não há nenhuma, e o bloco explica por que em vez de ficar em branco: **No seats in play — the window opens later in the year.** Nada está quebrado; simplesmente não é a hora.
 
-Nem toda vaga livre do mundo chega a essa lista. As categorias de época, aquelas que você corre como [[Memories]] em vez de disputar, nunca abrem janela. Também não abrem as categorias cujos carros ou pistas você não instalou, nem as muito abaixo do nível que você já alcançou. Todas continuam ali embaixo para você navegar.
+Nem toda vaga livre do mundo chega a essa lista. As categorias de época, aquelas que você corre como [Memories](PT-Memories) em vez de disputar, nunca abrem janela. Também não abrem as categorias cujos carros ou pistas você não instalou, nem as muito abaixo do nível que você já alcançou. Todas continuam ali embaixo para você navegar.
 
 Cada linha de vaga mostra a equipe, depois o piloto que a ocupa hoje com **until {year}**, e então um selo de estado:
 
@@ -164,7 +164,7 @@ Assinar tira um piloto de verdade de um carro de verdade, e o AMS2 só lê os gr
 - **"Uma equipe perguntou por mim e depois a vaga foi para outro"** - **THEY ASKED ABOUT YOU** é um convite, não uma candidatura. Uma vaga em que você nunca se candidatou não é julgada para você de forma alguma.
 - **"A aba THE PADDOCK parece vazia"** - se ela diz **No seats in play — the window opens later in the year**, é a fase **SEASON** e ainda não há nada em jogo. Já **No seats in play right now.** quer dizer que a janela está aberta mas não abriu nada perto de você neste ano. De um jeito ou de outro, o mundo lá embaixo continua ali para navegar.
 - **"A vaga da minha própria equipe está na lista e não tem Apply nela"** - é a sua renovação. Na última temporada do contrato, a sua vaga passa pela janela como qualquer outra, e a semana de decisão a julga pelo seu **AGREED OBJECTIVE** em vez de por uma lista de candidatos.
-- **"Uma categoria que eu quero não aparece na janela"** - categorias de época nunca abrem janela; essas você corre como [[Memories]]. Também não abrem as categorias cujos carros ou pistas você não instalou, nem as muito abaixo de onde você chegou. Veja [[DLC-And-Missing-Content]].
+- **"Uma categoria que eu quero não aparece na janela"** - categorias de época nunca abrem janela; essas você corre como [Memories](PT-Memories). Também não abrem as categorias cujos carros ou pistas você não instalou, nem as muito abaixo de onde você chegou. Veja [DLC e conteúdo que falta](PT-DLC-And-Missing-Content).
 - **"A carta do meu contrato mostra um objetivo, mas nem ON TARGET nem AT RISK"** - ainda não há tabela de campeonato daquela categoria neste ano. Corra uma rodada nela e o veredito aparece.
 - **"Não tem linha TEAMMATE no meu contrato"** - a sua equipe roda um carro só naquela categoria. Fora das categorias grandes, isso é normal.
 - **"Assinei e os pilotos em pista são os antigos"** - reinicie o AMS2. Ele lê os grids só quando inicia.
@@ -172,18 +172,18 @@ Assinar tira um piloto de verdade de um carro de verdade, e o AMS2 só lê os gr
 
 ## Veja também
 
-- [[The-Driver-Market]]
-- [[Market]]
-- [[Offers]]
-- [[Contracts]]
-- [[Negotiating]]
-- [[Season-Rollover]]
-- [[The-Clock-And-The-Calendar]]
-- [[The-Ladder-And-Series-Access]]
-- [[Superlicenses]]
-- [[The-Living-World]]
-- [[Profile]]
-- [[Glossary]]
+- [O mercado de pilotos](PT-The-Driver-Market)
+- [A tela **Market**](PT-Market)
+- [As ofertas](PT-Offers)
+- [Contratos](PT-Contracts)
+- [Negociar](PT-Negotiating)
+- [A virada de temporada](PT-Season-Rollover)
+- [O relógio e o calendário](PT-The-Clock-And-The-Calendar)
+- [A escada e o acesso às séries](PT-The-Ladder-And-Series-Access)
+- [Superlicenças](PT-Superlicenses)
+- [O mundo vivo](PT-The-Living-World)
+- [Profile](PT-Profile)
+- [Glossário](PT-Glossary)
 
 ---
 

@@ -87,16 +87,16 @@ O nível de uma série não é só uma trava. Ele ancora o dinheiro — taxas de
 
 ## Veja também
 
-- [[Glossary]]
-- [[Tree]]
-- [[Superlicenses]]
-- [[The-Driver-Market]]
-- [[Contracts]]
-- [[Championships]]
-- [[Memories]]
-- [[Series-And-Eras]]
-- [[DLC-And-Missing-Content]]
-- [[The-Clock-And-The-Calendar]]
+- [Glossário](PT-Glossary)
+- [O Tree](PT-Tree)
+- [Superlicenças](PT-Superlicenses)
+- [O mercado de pilotos](PT-The-Driver-Market)
+- [Contratos](PT-Contracts)
+- [Championships](PT-Championships)
+- [Memories](PT-Memories)
+- [Séries e eras](PT-Series-And-Eras)
+- [DLC e conteúdo que falta](PT-DLC-And-Missing-Content)
+- [O relógio e o calendário](PT-The-Clock-And-The-Calendar)
 
 ---
 

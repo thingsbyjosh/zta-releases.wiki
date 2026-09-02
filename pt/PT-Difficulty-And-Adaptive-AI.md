@@ -139,16 +139,16 @@ Nenhuma das quatro ensina nada às suas categorias.
 
 ## Veja também
 
-- [[Settings]]
-- [[The-Calibration-Race]]
-- [[Rivals-And-Grids]]
-- [[Reading-Your-Results]]
-- [[Superlicenses]]
-- [[Tryouts]]
-- [[Creating-Your-Driver]]
-- [[Weather-And-Race-Format]]
-- [[Glossary]]
-- [[Troubleshooting]]
+- [Settings](PT-Settings)
+- [A corrida de calibração](PT-The-Calibration-Race)
+- [Rivais e grids](PT-Rivals-And-Grids)
+- [Como ler os seus resultados](PT-Reading-Your-Results)
+- [Superlicenças](PT-Superlicenses)
+- [Testes de avaliação](PT-Tryouts)
+- [Criar o seu piloto](PT-Creating-Your-Driver)
+- [Clima e formato de corrida](PT-Weather-And-Race-Format)
+- [Glossário](PT-Glossary)
+- [Resolvendo problemas](PT-Troubleshooting)
 
 ---
 

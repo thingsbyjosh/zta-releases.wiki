@@ -74,21 +74,21 @@ Riceve anche un tetto suo, e i tetti sono sbilanciati: la stragrande maggioranza
 
 Non ti toglierà un sedile per cui hai un contratto. Nessun ritiro, nessuna promozione, nessun esordiente e nessun pilota che lascia lo sport può toccarlo. Ogni passaggio del cambio di stagione salta i tuoi sedili di proposito.
 
-Quel sedile puoi però perderlo tu. Se salti tre round che ti competono per contratto, il contratto si risolve da solo, a stagione in corso, addebitandoti la stessa penale e lo stesso danno di reputazione di un abbandono — e l'avviso che compare prima di un salto temporale lo dice: se ne salti abbastanza, rischi di perdere il sedile prima della fine della stagione. Al di fuori di quel caso, il sedile cambia mano attraverso la decisione di rinnovo alla scadenza del contratto, che leggi su **Season end** e a cui rispondi dalla mail di rinnovo. Vedi [[Contracts]] e [[Season-Rollover]].
+Quel sedile puoi però perderlo tu. Se salti tre round che ti competono per contratto, il contratto si risolve da solo, a stagione in corso, addebitandoti la stessa penale e lo stesso danno di reputazione di un abbandono — e l'avviso che compare prima di un salto temporale lo dice: se ne salti abbastanza, rischi di perdere il sedile prima della fine della stagione. Al di fuori di quel caso, il sedile cambia mano attraverso la decisione di rinnovo alla scadenza del contratto, che leggi su **Season end** e a cui rispondi dalla mail di rinnovo. Vedi [Contratti](IT-Contracts) e [Il cambio di stagione](IT-Season-Rollover).
 
-Nemmeno le epoche storiche ruotano. Una serie ambientata in un'epoca passata è un Ricordo: la sua griglia è un'istantanea del suo periodo, quindi lì nessuno invecchia, si ritira o cambia sedile. Vedi [[Memories]].
+Nemmeno le epoche storiche ruotano. Una serie ambientata in un'epoca passata è un Ricordo: la sua griglia è un'istantanea del suo periodo, quindi lì nessuno invecchia, si ritira o cambia sedile. Vedi [Memories](IT-Memories).
 
 ## I punteggi si muovono anche nei weekend in cui non hai corso
 
 **Profile** mette il tuo **World rank**, la posizione mondiale, accanto all'esagono del punteggio, e **View all** apre **Full world ranking** con **{{n}} drivers** e un filtro per serie che parte su **All series**.
 
-Quella classifica si muove senza di te, perché il punteggio si regola su un ordine d'arrivo intero e quello che un pilota guadagna lo perde il resto della griglia. Le tue gare la muovono. La muovono anche i round dei tuoi campionati che hai saltato: quelli si corrono lo stesso, i piloti IA li disputano, la classifica di campionato prende i suoi punti e i punteggi si assestano — solo che tu entri ultimo con un **DNF**. In [[The-Clock-And-The-Calendar]] trovi che cosa ti costa.
+Quella classifica si muove senza di te, perché il punteggio si regola su un ordine d'arrivo intero e quello che un pilota guadagna lo perde il resto della griglia. Le tue gare la muovono. La muovono anche i round dei tuoi campionati che hai saltato: quelli si corrono lo stesso, i piloti IA li disputano, la classifica di campionato prende i suoi punti e i punteggi si assestano — solo che tu entri ultimo con un **DNF**. In [L'orologio e il calendario](IT-The-Clock-And-The-Calendar) trovi che cosa ti costa.
 
 La classifica elenca solo la scala moderna. I piloti ritirati ne escono, le griglie di epoca storica non ci compaiono mai, e nemmeno i piloti che hanno superato la finestra d'età. Quindi un nome contro cui hai corso l'anno scorso può mancare senza che nulla sia rotto.
 
 ### L'etichetta nell'angolo è sbagliata, e questo è il numero che indica
 
-Sotto al tuo nome, in ogni schermata, l'app stampa **REP** e un numero di quattro cifre. **Quel numero è il tuo Rating, non i tuoi punti reputazione.** È la stessa scala di cui parla tutta questa pagina: quella su cui è misurato ogni pilota del mondo, quella che determina il tuo **World rank** e quella che un team legge quando ti offre un sedile. I tuoi punti reputazione sono un numero diverso e molto più piccolo: li leggi in **Market** (il mercato piloti) sotto la voce **REPUTATION**, e dopo ogni gara sulla scheda **REP** in **Results**, accanto alla scheda **ELO** che porta il numero di cui parla questa pagina. L'etichetta nell'angolo è nel posto sbagliato. Verrà corretta; fino ad allora, leggi quell'angolo come il tuo Rating. [[Glossary]] separa i due numeri per esteso.
+Sotto al tuo nome, in ogni schermata, l'app stampa **REP** e un numero di quattro cifre. **Quel numero è il tuo Rating, non i tuoi punti reputazione.** È la stessa scala di cui parla tutta questa pagina: quella su cui è misurato ogni pilota del mondo, quella che determina il tuo **World rank** e quella che un team legge quando ti offre un sedile. I tuoi punti reputazione sono un numero diverso e molto più piccolo: li leggi in **Market** (il mercato piloti) sotto la voce **REPUTATION**, e dopo ogni gara sulla scheda **REP** in **Results**, accanto alla scheda **ELO** che porta il numero di cui parla questa pagina. L'etichetta nell'angolo è nel posto sbagliato. Verrà corretta; fino ad allora, leggi quell'angolo come il tuo Rating. [Glossario](IT-Glossary) separa i due numeri per esteso.
 
 ## La tua generazione
 
@@ -104,17 +104,17 @@ I team non sono un elenco piatto. Hanno marchi gemelli, partner, concorrenti dir
 
 Su un'offerta, il pannello **Relations** spiega che cosa comporta firmare lì per il resto del paddock: **Opens a path toward: {{list}}**, cioè quali porte apre; **Signing here warms {{list}} to you**, chi si scalda nei tuoi confronti; e **...and cools {{list}}**, chi invece si raffredda. La scheda dell'offerta porta una versione breve della prima riga come etichetta. Nella scheda di un sedile in **Paddock**, una barra **RELATION** mostra come quel team ti vede in particolare, ed è ciò che decide se verranno a cercarti o no.
 
-Ogni team ha anche un carattere, stampato nella scheda del sedile sotto **WHAT THEY ASK, OUT LOUD**, in una riga sola: scelgono per merito, costruiscono attorno ai giovani, vogliono una guida sicura, seguono i soldi, corrono sotto la propria bandiera, oppure premiano la fedeltà al marchio. Le righe sotto mostrano che cosa quel team pesa e come vai in ciascuna voce. Due team con lo stesso sedile libero possono ordinare gli stessi candidati in modo opposto. Vedi [[The-Driver-Market]] e [[Negotiating]].
+Ogni team ha anche un carattere, stampato nella scheda del sedile sotto **WHAT THEY ASK, OUT LOUD**, in una riga sola: scelgono per merito, costruiscono attorno ai giovani, vogliono una guida sicura, seguono i soldi, corrono sotto la propria bandiera, oppure premiano la fedeltà al marchio. Le righe sotto mostrano che cosa quel team pesa e come vai in ciascuna voce. Due team con lo stesso sedile libero possono ordinare gli stessi candidati in modo opposto. Vedi [Il mercato piloti](IT-The-Driver-Market) e [Trattare](IT-Negotiating).
 
 ## La macchina è del team, non del pilota
 
-Un team schiera lo stesso materiale per entrambe le sue vetture, sempre. Non esiste una stagione in cui il tuo compagno di squadra ha la macchina migliore: un pacchetto forte vi rende veloci tutti e due, e uno fragile si rompe sotto entrambi. Vuol dire anche che un pilota da metà gruppo con buon materiale batte un pilota migliore con materiale scarso, ed è quasi tutto quello che stai leggendo quando un nome noto non è neanche lontanamente davanti. Vedi [[Rivals-And-Grids]].
+Un team schiera lo stesso materiale per entrambe le sue vetture, sempre. Non esiste una stagione in cui il tuo compagno di squadra ha la macchina migliore: un pacchetto forte vi rende veloci tutti e due, e uno fragile si rompe sotto entrambi. Vuol dire anche che un pilota da metà gruppo con buon materiale batte un pilota migliore con materiale scarso, ed è quasi tutto quello che stai leggendo quando un nome noto non è neanche lontanamente davanti. Vedi [Rivali e griglie](IT-Rivals-And-Grids).
 
 ## I sedili non si liberano solo a dicembre
 
 Il paddock continua a muoversi durante la stagione. Nell'avvicinarsi all'apertura del proprio anno, una serie lascia andare una parte del fondo della sua griglia, quindi in **THE PADDOCK** compaiono righe **open seat** in momenti diversi per campionati diversi. Firmare resta comunque legato alla finestra di mercato; quello che cambia nel frattempo è il quadro su cui stai pianificando.
 
-Anche la decisione del mercato avviene alla sua data, che tu ci sia o no. Se scavalchi con l'orologio la settimana in cui i team decidono, la cosa viene giudicata alla data in cui doveva esserlo, con i risultati che avevi allora, e il verdetto lo leggi quando arrivi. Vedi [[The-Clock-And-The-Calendar]] e [[The-Driver-Market]].
+Anche la decisione del mercato avviene alla sua data, che tu ci sia o no. Se scavalchi con l'orologio la settimana in cui i team decidono, la cosa viene giudicata alla data in cui doveva esserlo, con i risultati che avevi allora, e il verdetto lo leggi quando arrivi. Vedi [L'orologio e il calendario](IT-The-Clock-And-The-Calendar) e [Il mercato piloti](IT-The-Driver-Market).
 
 ## Quando il mondo si muove, le griglie in pista invecchiano
 
@@ -150,21 +150,21 @@ I movimenti veri del tuo mondo arrivano per posta, e fanno i nomi:
 - **«Un pilota è sceso di due categorie intere in un inverno»** - due livelli sono il limite, non un difetto. Ha tenuto il sedile più alto che poteva ancora tenere, e l'alternativa era lasciare lo sport.
 - **«Uno contro cui ho corso l'anno scorso manca dalla classifica mondiale»** - la classifica copre solo la scala moderna, e lascia fuori i piloti ritirati e le griglie di epoca storica.
 - **«È comparso un esordiente in una serie di vertice»** - ha superato lo standard di quella categoria con i propri meriti. Deve essere raro, ed è per questo che la rubrica della stampa ci apre.
-- **«Ho perso un sedile che credevo mio»** - niente nei movimenti del mondo può togliere un sedile sotto contratto. O sono passati tre round contrattuali senza che tu ti presentassi e il contratto si è rotto da solo, oppure è arrivato alla decisione di rinnovo di fine anno. Vedi [[Contracts]].
+- **«Ho perso un sedile che credevo mio»** - niente nei movimenti del mondo può togliere un sedile sotto contratto. O sono passati tre round contrattuali senza che tu ti presentassi e il contratto si è rotto da solo, oppure è arrivato alla decisione di rinnovo di fine anno. Vedi [Contratti](IT-Contracts).
 
 ## Vedi anche
 
-- [[Paddock]]
-- [[The-Driver-Market]]
-- [[Season-Rollover]]
-- [[Contracts]]
-- [[Profile]]
-- [[Rivals-And-Grids]]
-- [[The-Clock-And-The-Calendar]]
-- [[Inbox]]
-- [[Memories]]
-- [[The-Ladder-And-Series-Access]]
-- [[Glossary]]
+- [Paddock](IT-Paddock)
+- [Il mercato piloti](IT-The-Driver-Market)
+- [Il cambio di stagione](IT-Season-Rollover)
+- [Contratti](IT-Contracts)
+- [Profile](IT-Profile)
+- [Rivali e griglie](IT-Rivals-And-Grids)
+- [L'orologio e il calendario](IT-The-Clock-And-The-Calendar)
+- [Inbox](IT-Inbox)
+- [Memories](IT-Memories)
+- [La scala e l'accesso alle serie](IT-The-Ladder-And-Series-Access)
+- [Glossario](IT-Glossary)
 
 ---
 

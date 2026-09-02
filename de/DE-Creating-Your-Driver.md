@@ -59,7 +59,7 @@ Eine Umbenennung kostet dich also keine Punkte und erzeugt keinen zweiten Fahrer
 
 Du bekommst oben rechts **₡ 20.000** als Startkapital. Der Kalender öffnet am 1. Januar der ersten Saison, was dich in die Vorsaison stellt, sodass die Wechselperiode vom ersten Tag an offen ist und in **Market** schon Einstiegscockpits liegen, statt bis zum Jahreswechsel leer zu bleiben.
 
-Danach geht die App direkt zur Nachricht deiner Managerin über ein Cockpit in der **Caterham Academy**. Das ist das Kalibrierungsrennen, und bis du es gefahren bist – oder den kleinen Link **Skip the measurement (default difficulty)** unter dem Knopf nimmst – erscheinen überhaupt keine Reiter. Auf diesem Bildschirm gibt es ein Bedienelement, das man lesen sollte, bevor man daran zieht, und [[The-Calibration-Race]] behandelt es.
+Danach geht die App direkt zur Nachricht deiner Managerin über ein Cockpit in der **Caterham Academy**. Das ist das Kalibrierungsrennen, und bis du es gefahren bist – oder den kleinen Link **Skip the measurement (default difficulty)** unter dem Knopf nimmst – erscheinen überhaupt keine Reiter. Auf diesem Bildschirm gibt es ein Bedienelement, das man lesen sollte, bevor man daran zieht, und [Das Kalibrierungsrennen](DE-The-Calibration-Race) behandelt es.
 
 Ab deinem Geburtsdatum kommt jedes Jahr noch eine Sache: eine Geburtstagsnotiz deiner Managerin in **Inbox**, einmal im Jahr und nie zweimal.
 
@@ -75,7 +75,7 @@ Was du nachträglich nicht ändern kannst, sind **Career pace** und der Platz, i
 
 Unter deinem Namen oben rechts schreibt die App **REP** und eine vierstellige Zahl. **Diese Zahl ist dein Rating, nicht deine Reputationspunkte.** Die Beschriftung sitzt an der falschen Stelle und wird korrigiert. Bis dahin liest du diese Ecke als dein Rating: Es beginnt bei 1250 und bewegt sich danach, wen du hinter dir lässt.
 
-Deine Reputationspunkte sind eine andere, viel kleinere Zahl, und sie wohnen in **Market** unter der Überschrift **REPUTATION**. Das [[Glossary]] stellt die beiden nebeneinander.
+Deine Reputationspunkte sind eine andere, viel kleinere Zahl, und sie wohnen in **Market** unter der Überschrift **REPUTATION**. Das [Glossar](DE-Glossary) stellt die beiden nebeneinander.
 
 ## Deinen Namen mit Headset auf dem Kopf tippen
 
@@ -98,16 +98,16 @@ Akzentbuchstaben und ein Ñ gibt es dort mit Absicht nicht. Trägt dein Name so 
 
 ## Siehe auch
 
-- [[The-Calibration-Race]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Glossary]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Money]]
-- [[Profile]]
-- [[Settings]]
-- [[Championships]]
-- [[Where-Your-Save-Lives]]
-- [[Playing-In-VR]]
+- [Das Kalibrierungsrennen](DE-The-Calibration-Race)
+- [Dein erstes Rennen, von Anfang bis Ende](DE-Your-First-Race-Start-To-Finish)
+- [Glossar](DE-Glossary)
+- [Schwierigkeit und adaptive KI](DE-Difficulty-And-Adaptive-AI)
+- [Geld](DE-Money)
+- [Profile](DE-Profile)
+- [Settings](DE-Settings)
+- [Championships](DE-Championships)
+- [Wo dein Speicherstand liegt](DE-Where-Your-Save-Lives)
+- [Im VR spielen](DE-Playing-In-VR)
 
 ---
 

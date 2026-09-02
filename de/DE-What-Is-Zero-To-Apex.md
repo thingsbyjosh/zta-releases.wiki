@@ -45,23 +45,23 @@ Oben im Fenster laufen dreizehn Reiter durch, in dieser Reihenfolge.
 
 | Reiter | Wofür er da ist |
 |---|---|
-| [[Hub]] | Deine Karriere auf einen Blick: Verträge, Credits, Rating, was ansteht. |
-| [[Race]] | Der Hauptkalender. Hier starten die Rennen. |
-| [[Tree]] | Die ganze Leiter als ein Raster, Disziplin für Disziplin, mit dem, was jede gesperrte Serie verlangt. |
-| [[Championships]] | Die Saisons, in denen du eingeschrieben bist, die, in die du einsteigen könntest, und die Wertungen. |
-| [[Times]] | Jedes Rennen, das du gefahren bist, mit dem kompletten Feld und den Rundenzeiten. |
-| [[Paddock]] | Angebote, wer wo und bis wann fährt, und woran du gebunden bist. Drei Unterreiter: **OPPORTUNITIES**, **THE PADDOCK**, **MY CONTRACTS**. |
-| [[Sponsors]] | Deine Sponsorenkarten: die, die auszahlen, und die auf der Bank. |
-| [[Memories]] | Historische Epochen. Du kommst in eine hinein, sobald dir ein Auto daraus gehört. |
-| [[Profile]] | Deine vollständige Bilanz: Rating-Band, Weltrangplatz, Karriereverlauf, Superlizenzen. |
-| [[Inbox]] | Post von Atenea, deiner Managerin, dazu Angebote, Verlängerungen und Presseinterviews. |
-| [[Garage]] | Die Autos, die dir gehören. Ein Teamcockpit leiht dir ein Auto; ein eigenes lässt dich auf eigene Faust antreten. |
-| [[Skins]] | Lackierungen für deine Autos und Pakete, die du ins Spiel installieren kannst. |
-| [[Settings]] | Schwierigkeit, App-Einstellungen, Profile, Spieldateien und Bildmaterial, dein Konto und das Support-Protokoll. |
+| [Der Hub](DE-Hub) | Deine Karriere auf einen Blick: Verträge, Credits, Rating, was ansteht. |
+| [Race](DE-Race) | Der Hauptkalender. Hier starten die Rennen. |
+| [Der Tree](DE-Tree) | Die ganze Leiter als ein Raster, Disziplin für Disziplin, mit dem, was jede gesperrte Serie verlangt. |
+| [Championships](DE-Championships) | Die Saisons, in denen du eingeschrieben bist, die, in die du einsteigen könntest, und die Wertungen. |
+| [Rennzeiten](DE-Times) | Jedes Rennen, das du gefahren bist, mit dem kompletten Feld und den Rundenzeiten. |
+| [Paddock](DE-Paddock) | Angebote, wer wo und bis wann fährt, und woran du gebunden bist. Drei Unterreiter: **OPPORTUNITIES**, **THE PADDOCK**, **MY CONTRACTS**. |
+| [Sponsors](DE-Sponsors) | Deine Sponsorenkarten: die, die auszahlen, und die auf der Bank. |
+| [Memories](DE-Memories) | Historische Epochen. Du kommst in eine hinein, sobald dir ein Auto daraus gehört. |
+| [Profile](DE-Profile) | Deine vollständige Bilanz: Rating-Band, Weltrangplatz, Karriereverlauf, Superlizenzen. |
+| [Inbox](DE-Inbox) | Post von Atenea, deiner Managerin, dazu Angebote, Verlängerungen und Presseinterviews. |
+| [Garage](DE-Garage) | Die Autos, die dir gehören. Ein Teamcockpit leiht dir ein Auto; ein eigenes lässt dich auf eigene Faust antreten. |
+| [Skins](DE-Skins) | Lackierungen für deine Autos und Pakete, die du ins Spiel installieren kannst. |
+| [Settings](DE-Settings) | Schwierigkeit, App-Einstellungen, Profile, Spieldateien und Bildmaterial, dein Konto und das Support-Protokoll. |
 
-Einen Market-Reiter gibt es nicht. Der Fahrermarkt sitzt in **Paddock**, auf dessen erstem Unterreiter **OPPORTUNITIES** – dort kommen die Angebote an, und dorthin schickt dich der Rest der App, wenn er sagt, du sollst sie dir ansehen. [[Market]] behandelt ihn.
+Einen Market-Reiter gibt es nicht. Der Fahrermarkt sitzt in **Paddock**, auf dessen erstem Unterreiter **OPPORTUNITIES** – dort kommen die Angebote an, und dorthin schickt dich der Rest der App, wenn er sagt, du sollst sie dir ansehen. [Der Market-Bildschirm](DE-Market) behandelt ihn.
 
-Manche Bildschirme sind keine Reiter und tauchen nur auf, wenn ihr Moment gekommen ist: [[Pre-Race]], bevor du hinausfährst, [[Negotiation]], wenn du auf ein Angebot antwortest, [[Tryouts]], wenn ein Team dich erst fahren sehen will, [[Card-Shop]] nach einem Podium und [[Season-Rollover]] Ende Dezember.
+Manche Bildschirme sind keine Reiter und tauchen nur auf, wenn ihr Moment gekommen ist: [Der Vorstartbildschirm](DE-Pre-Race), bevor du hinausfährst, [Der Verhandlungsbildschirm](DE-Negotiation), wenn du auf ein Angebot antwortest, [Tryouts](DE-Tryouts), wenn ein Team dich erst fahren sehen will, [Der Sponsorenshop](DE-Card-Shop) nach einem Podium und [Der Jahreswechsel](DE-Season-Rollover) Ende Dezember.
 
 ## Rating und Reputation, und eine Beschriftung, die lügt
 
@@ -69,7 +69,7 @@ Die Karriere läuft auf zwei getrennten Zahlen, und genau hier bleiben die meist
 
 Dein **Rating** ist dein sportliches Niveau. Es beginnt bei 1250, ist immer vierstellig und bewegt sich danach, wen du hinter dir lässt. Deine **Reputation** ist dein Bekanntheitsgrad, gezählt in Punkten. Sie beginnt bei 0, bleibt lange klein und bewegt sich danach, wo du ins Ziel kommst und was du der Presse sagst.
 
-Oben rechts in der App, unter deinem Namen, steht die Beschriftung **REP**, gefolgt von einer vierstelligen Zahl. **Diese Zahl ist dein Rating, nicht deine Reputationspunkte.** Die Beschriftung sitzt an der falschen Stelle und wird korrigiert. Bis dahin liest du diese Ecke als dein Rating; deine Reputationspunkte sind die kleine Zahl in **Paddock** → **OPPORTUNITIES**, unter der Überschrift **REPUTATION**. Das [[Glossary]] stellt beide Skalen nebeneinander, zusammen mit **XP**, was noch einmal eine dritte Zahl ist und die einzige, die deine Karrierestufe anhebt.
+Oben rechts in der App, unter deinem Namen, steht die Beschriftung **REP**, gefolgt von einer vierstelligen Zahl. **Diese Zahl ist dein Rating, nicht deine Reputationspunkte.** Die Beschriftung sitzt an der falschen Stelle und wird korrigiert. Bis dahin liest du diese Ecke als dein Rating; deine Reputationspunkte sind die kleine Zahl in **Paddock** → **OPPORTUNITIES**, unter der Überschrift **REPUTATION**. Das [Glossar](DE-Glossary) stellt beide Skalen nebeneinander, zusammen mit **XP**, was noch einmal eine dritte Zahl ist und die einzige, die deine Karrierestufe anhebt.
 
 ## Was er nicht tut
 
@@ -92,17 +92,17 @@ Er rührt die Autos, Strecken und Physik des Spiels nicht an. Was er in deine AM
 
 ## Siehe auch
 
-- [[Requirements-And-Compatibility]]
-- [[Installing]]
-- [[Linking-With-AMS2]]
-- [[Required-AMS2-Settings]]
-- [[Creating-Your-Driver]]
-- [[The-Calibration-Race]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Glossary]]
-- [[The-Ladder-And-Series-Access]]
-- [[Where-Your-Save-Lives]]
-- [[Known-Limitations]]
+- [Voraussetzungen und Kompatibilität](DE-Requirements-And-Compatibility)
+- [Installation](DE-Installing)
+- [Die Verbindung mit AMS2](DE-Linking-With-AMS2)
+- [Erforderliche AMS2-Einstellungen](DE-Required-AMS2-Settings)
+- [Deinen Fahrer anlegen](DE-Creating-Your-Driver)
+- [Das Kalibrierungsrennen](DE-The-Calibration-Race)
+- [Dein erstes Rennen, von Anfang bis Ende](DE-Your-First-Race-Start-To-Finish)
+- [Glossar](DE-Glossary)
+- [Die Leiter und der Zugang zu den Serien](DE-The-Ladder-And-Series-Access)
+- [Wo dein Speicherstand liegt](DE-Where-Your-Save-Lives)
+- [Bekannte Grenzen](DE-Known-Limitations)
 
 ---
 

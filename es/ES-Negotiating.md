@@ -16,7 +16,7 @@ Si acabas en una negociación que no se puede abrir, la pantalla pone **Esta ofe
 
 Arriba pone **NEGOCIACIÓN CON** y el nombre del equipo, y a la derecha hay dos números: **Tu rating** y **Relación**. Los dos van en escala de 0 a 100. **Tu rating** es cómo se lee tu nivel deportivo para este equipo, no el número de cuatro cifras de la esquina de la app. **Relación** es lo bien que os habéis llevado hasta ahora; esta cabecera es el único sitio de la app que le pone número.
 
-Ya que estás aquí, conviene aclarar lo de ese número de la esquina. Arriba a la derecha, la app muestra la etiqueta **REP** seguida de cuatro cifras. **Ese número es tu Rating, no tus puntos de reputación.** La etiqueta está mal puesta y se corregirá. Tus puntos de reputación son la cifra pequeña de **Mercado**, bajo **REPUTACIÓN**. [[Glossary]] tiene la foto completa de cuál es cuál.
+Ya que estás aquí, conviene aclarar lo de ese número de la esquina. Arriba a la derecha, la app muestra la etiqueta **REP** seguida de cuatro cifras. **Ese número es tu Rating, no tus puntos de reputación.** La etiqueta está mal puesta y se corregirá. Tus puntos de reputación son la cifra pequeña de **Mercado**, bajo **REPUTACIÓN**. [Glosario](ES-Glossary) tiene la foto completa de cuál es cuál.
 
 ## El punto de partida
 
@@ -69,7 +69,7 @@ La primera es tu propuesta frente a lo que tu agente cree que cederá el equipo:
 
 La segunda es la paciencia: **Receptivo**, **Tenso** o **Al límite**. La paciencia no es lo mismo que el presupuesto. Enviar una ronda es lo que más gasta; dejar su contraoferta sin contestar gasta un poco más cada semana; una propuesta muy por encima de lo que van a pagar gasta un extra sobre la ronda. Al final de la vida de una oferta —por debajo de tres semanas en **Caduca en {n} sem**— cada ronda cuesta el doble. Cuando se acaba la paciencia, el equipo se retira aunque la propuesta fuera aceptable. Pásate lo bastante de su límite de una tacada y se lo toman como un insulto y se levantan en el acto, incluso en la primera ronda.
 
-Tienes más para gastar cuando otros equipos te persiguen con ofertas sin contestar archivadas bajo **Te quieren en**, cuando este equipo te quiere de verdad, cuando has superado la prueba que te pidieron y cuando corres bien mientras las conversaciones están abiertas. Una carta de sponsor cuyo **Efecto especial** ponga **+10 de margen en las negociaciones** también suma, pero solo mientras esa carta esté en ranura. [[Glossary]] lista el conjunto completo bajo margen.
+Tienes más para gastar cuando otros equipos te persiguen con ofertas sin contestar archivadas bajo **Te quieren en**, cuando este equipo te quiere de verdad, cuando has superado la prueba que te pidieron y cuando corres bien mientras las conversaciones están abiertas. Una carta de sponsor cuyo **Efecto especial** ponga **+10 de margen en las negociaciones** también suma, pero solo mientras esa carta esté en ranura. [Glosario](ES-Glossary) lista el conjunto completo bajo margen.
 
 ## Enviar, y esperar
 
@@ -115,7 +115,7 @@ El motivo aparece en rojo donde has pulsado, y cada uno significa algo concreto.
 - **Ya tienes un contrato con esta serie para esa temporada**: un acuerdo por serie y temporada.
 - **Tu contrato en exclusiva impide firmar para esa temporada**: tu asiento actual prohíbe un segundo.
 - **No puedes cubrir la aportación de este asiento**: un asiento de piloto de pago cobra al firmar y no te llega el saldo.
-- **Necesitas antes la superlicencia de este campeonato**: ver [[Superlicenses]].
+- **Necesitas antes la superlicencia de este campeonato**: ver [Superlicencias](ES-Superlicenses).
 - **La ventana de fichajes está cerrada**: las firmas solo ocurren dentro de la ventana de fichajes.
 - **Esta oferta ya no está disponible**: ha caducado, o el asiento se ha ocupado mientras leías.
 - **Negociación cerrada**: el hilo ha terminado, normalmente retirado o cerrado por una firma en otra parte.
@@ -136,17 +136,17 @@ El motivo aparece en rojo donde has pulsado, y cada uno significa algo concreto.
 
 ## Ver también
 
-- [[Negotiation]]
-- [[Offers]]
-- [[The-Driver-Market]]
-- [[Contracts]]
-- [[Tryouts]]
-- [[Sponsor-Cards]]
-- [[Season-Rollover]]
-- [[Money]]
-- [[Inbox]]
-- [[Market]]
-- [[Glossary]]
+- [La pantalla de negociación](ES-Negotiation)
+- [Ofertas](ES-Offers)
+- [El mercado de pilotos](ES-The-Driver-Market)
+- [Contratos](ES-Contracts)
+- [Pruebas](ES-Tryouts)
+- [Cartas de sponsor](ES-Sponsor-Cards)
+- [Fin de temporada](ES-Season-Rollover)
+- [Dinero](ES-Money)
+- [Correos](ES-Inbox)
+- [La pantalla de Mercado](ES-Market)
+- [Glosario](ES-Glossary)
 
 ---
 

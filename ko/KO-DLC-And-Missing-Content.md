@@ -104,17 +104,17 @@ AMS2를 한 번도 실행하지 않았다면 앱은 아무것도 걸러 내지 �
 
 ## 함께 보기
 
-- [[Tree]]
-- [[Race]]
-- [[Championships]]
-- [[Garage]]
-- [[Settings]]
-- [[Special-Events]]
-- [[Fictional-Tracks]]
-- [[Series-And-Eras]]
-- [[Rivals-And-Grids]]
-- [[The-Driver-Market]]
-- [[Troubleshooting]]
+- [Tree](KO-Tree)
+- [Race](KO-Race)
+- [Championships](KO-Championships)
+- [Garage](KO-Garage)
+- [Settings](KO-Settings)
+- [스페셜 이벤트](KO-Special-Events)
+- [가상 서킷](KO-Fictional-Tracks)
+- [시리즈와 시대](KO-Series-And-Eras)
+- [라이벌과 그리드](KO-Rivals-And-Grids)
+- [드라이버 시장](KO-The-Driver-Market)
+- [문제 해결](KO-Troubleshooting)
 
 ---
 

@@ -21,7 +21,7 @@
 
 오른쪽에는 숫자가 둘 있습니다. **Your rating**과 **Relationship**입니다. 둘 다 0에서 100까지의 척도이고, 둘 다 이 팀이 나를 어떻게 보고 있는지를 나타냅니다. 실력을 어느 정도로 보는지, 그리고 그동안 사이가 어땠는지입니다. **Relationship**은 60을 넘으면 초록색, 그 아래면 호박색입니다. 관계에 숫자를 붙여 보여 주는 곳은 앱을 통틀어 이 헤더뿐입니다.
 
-여기의 **Your rating**은 앱 구석에 있는 네 자리 숫자가 아닙니다. 둘을 나란히 보고 있는 김에 짚어 두자면, 그 구석에는 **REP**이라는 라벨 뒤에 네 자리 숫자가 붙어 있는데 **그 숫자는 평판 점수가 아니라 Rating입니다**. 라벨이 잘못 붙어 있고, 앞으로 고쳐집니다. 평판 점수는 **Market**의 **REPUTATION** 아래에 있는 더 작은 숫자입니다. [[Glossary]]가 둘을 제대로 갈라 놓았습니다.
+여기의 **Your rating**은 앱 구석에 있는 네 자리 숫자가 아닙니다. 둘을 나란히 보고 있는 김에 짚어 두자면, 그 구석에는 **REP**이라는 라벨 뒤에 네 자리 숫자가 붙어 있는데 **그 숫자는 평판 점수가 아니라 Rating입니다**. 라벨이 잘못 붙어 있고, 앞으로 고쳐집니다. 평판 점수는 **Market**의 **REPUTATION** 아래에 있는 더 작은 숫자입니다. [용어집](KO-Glossary)가 둘을 제대로 갈라 놓았습니다.
 
 ## 두 개의 열
 
@@ -62,7 +62,7 @@
 
 버튼 세 개 — **More coverage**, **Neutral 50/50**, **More salary** — 가 있고, 패널 헤더에 현재 비용이 백분율로, 그 아래에 배분이 **Coverage**와 **Salary**로 적힙니다.
 
-중립은 비용이 들지 않습니다. **More salary**는 예산을 쓰고, **More coverage**는 예산을 돌려줍니다. 어느 쪽도 계약서에 적히는 **Bonus**나 **Per race**를 바꾸지는 않습니다. 커버리지는 운영비를 팀이 얼마나 떠안느냐의 문제입니다. 그 결과가 계약서에 어떻게 남는지는 [[Contracts]]에서 다룹니다.
+중립은 비용이 들지 않습니다. **More salary**는 예산을 쓰고, **More coverage**는 예산을 돌려줍니다. 어느 쪽도 계약서에 적히는 **Bonus**나 **Per race**를 바꾸지는 않습니다. 커버리지는 운영비를 팀이 얼마나 떠안느냐의 문제입니다. 그 결과가 계약서에 어떻게 남는지는 [계약](KO-Contracts)에서 다룹니다.
 
 ### Offer a sponsor
 
@@ -70,7 +70,7 @@
 
 칩을 하나 고르면 헤더에 초록색이나 빨간색으로 백분율이 뜹니다. 약한 카드는 빨간색으로 나오면서 경고 한 줄이 붙습니다. **Weak sponsor: offends the team**입니다. 이미 고른 칩을 다시 누르면 **None**으로 돌아갑니다.
 
-*hand*라는 말은 글자 그대로입니다. 카드를 테이블에 올린 채로 계약을 맺으면 그 카드는 **Sponsors**에서 영영 사라지고, 돌려받는 것도 없습니다. 협상을 접거나 그대로 시들게 두면 카드는 그대로 남습니다. 카드 자체는 [[Sponsor-Cards]]에서 다룹니다.
+*hand*라는 말은 글자 그대로입니다. 카드를 테이블에 올린 채로 계약을 맺으면 그 카드는 **Sponsors**에서 영영 사라지고, 돌려받는 것도 없습니다. 협상을 접거나 그대로 시들게 두면 카드는 그대로 남습니다. 카드 자체는 [스폰서 카드](KO-Sponsor-Cards)에서 다룹니다.
 
 ## 오른쪽 열
 
@@ -80,7 +80,7 @@
 
 첫 칩은 **Likely**, **Risky**, **Very risky** 중 하나입니다. 내 제안을 두고, 이 팀이 어디까지 내줄 것인지에 대한 에이전트의 짐작과 견주어 본 결과입니다. 숫자가 아니라 구간이고, 대화가 이어질수록 정확해집니다.
 
-둘째 칩은 팀의 인내심입니다. **Receptive**, **Tense**, **At the limit**입니다. 예산과는 별개의 것입니다. **At the limit**인 팀에게 **Likely** 제안을 보내도 협상이 끝날 수 있는데, 인내심은 돈이 아니라 주고받은 횟수와 침묵으로 닳기 때문입니다. 각각을 무엇이 닳게 하는지는 [[Negotiating]]에서 자세히 다룹니다.
+둘째 칩은 팀의 인내심입니다. **Receptive**, **Tense**, **At the limit**입니다. 예산과는 별개의 것입니다. **At the limit**인 팀에게 **Likely** 제안을 보내도 협상이 끝날 수 있는데, 인내심은 돈이 아니라 주고받은 횟수와 침묵으로 닳기 때문입니다. 각각을 무엇이 닳게 하는지는 [협상](KO-Negotiating)에서 자세히 다룹니다.
 
 ### 상태별로 패널이 보여 주는 것
 
@@ -112,7 +112,7 @@
 - **You already have a contract with this series for that season** — 한 시리즈, 한 시즌에 계약은 하나뿐입니다.
 - **Your exclusive contract blocks signing for that season** — 이미 가진 자리가 두 번째 계약을 금하고 있습니다.
 - **You can't cover this seat's buy-in** — 이 자리는 사인할 때 돈을 받는데, 잔고가 모자랍니다.
-- **You need this championship's superlicense first** — [[Superlicenses]]를 보십시오.
+- **You need this championship's superlicense first** — [슈퍼라이선스](KO-Superlicenses)를 보십시오.
 - **The signing window is closed** — 사인은 이적 시장이 열려 있는 동안에만 됩니다.
 - **This offer is no longer available** — 만료되었거나, 읽는 사이 다른 사람이 그 자리를 채웠습니다.
 - **Negotiation closed** — 이 대화는 더 이상 열려 있지 않습니다.
@@ -133,15 +133,15 @@
 
 ## 함께 보기
 
-- [[Negotiating]]
-- [[Offers]]
-- [[Market]]
-- [[Inbox]]
-- [[Contracts]]
-- [[Tryouts]]
-- [[Sponsor-Cards]]
-- [[The-Driver-Market]]
-- [[Glossary]]
+- [협상](KO-Negotiating)
+- [오퍼](KO-Offers)
+- [Market 화면](KO-Market)
+- [Inbox](KO-Inbox)
+- [계약](KO-Contracts)
+- [트라이아웃](KO-Tryouts)
+- [스폰서 카드](KO-Sponsor-Cards)
+- [드라이버 시장](KO-The-Driver-Market)
+- [용어집](KO-Glossary)
 
 ---
 

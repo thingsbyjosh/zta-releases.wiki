@@ -91,14 +91,14 @@ Su questa schermata, come su tutte, in alto a destra c'è il tuo nome con l'etic
 
 ## Vedi anche
 
-- [[Reading-Your-Results]]
-- [[Championships]]
-- [[Hub]]
-- [[Profile]]
-- [[Glossary]]
-- [[Where-Your-Save-Lives]]
-- [[Troubleshooting]]
-- [[Known-Limitations]]
+- [Leggere i tuoi risultati](IT-Reading-Your-Results)
+- [Championships](IT-Championships)
+- [Hub](IT-Hub)
+- [Profile](IT-Profile)
+- [Glossario](IT-Glossary)
+- [Dove vive il tuo salvataggio](IT-Where-Your-Save-Lives)
+- [Risoluzione dei problemi](IT-Troubleshooting)
+- [Limiti noti](IT-Known-Limitations)
 
 ---
 

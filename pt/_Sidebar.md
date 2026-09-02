@@ -2,85 +2,85 @@
 
 ---
 
-**Start here**
+**Comece por aqui**
 
-- [[PT-Home]]
-- [[PT-What-Is-Zero-To-Apex]]
-- [[PT-Requirements-And-Compatibility]]
-- [[PT-Installing]]
-- [[PT-Linking-With-AMS2]]
-- [[PT-Required-AMS2-Settings]]
-- [[PT-Updating-And-Uninstalling]]
-- [[PT-Where-Your-Save-Lives]]
+- [Zero to Apex](PT-Home)
+- [O que é o Zero to Apex](PT-What-Is-Zero-To-Apex)
+- [Requisitos e compatibilidade](PT-Requirements-And-Compatibility)
+- [Instalação](PT-Installing)
+- [Conectar com o AMS2](PT-Linking-With-AMS2)
+- [Ajustes obrigatórios no AMS2](PT-Required-AMS2-Settings)
+- [Atualizar e desinstalar](PT-Updating-And-Uninstalling)
+- [Onde fica o seu save](PT-Where-Your-Save-Lives)
 
-**Your first 30 minutes**
+**Seus primeiros 30 minutos**
 
-- [[PT-Creating-Your-Driver]]
-- [[PT-The-Calibration-Race]]
-- [[PT-Your-First-Race-Start-To-Finish]]
-- [[PT-Reading-Your-Results]]
+- [Criar o seu piloto](PT-Creating-Your-Driver)
+- [A corrida de calibração](PT-The-Calibration-Race)
+- [Sua primeira corrida, do início ao fim](PT-Your-First-Race-Start-To-Finish)
+- [Como ler os seus resultados](PT-Reading-Your-Results)
 
-**How it works**
+**Como funciona**
 
-- [[PT-Glossary]]
-- [[PT-The-Ladder-And-Series-Access]]
-- [[PT-The-Clock-And-The-Calendar]]
-- [[PT-Contracts]]
-- [[PT-The-Driver-Market]]
-- [[PT-Negotiating]]
-- [[PT-Money]]
-- [[PT-Sponsor-Cards]]
-- [[PT-Difficulty-And-Adaptive-AI]]
-- [[PT-Rivals-And-Grids]]
-- [[PT-Weather-And-Race-Format]]
-- [[PT-The-Living-World]]
-- [[PT-Superlicenses]]
+- [Glossário](PT-Glossary)
+- [A escada e o acesso às séries](PT-The-Ladder-And-Series-Access)
+- [O relógio e o calendário](PT-The-Clock-And-The-Calendar)
+- [Contratos](PT-Contracts)
+- [O mercado de pilotos](PT-The-Driver-Market)
+- [Negociar](PT-Negotiating)
+- [Dinheiro](PT-Money)
+- [Cartas de patrocinador](PT-Sponsor-Cards)
+- [Dificuldade e IA adaptativa](PT-Difficulty-And-Adaptive-AI)
+- [Rivais e grids](PT-Rivals-And-Grids)
+- [Clima e formato de corrida](PT-Weather-And-Race-Format)
+- [O mundo vivo](PT-The-Living-World)
+- [Superlicenças](PT-Superlicenses)
 
-**The app, screen by screen**
+**O app, tela por tela**
 
-- [[PT-Hub]]
-- [[PT-Tree]]
-- [[PT-Race]]
-- [[PT-Championships]]
-- [[PT-Times]]
-- [[PT-Market]]
-- [[PT-Paddock]]
-- [[PT-Sponsors]]
-- [[PT-Memories]]
-- [[PT-Profile]]
-- [[PT-Inbox]]
-- [[PT-Garage]]
-- [[PT-Skins]]
-- [[PT-Settings]]
-- [[PT-Pre-Race]]
-- [[PT-Negotiation]]
-- [[PT-Offers]]
-- [[PT-Tryouts]]
-- [[PT-Card-Shop]]
-- [[PT-Season-Rollover]]
-- [[PT-Special-Events]]
+- [O Hub](PT-Hub)
+- [O Tree](PT-Tree)
+- [Race](PT-Race)
+- [Championships](PT-Championships)
+- [Race Times](PT-Times)
+- [A tela **Market**](PT-Market)
+- [Paddock](PT-Paddock)
+- [Sponsors](PT-Sponsors)
+- [Memories](PT-Memories)
+- [Profile](PT-Profile)
+- [Inbox](PT-Inbox)
+- [Garage](PT-Garage)
+- [Skins](PT-Skins)
+- [Settings](PT-Settings)
+- [A tela de pré-corrida](PT-Pre-Race)
+- [A tela de negociação](PT-Negotiation)
+- [As ofertas](PT-Offers)
+- [Testes de avaliação](PT-Tryouts)
+- [A loja de patrocínio](PT-Card-Shop)
+- [A virada de temporada](PT-Season-Rollover)
+- [Eventos especiais](PT-Special-Events)
 
-**Content**
+**Conteúdo**
 
-- [[PT-Series-And-Eras]]
-- [[PT-DLC-And-Missing-Content]]
-- [[PT-Fictional-Tracks]]
-- [[PT-Skins-And-Liveries]]
+- [Séries e eras](PT-Series-And-Eras)
+- [DLC e conteúdo que falta](PT-DLC-And-Missing-Content)
+- [Circuitos fictícios](PT-Fictional-Tracks)
+- [Pinturas e pacotes de skins](PT-Skins-And-Liveries)
 
 **VR**
 
-- [[PT-Playing-In-VR]]
-- [[PT-Navigating-Without-A-Mouse]]
-- [[PT-VR-Troubleshooting]]
+- [Jogando em VR](PT-Playing-In-VR)
+- [Navegando sem mouse](PT-Navigating-Without-A-Mouse)
+- [Resolvendo problemas em VR](PT-VR-Troubleshooting)
 
-**When something breaks**
+**Quando algo dá errado**
 
-- [[PT-Troubleshooting]]
-- [[PT-FAQ]]
-- [[PT-Known-Limitations]]
+- [Resolvendo problemas](PT-Troubleshooting)
+- [Perguntas frequentes](PT-FAQ)
+- [Limitações conhecidas](PT-Known-Limitations)
 
-**Meta**
+**O projeto**
 
-- [[PT-Reporting-A-Bug]]
-- [[PT-Versions-And-Updates]]
-- [[PT-Helping-With-Your-Language]]
+- [Reportando um bug](PT-Reporting-A-Bug)
+- [Versões e atualizações](PT-Versions-And-Updates)
+- [Ajudando com o seu idioma](PT-Helping-With-Your-Language)

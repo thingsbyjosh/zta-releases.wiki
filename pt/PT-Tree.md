@@ -28,7 +28,7 @@ Um cartão aceso não é a promessa de que você pode ir correr ali. É em **Rac
 - **Requires superlicense**. O campeonato precisa de uma permissão que você ainda não conquistou. Esse selo é clicável e leva você ao **SUPERLICENSE TEST** que a abre.
 - **Requires DLC**, com o nome do pacote depois. Você não tem o conteúdo em que aquela etapa roda.
 
-As categorias de herança funcionam ao contrário. Um campeonato anterior a 2000 ignora o seu nível por completo e pede, no lugar, que você seja dono de um dos carros dele — a compra se faz em [[Memories]].
+As categorias de herança funcionam ao contrário. Um campeonato anterior a 2000 ignora o seu nível por completo e pede, no lugar, que você seja dono de um dos carros dele — a compra se faz em [Memories](PT-Memories).
 
 Vale separar a trava de DLC da etiqueta no cartão. A etiqueta **DLC** num cartão do Tree quer dizer *esta categoria é conteúdo pago*. Ela nunca confere se você o possui, então continua ali de qualquer jeito. Para saber o que você realmente tem, abra **Settings** → **Content & DLC** → **Manage**: cada pacote aparece como **Detected** (detectado) ou **Not detected** (não detectado).
 
@@ -58,7 +58,7 @@ O **LEGACY**, com a linha *Relive your bloodline*, é um espaço reservado. Não
 
 Ao lado fica um selo chamado **RATING TIER**, com um ponto colorido e um de seis nomes: **Unknown**, **Prospect**, **Known**, **Established**, **Star** e **Legend**. Esses seis nomes são os níveis de reputação — os mesmos da etiqueta ★ no **Hub** e do nome grande de nível em **Market**. Ou seja, o selo acompanha os seus pontos de reputação, diga o que disser a etiqueta.
 
-A barra superior traz a imagem espelhada do mesmo erro. Embaixo do seu nome, o app escreve **REP** e um número de quatro dígitos, e **esse número é o seu Rating, não os seus pontos de reputação**. O Rating é o seu nível esportivo e começa em 1250; a reputação é a sua posição pública, contada em pontos, e começa em 0. Eles se movem por motivos diferentes e não são intercambiáveis. As duas etiquetas estão sobre o número errado, e a do **REP** vai ser corrigida. Até lá, leia o canto como o seu Rating e este selo como o seu nível de reputação. O [[Glossary]] separa os dois números por inteiro.
+A barra superior traz a imagem espelhada do mesmo erro. Embaixo do seu nome, o app escreve **REP** e um número de quatro dígitos, e **esse número é o seu Rating, não os seus pontos de reputação**. O Rating é o seu nível esportivo e começa em 1250; a reputação é a sua posição pública, contada em pontos, e começa em 0. Eles se movem por motivos diferentes e não são intercambiáveis. As duas etiquetas estão sobre o número errado, e a do **REP** vai ser corrigida. Até lá, leia o canto como o seu Rating e este selo como o seu nível de reputação. O [Glossário](PT-Glossary) separa os dois números por inteiro.
 
 ## Se alguma coisa parecer errada
 
@@ -75,13 +75,13 @@ A barra superior traz a imagem espelhada do mesmo erro. Embaixo do seu nome, o a
 
 ## Veja também
 
-- [[The-Ladder-And-Series-Access]]
-- [[Race]]
-- [[Championships]]
-- [[Superlicenses]]
-- [[DLC-And-Missing-Content]]
-- [[Memories]]
-- [[Glossary]]
+- [A escada e o acesso às séries](PT-The-Ladder-And-Series-Access)
+- [Race](PT-Race)
+- [Championships](PT-Championships)
+- [Superlicenças](PT-Superlicenses)
+- [DLC e conteúdo que falta](PT-DLC-And-Missing-Content)
+- [Memories](PT-Memories)
+- [Glossário](PT-Glossary)
 
 ---
 

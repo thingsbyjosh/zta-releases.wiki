@@ -168,18 +168,18 @@ La saison pour laquelle vous venez de signer dépend du moment de la signature. 
 
 ## Voir aussi
 
-- [[Market]]
-- [[The-Driver-Market]]
-- [[Negotiation]]
-- [[Negotiating]]
-- [[Tryouts]]
-- [[Contracts]]
-- [[Inbox]]
-- [[Paddock]]
-- [[Superlicenses]]
-- [[The-Clock-And-The-Calendar]]
-- [[Money]]
-- [[Glossary]]
+- [L'écran **Market**](FR-Market)
+- [Le marché des pilotes](FR-The-Driver-Market)
+- [L'écran de négociation](FR-Negotiation)
+- [Négocier](FR-Negotiating)
+- [La course d'essai](FR-Tryouts)
+- [Contrats](FR-Contracts)
+- [**Inbox**](FR-Inbox)
+- [**Paddock**](FR-Paddock)
+- [Superlicences](FR-Superlicenses)
+- [L'horloge et le calendrier](FR-The-Clock-And-The-Calendar)
+- [L'argent](FR-Money)
+- [Glossaire](FR-Glossary)
 
 ---
 

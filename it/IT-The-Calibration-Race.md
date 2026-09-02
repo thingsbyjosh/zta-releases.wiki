@@ -66,15 +66,15 @@ Se il livello con cui ti ha lasciato è sbagliato, è per questo che c'è **Sett
 
 ## Vedi anche
 
-- [[Creating-Your-Driver]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Pre-Race]]
-- [[Reading-Your-Results]]
-- [[Settings]]
-- [[Required-AMS2-Settings]]
-- [[Glossary]]
-- [[Troubleshooting]]
+- [Creare il tuo pilota](IT-Creating-Your-Driver)
+- [La tua prima gara, dall'inizio alla fine](IT-Your-First-Race-Start-To-Finish)
+- [Difficoltà e IA adattiva](IT-Difficulty-And-Adaptive-AI)
+- [La schermata di pre-gara](IT-Pre-Race)
+- [Leggere i tuoi risultati](IT-Reading-Your-Results)
+- [Settings](IT-Settings)
+- [Impostazioni obbligatorie di AMS2](IT-Required-AMS2-Settings)
+- [Glossario](IT-Glossary)
+- [Risoluzione dei problemi](IT-Troubleshooting)
 
 ---
 

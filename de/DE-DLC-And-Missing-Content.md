@@ -104,17 +104,17 @@ Das Auto ist nicht verkauft, nicht verloren und nicht erstattet. Der Besitz lieg
 
 ## Siehe auch
 
-- [[Tree]]
-- [[Race]]
-- [[Championships]]
-- [[Garage]]
-- [[Settings]]
-- [[Special-Events]]
-- [[Fictional-Tracks]]
-- [[Series-And-Eras]]
-- [[Rivals-And-Grids]]
-- [[The-Driver-Market]]
-- [[Troubleshooting]]
+- [Der Tree](DE-Tree)
+- [Race](DE-Race)
+- [Championships](DE-Championships)
+- [Garage](DE-Garage)
+- [Settings](DE-Settings)
+- [Special Events](DE-Special-Events)
+- [Erfundene Strecken](DE-Fictional-Tracks)
+- [Serien und Epochen](DE-Series-And-Eras)
+- [Gegner und Startfelder](DE-Rivals-And-Grids)
+- [Der Fahrermarkt](DE-The-Driver-Market)
+- [Fehlersuche](DE-Troubleshooting)
 
 ---
 

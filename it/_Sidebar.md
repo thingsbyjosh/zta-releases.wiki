@@ -2,85 +2,85 @@
 
 ---
 
-**Start here**
+**Inizia da qui**
 
-- [[IT-Home]]
-- [[IT-What-Is-Zero-To-Apex]]
-- [[IT-Requirements-And-Compatibility]]
-- [[IT-Installing]]
-- [[IT-Linking-With-AMS2]]
-- [[IT-Required-AMS2-Settings]]
-- [[IT-Updating-And-Uninstalling]]
-- [[IT-Where-Your-Save-Lives]]
+- [Zero to Apex](IT-Home)
+- [Che cos'è Zero to Apex](IT-What-Is-Zero-To-Apex)
+- [Requisiti e compatibilità](IT-Requirements-And-Compatibility)
+- [Installazione](IT-Installing)
+- [Agganciarsi ad AMS2](IT-Linking-With-AMS2)
+- [Impostazioni obbligatorie di AMS2](IT-Required-AMS2-Settings)
+- [Aggiornare e disinstallare](IT-Updating-And-Uninstalling)
+- [Dove vive il tuo salvataggio](IT-Where-Your-Save-Lives)
 
-**Your first 30 minutes**
+**I tuoi primi 30 minuti**
 
-- [[IT-Creating-Your-Driver]]
-- [[IT-The-Calibration-Race]]
-- [[IT-Your-First-Race-Start-To-Finish]]
-- [[IT-Reading-Your-Results]]
+- [Creare il tuo pilota](IT-Creating-Your-Driver)
+- [La gara di calibrazione](IT-The-Calibration-Race)
+- [La tua prima gara, dall'inizio alla fine](IT-Your-First-Race-Start-To-Finish)
+- [Leggere i tuoi risultati](IT-Reading-Your-Results)
 
-**How it works**
+**Come funziona**
 
-- [[IT-Glossary]]
-- [[IT-The-Ladder-And-Series-Access]]
-- [[IT-The-Clock-And-The-Calendar]]
-- [[IT-Contracts]]
-- [[IT-The-Driver-Market]]
-- [[IT-Negotiating]]
-- [[IT-Money]]
-- [[IT-Sponsor-Cards]]
-- [[IT-Difficulty-And-Adaptive-AI]]
-- [[IT-Rivals-And-Grids]]
-- [[IT-Weather-And-Race-Format]]
-- [[IT-The-Living-World]]
-- [[IT-Superlicenses]]
+- [Glossario](IT-Glossary)
+- [La scala e l'accesso alle serie](IT-The-Ladder-And-Series-Access)
+- [L'orologio e il calendario](IT-The-Clock-And-The-Calendar)
+- [Contratti](IT-Contracts)
+- [Il mercato piloti](IT-The-Driver-Market)
+- [Trattare](IT-Negotiating)
+- [Soldi](IT-Money)
+- [Carte sponsor](IT-Sponsor-Cards)
+- [Difficoltà e IA adattiva](IT-Difficulty-And-Adaptive-AI)
+- [Rivali e griglie](IT-Rivals-And-Grids)
+- [Meteo e formato di gara](IT-Weather-And-Race-Format)
+- [Il mondo vivo](IT-The-Living-World)
+- [Superlicenze](IT-Superlicenses)
 
-**The app, screen by screen**
+**L'app, schermata per schermata**
 
-- [[IT-Hub]]
-- [[IT-Tree]]
-- [[IT-Race]]
-- [[IT-Championships]]
-- [[IT-Times]]
-- [[IT-Market]]
-- [[IT-Paddock]]
-- [[IT-Sponsors]]
-- [[IT-Memories]]
-- [[IT-Profile]]
-- [[IT-Inbox]]
-- [[IT-Garage]]
-- [[IT-Skins]]
-- [[IT-Settings]]
-- [[IT-Pre-Race]]
-- [[IT-Negotiation]]
-- [[IT-Offers]]
-- [[IT-Tryouts]]
-- [[IT-Card-Shop]]
-- [[IT-Season-Rollover]]
-- [[IT-Special-Events]]
+- [Hub](IT-Hub)
+- [Tree](IT-Tree)
+- [Race](IT-Race)
+- [Championships](IT-Championships)
+- [Tempi di gara](IT-Times)
+- [La schermata Market](IT-Market)
+- [Paddock](IT-Paddock)
+- [Sponsors](IT-Sponsors)
+- [Memories](IT-Memories)
+- [Profile](IT-Profile)
+- [Inbox](IT-Inbox)
+- [Garage](IT-Garage)
+- [Skins](IT-Skins)
+- [Settings](IT-Settings)
+- [La schermata di pre-gara](IT-Pre-Race)
+- [La schermata Negotiation](IT-Negotiation)
+- [Le offerte](IT-Offers)
+- [I provini](IT-Tryouts)
+- [Il negozio degli sponsor](IT-Card-Shop)
+- [Il cambio di stagione](IT-Season-Rollover)
+- [Gli eventi speciali](IT-Special-Events)
 
-**Content**
+**Contenuti**
 
-- [[IT-Series-And-Eras]]
-- [[IT-DLC-And-Missing-Content]]
-- [[IT-Fictional-Tracks]]
-- [[IT-Skins-And-Liveries]]
+- [Serie ed epoche](IT-Series-And-Eras)
+- [DLC e contenuti mancanti](IT-DLC-And-Missing-Content)
+- [I circuiti inventati](IT-Fictional-Tracks)
+- [Livree e pacchetti di skin](IT-Skins-And-Liveries)
 
 **VR**
 
-- [[IT-Playing-In-VR]]
-- [[IT-Navigating-Without-A-Mouse]]
-- [[IT-VR-Troubleshooting]]
+- [Giocare in VR](IT-Playing-In-VR)
+- [Navigare senza mouse](IT-Navigating-Without-A-Mouse)
+- [Risoluzione dei problemi in VR](IT-VR-Troubleshooting)
 
-**When something breaks**
+**Quando qualcosa non va**
 
-- [[IT-Troubleshooting]]
-- [[IT-FAQ]]
-- [[IT-Known-Limitations]]
+- [Risoluzione dei problemi](IT-Troubleshooting)
+- [Domande frequenti](IT-FAQ)
+- [Limiti noti](IT-Known-Limitations)
 
-**Meta**
+**Il progetto**
 
-- [[IT-Reporting-A-Bug]]
-- [[IT-Versions-And-Updates]]
-- [[IT-Helping-With-Your-Language]]
+- [Segnalare un problema](IT-Reporting-A-Bug)
+- [Versioni e aggiornamenti](IT-Versions-And-Updates)
+- [Aiutare con la tua lingua](IT-Helping-With-Your-Language)

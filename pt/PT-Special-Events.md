@@ -135,16 +135,16 @@ Isso importa nesta tela porque a bolsa de um evento paga pontos de reputação d
 
 ## Veja também
 
-- [[Hub]]
-- [[Inbox]]
-- [[Pre-Race]]
-- [[Money]]
-- [[Reading-Your-Results]]
-- [[DLC-And-Missing-Content]]
-- [[Weather-And-Race-Format]]
-- [[Memories]]
-- [[Settings]]
-- [[Glossary]]
+- [O Hub](PT-Hub)
+- [Inbox](PT-Inbox)
+- [A tela de pré-corrida](PT-Pre-Race)
+- [Dinheiro](PT-Money)
+- [Como ler os seus resultados](PT-Reading-Your-Results)
+- [DLC e conteúdo que falta](PT-DLC-And-Missing-Content)
+- [Clima e formato de corrida](PT-Weather-And-Race-Format)
+- [Memories](PT-Memories)
+- [Settings](PT-Settings)
+- [Glossário](PT-Glossary)
 
 ---
 

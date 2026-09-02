@@ -129,13 +129,13 @@ Des frais par course sont prélevés sur le gain de la course, et les cartes ne 
 
 ## Voir aussi
 
-- [[Card-Shop]]
-- [[Sponsor-Cards]]
-- [[Money]]
-- [[Reading-Your-Results]]
-- [[Negotiating]]
-- [[Glossary]]
-- [[The-Ladder-And-Series-Access]]
+- [La boutique de sponsors](FR-Card-Shop)
+- [Les cartes de sponsors](FR-Sponsor-Cards)
+- [L'argent](FR-Money)
+- [Lire vos résultats](FR-Reading-Your-Results)
+- [Négocier](FR-Negotiating)
+- [Glossaire](FR-Glossary)
+- [L'échelle et l'accès aux séries](FR-The-Ladder-And-Series-Access)
 
 ---
 

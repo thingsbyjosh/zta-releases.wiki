@@ -147,19 +147,19 @@ Market은 독립된 탭이 아닙니다. 세계의 모든 좌석을 보여 주�
 
 ## 함께 보기
 
-- [[Paddock]]
-- [[Offers]]
-- [[The-Driver-Market]]
-- [[Negotiation]]
-- [[Negotiating]]
-- [[Tryouts]]
-- [[Contracts]]
-- [[Superlicenses]]
-- [[The-Ladder-And-Series-Access]]
-- [[The-Clock-And-The-Calendar]]
-- [[Season-Rollover]]
-- [[Money]]
-- [[Glossary]]
+- [Paddock](KO-Paddock)
+- [오퍼](KO-Offers)
+- [드라이버 시장](KO-The-Driver-Market)
+- [협상 화면](KO-Negotiation)
+- [협상](KO-Negotiating)
+- [트라이아웃](KO-Tryouts)
+- [계약](KO-Contracts)
+- [슈퍼라이선스](KO-Superlicenses)
+- [사다리와 시리즈 출전 조건](KO-The-Ladder-And-Series-Access)
+- [시계와 달력](KO-The-Clock-And-The-Calendar)
+- [시즌 전환](KO-Season-Rollover)
+- [돈](KO-Money)
+- [용어집](KO-Glossary)
 
 ---
 

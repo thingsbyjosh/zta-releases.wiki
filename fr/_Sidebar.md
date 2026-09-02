@@ -2,85 +2,85 @@
 
 ---
 
-**Start here**
+**Commencez ici**
 
-- [[FR-Home]]
-- [[FR-What-Is-Zero-To-Apex]]
-- [[FR-Requirements-And-Compatibility]]
-- [[FR-Installing]]
-- [[FR-Linking-With-AMS2]]
-- [[FR-Required-AMS2-Settings]]
-- [[FR-Updating-And-Uninstalling]]
-- [[FR-Where-Your-Save-Lives]]
+- [Zero to Apex](FR-Home)
+- [Qu'est-ce que Zero to Apex](FR-What-Is-Zero-To-Apex)
+- [Configuration requise et compatibilité](FR-Requirements-And-Compatibility)
+- [Installation](FR-Installing)
+- [Se raccrocher à AMS2](FR-Linking-With-AMS2)
+- [Réglages AMS2 obligatoires](FR-Required-AMS2-Settings)
+- [Mise à jour et désinstallation](FR-Updating-And-Uninstalling)
+- [Où vit votre sauvegarde](FR-Where-Your-Save-Lives)
 
-**Your first 30 minutes**
+**Vos 30 premières minutes**
 
-- [[FR-Creating-Your-Driver]]
-- [[FR-The-Calibration-Race]]
-- [[FR-Your-First-Race-Start-To-Finish]]
-- [[FR-Reading-Your-Results]]
+- [Créer votre pilote](FR-Creating-Your-Driver)
+- [La course de calibration](FR-The-Calibration-Race)
+- [Votre première course, du début à la fin](FR-Your-First-Race-Start-To-Finish)
+- [Lire vos résultats](FR-Reading-Your-Results)
 
-**How it works**
+**Comment ça marche**
 
-- [[FR-Glossary]]
-- [[FR-The-Ladder-And-Series-Access]]
-- [[FR-The-Clock-And-The-Calendar]]
-- [[FR-Contracts]]
-- [[FR-The-Driver-Market]]
-- [[FR-Negotiating]]
-- [[FR-Money]]
-- [[FR-Sponsor-Cards]]
-- [[FR-Difficulty-And-Adaptive-AI]]
-- [[FR-Rivals-And-Grids]]
-- [[FR-Weather-And-Race-Format]]
-- [[FR-The-Living-World]]
-- [[FR-Superlicenses]]
+- [Glossaire](FR-Glossary)
+- [L'échelle et l'accès aux séries](FR-The-Ladder-And-Series-Access)
+- [L'horloge et le calendrier](FR-The-Clock-And-The-Calendar)
+- [Contrats](FR-Contracts)
+- [Le marché des pilotes](FR-The-Driver-Market)
+- [Négocier](FR-Negotiating)
+- [L'argent](FR-Money)
+- [Les cartes de sponsors](FR-Sponsor-Cards)
+- [Difficulté et IA adaptative](FR-Difficulty-And-Adaptive-AI)
+- [Rivaux et grilles](FR-Rivals-And-Grids)
+- [Météo et format de course](FR-Weather-And-Race-Format)
+- [Le monde vivant](FR-The-Living-World)
+- [Superlicences](FR-Superlicenses)
 
-**The app, screen by screen**
+**L'appli, écran par écran**
 
-- [[FR-Hub]]
-- [[FR-Tree]]
-- [[FR-Race]]
-- [[FR-Championships]]
-- [[FR-Times]]
-- [[FR-Market]]
-- [[FR-Paddock]]
-- [[FR-Sponsors]]
-- [[FR-Memories]]
-- [[FR-Profile]]
-- [[FR-Inbox]]
-- [[FR-Garage]]
-- [[FR-Skins]]
-- [[FR-Settings]]
-- [[FR-Pre-Race]]
-- [[FR-Negotiation]]
-- [[FR-Offers]]
-- [[FR-Tryouts]]
-- [[FR-Card-Shop]]
-- [[FR-Season-Rollover]]
-- [[FR-Special-Events]]
+- [Le Hub](FR-Hub)
+- [L'arbre](FR-Tree)
+- [Race](FR-Race)
+- [Championships](FR-Championships)
+- [Temps de course](FR-Times)
+- [L'écran **Market**](FR-Market)
+- [**Paddock**](FR-Paddock)
+- [**Sponsors**](FR-Sponsors)
+- [**Memories**](FR-Memories)
+- [**Profile**](FR-Profile)
+- [**Inbox**](FR-Inbox)
+- [**Garage**](FR-Garage)
+- [**Skins**](FR-Skins)
+- [**Settings**](FR-Settings)
+- [L'écran de préparation de course](FR-Pre-Race)
+- [L'écran de négociation](FR-Negotiation)
+- [Les offres](FR-Offers)
+- [La course d'essai](FR-Tryouts)
+- [La boutique de sponsors](FR-Card-Shop)
+- [Le changement de saison](FR-Season-Rollover)
+- [Les événements spéciaux](FR-Special-Events)
 
-**Content**
+**Contenus**
 
-- [[FR-Series-And-Eras]]
-- [[FR-DLC-And-Missing-Content]]
-- [[FR-Fictional-Tracks]]
-- [[FR-Skins-And-Liveries]]
+- [Séries et époques](FR-Series-And-Eras)
+- [Les DLC et le contenu manquant](FR-DLC-And-Missing-Content)
+- [Les circuits fictifs](FR-Fictional-Tracks)
+- [Les livrées et les packs de skins](FR-Skins-And-Liveries)
 
 **VR**
 
-- [[FR-Playing-In-VR]]
-- [[FR-Navigating-Without-A-Mouse]]
-- [[FR-VR-Troubleshooting]]
+- [Jouer en VR](FR-Playing-In-VR)
+- [Naviguer sans souris](FR-Navigating-Without-A-Mouse)
+- [Dépannage de la VR](FR-VR-Troubleshooting)
 
-**When something breaks**
+**Quand ça coince**
 
-- [[FR-Troubleshooting]]
-- [[FR-FAQ]]
-- [[FR-Known-Limitations]]
+- [Dépannage](FR-Troubleshooting)
+- [Questions fréquentes](FR-FAQ)
+- [Limites connues](FR-Known-Limitations)
 
-**Meta**
+**Le projet**
 
-- [[FR-Reporting-A-Bug]]
-- [[FR-Versions-And-Updates]]
-- [[FR-Helping-With-Your-Language]]
+- [Signaler un bug](FR-Reporting-A-Bug)
+- [Versions et mises à jour](FR-Versions-And-Updates)
+- [Aider dans votre langue](FR-Helping-With-Your-Language)

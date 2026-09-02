@@ -30,7 +30,7 @@ Les événements spéciaux sont cherchés à chaque ouverture de l'application, 
 
 AMS2 doit tourner en fenêtre sans bordure, ce que vérifie l'assistant de premier démarrage, et il n'y a ni mode plein écran ni réglage pour lever l'exigence. Si le plein écran donne plus d'images par seconde que la fenêtre sans bordure sur votre machine, cet écart est le prix à payer pour faire tourner le mod : l'application recouvre la fenêtre du jeu en mode gestion et rend le focus quand vous appuyez sur Race, et ni l'un ni l'autre ne fonctionne contre une fenêtre que le jeu possède en exclusivité.
 
-Ce que vous obtenez en échange, c'est que l'application ne dessine pas par-dessus votre course. Dès le lancement d'une course elle est réduite, et elle ne revient devant qu'une fois que vous êtes de retour au menu principal d'AMS2. **Settings** → **Auto-switch focus** désactive ce passage de main si vous préférez déplacer les fenêtres vous-même. [[Required-AMS2-Settings]] donne tout le raisonnement et l'étape de l'assistant.
+Ce que vous obtenez en échange, c'est que l'application ne dessine pas par-dessus votre course. Dès le lancement d'une course elle est réduite, et elle ne revient devant qu'une fois que vous êtes de retour au menu principal d'AMS2. **Settings** → **Auto-switch focus** désactive ce passage de main si vous préférez déplacer les fenêtres vous-même. [Réglages AMS2 obligatoires](FR-Required-AMS2-Settings) donne tout le raisonnement et l'étape de l'assistant.
 
 ## Ce que le mod vous coûte pendant que vous roulez
 
@@ -41,7 +41,7 @@ Le mod tourne à l'intérieur d'Automobilista 2, sur le fil d'exécution même q
 
 Un à-coup répété n'est pas quelque chose que vous ayez à deviner. Quand une image met bien plus de temps qu'elle ne le devrait, le mod l'inscrit dans le journal avec le détail de la partie de son propre travail qui a mangé le temps. **Settings** → **Support** → **View log** ouvre le dossier. Mettez cela dans votre signalement et la cause vient avec.
 
-En VR, il y a un cas de plus. Le panneau du casque est censé se déployer dans les menus et se rétracter quand vous roulez. S'il est convaincu que vous êtes encore dans les menus, il continue de recopier la fenêtre pendant toute la course, ce qui se ressent comme une saccade régulière. La raison habituelle est **Shared Memory** désactivé dans AMS2, qui laisse le mod incapable de distinguer une course d'un menu — [[Required-AMS2-Settings]] traite ce réglage.
+En VR, il y a un cas de plus. Le panneau du casque est censé se déployer dans les menus et se rétracter quand vous roulez. S'il est convaincu que vous êtes encore dans les menus, il continue de recopier la fenêtre pendant toute la course, ce qui se ressent comme une saccade régulière. La raison habituelle est **Shared Memory** désactivé dans AMS2, qui laisse le mod incapable de distinguer une course d'un menu — [Réglages AMS2 obligatoires](FR-Required-AMS2-Settings) traite ce réglage.
 
 ## Les cockpits dynamiques ont besoin du sélecteur de lancement de Steam
 
@@ -101,7 +101,7 @@ Les classes que le mod ne court jamais ne sont jamais touchées. Pour une classe
 
 Si la mise de côté de votre fichier échoue — fichier verrouillé par quelque chose, problème de permissions, disque plein — le mod n'écrit rien pour cette classe plutôt que de risquer votre fichier. Vous courez cette manche contre les pilotes du jeu au lieu des nôtres.
 
-Une catégorie de manches fait tourner des pilotes génériques pour une autre raison. Les circuits à faible appui comme Monza et Le Mans, ainsi que les ovales, mettent les voitures dans un autre kit de carrosserie, et AMS2 cherche alors la grille sous un autre nom de classe. Toutes les variantes que nous connaissons sont couvertes ; s'il en manque une, le mod le dit en piste et nomme la classe dans le journal pour qu'elle puisse être ajoutée. [[Rivals-And-Grids]] détaille cette vérification.
+Une catégorie de manches fait tourner des pilotes génériques pour une autre raison. Les circuits à faible appui comme Monza et Le Mans, ainsi que les ovales, mettent les voitures dans un autre kit de carrosserie, et AMS2 cherche alors la grille sous un autre nom de classe. Toutes les variantes que nous connaissons sont couvertes ; s'il en manque une, le mod le dit en piste et nomme la classe dans le journal pour qu'elle puisse être ajoutée. [Rivaux et grilles](FR-Rivals-And-Grids) détaille cette vérification.
 
 ## Solo uniquement
 
@@ -113,7 +113,7 @@ Passer en ligne après une session de carrière est une rupture nette plutôt qu
 
 Le coin supérieur droit de l'application, sous votre nom, affiche **REP** suivi d'un nombre à quatre chiffres. Ce nombre est votre **Rating**, pas vos points de réputation. L'étiquette est au mauvais endroit. Elle sera corrigée.
 
-D'ici là, lisez ce coin comme votre Rating. Vos points de réputation sont le nombre à deux ou trois chiffres affiché dans **Market**, sous **REPUTATION**. Ce sont deux nombres distincts qui bougent pour des raisons différentes, et [[Glossary]] les sépare comme il faut.
+D'ici là, lisez ce coin comme votre Rating. Vos points de réputation sont le nombre à deux ou trois chiffres affiché dans **Market**, sous **REPUTATION**. Ce sont deux nombres distincts qui bougent pour des raisons différentes, et [Glossaire](FR-Glossary) les sépare comme il faut.
 
 ## Si quelque chose cloche
 
@@ -137,17 +137,17 @@ D'ici là, lisez ce coin comme votre Rating. Vos points de réputation sont le n
 
 ## Voir aussi
 
-- [[Linking-With-AMS2]]
-- [[Required-AMS2-Settings]]
-- [[Requirements-And-Compatibility]]
-- [[Playing-In-VR]]
-- [[VR-Troubleshooting]]
-- [[Rivals-And-Grids]]
-- [[The-Clock-And-The-Calendar]]
-- [[Special-Events]]
-- [[Glossary]]
-- [[Troubleshooting]]
-- [[Reporting-A-Bug]]
+- [Se raccrocher à AMS2](FR-Linking-With-AMS2)
+- [Réglages AMS2 obligatoires](FR-Required-AMS2-Settings)
+- [Configuration requise et compatibilité](FR-Requirements-And-Compatibility)
+- [Jouer en VR](FR-Playing-In-VR)
+- [Dépannage de la VR](FR-VR-Troubleshooting)
+- [Rivaux et grilles](FR-Rivals-And-Grids)
+- [L'horloge et le calendrier](FR-The-Clock-And-The-Calendar)
+- [Les événements spéciaux](FR-Special-Events)
+- [Glossaire](FR-Glossary)
+- [Dépannage](FR-Troubleshooting)
+- [Signaler un bug](FR-Reporting-A-Bug)
 
 ---
 

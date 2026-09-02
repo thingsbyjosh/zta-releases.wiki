@@ -121,14 +121,14 @@ VR로 들어가게 해 주는 쪽은 **Game launch mode**(게임을 어떤 방�
 
 ## 함께 보기
 
-- [[VR-Troubleshooting]]
-- [[Navigating-Without-A-Mouse]]
-- [[Linking-With-AMS2]]
-- [[Required-AMS2-Settings]]
-- [[Settings]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Glossary]]
-- [[Troubleshooting]]
+- [VR 문제 해결](KO-VR-Troubleshooting)
+- [마우스 없이 조작하기](KO-Navigating-Without-A-Mouse)
+- [AMS2와 연결하기](KO-Linking-With-AMS2)
+- [필수 AMS2 설정](KO-Required-AMS2-Settings)
+- [Settings](KO-Settings)
+- [첫 레이스, 처음부터 끝까지](KO-Your-First-Race-Start-To-Finish)
+- [용어집](KO-Glossary)
+- [문제 해결](KO-Troubleshooting)
 
 ---
 

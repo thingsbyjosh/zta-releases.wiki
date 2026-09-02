@@ -14,7 +14,7 @@ Gesagt wird es dir an drei Stellen, und alle drei sagen dasselbe:
 - Im Spiel, bevor du auf Start drückst, färbt sich die Pille am oberen Rand bernsteinfarben: **SHARED MEMORY OFF** – *This race will NOT be scored: the mod cannot see it start or finish.* Diese schlägt jede andere Meldung, die diese Pille zeigen kann, denn sie ist die einzige, die das ganze Rennen sinnlos macht.
 - In VR dieselbe Warnung in Bernstein auf dem Panel im Headset, mit dem Pfad darunter: *AMS2 > Options > System > Shared Memory = "Project CARS 2", then restart the game*.
 
-Bleiben Rennen auch nach dieser Einstellung ungewertet, öffne **Settings** → **Support** → **View log**. Die Zeile, nach der du suchst, sagt, dass die Engine den Shared Memory von Automobilista 2 so und so viele Sekunden lang nicht lesen konnte, während dein Karriererennen lief, und dass dieses Rennen deshalb nicht gewertet werden kann. Sie endet mit der Bitte, das Protokoll einzuschicken, und genau das ist das Richtige damit: Die Einstellung steht bereits, und dieser Fehler wird noch verfolgt. [[Reporting-A-Bug]] behandelt, wohin damit.
+Bleiben Rennen auch nach dieser Einstellung ungewertet, öffne **Settings** → **Support** → **View log**. Die Zeile, nach der du suchst, sagt, dass die Engine den Shared Memory von Automobilista 2 so und so viele Sekunden lang nicht lesen konnte, während dein Karriererennen lief, und dass dieses Rennen deshalb nicht gewertet werden kann. Sie endet mit der Bitte, das Protokoll einzuschicken, und genau das ist das Richtige damit: Die Einstellung steht bereits, und dieser Fehler wird noch verfolgt. [Einen Fehler melden](DE-Reporting-A-Bug) behandelt, wohin damit.
 
 ## Randlos, nicht Vollbild
 
@@ -108,16 +108,16 @@ Du musst nicht raten, welches Programm es ist. **Settings** → **Support** → 
 
 ## Siehe auch
 
-- [[Installing]]
-- [[Linking-With-AMS2]]
-- [[Pre-Race]]
-- [[Reporting-A-Bug]]
-- [[Settings]]
-- [[Weather-And-Race-Format]]
-- [[Playing-In-VR]]
-- [[VR-Troubleshooting]]
-- [[Troubleshooting]]
-- [[Known-Limitations]]
+- [Installation](DE-Installing)
+- [Die Verbindung mit AMS2](DE-Linking-With-AMS2)
+- [Der Vorstartbildschirm](DE-Pre-Race)
+- [Einen Fehler melden](DE-Reporting-A-Bug)
+- [Settings](DE-Settings)
+- [Wetter und Rennformat](DE-Weather-And-Race-Format)
+- [Im VR spielen](DE-Playing-In-VR)
+- [Fehlersuche im VR](DE-VR-Troubleshooting)
+- [Fehlersuche](DE-Troubleshooting)
+- [Bekannte Grenzen](DE-Known-Limitations)
 
 ---
 

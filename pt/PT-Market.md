@@ -147,19 +147,19 @@ Dentro da janela, uma lista vazia mostra **open seats: 0** e diz: *Seats open up
 
 ## Veja também
 
-- [[Paddock]]
-- [[Offers]]
-- [[The-Driver-Market]]
-- [[Negotiation]]
-- [[Negotiating]]
-- [[Tryouts]]
-- [[Contracts]]
-- [[Superlicenses]]
-- [[The-Ladder-And-Series-Access]]
-- [[The-Clock-And-The-Calendar]]
-- [[Season-Rollover]]
-- [[Money]]
-- [[Glossary]]
+- [Paddock](PT-Paddock)
+- [As ofertas](PT-Offers)
+- [O mercado de pilotos](PT-The-Driver-Market)
+- [A tela de negociação](PT-Negotiation)
+- [Negociar](PT-Negotiating)
+- [Testes de avaliação](PT-Tryouts)
+- [Contratos](PT-Contracts)
+- [Superlicenças](PT-Superlicenses)
+- [A escada e o acesso às séries](PT-The-Ladder-And-Series-Access)
+- [O relógio e o calendário](PT-The-Clock-And-The-Calendar)
+- [A virada de temporada](PT-Season-Rollover)
+- [Dinheiro](PT-Money)
+- [Glossário](PT-Glossary)
 
 ---
 

@@ -98,13 +98,13 @@
 
 ## См. также
 
-- [[Playing-In-VR]]
-- [[VR-Troubleshooting]]
-- [[Settings]]
-- [[Required-AMS2-Settings]]
-- [[Linking-With-AMS2]]
-- [[Reading-Your-Results]]
-- [[Troubleshooting]]
+- [Игра в VR](RU-Playing-In-VR)
+- [Решение проблем в VR](RU-VR-Troubleshooting)
+- [Вкладка **Settings**](RU-Settings)
+- [Обязательные настройки AMS2](RU-Required-AMS2-Settings)
+- [Связь с AMS2](RU-Linking-With-AMS2)
+- [Как читать итоги гонки](RU-Reading-Your-Results)
+- [Решение проблем](RU-Troubleshooting)
 
 ---
 

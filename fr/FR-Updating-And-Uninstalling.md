@@ -100,13 +100,13 @@ Vos propres fichiers d'IA, ce qui est tout l'objet de l'étape de restauration. 
 
 ## Voir aussi
 
-- [[Installing]]
-- [[Where-Your-Save-Lives]]
-- [[Requirements-And-Compatibility]]
-- [[Skins-And-Liveries]]
-- [[Rivals-And-Grids]]
-- [[Versions-And-Updates]]
-- [[Troubleshooting]]
+- [Installation](FR-Installing)
+- [Où vit votre sauvegarde](FR-Where-Your-Save-Lives)
+- [Configuration requise et compatibilité](FR-Requirements-And-Compatibility)
+- [Les livrées et les packs de skins](FR-Skins-And-Liveries)
+- [Rivaux et grilles](FR-Rivals-And-Grids)
+- [Versions et mises à jour](FR-Versions-And-Updates)
+- [Dépannage](FR-Troubleshooting)
 
 ---
 

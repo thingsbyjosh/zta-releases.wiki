@@ -10,7 +10,7 @@ Tudo o que acontece entre escolher uma etapa em **Race** e sair da loja de patro
 
 Se você já assumiu compromisso com outra corrida naquele fim de semana, aparece primeiro **Schedule conflict**: *You already have {series} that day. Racing this will mark that race as a DNF.* Com **Race anyway** você segue em frente e a outra corrida é registrada como abandono. Cancelando, nenhuma das duas é tocada.
 
-A sua primeira etapa não é escolhida por você, e você nem chega ao calendário para escolher. Um perfil recém-criado abre direto em uma mensagem de tela cheia, sob o chapéu **MESSAGE FROM YOUR MANAGER**, sem abas e sem mais nada em volta: um controle deslizante **AI level for this run**, abaixo dele **Take the shot →** e, mais embaixo, um link pequeno **Skip the measurement (default difficulty)**. Aceitando, você cai na tela de pré-corrida com tudo já definido. Veja [[The-Calibration-Race]].
+A sua primeira etapa não é escolhida por você, e você nem chega ao calendário para escolher. Um perfil recém-criado abre direto em uma mensagem de tela cheia, sob o chapéu **MESSAGE FROM YOUR MANAGER**, sem abas e sem mais nada em volta: um controle deslizante **AI level for this run**, abaixo dele **Take the shot →** e, mais embaixo, um link pequeno **Skip the measurement (default difficulty)**. Aceitando, você cai na tela de pré-corrida com tudo já definido. Veja [A corrida de calibração](PT-The-Calibration-Race).
 
 ## A tela de pré-corrida
 
@@ -54,7 +54,7 @@ Quando a capa sai, você está olhando para o Custom Race já preenchido, e uma 
 
 Depois é só apertar Start no jogo, como sempre.
 
-Em VR, essas duas telas do lado do jogo nunca chegam ao headset, então o aplicativo desenha a mesma coisa no painel dele: *Setting up your race…*, depois o mesmo veredito por alguns segundos, e então ele se recolhe e deixa você no cockpit. Veja [[Playing-In-VR]].
+Em VR, essas duas telas do lado do jogo nunca chegam ao headset, então o aplicativo desenha a mesma coisa no painel dele: *Setting up your race…*, depois o mesmo veredito por alguns segundos, e então ele se recolhe e deixa você no cockpit. Veja [Jogando em VR](PT-Playing-In-VR).
 
 ## Corra, e depois saia da sessão
 
@@ -70,11 +70,11 @@ Quando o aplicativo volta para a frente, ele volta no modo de janela em que voc�
 
 ## Results
 
-**Results** abre com a sua posição final em corpo enorme, ou **DNF**, o tamanho do grid embaixo e também a sua posição geral se a corrida foi multiclasse. Abaixo disso: **Timing**, o dinheiro detalhado linha por linha até um **Net**, as cartas de patrocinador que dispararam ou expiraram, e quatro cartões — **ELO**, **REP**, **EXP** e **Balance** — cada um com o valor antes, o valor depois e a variação. Com um campeonato ligado à corrida, a classificação dele fica à direita. [[Reading-Your-Results]] percorre tudo isso.
+**Results** abre com a sua posição final em corpo enorme, ou **DNF**, o tamanho do grid embaixo e também a sua posição geral se a corrida foi multiclasse. Abaixo disso: **Timing**, o dinheiro detalhado linha por linha até um **Net**, as cartas de patrocinador que dispararam ou expiraram, e quatro cartões — **ELO**, **REP**, **EXP** e **Balance** — cada um com o valor antes, o valor depois e a variação. Com um campeonato ligado à corrida, a classificação dele fica à direita. [Como ler os seus resultados](PT-Reading-Your-Results) percorre tudo isso.
 
-Dois painéis pedem algo de você, e só existem nesta tela. **How was the AI pace in this race?** são cinco botões, de **Way too easy** a **Way too hard**, com motivos opcionais embaixo; marcar um já é a resposta, e **Send** é uma confirmação, não o que envia. **Unusual gap** só aparece quando a diferença medida foi grande demais para ser levada ao pé da letra: ele informa quanto você foi mais rápido ou mais lento por volta do que a IA que brigava pelo pódio, e oferece **Set it to** o nível que sugere, ou **It was a one off**. Quando o painel avisa que não responder significa que a corrida não vai contar para a dificuldade adaptativa, leve isso ao pé da letra. Veja [[Difficulty-And-Adaptive-AI]].
+Dois painéis pedem algo de você, e só existem nesta tela. **How was the AI pace in this race?** são cinco botões, de **Way too easy** a **Way too hard**, com motivos opcionais embaixo; marcar um já é a resposta, e **Send** é uma confirmação, não o que envia. **Unusual gap** só aparece quando a diferença medida foi grande demais para ser levada ao pé da letra: ele informa quanto você foi mais rápido ou mais lento por volta do que a IA que brigava pelo pódio, e oferece **Set it to** o nível que sugere, ou **It was a one off**. Quando o painel avisa que não responder significa que a corrida não vai contar para a dificuldade adaptativa, leve isso ao pé da letra. Veja [Dificuldade e IA adaptativa](PT-Difficulty-And-Adaptive-AI).
 
-Uma coisa precisa ficar clara aqui. O canto superior direito do aplicativo mostra o rótulo **REP** seguido de um número de quatro dígitos. **Esse número é o seu Rating, não os seus pontos de reputação.** O rótulo está no lugar errado e será corrigido. Os seus pontos de reputação são um número bem menor, e esta tela coloca os dois na sua frente ao mesmo tempo: o cartão **ELO** é o número do canto, o cartão **REP** é a sua reputação. Você também pode ler a reputação sozinha em **Market**, sob **REPUTATION**. Veja [[Glossary]].
+Uma coisa precisa ficar clara aqui. O canto superior direito do aplicativo mostra o rótulo **REP** seguido de um número de quatro dígitos. **Esse número é o seu Rating, não os seus pontos de reputação.** O rótulo está no lugar errado e será corrigido. Os seus pontos de reputação são um número bem menor, e esta tela coloca os dois na sua frente ao mesmo tempo: o cartão **ELO** é o número do canto, o cartão **REP** é a sua reputação. Você também pode ler a reputação sozinha em **Market**, sob **REPUTATION**. Veja [Glossário](PT-Glossary).
 
 O botão **Back** no alto à esquerda de **Results** vai para a frente, não para trás: é ele que leva você à loja de patrocinadores.
 
@@ -86,7 +86,7 @@ Quando ela abre, você recebe **Post-race** / **Sponsorship shop** com três ou 
 
 Uma carta de patrocinador pode aumentar esse limite, e aí a linha passa a dizer **Max 2 buys per shop** e o contador acompanha.
 
-Uma loja que você nunca abriu não se perde. Ela espera por quantas corridas forem necessárias: o aplicativo a reabre na próxima vez que você conectar, e enquanto isso **Sponsors** carrega um botão **Shop pending from your last race — Open**. Veja [[Card-Shop]] e [[Sponsor-Cards]].
+Uma loja que você nunca abriu não se perde. Ela espera por quantas corridas forem necessárias: o aplicativo a reabre na próxima vez que você conectar, e enquanto isso **Sponsors** carrega um botão **Shop pending from your last race — Open**. Veja [A loja de patrocínio](PT-Card-Shop) e [Cartas de patrocinador](PT-Sponsor-Cards).
 
 ## Só na primeira vez
 
@@ -102,7 +102,7 @@ E a sua primeira etapa é a corrida de calibração: gratuita, com carro, pintur
 
 Três avisos podem aparecer por cima de tudo isso. Os dois primeiros são faixas no alto do aplicativo; o terceiro é uma pergunta na hora de fechar.
 
-**Shared Memory disabled in AMS2** é o sério: sem isso o mod não consegue ler resultados nem acertar as contas das suas corridas. A faixa dá o caminho exato para resolver e pede que você reinicie o jogo. Veja [[Required-AMS2-Settings]].
+**Shared Memory disabled in AMS2** é o sério: sem isso o mod não consegue ler resultados nem acertar as contas das suas corridas. A faixa dá o caminho exato para resolver e pede que você reinicie o jogo. Veja [Ajustes obrigatórios no AMS2](PT-Required-AMS2-Settings).
 
 **The grids on track are out of date** significa que pilotos trocaram de vaga desde que o Automobilista 2 foi aberto, e o jogo só lê os grids quando inicia. **Restart AMS2 now** faz o trabalho inteiro por você, para que o pelotão que você enfrenta seja o mesmo que o paddock diz que é. A faixa some assim que você entra no fluxo de corrida, da tela de pré-corrida até a loja.
 
@@ -123,18 +123,18 @@ Três avisos podem aparecer por cima de tudo isso. Os dois primeiros são faixas
 
 ## Veja também
 
-- [[The-Calibration-Race]]
-- [[Race]]
-- [[Pre-Race]]
-- [[Reading-Your-Results]]
-- [[Card-Shop]]
-- [[Money]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Required-AMS2-Settings]]
-- [[Playing-In-VR]]
-- [[Special-Events]]
-- [[Glossary]]
-- [[Troubleshooting]]
+- [A corrida de calibração](PT-The-Calibration-Race)
+- [Race](PT-Race)
+- [A tela de pré-corrida](PT-Pre-Race)
+- [Como ler os seus resultados](PT-Reading-Your-Results)
+- [A loja de patrocínio](PT-Card-Shop)
+- [Dinheiro](PT-Money)
+- [Dificuldade e IA adaptativa](PT-Difficulty-And-Adaptive-AI)
+- [Ajustes obrigatórios no AMS2](PT-Required-AMS2-Settings)
+- [Jogando em VR](PT-Playing-In-VR)
+- [Eventos especiais](PT-Special-Events)
+- [Glossário](PT-Glossary)
+- [Resolvendo problemas](PT-Troubleshooting)
 
 ---
 

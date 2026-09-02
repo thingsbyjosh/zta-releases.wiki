@@ -112,18 +112,18 @@
 
 ## 함께 보기
 
-- [[Paddock]]
-- [[Market]]
-- [[Offers]]
-- [[Contracts]]
-- [[Negotiating]]
-- [[Tryouts]]
-- [[Season-Rollover]]
-- [[Superlicenses]]
-- [[The-Ladder-And-Series-Access]]
-- [[The-Clock-And-The-Calendar]]
-- [[The-Living-World]]
-- [[Glossary]]
+- [Paddock](KO-Paddock)
+- [Market 화면](KO-Market)
+- [오퍼](KO-Offers)
+- [계약](KO-Contracts)
+- [협상](KO-Negotiating)
+- [트라이아웃](KO-Tryouts)
+- [시즌 전환](KO-Season-Rollover)
+- [슈퍼라이선스](KO-Superlicenses)
+- [사다리와 시리즈 출전 조건](KO-The-Ladder-And-Series-Access)
+- [시계와 달력](KO-The-Clock-And-The-Calendar)
+- [살아 있는 세계](KO-The-Living-World)
+- [용어집](KO-Glossary)
 
 ---
 

@@ -61,7 +61,7 @@
 - **WIN THE TEST**, а следом название гонки-теста и дата, когда она впервые появится в вашем календаре. Если дат пока нет, строка читается как **pending**.
 - **BY SEASON RESULT**, а требование — строкой ниже, например **Finish top-3 in a F3-class season**. Если вы уже едете в этом классе, туда же добавляется ваше положение, выделенное цветом: **currently P2 in Formula Trainer**.
 
-За победу в тесте берут сбор и выдают лицензию навсегда. Отобрать её не может ничто. Остальное — на странице [[Superlicenses]].
+За победу в тесте берут сбор и выдают лицензию навсегда. Отобрать её не может ничто. Остальное — на странице [Суперлицензии](RU-Superlicenses).
 
 ## Когда сезон закрывается
 
@@ -85,16 +85,16 @@
 
 ## Смотрите также
 
-- [[The-Clock-And-The-Calendar]]
-- [[Race]]
-- [[Superlicenses]]
-- [[Season-Rollover]]
-- [[Reading-Your-Results]]
-- [[The-Ladder-And-Series-Access]]
-- [[Series-And-Eras]]
-- [[Contracts]]
-- [[Market]]
-- [[Glossary]]
+- [Часы и календарь](RU-The-Clock-And-The-Calendar)
+- [Гонки](RU-Race)
+- [Суперлицензии](RU-Superlicenses)
+- [Смена сезона](RU-Season-Rollover)
+- [Как читать итоги гонки](RU-Reading-Your-Results)
+- [Лестница и доступ к сериям](RU-The-Ladder-And-Series-Access)
+- [Серии и эпохи](RU-Series-And-Eras)
+- [Контракты](RU-Contracts)
+- [Экран **Market**](RU-Market)
+- [Словарь терминов](RU-Glossary)
 
 ---
 

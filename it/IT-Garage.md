@@ -8,7 +8,7 @@ Lo scaffale: tutte le macchine che hai comprato, nella livrea in cui le hai comp
 
 A destra ci sono due cose. La tua fascia di reputazione, una fra **Unknown**, **Prospect**, **Known**, **Established**, **Star** e **Legend**, con un pallino colorato. E il tuo saldo in una pillola, lo stesso numero che la barra in alto porta su ogni schermata.
 
-Sopra tutto questo, nell'angolo dell'app, c'è il tuo nome con l'etichetta **REP** e un numero a quattro cifre. **Quel numero è il tuo Rating, non i tuoi punti di reputazione.** Sono due cose diverse che si muovono per motivi diversi, l'etichetta è al posto sbagliato e verrà corretta. I tuoi punti di reputazione sono la cifra piccola in **Market** (la bacheca delle offerte), sotto **REPUTATION**, e sono quelli da cui esce l'etichetta di fascia di questa schermata. [[Glossary]] separa i due numeri come si deve.
+Sopra tutto questo, nell'angolo dell'app, c'è il tuo nome con l'etichetta **REP** e un numero a quattro cifre. **Quel numero è il tuo Rating, non i tuoi punti di reputazione.** Sono due cose diverse che si muovono per motivi diversi, l'etichetta è al posto sbagliato e verrà corretta. I tuoi punti di reputazione sono la cifra piccola in **Market** (la bacheca delle offerte), sotto **REPUTATION**, e sono quelli da cui esce l'etichetta di fascia di questa schermata. [Glossario](IT-Glossary) separa i due numeri come si deve.
 
 Mentre la schermata sta caricando dice **Loading…**. Se non riesce a caricare del tutto, oppure se non possiedi ancora niente, ottieni **You need a car in this class**: su un garage vuoto quel messaggio è solo il modo dell'app di dirti che lo scaffale è spoglio.
 
@@ -31,15 +31,15 @@ Due cose che sembrano possesso e non lo sono:
 - **Il noleggio.** Dura una gara e non lascia niente dietro di sé.
 - **La macchina della squadra.** Sotto contratto è la squadra a prestarti la vettura. Qui non compare mai; quello che compare è l'etichetta **Car fixed by team** sulla striscia del contratto.
 
-Una macchina arriva gratis. Completa la tua terza gara e una F1 1967 atterra qui, come regalo d'apertura di [[Memories]].
+Una macchina arriva gratis. Completa la tua terza gara e una F1 1967 atterra qui, come regalo d'apertura di [Memories](IT-Memories).
 
-Ogni abbinamento macchina-livrea è una cosa a sé che possiedi, quindi comprare lo stesso modello in una seconda livrea ti dà una seconda scheda con lo stesso nome e una foto diversa. Non è un doppione. Ed è anche il motivo per cui una macchina che sei sicuro di possedere può chiederti di comprarla di nuovo nella pre-gara: la livrea che vedi lì non è quella che hai sullo scaffale. L'abbinamento è spiegato per intero in [[Skins-And-Liveries]].
+Ogni abbinamento macchina-livrea è una cosa a sé che possiedi, quindi comprare lo stesso modello in una seconda livrea ti dà una seconda scheda con lo stesso nome e una foto diversa. Non è un doppione. Ed è anche il motivo per cui una macchina che sei sicuro di possedere può chiederti di comprarla di nuovo nella pre-gara: la livrea che vedi lì non è quella che hai sullo scaffale. L'abbinamento è spiegato per intero in [Livree e pacchetti di skin](IT-Skins-And-Liveries).
 
 ## Una macchina non si può vendere
 
 Qui non c'è nessuna azione per vendere, e non c'è nemmeno altrove. Il **◆ Collectible** su ogni scheda è l'app che te lo dice: quello che compri te lo tieni per tutta la carriera.
 
-I soldi che finiscono in una macchina restano nella macchina. Conta soprattutto in cima al listino, dove una vettura può costare più di parecchie stagioni di premi e non ripagherà mai il proprio prezzo: la compri per la collezione tanto quanto per correrci. Quando non sei sicuro, noleggia: il pannello della pre-gara mette la tariffa di noleggio e il prezzo d'acquisto uno accanto all'altro, e noleggiare ti impegna per un pomeriggio invece che per tutta la carriera. Quel confronto lo fa per bene [[Money]].
+I soldi che finiscono in una macchina restano nella macchina. Conta soprattutto in cima al listino, dove una vettura può costare più di parecchie stagioni di premi e non ripagherà mai il proprio prezzo: la compri per la collezione tanto quanto per correrci. Quando non sei sicuro, noleggia: il pannello della pre-gara mette la tariffa di noleggio e il prezzo d'acquisto uno accanto all'altro, e noleggiare ti impegna per un pomeriggio invece che per tutta la carriera. Quel confronto lo fa per bene [Soldi](IT-Money).
 
 L'unica cosa che puoi vendere è una carta sponsor, in **Sponsors**, alla voce **Sell for**.
 
@@ -60,7 +60,7 @@ Sotto le celle, **Type** nomina l'accordo — uno fra **Self-funded**, **Pay-per
 
 Possono seguire due etichette. **◈ Car fixed by team** vuol dire che la vettura non la scegli tu, e ne fa il nome. **✉ Renewal on the table** vuol dire che la squadra ti ha già messo un prolungamento in **Inbox** (la posta): vallo a leggere, perché non si firma da solo.
 
-La striscia mostra un contratto solo, il primo dei tuoi. Se ne hai più di uno, l'elenco completo è **Paddock** → **MY CONTRACTS**, ed è quello di cui fidarsi per sapere che cosa corri dopo. Senza nessun contratto la striscia semplicemente non viene disegnata: corri per conto tuo, scegli macchina e livrea da questo scaffale e paghi tutto. [[Contracts]] passa in rassegna tutti e sei i tipi.
+La striscia mostra un contratto solo, il primo dei tuoi. Se ne hai più di uno, l'elenco completo è **Paddock** → **MY CONTRACTS**, ed è quello di cui fidarsi per sapere che cosa corri dopo. Senza nessun contratto la striscia semplicemente non viene disegnata: corri per conto tuo, scegli macchina e livrea da questo scaffale e paghi tutto. [Contratti](IT-Contracts) passa in rassegna tutti e sei i tipi.
 
 Una lettera in **Inbox** che ti avverte sulle tue finanze porta un pulsante **View garage**, che ti scarica qui.
 
@@ -70,7 +70,7 @@ Finché Automobilista 2 non è girato almeno una volta insieme all'app, l'app no
 
 Non l'ha cancellata. Il possesso vive nel salvataggio della carriera e non viene toccato. Non si vende, non si rimborsa e non si dimentica niente, e quando il contenuto torna, la macchina è di nuovo sullo scaffale, nella stessa livrea.
 
-La schermata che ti dice il perché è **Settings** → **Content & DLC** → **Manage**. Le risposte sono tre: il pacchetto dice **Not detected**, quindi il gioco non elenca quel contenuto; la riga porta **Not in your Steam account**, quindi i file sono sul tuo disco ma l'acquisto non è sul tuo account; oppure quel pacchetto l'hai messo tu su **Off**. [[DLC-And-Missing-Content]] le percorre tutte e tre.
+La schermata che ti dice il perché è **Settings** → **Content & DLC** → **Manage**. Le risposte sono tre: il pacchetto dice **Not detected**, quindi il gioco non elenca quel contenuto; la riga porta **Not in your Steam account**, quindi i file sono sul tuo disco ma l'acquisto non è sul tuo account; oppure quel pacchetto l'hai messo tu su **Off**. [DLC e contenuti mancanti](IT-DLC-And-Missing-Content) le percorre tutte e tre.
 
 Lo stesso filtro vale nella pre-gara, quindi una macchina che manca qui manca anche da **YOUR GARAGE** là. Una macchina che sta su questo scaffale ma non in quell'elenco è tutt'altra faccenda: la lista della pre-gara mostra solo le vetture della classe per cui si corre quella tappa.
 
@@ -86,20 +86,20 @@ Lo stesso filtro vale nella pre-gara, quindi una macchina che manca qui manca an
 - **«La scheda mostra un trattino al posto della classe»** - l'app non ha un nome visualizzabile per quella classe. La macchina, la sua foto e la sua scheda tecnica non ne risentono.
 - **«Dice You need a car in this class e io le macchine ce le ho»** - quel messaggio fa anche da stato vuoto. Se compare con macchine che sai di possedere, sono state escluse dal controllo dei contenuti spiegato sopra.
 - **«La foto non è la livrea che ho comprato»** - quando l'app non ha un'immagine per quella livrea esatta, mostra la stessa macchina in un'altra. In pista va comunque la livrea che possiedi.
-- **«Una macchina ferma sullo scaffale mi costa qualcosa?»** - no. Una vettura viene addebitata sulle gare a cui la porti e da nessun'altra parte. Se fra una gara e l'altra escono soldi, non escono da qui: vedi [[Money]].
+- **«Una macchina ferma sullo scaffale mi costa qualcosa?»** - no. Una vettura viene addebitata sulle gare a cui la porti e da nessun'altra parte. Se fra una gara e l'altra escono soldi, non escono da qui: vedi [Soldi](IT-Money).
 
 ## Vedi anche
 
-- [[Pre-Race]]
-- [[Money]]
-- [[Contracts]]
-- [[Skins-And-Liveries]]
-- [[Skins]]
-- [[Memories]]
-- [[DLC-And-Missing-Content]]
-- [[Sponsor-Cards]]
-- [[Paddock]]
-- [[Glossary]]
+- [La schermata di pre-gara](IT-Pre-Race)
+- [Soldi](IT-Money)
+- [Contratti](IT-Contracts)
+- [Livree e pacchetti di skin](IT-Skins-And-Liveries)
+- [Skins](IT-Skins)
+- [Memories](IT-Memories)
+- [DLC e contenuti mancanti](IT-DLC-And-Missing-Content)
+- [Carte sponsor](IT-Sponsor-Cards)
+- [Paddock](IT-Paddock)
+- [Glossario](IT-Glossary)
 
 ---
 

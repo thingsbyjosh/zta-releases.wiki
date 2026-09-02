@@ -126,17 +126,17 @@ Una penalità, da sola, non rende neanche sporca la gara. La voce **Clean race**
 
 ## Vedi anche
 
-- [[Times]]
-- [[Championships]]
-- [[Money]]
-- [[Sponsor-Cards]]
-- [[Card-Shop]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Glossary]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Tryouts]]
-- [[Troubleshooting]]
-- [[Known-Limitations]]
+- [Tempi di gara](IT-Times)
+- [Championships](IT-Championships)
+- [Soldi](IT-Money)
+- [Carte sponsor](IT-Sponsor-Cards)
+- [Il negozio degli sponsor](IT-Card-Shop)
+- [Difficoltà e IA adattiva](IT-Difficulty-And-Adaptive-AI)
+- [Glossario](IT-Glossary)
+- [La tua prima gara, dall'inizio alla fine](IT-Your-First-Race-Start-To-Finish)
+- [I provini](IT-Tryouts)
+- [Risoluzione dei problemi](IT-Troubleshooting)
+- [Limiti noti](IT-Known-Limitations)
 
 ---
 

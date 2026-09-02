@@ -59,18 +59,18 @@ Fällst du durch, bekommst du **Not this time. The seat goes elsewhere for now, 
 - **„Die KI fühlte sich völlig anders an als in meinen sonstigen Rennen"** – ein Tryout läuft auf 80, egal wie deine Schwierigkeit eingestellt ist. In einer Kategorie, die du hoch fährst, wirkt es leicht, in einer, die du niedrig fährst, schwer. Dein adaptiver Wert bleibt so oder so unberührt.
 - **„Ich kann weder Auto noch Lackierung noch Renndistanz wählen"** – alle drei gehören hier dem Team, und genau das bedeutet der Chip **Tryout — team car** in der Kopfzeile.
 - **„Fünf Runden und vier Gegner sind nicht die Serie, auf die ich mich beworben habe"** – das Tryout ist mit Absicht kurz und einheitlich besetzt, damit euch nichts außer dem Fahren trennt. Das Cockpit selbst fährt den vollen Kalender.
-- **„Nach einem Rennen, das Free audition hieß, hat sich mein Kontostand bewegt"** – **Free audition** deckt die Fahrt ab: Das Team stellt das Auto, es gibt also nichts zu kaufen, nichts zu mieten und keine Gebühr vor dem Rausfahren. Verlassen danach trotzdem Credits dein Konto, ist das einen Bericht wert – siehe [[Reporting-A-Bug]].
+- **„Nach einem Rennen, das Free audition hieß, hat sich mein Kontostand bewegt"** – **Free audition** deckt die Fahrt ab: Das Team stellt das Auto, es gibt also nichts zu kaufen, nichts zu mieten und keine Gebühr vor dem Rausfahren. Verlassen danach trotzdem Credits dein Konto, ist das einen Bericht wert – siehe [Einen Fehler melden](DE-Reporting-A-Bug).
 
 ## Siehe auch
 
-- [[Offers]]
-- [[Market]]
-- [[Paddock]]
-- [[Negotiating]]
-- [[Contracts]]
-- [[Pre-Race]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Glossary]]
+- [Angebote](DE-Offers)
+- [Der Market-Bildschirm](DE-Market)
+- [Paddock](DE-Paddock)
+- [Verhandeln](DE-Negotiating)
+- [Verträge](DE-Contracts)
+- [Der Vorstartbildschirm](DE-Pre-Race)
+- [Schwierigkeit und adaptive KI](DE-Difficulty-And-Adaptive-AI)
+- [Glossar](DE-Glossary)
 
 ---
 

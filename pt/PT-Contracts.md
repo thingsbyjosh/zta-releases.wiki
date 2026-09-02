@@ -139,19 +139,19 @@ As etapas que você deixar para trás continuam entrando na tabela do campeonato
 
 ## Veja também
 
-- [[The-Driver-Market]]
-- [[Negotiating]]
-- [[Paddock]]
-- [[Offers]]
-- [[Season-Rollover]]
-- [[Money]]
-- [[The-Clock-And-The-Calendar]]
-- [[The-Ladder-And-Series-Access]]
-- [[Superlicenses]]
-- [[Tryouts]]
-- [[Garage]]
-- [[Skins]]
-- [[Glossary]]
+- [O mercado de pilotos](PT-The-Driver-Market)
+- [Negociar](PT-Negotiating)
+- [Paddock](PT-Paddock)
+- [As ofertas](PT-Offers)
+- [A virada de temporada](PT-Season-Rollover)
+- [Dinheiro](PT-Money)
+- [O relógio e o calendário](PT-The-Clock-And-The-Calendar)
+- [A escada e o acesso às séries](PT-The-Ladder-And-Series-Access)
+- [Superlicenças](PT-Superlicenses)
+- [Testes de avaliação](PT-Tryouts)
+- [Garage](PT-Garage)
+- [Skins](PT-Skins)
+- [Glossário](PT-Glossary)
 
 ---
 

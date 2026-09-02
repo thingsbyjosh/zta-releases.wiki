@@ -61,7 +61,7 @@ Eine Serie mit Superlizenz stellt ein Panel darüber, **ACCESS · 2 WAYS IN**:
 - **WIN THE TEST**, gefolgt vom Namen des Testrennens und dem Datum, an dem es zum ersten Mal in deinem Kalender auftaucht. Hat es noch keine Termine, lautet die Zeile **pending**.
 - **BY SEASON RESULT**, mit der Anforderung in der Zeile darunter, etwa **Finish top-3 in a F3-class season**. Fährst du diese Klasse bereits, ergänzt sie farblich hervorgehoben deinen Stand: **currently P2 in Formula Trainer**.
 
-Den Test zu gewinnen kostet eine Gebühr und verleiht die Lizenz dauerhaft. Nichts nimmt sie zurück. [[Superlicenses]] hat den Rest.
+Den Test zu gewinnen kostet eine Gebühr und verleiht die Lizenz dauerhaft. Nichts nimmt sie zurück. [Superlizenzen](DE-Superlicenses) hat den Rest.
 
 ## Wenn eine Saison schließt
 
@@ -85,16 +85,16 @@ Beim Jahreswechsel wird jede Tabelle auf diesem Bildschirm geleert, und die Seri
 
 ## Siehe auch
 
-- [[The-Clock-And-The-Calendar]]
-- [[Race]]
-- [[Superlicenses]]
-- [[Season-Rollover]]
-- [[Reading-Your-Results]]
-- [[The-Ladder-And-Series-Access]]
-- [[Series-And-Eras]]
-- [[Contracts]]
-- [[Market]]
-- [[Glossary]]
+- [Die Uhr und der Kalender](DE-The-Clock-And-The-Calendar)
+- [Race](DE-Race)
+- [Superlizenzen](DE-Superlicenses)
+- [Der Jahreswechsel](DE-Season-Rollover)
+- [Dein Ergebnis lesen](DE-Reading-Your-Results)
+- [Die Leiter und der Zugang zu den Serien](DE-The-Ladder-And-Series-Access)
+- [Serien und Epochen](DE-Series-And-Eras)
+- [Verträge](DE-Contracts)
+- [Der Market-Bildschirm](DE-Market)
+- [Glossar](DE-Glossary)
 
 ---
 

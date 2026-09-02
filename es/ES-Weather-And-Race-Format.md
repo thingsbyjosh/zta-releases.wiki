@@ -12,7 +12,7 @@ Cada carrera que lanzas se escribe en Automobilista 2 por ti: su duración, su c
 | **Multiplicadores automáticos de carrera** | Desgaste de neumáticos y consumo escalados a lo que dura la carrera de verdad. El interruptor **Coche de seguridad / Full Course Yellow** está en la última fila de este bloque |
 | **Clima** | De dónde sale el clima y qué tipos pueden aparecer |
 
-La línea bajo el primer bloque marca su frontera: *Se aplica a las carreras del calendario. La carrera de calibración, las pruebas de contrato y los eventos especiales usan siempre su propia configuración.* Esas tres llevan su propio formato porque en ellas el formato es el asunto; consulta [[The-Calibration-Race]], [[Tryouts]] y [[Special-Events]]. El bloque de clima tiene su propia línea de frontera, un poco más abajo. Los multiplicadores y el coche de seguridad no tienen ninguna: se aplican a todas las carreras que el mod te lanza.
+La línea bajo el primer bloque marca su frontera: *Se aplica a las carreras del calendario. La carrera de calibración, las pruebas de contrato y los eventos especiales usan siempre su propia configuración.* Esas tres llevan su propio formato porque en ellas el formato es el asunto; consulta [La carrera de calibración](ES-The-Calibration-Race), [Pruebas](ES-Tryouts) y [Eventos especiales](ES-Special-Events). El bloque de clima tiene su propia línea de frontera, un poco más abajo. Los multiplicadores y el coche de seguridad no tienen ninguna: se aplican a todas las carreras que el mod te lanza.
 
 ## Auto o Heredado
 
@@ -51,7 +51,7 @@ Un contrato oficial **no** es una de ellas, y un evento especial tampoco. **FIJA
 
 ### Sprint, Feature, Endurance
 
-Cada tarjeta del calendario nombra su formato junto al circuito: **Sprint**, **Feature** o **Endurance**. No es decoración, edita las reglas. Una ronda de endurance recibe parada obligatoria y repostaje incluso donde el reglamento de la categoría prohibía repostar, porque una carrera de seis horas sin parada no es una carrera. Una ronda de sprint quita la parada obligatoria incluso en una categoría que normalmente la tiene. Una ronda feature corre las reglas de la categoría sin tocarlas. Algunas tarjetas llevan además **(1/2 puntos)**, que es la otra consecuencia del formato; consulta [[Championships]].
+Cada tarjeta del calendario nombra su formato junto al circuito: **Sprint**, **Feature** o **Endurance**. No es decoración, edita las reglas. Una ronda de endurance recibe parada obligatoria y repostaje incluso donde el reglamento de la categoría prohibía repostar, porque una carrera de seis horas sin parada no es una carrera. Una ronda de sprint quita la parada obligatoria incluso en una categoría que normalmente la tiene. Una ronda feature corre las reglas de la categoría sin tocarlas. Algunas tarjetas llevan además **(1/2 puntos)**, que es la otra consecuencia del formato; consulta [Campeonatos](ES-Championships).
 
 ## Desgaste y combustible
 
@@ -89,7 +89,7 @@ Una sola ronda de todo el calendario lleva el clima escrito a mano, y gana a los
 
 Cuando hay lluvia en la carta, la IA lleva un lastre para mojado que crece con la intensidad, desde uno pequeño en **Llovizna** hasta uno grande en **Tormenta eléctrica**. Es lo que evita que el pelotón ruede en mojado como si la pista estuviera seca.
 
-Tiene un efecto secundario que conviene conocer. En **Aleatorio** el mod no puede saber qué va a caer, así que prepara al pelotón para lluvia en cualquier caso. Si quieres la IA a su ritmo completo en seco, usa **Tu selección** con clima seco marcado. **Heredado** corta por el otro lado: el mod no escribe clima, así que tampoco aplica lastre de mojado; pon un diluvio en tu propia Custom Race y el pelotón lo conducirá como si la pista estuviera seca. [[Difficulty-And-Adaptive-AI]] cubre el número de dificultad en sí.
+Tiene un efecto secundario que conviene conocer. En **Aleatorio** el mod no puede saber qué va a caer, así que prepara al pelotón para lluvia en cualquier caso. Si quieres la IA a su ritmo completo en seco, usa **Tu selección** con clima seco marcado. **Heredado** corta por el otro lado: el mod no escribe clima, así que tampoco aplica lastre de mojado; pon un diluvio en tu propia Custom Race y el pelotón lo conducirá como si la pista estuviera seca. [Dificultad e IA adaptativa](ES-Difficulty-And-Adaptive-AI) cubre el número de dificultad en sí.
 
 ## El coche de seguridad
 
@@ -135,22 +135,22 @@ Si algo no se ha podido aplicar, el panel se convierte en **REVISA LA CONFIGURAC
 - **«Los libres no aparecen nunca»** — el mod fija la duración de los libres pero nunca los enciende. Actívalos en tu propia configuración de fin de semana. La portada dice **si están activados** justo por esto.
 - **«La carrera fue tres veces más larga de lo que esperaba»** — el número grande bajo **DURACIÓN DE CARRERA** es la distancia que vas a conducir; la duración completa de la serie ya no se muestra. Todo lo que pase de una hora se lee en horas y minutos.
 - **«REVISA LA CONFIGURACIÓN nombró CLIMA»** — uno o más valores de clima no llegaron a la sesión del juego. Sal de la carrera y vuelve a lanzarla en vez de empezarla.
-- **«El panel de carga no se va nunca»** — eso es un problema de Shared Memory, no de formato. En ese caso el panel dice **SHARED MEMORY OFF**, y [[Linking-With-AMS2]] tiene el arreglo.
+- **«El panel de carga no se va nunca»** — eso es un problema de Shared Memory, no de formato. En ese caso el panel dice **SHARED MEMORY OFF**, y [Enlazar con AMS2](ES-Linking-With-AMS2) tiene el arreglo.
 
 ## Ver también
 
-- [[Pre-Race]]
-- [[Settings]]
-- [[Race]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Special-Events]]
-- [[Series-And-Eras]]
-- [[Championships]]
-- [[The-Calibration-Race]]
-- [[Tryouts]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Linking-With-AMS2]]
-- [[Glossary]]
+- [La pantalla de precarrera](ES-Pre-Race)
+- [Ajustes](ES-Settings)
+- [Carreras](ES-Race)
+- [Dificultad e IA adaptativa](ES-Difficulty-And-Adaptive-AI)
+- [Eventos especiales](ES-Special-Events)
+- [Series y épocas](ES-Series-And-Eras)
+- [Campeonatos](ES-Championships)
+- [La carrera de calibración](ES-The-Calibration-Race)
+- [Pruebas](ES-Tryouts)
+- [Tu primera carrera, de principio a fin](ES-Your-First-Race-Start-To-Finish)
+- [Enlazar con AMS2](ES-Linking-With-AMS2)
+- [Glosario](ES-Glossary)
 
 ---
 

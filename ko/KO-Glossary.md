@@ -241,18 +241,18 @@ XP가 이 값을 올립니다. 내리는 것은 없습니다.
 
 ## 함께 보기
 
-- [[Profile]]
-- [[The-Ladder-And-Series-Access]]
-- [[The-Driver-Market]]
-- [[Contracts]]
-- [[Negotiating]]
-- [[Tryouts]]
-- [[Superlicenses]]
-- [[Season-Rollover]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Sponsor-Cards]]
-- [[Reading-Your-Results]]
-- [[Money]]
+- [Profile](KO-Profile)
+- [사다리와 시리즈 출전 조건](KO-The-Ladder-And-Series-Access)
+- [드라이버 시장](KO-The-Driver-Market)
+- [계약](KO-Contracts)
+- [협상](KO-Negotiating)
+- [트라이아웃](KO-Tryouts)
+- [슈퍼라이선스](KO-Superlicenses)
+- [시즌 전환](KO-Season-Rollover)
+- [난이도와 적응형 AI](KO-Difficulty-And-Adaptive-AI)
+- [스폰서 카드](KO-Sponsor-Cards)
+- [결과 화면 읽는 법](KO-Reading-Your-Results)
+- [돈](KO-Money)
 
 ---
 

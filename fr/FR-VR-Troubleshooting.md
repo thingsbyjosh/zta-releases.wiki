@@ -80,7 +80,7 @@ Le symptôme ne trompe pas : vous cliquez dans Automobilista 2, et quelques seco
 
 C'est le jeu qui ne tourne pas en fenêtre sans bordure. C'est une exigence de l'écran plat plutôt que de la VR — l'application recouvre la fenêtre du jeu en mode gestion et lui rend le focus quand une course démarre, et ni l'un ni l'autre ne fonctionne sur une fenêtre que le jeu possède en exclusivité. Les joueurs en VR y tombent tout de même plus souvent, pour la raison de la section précédente : la vérification de l'assistant n'a jamais regardé que le côté fenêtre de bureau, et un lancement VR ne lit pas ce réglage.
 
-Cette vérification n'a lieu qu'une fois, dans l'assistant, et plus jamais ensuite. Repassez en plein écran des mois plus tard et rien ne vous le dira ; vous l'apprendrez par le pointeur. [[Required-AMS2-Settings]] traite le côté assistant, y compris **Fix it for me** et **Re-check**.
+Cette vérification n'a lieu qu'une fois, dans l'assistant, et plus jamais ensuite. Repassez en plein écran des mois plus tard et rien ne vous le dira ; vous l'apprendrez par le pointeur. [Réglages AMS2 obligatoires](FR-Required-AMS2-Settings) traite le côté assistant, y compris **Fix it for me** et **Re-check**.
 
 ## Shared Memory, lu depuis l'intérieur du casque
 
@@ -124,15 +124,15 @@ Le panneau est une copie de la fenêtre de l'application, la barre du haut vient
 
 ## Voir aussi
 
-- [[Playing-In-VR]]
-- [[Navigating-Without-A-Mouse]]
-- [[Required-AMS2-Settings]]
-- [[Linking-With-AMS2]]
-- [[Settings]]
-- [[Pre-Race]]
-- [[Known-Limitations]]
-- [[Troubleshooting]]
-- [[Reporting-A-Bug]]
+- [Jouer en VR](FR-Playing-In-VR)
+- [Naviguer sans souris](FR-Navigating-Without-A-Mouse)
+- [Réglages AMS2 obligatoires](FR-Required-AMS2-Settings)
+- [Se raccrocher à AMS2](FR-Linking-With-AMS2)
+- [**Settings**](FR-Settings)
+- [L'écran de préparation de course](FR-Pre-Race)
+- [Limites connues](FR-Known-Limitations)
+- [Dépannage](FR-Troubleshooting)
+- [Signaler un bug](FR-Reporting-A-Bug)
 
 ---
 

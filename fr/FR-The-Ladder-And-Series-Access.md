@@ -87,16 +87,16 @@ Le niveau d'une série n'est pas qu'une barrière. Il ancre l'argent : droits d'
 
 ## Voir aussi
 
-- [[Glossary]]
-- [[Tree]]
-- [[Superlicenses]]
-- [[The-Driver-Market]]
-- [[Contracts]]
-- [[Championships]]
-- [[Memories]]
-- [[Series-And-Eras]]
-- [[DLC-And-Missing-Content]]
-- [[The-Clock-And-The-Calendar]]
+- [Glossaire](FR-Glossary)
+- [L'arbre](FR-Tree)
+- [Superlicences](FR-Superlicenses)
+- [Le marché des pilotes](FR-The-Driver-Market)
+- [Contrats](FR-Contracts)
+- [Championships](FR-Championships)
+- [**Memories**](FR-Memories)
+- [Séries et époques](FR-Series-And-Eras)
+- [Les DLC et le contenu manquant](FR-DLC-And-Missing-Content)
+- [L'horloge et le calendrier](FR-The-Clock-And-The-Calendar)
 
 ---
 

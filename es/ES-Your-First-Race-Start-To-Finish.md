@@ -10,7 +10,7 @@ La pestaña **Carreras** es tu calendario, día a día. Cada cita es una tarjeta
 
 Si ya estás comprometido con otra carrera ese fin de semana, primero salta **Conflicto de calendario**: *Ya tienes {series} ese día. Correr esta marcará esa carrera como DNF.* **Correr igualmente** sigue adelante y la otra carrera se puntúa como DNF. Si cancelas, no se toca ninguna de las dos.
 
-Tu primera cita no la eliges tú, y ni siquiera llegas al calendario para elegirla. Un perfil recién creado abre directamente en un mensaje a pantalla completa bajo el rótulo **MENSAJE DE TU MÁNAGER**, sin pestañas y sin nada más: un deslizador **Nivel de IA para esta partida**, un **Juégatela →** debajo, y un enlace pequeño **Saltar la medición (dificultad por defecto)** más abajo. Si te la juegas, apareces en la pantalla previa con todo ya fijado. Ver [[The-Calibration-Race]].
+Tu primera cita no la eliges tú, y ni siquiera llegas al calendario para elegirla. Un perfil recién creado abre directamente en un mensaje a pantalla completa bajo el rótulo **MENSAJE DE TU MÁNAGER**, sin pestañas y sin nada más: un deslizador **Nivel de IA para esta partida**, un **Juégatela →** debajo, y un enlace pequeño **Saltar la medición (dificultad por defecto)** más abajo. Si te la juegas, apareces en la pantalla previa con todo ya fijado. Ver [La carrera de calibración](ES-The-Calibration-Race).
 
 ## La pantalla previa
 
@@ -54,7 +54,7 @@ Cuando la portada se levanta estás mirando Custom Race con todo ya relleno, y a
 
 Después pulsas Start en el juego, como siempre.
 
-En VR las dos pantallas del lado del juego nunca llegan al casco, así que la app dibuja lo mismo en su panel: *Preparando tu carrera…*, luego el mismo veredicto durante unos segundos, y después se retira y te deja el cockpit. Ver [[Playing-In-VR]].
+En VR las dos pantallas del lado del juego nunca llegan al casco, así que la app dibuja lo mismo en su panel: *Preparando tu carrera…*, luego el mismo veredicto durante unos segundos, y después se retira y te deja el cockpit. Ver [Jugar en VR](ES-Playing-In-VR).
 
 ## Condúcela y sal de la sesión
 
@@ -70,11 +70,11 @@ Cuando la app vuelve al frente, vuelve en el modo de ventana en el que la dejast
 
 ## Resultados
 
-**Resultados** abre con tu posición final en letra enorme, o con **DNF**, el tamaño de la parrilla debajo, y también tu posición en la general si la carrera era multiclase. Debajo: **Cronometraje**, el dinero desglosado línea a línea hasta un **Neto**, las cartas de sponsor que hayan saltado o caducado, y cuatro tarjetas — **ELO**, **REP**, **EXP** y **Saldo** — cada una con su antes, su después y el cambio. Si hay campeonato detrás, su clasificación va a la derecha. [[Reading-Your-Results]] lo repasa todo.
+**Resultados** abre con tu posición final en letra enorme, o con **DNF**, el tamaño de la parrilla debajo, y también tu posición en la general si la carrera era multiclase. Debajo: **Cronometraje**, el dinero desglosado línea a línea hasta un **Neto**, las cartas de sponsor que hayan saltado o caducado, y cuatro tarjetas — **ELO**, **REP**, **EXP** y **Saldo** — cada una con su antes, su después y el cambio. Si hay campeonato detrás, su clasificación va a la derecha. [Leer tus resultados](ES-Reading-Your-Results) lo repasa todo.
 
-Dos paneles te piden algo, y solo existen en esta pantalla. **¿Qué tal el ritmo de la IA en esta carrera?** son cinco botones de **Demasiado fácil** a **Demasiado difícil**, con motivos opcionales debajo; marcar uno ya es la respuesta, y **Enviar** es una confirmación, no lo que la manda. **Diferencia anómala** solo aparece cuando la diferencia medida ha sido demasiado grande para tomarla al pie de la letra: te dice cuánto más rápido o más lento has rodado que la IA que peleaba por el podio, y te ofrece **Ponlo en** el nivel que sugiere, o **Fue algo puntual**. Cuando te avisa de que no contestar significa que la carrera no contará para la dificultad adaptativa, tómatelo al pie de la letra. Ver [[Difficulty-And-Adaptive-AI]].
+Dos paneles te piden algo, y solo existen en esta pantalla. **¿Qué tal el ritmo de la IA en esta carrera?** son cinco botones de **Demasiado fácil** a **Demasiado difícil**, con motivos opcionales debajo; marcar uno ya es la respuesta, y **Enviar** es una confirmación, no lo que la manda. **Diferencia anómala** solo aparece cuando la diferencia medida ha sido demasiado grande para tomarla al pie de la letra: te dice cuánto más rápido o más lento has rodado que la IA que peleaba por el podio, y te ofrece **Ponlo en** el nivel que sugiere, o **Fue algo puntual**. Cuando te avisa de que no contestar significa que la carrera no contará para la dificultad adaptativa, tómatelo al pie de la letra. Ver [Dificultad e IA adaptativa](ES-Difficulty-And-Adaptive-AI).
 
-Aquí conviene aclarar una cosa. La esquina superior derecha de la app muestra la etiqueta **REP** seguida de un número de cuatro cifras. **Ese número es tu Rating, no tus puntos de reputación.** La etiqueta está mal puesta y se corregirá. Tus puntos de reputación son un número mucho más pequeño, y esta pantalla te pone los dos delante a la vez: la tarjeta **ELO** es el número de la esquina, y la tarjeta **REP** es tu reputación. También puedes leer la reputación por su cuenta en **Mercado**, bajo **REPUTACIÓN**. Ver [[Glossary]].
+Aquí conviene aclarar una cosa. La esquina superior derecha de la app muestra la etiqueta **REP** seguida de un número de cuatro cifras. **Ese número es tu Rating, no tus puntos de reputación.** La etiqueta está mal puesta y se corregirá. Tus puntos de reputación son un número mucho más pequeño, y esta pantalla te pone los dos delante a la vez: la tarjeta **ELO** es el número de la esquina, y la tarjeta **REP** es tu reputación. También puedes leer la reputación por su cuenta en **Mercado**, bajo **REPUTACIÓN**. Ver [Glosario](ES-Glossary).
 
 El botón **Atrás** de la esquina superior izquierda de **Resultados** va hacia delante, no hacia atrás: es el que te lleva a la tienda de patrocinio.
 
@@ -86,7 +86,7 @@ Cuando sí abre, tienes **Post-carrera** / **Tienda de patrocinio** con tres o c
 
 Una carta de sponsor puede subir ese tope, y entonces la línea pasa a **Máx. 2 compras por tienda** y el contador va detrás.
 
-Una tienda que no llegaste a abrir no se pierde. Espera tantas carreras como haga falta: la app la vuelve a abrir la próxima vez que conectes, y mientras tanto **Sponsors** lleva un botón **Tienda pendiente de tu última carrera — Abrir**. Ver [[Card-Shop]] y [[Sponsor-Cards]].
+Una tienda que no llegaste a abrir no se pierde. Espera tantas carreras como haga falta: la app la vuelve a abrir la próxima vez que conectes, y mientras tanto **Sponsors** lleva un botón **Tienda pendiente de tu última carrera — Abrir**. Ver [La tienda de sponsors](ES-Card-Shop) y [Cartas de sponsor](ES-Sponsor-Cards).
 
 ## Solo la primera vez
 
@@ -102,7 +102,7 @@ Y tu primera cita es la carrera de calibración: gratis, con el coche, la librea
 
 Tres avisos pueden aparecer encima de todo esto. Los dos primeros son bandas en la parte de arriba de la app; el tercero es una pregunta al cerrarla.
 
-**Shared Memory desactivada en AMS2** es el serio: sin ella el mod no puede leer resultados ni liquidar tus carreras. La banda te da la ruta exacta para arreglarlo y te pide que reinicies el juego. Ver [[Required-AMS2-Settings]].
+**Shared Memory desactivada en AMS2** es el serio: sin ella el mod no puede leer resultados ni liquidar tus carreras. La banda te da la ruta exacta para arreglarlo y te pide que reinicies el juego. Ver [Ajustes necesarios en AMS2](ES-Required-AMS2-Settings).
 
 **Las parrillas en pista están desactualizadas** significa que hay pilotos que han cambiado de asiento desde que arrancó Automobilista 2, y el juego solo lee las parrillas al arrancar. **Reiniciar AMS2 ahora** te lo hace todo, para que la parrilla contra la que corres sea la que dice el paddock. Se esconde en cuanto entras en el flujo de carrera, desde la pantalla previa hasta la tienda.
 
@@ -123,18 +123,18 @@ Tres avisos pueden aparecer encima de todo esto. Los dos primeros son bandas en 
 
 ## Ver también
 
-- [[The-Calibration-Race]]
-- [[Race]]
-- [[Pre-Race]]
-- [[Reading-Your-Results]]
-- [[Card-Shop]]
-- [[Money]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Required-AMS2-Settings]]
-- [[Playing-In-VR]]
-- [[Special-Events]]
-- [[Glossary]]
-- [[Troubleshooting]]
+- [La carrera de calibración](ES-The-Calibration-Race)
+- [Carreras](ES-Race)
+- [La pantalla de precarrera](ES-Pre-Race)
+- [Leer tus resultados](ES-Reading-Your-Results)
+- [La tienda de sponsors](ES-Card-Shop)
+- [Dinero](ES-Money)
+- [Dificultad e IA adaptativa](ES-Difficulty-And-Adaptive-AI)
+- [Ajustes necesarios en AMS2](ES-Required-AMS2-Settings)
+- [Jugar en VR](ES-Playing-In-VR)
+- [Eventos especiales](ES-Special-Events)
+- [Glosario](ES-Glossary)
+- [Resolución de problemas](ES-Troubleshooting)
 
 ---
 

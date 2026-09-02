@@ -12,7 +12,7 @@ Che cosa serve a Zero to Apex sul tuo PC, contro quali versioni di Automobilista
 | Circa 10 GB liberi sul disco che Windows usa per i file temporanei, e circa 450 MB che restano occupati dopo | Al primo avvio l'app genera le foto delle auto e le mappe dei circuiti dalla tua installazione. I 10 GB sono temporanei e vengono liberati da soli quando il passo finisce. |
 | Il .NET Runtime per Windows a 64 bit | Serve solo per quel passo delle immagini. Senza, ricevi un messaggio con l'indirizzo della pagina di download, e puoi saltare il passo e giocare con le immagini segnaposto. |
 
-Anche due impostazioni dentro AMS2 devono essere a posto: **Shared Memory** su **Project CARS 2**, e la finestra senza bordi. [[Required-AMS2-Settings]] le spiega entrambe; la seconda te la controlla la procedura guidata al primo avvio.
+Anche due impostazioni dentro AMS2 devono essere a posto: **Shared Memory** su **Project CARS 2**, e la finestra senza bordi. [Impostazioni obbligatorie di AMS2](IT-Required-AMS2-Settings) le spiega entrambe; la seconda te la controlla la procedura guidata al primo avvio.
 
 Tutto quello che fa il mod è in singolo giocatore. Scrive la tua gara nel **Custom Race** del gioco e ne rilegge il risultato; con le lobby online non ha niente a che vedere.
 
@@ -101,16 +101,16 @@ La VR è supportata e ha pagine sue. In breve: la riga nella schermata **Play** 
 
 ## Vedi anche
 
-- [[Installing]]
-- [[Linking-With-AMS2]]
-- [[Required-AMS2-Settings]]
-- [[Updating-And-Uninstalling]]
-- [[Playing-In-VR]]
-- [[DLC-And-Missing-Content]]
-- [[Where-Your-Save-Lives]]
-- [[Versions-And-Updates]]
-- [[Troubleshooting]]
-- [[Known-Limitations]]
+- [Installazione](IT-Installing)
+- [Agganciarsi ad AMS2](IT-Linking-With-AMS2)
+- [Impostazioni obbligatorie di AMS2](IT-Required-AMS2-Settings)
+- [Aggiornare e disinstallare](IT-Updating-And-Uninstalling)
+- [Giocare in VR](IT-Playing-In-VR)
+- [DLC e contenuti mancanti](IT-DLC-And-Missing-Content)
+- [Dove vive il tuo salvataggio](IT-Where-Your-Save-Lives)
+- [Versioni e aggiornamenti](IT-Versions-And-Updates)
+- [Risoluzione dei problemi](IT-Troubleshooting)
+- [Limiti noti](IT-Known-Limitations)
 
 ---
 

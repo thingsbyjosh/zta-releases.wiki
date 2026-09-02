@@ -6,7 +6,7 @@ A tela em que o app abre: quem você é, onde você está, o que você corre em 
 
 Canto superior esquerdo. As suas iniciais, o seu nome e duas etiquetas que é fácil confundir.
 
-A etiqueta cinza mostra algo como **Tier 3 · Regional**: o seu nível de carreira, de 1 a 7, e o nome dele. É o que decide em que séries você pode entrar. A etiqueta colorida com uma estrela é o seu nível de reputação — **Unknown**, **Prospect**, **Known**, **Established**, **Star** ou **Legend**. Duas escadas diferentes, lado a lado. O [[Glossary]] separa as duas.
+A etiqueta cinza mostra algo como **Tier 3 · Regional**: o seu nível de carreira, de 1 a 7, e o nome dele. É o que decide em que séries você pode entrar. A etiqueta colorida com uma estrela é o seu nível de reputação — **Unknown**, **Prospect**, **Known**, **Established**, **Star** ou **Legend**. Duas escadas diferentes, lado a lado. O [Glossário](PT-Glossary) separa as duas.
 
 Abaixo delas, três contadores: **WINS** (vitórias), **PODIUMS** (pódios) e **RACES** (corridas), somados em todas as categorias em que você já correu. Depois vem a faixa **FANBASE**: seis segmentos, um por nível de reputação, preenchidos até o nível em que você está, com a sua contagem de seguidores ao lado. Os seguidores acompanham a sua reputação, e nada mais.
 
@@ -43,7 +43,7 @@ Quatro quadros pequenos embaixo do painel **Rating**, sob o título **At a glanc
 
 O painel **Session** avisa que o app está conversando com o jogo. A etiqueta dele diz **Connected**, e embaixo: o AMS2 está rodando e acoplado, e é só passar para a janela do jogo para dirigir.
 
-Ele diz isso porque não há outro jeito de chegar ao Hub. O app começa na tela própria dele, com os espaços de perfil e o botão **Play**, e só troca para as abas quando o AMS2 está aberto e acoplado. Feche o jogo e o app volta direto para aquela tela, com o aviso de que o AMS2 fechou e de que é preciso apertar **Reconnect** para abri-lo de novo. Então não há botão **Play** no Hub, e não há nada para apertar aqui para iniciar o jogo. [[Linking-With-AMS2]] cuida do lançamento em si.
+Ele diz isso porque não há outro jeito de chegar ao Hub. O app começa na tela própria dele, com os espaços de perfil e o botão **Play**, e só troca para as abas quando o AMS2 está aberto e acoplado. Feche o jogo e o app volta direto para aquela tela, com o aviso de que o AMS2 fechou e de que é preciso apertar **Reconnect** para abri-lo de novo. Então não há botão **Play** no Hub, e não há nada para apertar aqui para iniciar o jogo. [Conectar com o AMS2](PT-Linking-With-AMS2) cuida do lançamento em si.
 
 A outra coisa que esse painel pode dizer é uma linha âmbar: **Safe mode: this AMS2 build is not supported; game actions are disabled** — modo seguro, esta versão do AMS2 não é suportada e as ações de jogo estão desativadas. O app achou o jogo, mas não uma versão que ele conhece. Dá para ler a sua carreira; não dá para lançar uma corrida até o mod suportar aquela versão.
 
@@ -74,11 +74,11 @@ Você só pode entrar num evento enquanto a janela dele estiver aberta. Um que a
 Duas coisas barram um cartão em que você poderia entrar:
 
 - **Conteúdo de apoiador.** Um véu hachurado por cima do cartão com **SUPPORTER CONTENT**, depois **Available for Supporter** ou **Available for Supporter Plus**, e então **Join the Patreon to unlock it**. Clicar no véu abre o Patreon no seu navegador. Ele nunca leva você para dentro do evento.
-- **Conteúdo faltando.** O cartão mostra **NEEDS** seguido do nome do pacote que você não tem, ou **MISSING CONTENT** quando ele não consegue nomear um. Um evento *é* a pista dele e os carros dele, então não há o que substituir; o cartão avisa de antemão, em vez de largar você numa corrida que não pode ser montada. Veja [[DLC-And-Missing-Content]].
+- **Conteúdo faltando.** O cartão mostra **NEEDS** seguido do nome do pacote que você não tem, ou **MISSING CONTENT** quando ele não consegue nomear um. Um evento *é* a pista dele e os carros dele, então não há o que substituir; o cartão avisa de antemão, em vez de largar você numa corrida que não pode ser montada. Veja [DLC e conteúdo que falta](PT-DLC-And-Missing-Content).
 
 Sem nada carregado, o painel recorre à linha *Invitationals, showdowns and legend duels — coming soon*, ou seja, convites, duelos e confrontos de lendas em breve. A etiqueta **COMING SOON** no canto dele só substitui o **View all** quando não há absolutamente nada para listar, nem mesmo um evento já encerrado desta temporada.
 
-Vincule o seu Patreon com o app aberto e o véu cai na hora, sem reiniciar. Se aquela sessão expirar, ele sobe de novo e o seu nível volta a ser **Free**. [[Special-Events]] cuida do resto.
+Vincule o seu Patreon com o app aberto e o véu cai na hora, sem reiniciar. Se aquela sessão expirar, ele sobe de novo e o seu nível volta a ser **Free**. [Eventos especiais](PT-Special-Events) cuida do resto.
 
 ## Mover o relógio daqui
 
@@ -90,15 +90,15 @@ Ele abre a mesma confirmação que o calendário usa. Primeiro ele diz onde voc�
 
 Depois vem ou a linha dizendo que, daqui até lá, você não está inscrito em nada e que não se perde nada saltando, ou um bloco vermelho, **Races you'll miss**, listando cada corrida por classe, com a série, a pista e a data. Faltar a elas não sai de graça: cada uma é um DNF na classificação, um tombo na sua reputação e uma multa de contrato.
 
-O **Continue** leva a uma segunda tela, que pergunta de novo, e só o **Confirm jump** move o relógio. **Cancel** e **Back** deixam tudo como estava. Se der errado, você recebe o aviso de que o salto não foi concluído e de que é para tentar de novo, e nada se moveu. [[The-Clock-And-The-Calendar]] explica quanto um salto custa.
+O **Continue** leva a uma segunda tela, que pergunta de novo, e só o **Confirm jump** move o relógio. **Cancel** e **Back** deixam tudo como estava. Se der errado, você recebe o aviso de que o salto não foi concluído e de que é para tentar de novo, e nada se moveu. [O relógio e o calendário](PT-The-Clock-And-The-Calendar) explica quanto um salto custa.
 
 ## A barra de cima, e a fileira de baixo
 
-Ao longo do topo de todas as telas: os seus créditos em **₡**, atualizados no instante em que você ganha ou gasta; o botão **EN**/**ES**; minimizar, janela e fechar; e o seu nome com o número de **REP** discutido acima. As abas ficam à esquerda, e elas se escondem enquanto uma corrida está lançada. O [[Home]] lista o que há em cada uma.
+Ao longo do topo de todas as telas: os seus créditos em **₡**, atualizados no instante em que você ganha ou gasta; o botão **EN**/**ES**; minimizar, janela e fechar; e o seu nome com o número de **REP** discutido acima. As abas ficam à esquerda, e elas se escondem enquanto uma corrida está lançada. O [Zero to Apex](PT-Home) lista o que há em cada uma.
 
 Duas faixas de aviso podem descer embaixo dessa barra, e o Hub costuma ser onde você as encontra.
 
-- **Shared Memory disabled in AMS2** — sem ela o mod não consegue ler resultados nem acertar as suas corridas. A faixa traz a solução: no AMS2, **Options → System → Shared Memory = "Project CARS 2"**, e depois reinicie o jogo. Veja [[Required-AMS2-Settings]].
+- **Shared Memory disabled in AMS2** — sem ela o mod não consegue ler resultados nem acertar as suas corridas. A faixa traz a solução: no AMS2, **Options → System → Shared Memory = "Project CARS 2"**, e depois reinicie o jogo. Veja [Ajustes obrigatórios no AMS2](PT-Required-AMS2-Settings).
 - **The grids on track are out of date** — os pilotos trocaram de assento desde que o AMS2 abriu, e o jogo só lê os grids ao iniciar. O **Restart AMS2 now** faz tudo por você.
 
 O **Dismiss** esconde qualquer uma das duas faixas até você abrir o app da próxima vez.
@@ -113,7 +113,7 @@ O balão chamado **Reputation** aponta para o canto do **REP** e chama aquele n�
 
 ## Quando o ano vira
 
-Mova o relógio para além do 31 de dezembro e o ano muda aqui. Assim que o Hub mostra o ano novo, a tela **Season end** toma o app inteiro: aposentadorias, promoções, movimentações de mercado, o que a sua equipe está oferecendo para a próxima temporada e a conta do seguro. Não há como adiar. [[Season-Rollover]] cobre o que ela decide.
+Mova o relógio para além do 31 de dezembro e o ano muda aqui. Assim que o Hub mostra o ano novo, a tela **Season end** toma o app inteiro: aposentadorias, promoções, movimentações de mercado, o que a sua equipe está oferecendo para a próxima temporada e a conta do seguro. Não há como adiar. [A virada de temporada](PT-Season-Rollover) cobre o que ela decide.
 
 ## Se alguma coisa parecer errada
 
@@ -128,20 +128,20 @@ Mova o relógio para além do 31 de dezembro e o ano muda aqui. Assim que o Hub 
 - **“Vinculei o Patreon e o evento continua trancado”** - confira **Settings** → **Account**. **Connected** com um nível quer dizer que deu certo; **Session expired — reconnect** quer dizer que a sessão caiu e o evento trancou de novo.
 - **“Special events só diz coming soon”** - nenhum evento foi carregado ainda. Se o **View all** também sumiu do canto, não há absolutamente nada para listar, nem mesmo um evento encerrado.
 - **“Não tem botão Play no Hub”** - nunca teve. O **Play** mora na tela em que o app começa, antes de as abas aparecerem, e você só chega ao Hub quando o AMS2 está acoplado.
-- **“Apertei Play e não correu nada”** - o **Play** abre o AMS2 e se acopla a ele, e nada além disso. Você escolhe a etapa e paga a inscrição em **Race**. Veja [[Your-First-Race-Start-To-Finish]].
+- **“Apertei Play e não correu nada”** - o **Play** abre o AMS2 e se acopla a ele, e nada além disso. Você escolhe a etapa e paga a inscrição em **Race**. Veja [Sua primeira corrida, do início ao fim](PT-Your-First-Race-Start-To-Finish).
 
 ## Veja também
 
-- [[Home]]
-- [[Glossary]]
-- [[Special-Events]]
-- [[The-Clock-And-The-Calendar]]
-- [[Race]]
-- [[Linking-With-AMS2]]
-- [[Reading-Your-Results]]
-- [[Paddock]]
-- [[Profile]]
-- [[Season-Rollover]]
+- [Zero to Apex](PT-Home)
+- [Glossário](PT-Glossary)
+- [Eventos especiais](PT-Special-Events)
+- [O relógio e o calendário](PT-The-Clock-And-The-Calendar)
+- [Race](PT-Race)
+- [Conectar com o AMS2](PT-Linking-With-AMS2)
+- [Como ler os seus resultados](PT-Reading-Your-Results)
+- [Paddock](PT-Paddock)
+- [Profile](PT-Profile)
+- [A virada de temporada](PT-Season-Rollover)
 
 ---
 

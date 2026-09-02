@@ -39,7 +39,7 @@ Hacen falta dos clics a propósito. La primera pantalla te dice lo que cuesta el
 
 La primera línea es siempre **Aterrizas el {{weekday}} {{date}} de {{year}}.** Debajo, cuando corresponde:
 
-- **Eso cruza a una temporada nueva.** El cambio de año y todo lo que trae consigo ocurre dentro de este salto. Ver [[Season-Rollover]].
+- **Eso cruza a una temporada nueva.** El cambio de año y todo lo que trae consigo ocurre dentro de este salto. Ver [Fin de temporada](ES-Season-Rollover).
 - **Vas a saltarte la semana de decisión del {{date}}, cuando se reparten los asientos en juego. Se decide sin ti.** La semana se resuelve igual en su fecha; tú simplemente lees el resultado al llegar.
 - **Carreras que te vas a perder**, un bloque rojo que lista cada cita que te saltarías, agrupada por clase, cada una con su serie, su circuito y su fecha.
 
@@ -57,7 +57,7 @@ Lo que pasa por debajo es que la cita se corre sin ti. Los pilotos de la IA la c
 
 El resto depende de si detrás de ese asiento hay un contrato. Una cita a la que te obliga un contrato además te baja el Rating y cuenta en tu contra en la temporada con el equipo, y cuando acumulas suficientes, el contrato se rompe solo, lo que cuesta puntos de reputación y una indemnización encima. Una cita en la que entraste con tu dinero te cuesta la clasificación y nada más.
 
-Hay una palabra de ese aviso que conviene corregir, porque es la misma confusión que comete la app en su esquina superior derecha. El número que mueve una ausencia carrera a carrera es tu **Rating**, el de cuatro cifras. La esquina de la app muestra ese número de cuatro cifras bajo la etiqueta **REP**, y esa etiqueta está mal: es tu Rating, no tus puntos de reputación. Se corregirá. Tus puntos de reputación son el número pequeño de **Mercado**, bajo **REPUTACIÓN**, y lo único de aquí que los toca es romper un contrato. [[Glossary]] tiene el reparto completo.
+Hay una palabra de ese aviso que conviene corregir, porque es la misma confusión que comete la app en su esquina superior derecha. El número que mueve una ausencia carrera a carrera es tu **Rating**, el de cuatro cifras. La esquina de la app muestra ese número de cuatro cifras bajo la etiqueta **REP**, y esa etiqueta está mal: es tu Rating, no tus puntos de reputación. Se corregirá. Tus puntos de reputación son el número pequeño de **Mercado**, bajo **REPUTACIÓN**, y lo único de aquí que los toca es romper un contrato. [Glosario](ES-Glossary) tiene el reparto completo.
 
 ## Una carrera al día, y qué quiere decir «día»
 
@@ -78,7 +78,7 @@ Todo esto lo ves de tres maneras. Las citas que se solapan llevan la chapa ámba
 
 Después de correr, el resto de las citas de ese día en otros circuitos pasan a **En otro sitio** durante el resto del día. No vuelven: mueve el reloj y sencillamente se quedan atrás. Una segunda cita en el **mismo** circuito sigue admitiendo entrada si su hora de inicio deja hueco después de la que has corrido.
 
-Las citas históricas están fuera de todo esto. Llevan **Tiempo libre · sin reloj**: no mueven la fecha, nunca solapan con nada ni nada solapa con ellas, así que una cita de legado puede caer el mismo fin de semana que una real sin costarte nada. Ver [[Memories]].
+Las citas históricas están fuera de todo esto. Llevan **Tiempo libre · sin reloj**: no mueven la fecha, nunca solapan con nada ni nada solapa con ellas, así que una cita de legado puede caer el mismo fin de semana que una real sin costarte nada. Ver [Recuerdos](ES-Memories).
 
 ## Los contratos y tu calendario
 
@@ -108,13 +108,13 @@ Tu primera temporada corre su propio ciclo comprimido antes de todo eso. La vent
 
 **SIGUIENTE DISPONIBLE** trata el primer día de una semana de decisión como un destino por derecho propio, así que si cae antes que la siguiente carrera en la que puedes entrar, ahí es donde para el salto. Sin asiento, esa es la única fecha del año en la que merece la pena estar presente, y esto es lo que impide que el salto la sobrevuele hasta enero.
 
-Las ofertas envejecen mientras el reloj avanza, y un salto las envejece todas de golpe. Una tarjeta de oferta pone **Caduca en {{n}} sem** y su correo dice **{{n}} semanas para responder**; pasado eso queda como **Oferta caducada**, con el motivo detallado: *Se ha acabado el plazo para responder, así que este asiento ya no es tuyo* o *Esta oferta pertenece a una ventana de fichajes que ya se ha cerrado*. Saltar cuatro meses hacia delante para llegar a una carrera es también saltarse todas las ofertas abiertas que tenías en la mesa. Ver [[The-Driver-Market]] y [[Paddock]].
+Las ofertas envejecen mientras el reloj avanza, y un salto las envejece todas de golpe. Una tarjeta de oferta pone **Caduca en {{n}} sem** y su correo dice **{{n}} semanas para responder**; pasado eso queda como **Oferta caducada**, con el motivo detallado: *Se ha acabado el plazo para responder, así que este asiento ya no es tuyo* o *Esta oferta pertenece a una ventana de fichajes que ya se ha cerrado*. Saltar cuatro meses hacia delante para llegar a una carrera es también saltarse todas las ofertas abiertas que tenías en la mesa. Ver [El mercado de pilotos](ES-The-Driver-Market) y [Paddock](ES-Paddock).
 
-Cruzar el 31 de diciembre siempre ejecuta el fin de temporada, en el acto, una vez por cada año cruzado. No hay manera de avanzar más allá y liquidarlo después. Ver [[Season-Rollover]].
+Cruzar el 31 de diciembre siempre ejecuta el fin de temporada, en el acto, una vez por cada año cruzado. No hay manera de avanzar más allá y liquidarlo después. Ver [Fin de temporada](ES-Season-Rollover).
 
 ## Las pruebas especiales corren con otro reloj
 
-El reloj de tu carrera deportiva es tuyo. Las **Pruebas especiales** corren con el tiempo real de nuestros servidores, y por eso sus tarjetas cuentan en días reales —**EMPIEZA EN {{count}} DÍAS**, **EN CURSO · {{count}} DÍAS**, **TERMINADO**— y por eso avanzar seis meses tu carrera no abre ni cierra ninguna. Como la ventana viene del servidor y no de tu máquina, tener mal el reloj del PC tampoco abre una prueba antes de tiempo ni la cierra tarde, y la cuenta atrás sigue corriendo bien mientras juegas sin conexión. Ver [[Special-Events]].
+El reloj de tu carrera deportiva es tuyo. Las **Pruebas especiales** corren con el tiempo real de nuestros servidores, y por eso sus tarjetas cuentan en días reales —**EMPIEZA EN {{count}} DÍAS**, **EN CURSO · {{count}} DÍAS**, **TERMINADO**— y por eso avanzar seis meses tu carrera no abre ni cierra ninguna. Como la ventana viene del servidor y no de tu máquina, tener mal el reloj del PC tampoco abre una prueba antes de tiempo ni la cierra tarde, y la cuenta atrás sigue corriendo bien mientras juegas sin conexión. Ver [Eventos especiales](ES-Special-Events).
 
 ## Si algo parece raro
 
@@ -135,16 +135,16 @@ El reloj de tu carrera deportiva es tuyo. Las **Pruebas especiales** corren con 
 
 ## Ver también
 
-- [[Race]]
-- [[Hub]]
-- [[Contracts]]
-- [[The-Driver-Market]]
-- [[Paddock]]
-- [[Season-Rollover]]
-- [[Championships]]
-- [[Memories]]
-- [[Special-Events]]
-- [[Glossary]]
+- [Carreras](ES-Race)
+- [Inicio](ES-Hub)
+- [Contratos](ES-Contracts)
+- [El mercado de pilotos](ES-The-Driver-Market)
+- [Paddock](ES-Paddock)
+- [Fin de temporada](ES-Season-Rollover)
+- [Campeonatos](ES-Championships)
+- [Recuerdos](ES-Memories)
+- [Eventos especiales](ES-Special-Events)
+- [Glosario](ES-Glossary)
 
 ---
 

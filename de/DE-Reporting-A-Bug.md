@@ -64,13 +64,13 @@ Neben den Protokollen kann außerdem eine Datei namens `zta_crash_<date>_<time>.
 
 Das hier erneut zu melden kostet dich Zeit und sagt uns nichts Neues.
 
-**Die REP-Zahl oben rechts in der Ecke.** Unter deinem Namen zeigt die App die Beschriftung **REP** und eine vierstellige Zahl. Diese Zahl ist dein Rating, nicht dein Ruf. Das sind zwei verschiedene Dinge: Das Rating ist dein sportliches Niveau und immer vierstellig, während Ruf-Punkte bei null anfangen und lange klein bleiben. Die Beschriftung sitzt an der falschen Stelle und wird korrigiert. Bis dahin lies diese Ecke als dein Rating, und deine Ruf-Punkte liest du in **Market** (dem Fahrermarkt), unter **REPUTATION**. [[Glossary]] legt dar, welche Zahl welche ist und wo jede davon steht.
+**Die REP-Zahl oben rechts in der Ecke.** Unter deinem Namen zeigt die App die Beschriftung **REP** und eine vierstellige Zahl. Diese Zahl ist dein Rating, nicht dein Ruf. Das sind zwei verschiedene Dinge: Das Rating ist dein sportliches Niveau und immer vierstellig, während Ruf-Punkte bei null anfangen und lange klein bleiben. Die Beschriftung sitzt an der falschen Stelle und wird korrigiert. Bis dahin lies diese Ecke als dein Rating, und deine Ruf-Punkte liest du in **Market** (dem Fahrermarkt), unter **REPUTATION**. [Glossar](DE-Glossary) legt dar, welche Zahl welche ist und wo jede davon steht.
 
 **Safe mode: this AMS2 build is not supported; game actions are disabled.** und der Hinweis **AMS2 version not supported** sind der Mod, der sich weigert, gegen eine AMS2-Version zu laufen, gegen die er nicht geprüft wurde. Das ist eine Absicherung und kein Fehler. Was uns hilft, ist die Angabe, auf welcher AMS2-Version du bist.
 
 **Requires DLC** bei einer Serie und ein Lauf, der an eine Strecke gebunden ist, die du nicht besitzt, sind fehlende Inhalte und kein Fehler. Das Protokoll nennt das Paket.
 
-[[Known-Limitations]] trägt den Rest der Liste.
+[Bekannte Grenzen](DE-Known-Limitations) trägt den Rest der Liste.
 
 ## Wohin damit
 
@@ -92,13 +92,13 @@ Renndaten zu teilen ist etwas anderes. **Settings** → **Send race data** schic
 
 ## Siehe auch
 
-- [[Troubleshooting]]
-- [[Known-Limitations]]
-- [[Where-Your-Save-Lives]]
-- [[Settings]]
-- [[Glossary]]
-- [[Versions-And-Updates]]
-- [[VR-Troubleshooting]]
+- [Fehlersuche](DE-Troubleshooting)
+- [Bekannte Grenzen](DE-Known-Limitations)
+- [Wo dein Speicherstand liegt](DE-Where-Your-Save-Lives)
+- [Settings](DE-Settings)
+- [Glossar](DE-Glossary)
+- [Versionen und Updates](DE-Versions-And-Updates)
+- [Fehlersuche im VR](DE-VR-Troubleshooting)
 
 ---
 

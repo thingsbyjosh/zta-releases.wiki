@@ -89,14 +89,14 @@
 
 ## Смотрите также
 
-- [[Reading-Your-Results]]
-- [[Championships]]
-- [[Hub]]
-- [[Profile]]
-- [[Glossary]]
-- [[Where-Your-Save-Lives]]
-- [[Troubleshooting]]
-- [[Known-Limitations]]
+- [Как читать итоги гонки](RU-Reading-Your-Results)
+- [Чемпионаты](RU-Championships)
+- [Главный экран](RU-Hub)
+- [Вкладка **Profile**](RU-Profile)
+- [Словарь терминов](RU-Glossary)
+- [Где лежит ваше сохранение](RU-Where-Your-Save-Lives)
+- [Решение проблем](RU-Troubleshooting)
+- [Известные ограничения](RU-Known-Limitations)
 
 ---
 

@@ -8,7 +8,7 @@ Les problèmes que les joueurs signalent réellement, ce qu'est chacun d'eux, et
 
 Tout y est : chaque tentative de lancement, chaque dossier trouvé ou manquant au démarrage, chaque course arbitrée, chaque achat, chaque changement de difficulté, et chaque ordre envoyé au jeu que celui-ci a refusé, avec la raison écrite en toutes lettres. Une ligne est inscrite quand vous ouvrez la course d'étalonnage, la boutique de cartes, l'avant-course d'un événement, la création de pilote, une négociation, vos résultats ou le passage à la saison suivante : une panne peut donc être replacée dans le déroulé. Les erreurs internes de l'application y vont aussi, jusqu'à trente par session, au-delà desquelles le journal indique qu'il a cessé de les enregistrer. Une photo qui ne charge pas y laisse le chemin exact qui a échoué.
 
-Lisez-le avant d'écrire quoi que ce soit. Plusieurs pannes y nomment elles-mêmes leur solution, en clair : quel pack de livrées a fait jeter votre grille, quel programme est posé sur le moteur de rendu du jeu, quels réglages de course ne sont pas passés. La moitié de cette page se termine par « lisez le journal », parce que le journal connaît des causes que l'écran ne peut pas montrer. [[Reporting-A-Bug]] dit ce qu'il faut envoyer d'autre.
+Lisez-le avant d'écrire quoi que ce soit. Plusieurs pannes y nomment elles-mêmes leur solution, en clair : quel pack de livrées a fait jeter votre grille, quel programme est posé sur le moteur de rendu du jeu, quels réglages de course ne sont pas passés. La moitié de cette page se termine par « lisez le journal », parce que le journal connaît des causes que l'écran ne peut pas montrer. [Signaler un bug](FR-Reporting-A-Bug) dit ce qu'il faut envoyer d'autre.
 
 Notez bien le chemin du dossier. C'est celui qui compte les jours où l'application ne va jamais assez loin pour atteindre **Settings** (l'onglet des réglages).
 
@@ -22,7 +22,7 @@ La fenêtre rouvre là où vous l'avez laissée, sur l'écran où vous l'avez la
 
 ## Entrer dans le jeu
 
-Le lien se fait par **Play** et par rien d'autre. [[Linking-With-AMS2]] détaille toute la séquence. Voici les cinq façons dont cela tourne mal.
+Le lien se fait par **Play** et par rien d'autre. [Se raccrocher à AMS2](FR-Linking-With-AMS2) détaille toute la séquence. Voici les cinq façons dont cela tourne mal.
 
 **AMS2 didn't start in time.** L'application attend environ deux minutes que le jeu apparaisse. L'antivirus n'est pas la cause de celui-là — un antivirus vous donne un autre panneau, plus bas. Les causes sont une mise à jour de Steam, une recompilation de shaders après un correctif d'AMS2, un disque froid et lent, ou le sélecteur de lancement de Steam resté ouvert en attente d'une réponse. Le message ne met pas non plus fin à la tentative : l'application continue d'écouter, donc si le jeu charge encore, laissez faire et l'application s'ouvre d'elle-même quand le jeu répond.
 
@@ -34,7 +34,7 @@ Le refus a une cause qui mérite d'être connue : une seule copie du jeu peut te
 
 **AMS2 version not supported.** Votre jeu a été mis à jour et le mod n'a pas encore suivi. **Check for a mod update** est normalement la réponse. **Continue anyway (at your own risk)** joue malgré tout, et si le mod ne peut pas s'accrocher à cette version, vous arrivez dans l'application avec **Safe mode: this AMS2 build is not supported; game actions are disabled.**
 
-**Rien ne se raccroche avec trois écrans.** Le triple écran est pris en charge. Quand le mod parcourt les menus du jeu, il mesure la bande dans laquelle le jeu dessine réellement son menu : les bords noirs et les rapports d'image inhabituels sont donc gérés, et il retient ce qu'il a mesuré pour la fois suivante. Ce qui coince les configurations à trois écrans, c'est le réglage derrière : elles sont en général laissées dans un mode plein écran, et l'étape **Display requirement** de l'assistant ne passe au vert que si elle lit une fenêtre sans bordure. **Fix it for me** règle cela le jeu fermé, en conservant d'abord une copie de votre configuration d'affichage. Voir [[Required-AMS2-Settings]].
+**Rien ne se raccroche avec trois écrans.** Le triple écran est pris en charge. Quand le mod parcourt les menus du jeu, il mesure la bande dans laquelle le jeu dessine réellement son menu : les bords noirs et les rapports d'image inhabituels sont donc gérés, et il retient ce qu'il a mesuré pour la fois suivante. Ce qui coince les configurations à trois écrans, c'est le réglage derrière : elles sont en général laissées dans un mode plein écran, et l'étape **Display requirement** de l'assistant ne passe au vert que si elle lit une fenêtre sans bordure. **Fix it for me** règle cela le jeu fermé, en conservant d'abord une copie de votre configuration d'affichage. Voir [Réglages AMS2 obligatoires](FR-Required-AMS2-Settings).
 
 ## Antivirus : est-ce sans risque, et qu'est-ce que j'exclus
 
@@ -50,7 +50,7 @@ C'est seulement alors qu'une exception vaut la peine, et trois dossiers couvrent
 | `%LOCALAPPDATA%\ZeroToApex` | Vos carrières, vos réglages, les images générées et les journaux |
 | Votre dossier Automobilista 2 | L'unique fichier supplémentaire qui y séjourne pendant que vous jouez, et les grilles d'IA |
 
-Excluez ces dossiers, pas un disque entier. Restaurez ce qui est déjà en quarantaine avant de lancer, car un fichier mis en quarantaine puis partiellement remis en place est la cause habituelle de l'erreur d'outil d'extraction endommagé ci-dessous. [[Installing]] traite le reste.
+Excluez ces dossiers, pas un disque entier. Restaurez ce qui est déjà en quarantaine avant de lancer, car un fichier mis en quarantaine puis partiellement remis en place est la cause habituelle de l'erreur d'outil d'extraction endommagé ci-dessous. [Installation](FR-Installing) traite le reste.
 
 ## L'étape des images au premier démarrage
 
@@ -86,7 +86,7 @@ Trois choses font que les réglages ne passent qu'à moitié, et toutes trois do
 
 **Des changements faits à la main dans le jeu entre deux lancements.** Si vous avez choisi vous-même une autre voiture ou un autre circuit, ou ouvert l'éditeur d'adversaires, la préparation automatique suivante pouvait autrefois écrire à un endroit que le jeu ne lit jamais : toutes les vérifications au vert, l'écran affichant toujours vos choix manuels, et la mauvaise combinaison qui se charge. Le mod remarque désormais qu'un changement manuel a eu lieu et prend le chemin long plutôt que le raccourci. Ressortir de l'écran de course du jeu puis réappliquer la même course produisait aussi un faux **CHECK THE SETUP** ; cela a disparu également.
 
-**Un lancement VR avec la fenêtre de bureau hors de vue.** Le mod pilote la fenêtre de bureau du jeu. Réduite, cachée ou jamais dessinée, les écritures n'aboutissent qu'à moitié. Gardez le miroir de bureau d'AMS2 à l'écran pendant la préparation. [[VR-Troubleshooting]] traite le reste.
+**Un lancement VR avec la fenêtre de bureau hors de vue.** Le mod pilote la fenêtre de bureau du jeu. Réduite, cachée ou jamais dessinée, les écritures n'aboutissent qu'à moitié. Gardez le miroir de bureau d'AMS2 à l'écran pendant la préparation. [Dépannage de la VR](FR-VR-Troubleshooting) traite le reste.
 
 Un avertissement n'en est pas un du tout : sur un week-end multiclasse, le jeu reprend la main sur la répartition des adversaires entre les classes, et **RIVALS** est donc censé se relire différemment. Le journal le dit en une ligne calme plutôt que de sonner l'alarme.
 
@@ -106,7 +106,7 @@ Si votre machine ne peut tout simplement pas déplacer une grille complète, ce 
 
 Deux règles expliquent la plupart de ces cas.
 
-**Une course est arbitrée par Shared Memory.** Désactivé, le mod ne voit jamais la session commencer ni vous voit franchir la ligne : il n'y a donc ni résultat, ni dotation, ni **XP**, ni points de championnat. Vous l'avez bien courue ; elle n'existe simplement pas. L'application le dit dans un bandeau orange, **Shared Memory disabled in AMS2** — *Without it the mod can't read results or settle your races. Enable it in AMS2: Options → System → Shared Memory = "Project CARS 2", then restart the game.* — et le jeu le dit dans la pastille avant que vous n'appuyiez sur Start. Voir [[Required-AMS2-Settings]].
+**Une course est arbitrée par Shared Memory.** Désactivé, le mod ne voit jamais la session commencer ni vous voit franchir la ligne : il n'y a donc ni résultat, ni dotation, ni **XP**, ni points de championnat. Vous l'avez bien courue ; elle n'existe simplement pas. L'application le dit dans un bandeau orange, **Shared Memory disabled in AMS2** — *Without it the mod can't read results or settle your races. Enable it in AMS2: Options → System → Shared Memory = "Project CARS 2", then restart the game.* — et le jeu le dit dans la pastille avant que vous n'appuyiez sur Start. Voir [Réglages AMS2 obligatoires](FR-Required-AMS2-Settings).
 
 **Les résultats attendent que vous quittiez la course.** Franchir la ligne n'ouvre pas **Results** ; quitter la session, oui. Pendant que vous roulez, l'application affiche **Race launched** avec **Waiting for the race to finish…**. Sortez vers le menu principal d'AMS2 et l'application passe devant avec votre résultat. Deux choses sautent cette attente : une course simulée, qui n'a pas de session à quitter, et un jeu qui a cessé de répondre, auquel cas l'application lui laisse quelques secondes puis ouvre le résultat quand même, plutôt que de vous demander de sortir d'une course qui n'existe plus.
 
@@ -114,25 +114,25 @@ Deux règles expliquent la plupart de ces cas.
 
 Il existe aussi une panne plus rare qui mérite d'être nommée, parce qu'elle a produit le signalement « ça m'arrive de temps en temps » : le jeu redémarre un compteur interne quand il change de session, et le mod se servait de ce compteur pour savoir s'il avait attrapé une image à moitié écrite. Tombez du mauvais côté de ce redémarrage et toutes les lectures étaient refusées, en silence, pour le reste de la course — une course gagnée et rien d'enregistré. C'est corrigé.
 
-**La course d'étalonnage est redemandée sans arrêt.** Sa condition se lève quand la course est arbitrée : tout ce qui précède s'y applique donc. À cela s'ajoute que le leader doit franchir la ligne. [[The-Calibration-Race]] donne le détail.
+**La course d'étalonnage est redemandée sans arrêt.** Sa condition se lève quand la course est arbitrée : tout ce qui précède s'y applique donc. À cela s'ajoute que le leader doit franchir la ligne. [La course de calibration](FR-The-Calibration-Race) donne le détail.
 
-**Le résultat est sorti faux après un retour aux stands.** Rentrer au garage est un abandon : AMS2 vous marque comme abandonnant, le mod enregistre un **DNF**, et vous n'avez aucun point plutôt que la place que vous occupiez. Si vous avez fini plus tôt et voulez que la course soit arbitrée honnêtement, servez-vous du **Simulate to end** du jeu avant de quitter la session — c'est à cela que sert le conseil de chargement *Finished early? Press 'Simulate to end' to settle the race*. Si vous partez alors que la course tourne encore, le mod arbitre à partir de l'image qu'il tenait, et il rafraîchit cette image jusqu'au moment où vous partez : ce qui est écrit est donc le dernier classement qu'il a vu, et non l'instant où vous êtes sorti de la voiture. Une bizarrerie liée est corrigée : à la ligne d'arrivée, AMS2 bascule sa caméra sur une autre voiture, et le résultat pouvait être lu sur celui que la caméra avait attrapé — la position de quelqu'un d'autre, le meilleur tour de quelqu'un d'autre, un DNF qui n'était pas le vôtre. Votre ligne est désormais retrouvée par votre propre nom. [[Reading-Your-Results]] explique ce que l'arbitrage peut voir et ce qu'il ne peut pas voir.
+**Le résultat est sorti faux après un retour aux stands.** Rentrer au garage est un abandon : AMS2 vous marque comme abandonnant, le mod enregistre un **DNF**, et vous n'avez aucun point plutôt que la place que vous occupiez. Si vous avez fini plus tôt et voulez que la course soit arbitrée honnêtement, servez-vous du **Simulate to end** du jeu avant de quitter la session — c'est à cela que sert le conseil de chargement *Finished early? Press 'Simulate to end' to settle the race*. Si vous partez alors que la course tourne encore, le mod arbitre à partir de l'image qu'il tenait, et il rafraîchit cette image jusqu'au moment où vous partez : ce qui est écrit est donc le dernier classement qu'il a vu, et non l'instant où vous êtes sorti de la voiture. Une bizarrerie liée est corrigée : à la ligne d'arrivée, AMS2 bascule sa caméra sur une autre voiture, et le résultat pouvait être lu sur celui que la caméra avait attrapé — la position de quelqu'un d'autre, le meilleur tour de quelqu'un d'autre, un DNF qui n'était pas le vôtre. Votre ligne est désormais retrouvée par votre propre nom. [Lire vos résultats](FR-Reading-Your-Results) explique ce que l'arbitrage peut voir et ce qu'il ne peut pas voir.
 
 **Vous gagnez tout sans rouler.** C'est **Race simulation (debug)**, qui fait exactement ce qu'il annonce : *races don't launch in the game; the mod generates the result (mostly podiums, can fail) to test career progression*. Cherchez **Race simulation: ON** sur l'écran **Play** ou la pastille **SIM** ; le même réglage se trouve dans **Settings**. Désactivez-le et la course suivante se lance pour de vrai.
 
 ## Des nombres qui se lisent mal
 
-**Le REP du coin supérieur droit n'est pas votre réputation.** Sous votre nom, l'application imprime **REP** suivi d'un nombre à quatre chiffres, et ce nombre est votre **Rating**. L'étiquette est au mauvais endroit. Elle sera corrigée ; d'ici là, lisez ce coin comme votre Rating. Vos points de réputation sont le nombre à deux ou trois chiffres affiché dans **Market** (l'onglet du marché des pilotes), sous **REPUTATION**. La même erreur d'étiquette se retrouve sur chaque offre, où **REPUTATION REQUIRED** est un chiffre sur l'échelle du Rating — comparez-le au coin, pas au panneau **REPUTATION**. [[Glossary]] met les deux nombres côte à côte.
+**Le REP du coin supérieur droit n'est pas votre réputation.** Sous votre nom, l'application imprime **REP** suivi d'un nombre à quatre chiffres, et ce nombre est votre **Rating**. L'étiquette est au mauvais endroit. Elle sera corrigée ; d'ici là, lisez ce coin comme votre Rating. Vos points de réputation sont le nombre à deux ou trois chiffres affiché dans **Market** (l'onglet du marché des pilotes), sous **REPUTATION**. La même erreur d'étiquette se retrouve sur chaque offre, où **REPUTATION REQUIRED** est un chiffre sur l'échelle du Rating — comparez-le au coin, pas au panneau **REPUTATION**. [Glossaire](FR-Glossary) met les deux nombres côte à côte.
 
 **P0 et 0 point dans un championnat où vous êtes engagé.** Ce n'est pas une saison effacée. **MY CHAMPIONSHIPS** imprime votre place dans le tableau de la série, et vous n'êtes pas dans ce tableau tant qu'une manche n'a pas été arbitrée : une série que vous avez rejointe sans encore y courir se lit donc comme un zéro. Elle se remplit à votre première manche arbitrée ; si vous en avez couru une et que cela reste à zéro, c'est que cette manche n'a pas été arbitrée, et la section ci-dessus est l'endroit où chercher. Tous les tableaux sont remis à zéro au changement d'année, par construction — le classement final de la saison passée est archivé, pas perdu.
 
-**Des dégâts facturés sur une voiture que vous n'avez jamais courue.** Deux choses différentes produisent cela, et [[Money]] les sépare. La prime d'assurance, **Insurance premium**, à la fin de saison, est facturée pour chaque contrat que vous détenez au passage d'année, y compris un contrat signé pendant la fenêtre de transferts pour une saison qui n'a pas commencé : elle peut donc arriver avant la première manche de ce baquet. Les dégâts d'une tentative que vous avez relancée sont une autre affaire et ne sont plus facturés : la note de réparation est mesurée à partir d'un état de référence pris à chaque ligne de départ, si bien que seule la course qui compte est facturée et qu'un dernier essai propre compte comme propre.
+**Des dégâts facturés sur une voiture que vous n'avez jamais courue.** Deux choses différentes produisent cela, et [L'argent](FR-Money) les sépare. La prime d'assurance, **Insurance premium**, à la fin de saison, est facturée pour chaque contrat que vous détenez au passage d'année, y compris un contrat signé pendant la fenêtre de transferts pour une saison qui n'a pas commencé : elle peut donc arriver avant la première manche de ce baquet. Les dégâts d'une tentative que vous avez relancée sont une autre affaire et ne sont plus facturés : la note de réparation est mesurée à partir d'un état de référence pris à chaque ligne de départ, si bien que seule la course qui compte est facturée et qu'un dernier essai propre compte comme propre.
 
 **Toutes les courses sont plus longues que le réservoir.** C'était un vrai défaut : le multiplicateur se mesurait à un étalon fixe au lieu de la course que vous couriez réellement, si bien qu'une course de quatorze tours demandait de quoi en faire vingt et un. Il suit désormais votre seul choix de distance et ne peut jamais demander plus d'un plein.
 
 **La course d'étalonnage a du carburant pour un tour.** Même défaut, même correction. L'étalonnage est une course courte fixe qui tourne toujours sur sa distance entière : rien n'est mis à l'échelle pour elle. Si vous le voyez encore, réglez **Fuel usage** sur **Off** dans **Settings** → **Race setup** → **Auto race multipliers**.
 
-**Les pneus ne s'usent jamais.** Avec **Tyre wear** sur **On**, *full distance stays at x1, shorter ones scale up to x5* : une course de distance complète tourne donc avec une usure authentique et une course courte est relevée pour compenser. Des pneus qui restent verts toute la course veulent dire que le réglage est sur **Off** et que c'est votre propre réglage Automobilista 2 qui s'applique. Dans les deux cas, votre réglage global est remis en place après chaque course. [[Weather-And-Race-Format]] contient la ligne d'aperçu qui vous donne les deux axes avant de lancer.
+**Les pneus ne s'usent jamais.** Avec **Tyre wear** sur **On**, *full distance stays at x1, shorter ones scale up to x5* : une course de distance complète tourne donc avec une usure authentique et une course courte est relevée pour compenser. Des pneus qui restent verts toute la course veulent dire que le réglage est sur **Off** et que c'est votre propre réglage Automobilista 2 qui s'applique. Dans les deux cas, votre réglage global est remis en place après chaque course. [Météo et format de course](FR-Weather-And-Race-Format) contient la ligne d'aperçu qui vous donne les deux axes avant de lancer.
 
 ## La grille en piste
 
@@ -146,29 +146,29 @@ Automobilista 2 rattache chaque pilote IA à une voiture par le nom de la livré
 | Le même pilote apparaît deux fois, avec un numéro après le nom | Une classe que la carrière ne court jamais n'a pas de plateau de championnat derrière elle : sa grille répète donc une distribution courte sur les livrées et les numérote pour garder des noms uniques. Sur une classe de carrière, chaque personne apparaît une fois, et le classement compte un pilote une fois par manche, sur son meilleur résultat, quel que soit le nombre de fois où la grille le liste. |
 | Un rival affiche un identifiant plutôt qu'un nom — un préfixe court et un long nombre | Un pilote inventé par le monde à un changement de saison dont le nom n'a pas pu se construire : il apparaît donc à partir de votre deuxième saison. À signaler, avec la saison et la série. |
 
-[[Rivals-And-Grids]] explique d'où vient chaque plateau et pourquoi la taille de grille est figée.
+[Rivaux et grilles](FR-Rivals-And-Grids) explique d'où vient chaque plateau et pourquoi la taille de grille est figée.
 
 ## Des boutons qui ne font rien
 
-**Le bouton d'acceptation d'une offre.** La signature passe par une série de vérifications, et un refus est nommé à l'écran : **You already have a contract with this series for that season**, **Your exclusive contract blocks signing for that season**, **You can't cover this seat's buy-in**, **You need this championship's superlicense first**, **The signing window is closed**, **This offer is no longer available**, **The deal fell through — refresh the market and try again**, **Could not complete the action — refresh and try again**. Les deux derniers sont ceux qui n'ont pas de cause unique nommée : revenez à **Market** et rouvrez l'offre. Voir [[Offers]] et [[Market]].
+**Le bouton d'acceptation d'une offre.** La signature passe par une série de vérifications, et un refus est nommé à l'écran : **You already have a contract with this series for that season**, **Your exclusive contract blocks signing for that season**, **You can't cover this seat's buy-in**, **You need this championship's superlicense first**, **The signing window is closed**, **This offer is no longer available**, **The deal fell through — refresh the market and try again**, **Could not complete the action — refresh and try again**. Les deux derniers sont ceux qui n'ont pas de cause unique nommée : revenez à **Market** et rouvrez l'offre. Voir [Les offres](FR-Offers) et [L'écran **Market**](FR-Market).
 
-**Résilier un contrat parmi plusieurs.** Il n'y a pas de bouton unique qui les termine tous, c'est volontaire. Chaque fiche de contrat porte son propre **Terminate contract**, dans **Paddock** (l'onglet des baquets et de ceux qui les occupent) → **MY CONTRACTS**. Si l'onglet entier a disparu, l'en-tête affiche **DECISION WEEK** et il revient à la fin de cette semaine-là. Voir [[Contracts]].
+**Résilier un contrat parmi plusieurs.** Il n'y a pas de bouton unique qui les termine tous, c'est volontaire. Chaque fiche de contrat porte son propre **Terminate contract**, dans **Paddock** (l'onglet des baquets et de ceux qui les occupent) → **MY CONTRACTS**. Si l'onglet entier a disparu, l'en-tête affiche **DECISION WEEK** et il revient à la fin de cette semaine-là. Voir [Contrats](FR-Contracts).
 
 **Des manches du calendrier qui refusent le clic.** Quatorze championnats — la Formule 1, le WEC, l'IMSA GTP, l'Indycar et les plateaux GT et prototypes d'usine — sont des grilles fermées dans lesquelles on n'entre pas de soi-même, et le calendrier les peignait autrefois comme disponibles avant de refuser en silence. Ils affichent désormais **By invitation**, avec la voie d'accès : *Closed grid — teams hire from the Market. Sign a contract to race here.* Les manches de souvenirs d'époque de ces mêmes classes étaient prises dans ce filet par erreur et sont de nouveau ouvertes, parce que le ticket d'entrée d'un souvenir est la voiture, pas un contrat. Une manche peut aussi porter **Requires superlicense**, **Requires DLC** ou **One race per day**.
 
-**Des événements spéciaux inaccessibles.** Une carte d'événement n'est cliquable que tant qu'il est en cours, jouable et son contenu installé. Les cartes à venir et terminées ne sont volontairement pas cliquables et la pastille dessus dit laquelle des deux. **NEEDS {product}** ou **MISSING CONTENT** veut dire que l'événement tourne sur un circuit ou une classe que vous ne possédez pas, et une fois que vous les possédez, l'événement s'ouvre tout seul. Un événement réservé aux soutiens est cliquable et vous emmène sur Patreon. Un événement qui ne peut pas être construit vous donne **Couldn't set this event up**. Voir [[Special-Events]].
+**Des événements spéciaux inaccessibles.** Une carte d'événement n'est cliquable que tant qu'il est en cours, jouable et son contenu installé. Les cartes à venir et terminées ne sont volontairement pas cliquables et la pastille dessus dit laquelle des deux. **NEEDS {product}** ou **MISSING CONTENT** veut dire que l'événement tourne sur un circuit ou une classe que vous ne possédez pas, et une fois que vous les possédez, l'événement s'ouvre tout seul. Un événement réservé aux soutiens est cliquable et vous emmène sur Patreon. Un événement qui ne peut pas être construit vous donne **Couldn't set this event up**. Voir [Les événements spéciaux](FR-Special-Events).
 
 **Le bouton Open event d'un courrier d'invitation qui ne faisait rien.** C'était bien réel. Le bouton cherchait l'événement dans la liste chargée au démarrage, et cette liste était lue une fois, pendant que la copie fraîche était encore en cours de téléchargement — ratez cette course et le bouton restait mort pour toute la session, sans erreur nulle part. La liste est relue dès que le téléchargement arrive, et un événement toujours introuvable est inscrit dans le journal d'assistance avec ce qui était demandé. Notez aussi qu'un événement fraîchement téléchargé n'apparaît pas dans un AMS2 déjà lancé ; il est là après un redémarrage du jeu.
 
-**Un pack de skins installé qui refuse d'afficher INSTALLED.** La pastille ne parle pas du fichier que vous avez déposé, elle parle des peintures présentes dans votre jeu : elle compte combien des livrées du pack elle retrouve réellement. Relancez AMS2 d'abord, car le jeu ne lit les livrées qu'au démarrage, et ni la pastille ni le véritable aperçu n'apparaissent avant. Si cela refuse encore, c'est que les peintures de votre jeu ne portent pas les noms livrés par ce pack, ou qu'un second pack pour la même voiture a été installé après lui — avec deux packs pour une voiture, seul celui qui correspond au plus grand nombre de peintures obtient la pastille. Avoir 7-Zip installé ne concerne que le déballage de l'archive, et le cas du 7-Zip manquant le dit franchement : **Unpacking the file needs 7-Zip, and it was not found on this PC. Install it and drop the pack again.** Voir [[Skins]].
+**Un pack de skins installé qui refuse d'afficher INSTALLED.** La pastille ne parle pas du fichier que vous avez déposé, elle parle des peintures présentes dans votre jeu : elle compte combien des livrées du pack elle retrouve réellement. Relancez AMS2 d'abord, car le jeu ne lit les livrées qu'au démarrage, et ni la pastille ni le véritable aperçu n'apparaissent avant. Si cela refuse encore, c'est que les peintures de votre jeu ne portent pas les noms livrés par ce pack, ou qu'un second pack pour la même voiture a été installé après lui — avec deux packs pour une voiture, seul celui qui correspond au plus grand nombre de peintures obtient la pastille. Avoir 7-Zip installé ne concerne que le déballage de l'archive, et le cas du 7-Zip manquant le dit franchement : **Unpacking the file needs 7-Zip, and it was not found on this PC. Install it and drop the pack again.** Voir [**Skins**](FR-Skins).
 
 ## Des noms et des étiquettes qui semblent faux
 
 **Un courrier avec un nom de circuit interne.** Les courriers d'après-course, **Times** (l'onglet des temps) et le journal de course collaient autrefois le lieu et la variante l'un à l'autre — « Silverstone Silverstone_Intl_2019 ». Ils se rejoignent correctement désormais, et vous obtenez le nom lisible. Les entrées déjà écrites dans une ancienne carrière gardent l'ancien texte.
 
-**Une classe classée dans la mauvaise discipline.** La discipline est ce qui regroupe les séries en familles et les colore dans **Race** (l'onglet des courses) et **Tree** (l'onglet de l'arbre des catégories). Elle est déduite de la série là où cela fonctionne et déclarée explicitement là où la déduction était fausse, et un lot de séries qui retombaient par défaut sur les monoplaces — coupes de tourisme, échelons d'entrée, monotypes GT, prototypes — sont nommées explicitement maintenant. Le kartcross relève du rallycross, les Caterham de l'échelle d'entrée, et les deux correspondent partout. Si l'une atterrit encore dans la mauvaise famille, signalez le nom de la série. Voir [[Series-And-Eras]].
+**Une classe classée dans la mauvaise discipline.** La discipline est ce qui regroupe les séries en familles et les colore dans **Race** (l'onglet des courses) et **Tree** (l'onglet de l'arbre des catégories). Elle est déduite de la série là où cela fonctionne et déclarée explicitement là où la déduction était fausse, et un lot de séries qui retombaient par défaut sur les monoplaces — coupes de tourisme, échelons d'entrée, monotypes GT, prototypes — sont nommées explicitement maintenant. Le kartcross relève du rallycross, les Caterham de l'échelle d'entrée, et les deux correspondent partout. Si l'une atterrit encore dans la mauvaise famille, signalez le nom de la série. Voir [Séries et époques](FR-Series-And-Eras).
 
-**Des souvenirs qui vous donnaient plusieurs pères.** Corrigé. **Memories** (l'onglet des souvenirs) déduit la place de chaque époque dans votre arbre généalogique à partir de l'année de naissance de votre fiche de pilote, et deux époques tombées dans la même génération étaient toutes deux appelées votre père. Seule la décennie la plus récente d'une génération est désormais la ligne directe — père, grand-père, arrière-grand-père — et le reste de cette génération devient vos oncles et grands-oncles, si bien que l'arbre se lit comme une famille. Une autre année de naissance sur votre fiche déplace tout l'arbre, et c'est voulu, pas un défaut. Voir [[Memories]].
+**Des souvenirs qui vous donnaient plusieurs pères.** Corrigé. **Memories** (l'onglet des souvenirs) déduit la place de chaque époque dans votre arbre généalogique à partir de l'année de naissance de votre fiche de pilote, et deux époques tombées dans la même génération étaient toutes deux appelées votre père. Seule la décennie la plus récente d'une génération est désormais la ligne directe — père, grand-père, arrière-grand-père — et le reste de cette génération devient vos oncles et grands-oncles, si bien que l'arbre se lit comme une famille. Une autre année de naissance sur votre fiche déplace tout l'arbre, et c'est voulu, pas un défaut. Voir [**Memories**](FR-Memories).
 
 ## Volants, manettes et entrées
 
@@ -180,9 +180,9 @@ Trois faits rendent la solution évidente :
 - Appuyer sur **Play** écrit une copie fraîche à chaque fois. Une mise à jour d'AMS2 qui le supprime ne met rien en péril — le **Play** suivant le remet.
 - Lancer AMS2 directement depuis Steam, application fermée et ce fichier absent, vous donne votre jeu ordinaire, sans mod. C'est le test qui dit si le mod est impliqué ou non.
 
-Donc : fermez AMS2, puis ouvrez et fermez l'application une fois, puis démarrez AMS2 depuis Steam et vérifiez le volant. Si cela marche, relancez par **Play**. Si le fichier est toujours dans le dossier du jeu avec l'application fermée, supprimez-le à la main. Et si vous aviez déjà votre propre `dinput8.dll` venant d'un autre mod, le nôtre ne l'écrase jamais : le vôtre est mis de côté sous le même nom suivi de `.ztobak` et remis en place quand le nôtre repart — mais tant que le nôtre est là, c'est cet autre mod qui ne se charge pas. [[Updating-And-Uninstalling]] énumère tout ce que le mod écrit dans votre dossier de jeu et qui reprend chaque chose.
+Donc : fermez AMS2, puis ouvrez et fermez l'application une fois, puis démarrez AMS2 depuis Steam et vérifiez le volant. Si cela marche, relancez par **Play**. Si le fichier est toujours dans le dossier du jeu avec l'application fermée, supprimez-le à la main. Et si vous aviez déjà votre propre `dinput8.dll` venant d'un autre mod, le nôtre ne l'écrase jamais : le vôtre est mis de côté sous le même nom suivi de `.ztobak` et remis en place quand le nôtre repart — mais tant que le nôtre est là, c'est cet autre mod qui ne se charge pas. [Mise à jour et désinstallation](FR-Updating-And-Uninstalling) énumère tout ce que le mod écrit dans votre dossier de jeu et qui reprend chaque chose.
 
-**Votre volant n'est pas listé dans l'application.** C'est tout autre chose, et ce n'est pas un défaut. **Settings** → **Controller / wheel** montre ce que l'application peut voir, et un appareil se lit comme absent tant que vous n'y avez pas touché : *No device detected yet. Press a button on your controller or wheel with this window in front: the browser does not reveal a device until you do.* Appuyez sur quelque chose avec l'application au premier plan et il apparaît, avec le bouton ou l'axe que vous pressez affiché en direct sous la forme **Button** ou **Axis** suivi d'un numéro. Les affectations sont gardées par appareil : une installation avec un volant, une manette et un boîtier de boutons en tient donc trois séparées, et **Reset to defaults** ne défait que celle que vous regardez. La croix directionnelle d'un volant arrive sous forme d'axe et est acceptée comme telle. Voir [[Navigating-Without-A-Mouse]].
+**Votre volant n'est pas listé dans l'application.** C'est tout autre chose, et ce n'est pas un défaut. **Settings** → **Controller / wheel** montre ce que l'application peut voir, et un appareil se lit comme absent tant que vous n'y avez pas touché : *No device detected yet. Press a button on your controller or wheel with this window in front: the browser does not reveal a device until you do.* Appuyez sur quelque chose avec l'application au premier plan et il apparaît, avec le bouton ou l'axe que vous pressez affiché en direct sous la forme **Button** ou **Axis** suivi d'un numéro. Les affectations sont gardées par appareil : une installation avec un volant, une manette et un boîtier de boutons en tient donc trois séparées, et **Reset to defaults** ne défait que celle que vous regardez. La croix directionnelle d'un volant arrive sous forme d'axe et est acceptée comme telle. Voir [Naviguer sans souris](FR-Navigating-Without-A-Mouse).
 
 **Une dernière règle d'entrée, pour la préparation elle-même.** Tant que **Setting up your race…** est à l'écran, le jeu ne peut pas distinguer vos clics de ceux du mod, et un coup de volant atterrit dans le même menu. C'est ce que demande **Don't touch the mouse, keyboard or wheel until you see ALL SET on screen.**
 
@@ -210,24 +210,24 @@ Donc : fermez AMS2, puis ouvrez et fermez l'application une fois, puis démarrez
 
 ## Voir aussi
 
-- [[Reporting-A-Bug]]
-- [[Linking-With-AMS2]]
-- [[Requirements-And-Compatibility]]
-- [[Required-AMS2-Settings]]
-- [[Installing]]
-- [[Updating-And-Uninstalling]]
-- [[Reading-Your-Results]]
-- [[Rivals-And-Grids]]
-- [[Weather-And-Race-Format]]
-- [[The-Calibration-Race]]
-- [[Money]]
-- [[Special-Events]]
-- [[Skins]]
-- [[Memories]]
-- [[Navigating-Without-A-Mouse]]
-- [[VR-Troubleshooting]]
-- [[Known-Limitations]]
-- [[Glossary]]
+- [Signaler un bug](FR-Reporting-A-Bug)
+- [Se raccrocher à AMS2](FR-Linking-With-AMS2)
+- [Configuration requise et compatibilité](FR-Requirements-And-Compatibility)
+- [Réglages AMS2 obligatoires](FR-Required-AMS2-Settings)
+- [Installation](FR-Installing)
+- [Mise à jour et désinstallation](FR-Updating-And-Uninstalling)
+- [Lire vos résultats](FR-Reading-Your-Results)
+- [Rivaux et grilles](FR-Rivals-And-Grids)
+- [Météo et format de course](FR-Weather-And-Race-Format)
+- [La course de calibration](FR-The-Calibration-Race)
+- [L'argent](FR-Money)
+- [Les événements spéciaux](FR-Special-Events)
+- [**Skins**](FR-Skins)
+- [**Memories**](FR-Memories)
+- [Naviguer sans souris](FR-Navigating-Without-A-Mouse)
+- [Dépannage de la VR](FR-VR-Troubleshooting)
+- [Limites connues](FR-Known-Limitations)
+- [Glossaire](FR-Glossary)
 
 ---
 

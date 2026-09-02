@@ -38,7 +38,7 @@ Klick auf ein Team, um es aufzuklappen. Jedes seiner Autos zeigt den Fahrer, sei
 
 Über der Welt sitzt **IN PLAY**: die Cockpits, die dieses Fenster auf den Tisch gelegt hat, nach Serien gruppiert mit **TIER {n}** daneben, höchste Stufe zuerst. Außerhalb des Fensters gibt es keine, und der Block bleibt nicht leer, sondern sagt warum: **No seats in play — the window opens later in the year.** Es ist nichts kaputt; es ist nur nicht die Zeit dafür.
 
-Nicht jedes freie Cockpit der Welt landet in dieser Liste. Historische Serien, die du als [[Memories]] fährst statt ihnen beizutreten, öffnen nie ein Fenster. Ebenso wenig Serien, deren Autos oder Strecken du nicht installiert hast, und Kategorien weit unter dem Niveau, das du erreicht hast. Durchsehen kannst du sie alle trotzdem, weiter unten.
+Nicht jedes freie Cockpit der Welt landet in dieser Liste. Historische Serien, die du als [Memories](DE-Memories) fährst statt ihnen beizutreten, öffnen nie ein Fenster. Ebenso wenig Serien, deren Autos oder Strecken du nicht installiert hast, und Kategorien weit unter dem Niveau, das du erreicht hast. Durchsehen kannst du sie alle trotzdem, weiter unten.
 
 Jede Cockpitzeile zeigt das Team, dann den Fahrer, der es aktuell hält, mit **until {year}**, dann einen Status-Chip:
 
@@ -164,7 +164,7 @@ Eine Unterschrift setzt einen echten Fahrer in ein anderes Auto, und AMS2 liest 
 - **„Ein Team hat nach mir gefragt, und dann ging das Cockpit an jemand anderen“** – **THEY ASKED ABOUT YOU** ist eine Einladung, keine Bewerbung. Ein Cockpit, auf das du dich nie beworben hast, wird für dich gar nicht bewertet.
 - **„Der Reiter THE PADDOCK sieht leer aus“** – steht dort **No seats in play — the window opens later in the year**, ist es die Phase **SEASON** und noch nichts im Spiel. **No seats in play right now.** heißt, dass das Fenster offen ist, dieses Jahr aber nichts in deiner Nähe frei geworden ist. So oder so lässt sich die Welt darunter weiterhin durchsehen.
 - **„Das Cockpit meines eigenen Teams steht in der Liste und hat kein Apply“** – das ist deine Verlängerung. In der letzten Saison deines Vertrags geht dein Cockpit wie jedes andere durch das Fenster, und die Entscheidungswoche misst es an deinem **AGREED OBJECTIVE** statt an einer Auswahlliste.
-- **„Eine Serie, die ich will, taucht im Fenster gar nicht auf“** – historische Serien öffnen nie eines; die fährst du als [[Memories]]. Ebenso wenig Serien, deren Autos oder Strecken du nicht installiert hast, und Kategorien weit unter deinem Stand. Siehe [[DLC-And-Missing-Content]].
+- **„Eine Serie, die ich will, taucht im Fenster gar nicht auf“** – historische Serien öffnen nie eines; die fährst du als [Memories](DE-Memories). Ebenso wenig Serien, deren Autos oder Strecken du nicht installiert hast, und Kategorien weit unter deinem Stand. Siehe [DLC und fehlende Inhalte](DE-DLC-And-Missing-Content).
 - **„Meine Vertragskarte zeigt ein Ziel, aber kein ON TARGET oder AT RISK“** – für diese Serie gibt es dieses Jahr noch keine Meisterschaftstabelle. Fahr einen Lauf, und das Urteil erscheint.
 - **„Auf meinem Vertrag gibt es keine TEAMMATE-Zeile“** – dein Team setzt in dieser Serie ein einziges Auto ein. Außerhalb der großen Kategorien ist das normal.
 - **„Ich habe unterschrieben, und auf der Strecke sind die alten Fahrer“** – starte AMS2 neu. Es liest die Startfelder nur beim Start.
@@ -172,18 +172,18 @@ Eine Unterschrift setzt einen echten Fahrer in ein anderes Auto, und AMS2 liest 
 
 ## Siehe auch
 
-- [[The-Driver-Market]]
-- [[Market]]
-- [[Offers]]
-- [[Contracts]]
-- [[Negotiating]]
-- [[Season-Rollover]]
-- [[The-Clock-And-The-Calendar]]
-- [[The-Ladder-And-Series-Access]]
-- [[Superlicenses]]
-- [[The-Living-World]]
-- [[Profile]]
-- [[Glossary]]
+- [Der Fahrermarkt](DE-The-Driver-Market)
+- [Der Market-Bildschirm](DE-Market)
+- [Angebote](DE-Offers)
+- [Verträge](DE-Contracts)
+- [Verhandeln](DE-Negotiating)
+- [Der Jahreswechsel](DE-Season-Rollover)
+- [Die Uhr und der Kalender](DE-The-Clock-And-The-Calendar)
+- [Die Leiter und der Zugang zu den Serien](DE-The-Ladder-And-Series-Access)
+- [Superlizenzen](DE-Superlicenses)
+- [Die lebende Welt](DE-The-Living-World)
+- [Profile](DE-Profile)
+- [Glossar](DE-Glossary)
 
 ---
 

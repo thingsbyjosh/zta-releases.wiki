@@ -39,7 +39,7 @@ Elle demande deux clics, exprès. Le premier écran vous dit ce que le saut coû
 
 La première ligne est toujours **You'll land on {{weekday}}, {{date}} {{year}}.** En dessous, quand cela s'applique :
 
-- **That crosses into a new season.** Le changement d'année et tout ce qu'il règle se produisent à l'intérieur de ce saut. Voir [[Season-Rollover]].
+- **That crosses into a new season.** Le changement d'année et tout ce qu'il règle se produisent à l'intérieur de ce saut. Voir [Le changement de saison](FR-Season-Rollover).
 - **You will jump over the decision week of {{date}}, when the seats up for grabs are settled. It gets decided without you.** La semaine se déroule quand même à la date prévue ; vous en lisez simplement le résultat à votre arrivée.
 - **Races you'll miss**, un bloc rouge listant chaque manche que vous sauteriez, groupée par classe, avec sa série, son circuit et sa date.
 
@@ -57,7 +57,7 @@ Ce qui se passe en coulisses, c'est que la manche se dispute sans vous. Les pilo
 
 Le reste dépend de la présence ou non d'un contrat derrière ce baquet. Une manche pour laquelle vous êtes sous contrat fait aussi baisser votre Rating et compte contre votre saison auprès de l'équipe ; à force d'en accumuler, le contrat se rompt de lui-même, ce qui coûte en plus des points de réputation et une indemnité de rupture. Une manche que vous aviez engagée sur vos propres deniers ne vous coûte que le classement, rien d'autre.
 
-Un mot de cet avertissement mérite d'être corrigé, car il s'agit de la même confusion que celle du coin supérieur droit de l'app. Le nombre qu'une absence fait bouger, course après course, est votre **Rating**, celui à quatre chiffres. Le coin de l'app affiche ce nombre à quatre chiffres sous l'étiquette **REP**, et cette étiquette est fausse : c'est votre Rating, pas vos points de réputation. Elle sera corrigée. Vos points de réputation sont le petit nombre affiché dans **Market** (l'onglet du marché des pilotes) sous **REPUTATION**, et la seule chose ici qui y touche est la rupture d'un contrat. [[Glossary]] détaille la distinction.
+Un mot de cet avertissement mérite d'être corrigé, car il s'agit de la même confusion que celle du coin supérieur droit de l'app. Le nombre qu'une absence fait bouger, course après course, est votre **Rating**, celui à quatre chiffres. Le coin de l'app affiche ce nombre à quatre chiffres sous l'étiquette **REP**, et cette étiquette est fausse : c'est votre Rating, pas vos points de réputation. Elle sera corrigée. Vos points de réputation sont le petit nombre affiché dans **Market** (l'onglet du marché des pilotes) sous **REPUTATION**, et la seule chose ici qui y touche est la rupture d'un contrat. [Glossaire](FR-Glossary) détaille la distinction.
 
 ## Une course par jour, et ce que « jour » veut dire
 
@@ -78,7 +78,7 @@ Vous voyez tout cela de trois façons. Les manches en conflit portent la pastill
 
 Une fois que vous avez couru, les autres manches du jour situées sur d'autres circuits passent en **Elsewhere** pour le reste de la journée. Elles ne reviennent pas : faites avancer l'horloge et elles sont simplement derrière vous. Une deuxième manche sur le **même** circuit reste accessible si son heure de départ laisse la place après celle que vous venez de disputer.
 
-Les manches historiques échappent à tout cela. Elles portent **Free time · no clock** : elles ne déplacent pas la date, n'entrent jamais en conflit avec quoi que ce soit et rien n'entre en conflit avec elles, si bien qu'une manche d'époque peut tomber le même week-end qu'une manche réelle sans rien vous coûter. Voir [[Memories]].
+Les manches historiques échappent à tout cela. Elles portent **Free time · no clock** : elles ne déplacent pas la date, n'entrent jamais en conflit avec quoi que ce soit et rien n'entre en conflit avec elles, si bien qu'une manche d'époque peut tomber le même week-end qu'une manche réelle sans rien vous coûter. Voir [**Memories**](FR-Memories).
 
 ## Les contrats et votre calendrier
 
@@ -108,13 +108,13 @@ Votre première saison déroule son propre cycle comprimé en amont. La fenêtre
 
 **NEXT AVAILABLE** traite le premier jour d'une **decision week** comme une destination à part entière : si elle tombe avant la prochaine course accessible, c'est là que le saut s'arrête. Sans baquet, c'est la seule date de l'année où il vaut la peine d'être présent, et c'est ce qui empêche le saut de la survoler jusqu'en janvier.
 
-Les offres vieillissent pendant que l'horloge avance, et un saut les fait toutes vieillir d'un coup. Une carte d'offre indique **Expires in {{n}} wk** et son courrier annonce **{{n}} weeks to reply** ; passé ce délai, elle devient **Offer expired**, avec le motif explicité — *The time to reply ran out, so this seat is no longer yours to take*, ou *This offer belongs to a transfer window that has already closed*. Sauter quatre mois en avant pour rejoindre une course, c'est aussi sauter par-dessus toutes les offres ouvertes sur votre bureau. Voir [[The-Driver-Market]] et [[Paddock]].
+Les offres vieillissent pendant que l'horloge avance, et un saut les fait toutes vieillir d'un coup. Une carte d'offre indique **Expires in {{n}} wk** et son courrier annonce **{{n}} weeks to reply** ; passé ce délai, elle devient **Offer expired**, avec le motif explicité — *The time to reply ran out, so this seat is no longer yours to take*, ou *This offer belongs to a transfer window that has already closed*. Sauter quatre mois en avant pour rejoindre une course, c'est aussi sauter par-dessus toutes les offres ouvertes sur votre bureau. Voir [Le marché des pilotes](FR-The-Driver-Market) et [**Paddock**](FR-Paddock).
 
-Franchir le 31 décembre déclenche toujours le changement de saison, immédiatement, une fois par année traversée. Il n'existe aucun moyen d'avancer au-delà pour le régler plus tard. Voir [[Season-Rollover]].
+Franchir le 31 décembre déclenche toujours le changement de saison, immédiatement, une fois par année traversée. Il n'existe aucun moyen d'avancer au-delà pour le régler plus tard. Voir [Le changement de saison](FR-Season-Rollover).
 
 ## Les événements spéciaux tournent sur une autre horloge
 
-L'horloge de carrière vous appartient. Les **Special events**, eux, tournent sur le temps réel fourni par nos serveurs, d'où leurs cartes décomptées en jours réels — **STARTS IN {{count}} DAYS**, **LIVE · {{count}} DAYS**, **FINISHED** — et d'où le fait qu'avancer votre carrière de six mois n'en ouvre ni n'en ferme aucun. Comme la fenêtre vient du serveur et non de votre machine, une horloge PC mal réglée n'ouvre pas un événement en avance et ne le referme pas en retard, et le décompte continue de tourner correctement pendant que vous jouez hors ligne. Voir [[Special-Events]].
+L'horloge de carrière vous appartient. Les **Special events**, eux, tournent sur le temps réel fourni par nos serveurs, d'où leurs cartes décomptées en jours réels — **STARTS IN {{count}} DAYS**, **LIVE · {{count}} DAYS**, **FINISHED** — et d'où le fait qu'avancer votre carrière de six mois n'en ouvre ni n'en ferme aucun. Comme la fenêtre vient du serveur et non de votre machine, une horloge PC mal réglée n'ouvre pas un événement en avance et ne le referme pas en retard, et le décompte continue de tourner correctement pendant que vous jouez hors ligne. Voir [Les événements spéciaux](FR-Special-Events).
 
 ## Si quelque chose cloche
 
@@ -135,16 +135,16 @@ L'horloge de carrière vous appartient. Les **Special events**, eux, tournent su
 
 ## Voir aussi
 
-- [[Race]]
-- [[Hub]]
-- [[Contracts]]
-- [[The-Driver-Market]]
-- [[Paddock]]
-- [[Season-Rollover]]
-- [[Championships]]
-- [[Memories]]
-- [[Special-Events]]
-- [[Glossary]]
+- [Race](FR-Race)
+- [Le Hub](FR-Hub)
+- [Contrats](FR-Contracts)
+- [Le marché des pilotes](FR-The-Driver-Market)
+- [**Paddock**](FR-Paddock)
+- [Le changement de saison](FR-Season-Rollover)
+- [Championships](FR-Championships)
+- [**Memories**](FR-Memories)
+- [Les événements spéciaux](FR-Special-Events)
+- [Glossaire](FR-Glossary)
 
 ---
 

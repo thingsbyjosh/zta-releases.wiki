@@ -8,7 +8,7 @@ Une nouvelle carrière démarre avec 20 000. Une carrière créée en mode **San
 
 La barre du haut le porte sur tous les écrans, sous forme de pastille : **₡ 20,000**. Elle se rafraîchit d'elle-même quelques secondes après chaque prélèvement, et immédiatement après chaque bouton pressé : une voiture que vous venez d'acheter ou une carte que vous venez de signer y apparaît donc sans quitter l'écran.
 
-À droite de la pastille, après les boutons de fenêtre, se trouve votre nom, avec l'étiquette **REP** et un nombre à quatre chiffres en dessous. **Ce nombre n'est pas de l'argent, et ce ne sont pas non plus vos points de réputation : c'est votre Rating.** L'étiquette est mal placée et sera corrigée. Vos points de réputation, eux, sont le petit nombre affiché dans **Paddock** (l'onglet du paddock) → **OPPORTUNITIES** (les offres, son premier sous-onglet), sous **REPUTATION**. [[Glossary]] fait proprement le partage entre les deux.
+À droite de la pastille, après les boutons de fenêtre, se trouve votre nom, avec l'étiquette **REP** et un nombre à quatre chiffres en dessous. **Ce nombre n'est pas de l'argent, et ce ne sont pas non plus vos points de réputation : c'est votre Rating.** L'étiquette est mal placée et sera corrigée. Vos points de réputation, eux, sont le petit nombre affiché dans **Paddock** (l'onglet du paddock) → **OPPORTUNITIES** (les offres, son premier sous-onglet), sous **REPUTATION**. [Glossaire](FR-Glossary) fait proprement le partage entre les deux.
 
 | Où | Ce qui est affiché |
 |---|---|
@@ -62,11 +62,11 @@ Quelques détails à connaître avant qu'ils ne vous surprennent :
 - **Season entry** apparaît à votre première course d'une série dans une année donnée, et plus ensuite cette année-là : la manche d'ouverture d'une saison coûte donc plus cher que le reste.
 - **Tyres**, **Fuel** et **Fluids** varient avec la longueur de la course. Une manche de quarante tours coûte plus cher à disputer qu'une manche de dix-huit tours dans la même voiture.
 - **Tyres** et **Fuel** sont ensuite chiffrés d'après ce que la course a réellement pris à la voiture. Ménagez-les et la facture baisse ; maltraitez-les et elle monte. **Fluids** et **Insurance** ne bougent pas. Rien de tout cela ne vaut pour une location, qui est tout compris à prix fixe.
-- **Travel**, c'est le trajet entre le dernier circuit couru et celui-ci. À l'intérieur d'un même pays, c'est peu ; un autre pays du même continent coûte davantage ; changer de continent coûte le plus. Le premier trajet d'une carrière part de la nationalité inscrite sur votre fiche de pilote. Les circuits fictifs sont facturés comme le lieu réel qu'ils représentent : une course sur Azure Circuit est donc un voyage à Monaco — voir [[Fictional-Tracks]].
+- **Travel**, c'est le trajet entre le dernier circuit couru et celui-ci. À l'intérieur d'un même pays, c'est peu ; un autre pays du même continent coûte davantage ; changer de continent coûte le plus. Le premier trajet d'une carrière part de la nationalité inscrite sur votre fiche de pilote. Les circuits fictifs sont facturés comme le lieu réel qu'ils représentent : une course sur Azure Circuit est donc un voyage à Monaco — voir [Les circuits fictifs](FR-Fictional-Tracks).
 - **Coverage** ne peut jamais dépasser les frais d'engagement et de voiture réellement facturés : elle rembourse une facture et ne devient jamais un revenu par-dessus.
 - La remise d'une carte de sponsor ne réduit qu'une ligne réellement facturée. Un baquet d'usine ne se voit facturer aucun frais de voiture : une remise sur les pneus ou le carburant n'y trouve donc rien. Une location est facturée sur l'unique ligne **Car rental (all-in)**, que seule une **Rental discount** touche.
 
-Changer de voiture ou de livrée en cours de saison coûte en plus : l'écran d'avant-course chiffre le montant et avertit — *Switching colours mid-season costs −Cr N, settled after the race, and your image with sponsors takes the hit.* Entre deux saisons, le changement est gratuit. Rompre un contrat coûte une indemnité en plus de la réputation, et **Paddock** imprime le prix sur votre baquet avant que vous ne touchiez à quoi que ce soit — **Walking out costs ₡ N**. [[Contracts]] traite les deux cas.
+Changer de voiture ou de livrée en cours de saison coûte en plus : l'écran d'avant-course chiffre le montant et avertit — *Switching colours mid-season costs −Cr N, settled after the race, and your image with sponsors takes the hit.* Entre deux saisons, le changement est gratuit. Rompre un contrat coûte une indemnité en plus de la réputation, et **Paddock** imprime le prix sur votre baquet avant que vous ne touchiez à quoi que ce soit — **Walking out costs ₡ N**. [Contrats](FR-Contracts) traite les deux cas.
 
 ## Les dégâts, la franchise et la prime
 
@@ -74,7 +74,7 @@ Les dégâts atteignent votre compte deux fois, à deux endroits différents, et
 
 La ligne **Deductible** de **Results** est celle de la course. C'est votre franchise sur la facture de réparation de ce week-end, et elle suit ce que la voiture a réellement encaissé : finissez une course propre et elle est nulle ou presque, et plus la voiture a été touchée, plus elle grossit. Ce que la voiture prend est mesuré depuis le jeu lui-même, organe par organe, et c'est l'organe le plus atteint qui fixe le montant.
 
-La franchise reste toujours en partie à votre charge. Le panneau **Includes** d'une offre comporte une ligne **Damage** qui indique **Covered by the team** ou **You pay** ; et même quand elle dit couvert, une ligne **Deductible** apparaît quand même dans **Results** — bien plus faible que celle d'un pilote indépendant, mais jamais nulle s'il y a eu des dégâts. Cette ligne-là gouverne la facture de réparation ; la franchise est autre chose, et aucun contrat ne la supprime entièrement. La seule chose qui la réduise encore, c'est l'exigence sur la responsabilité en cas de dégâts, à la table de négociation, qui divise par deux ce que vous payez après un choc. Voir [[Negotiating]].
+La franchise reste toujours en partie à votre charge. Le panneau **Includes** d'une offre comporte une ligne **Damage** qui indique **Covered by the team** ou **You pay** ; et même quand elle dit couvert, une ligne **Deductible** apparaît quand même dans **Results** — bien plus faible que celle d'un pilote indépendant, mais jamais nulle s'il y a eu des dégâts. Cette ligne-là gouverne la facture de réparation ; la franchise est autre chose, et aucun contrat ne la supprime entièrement. La seule chose qui la réduise encore, c'est l'exigence sur la responsabilité en cas de dégâts, à la table de négociation, qui divise par deux ce que vous payez après un choc. Voir [Négocier](FR-Negotiating).
 
 Recommencer une course efface l'ardoise. Les dégâts d'une tentative que vous avez abandonnée ne sont pas repris dans le règlement de celle que vous terminez : un accident, un redémarrage et une seconde course propre ne vous coûtent donc rien en réparations.
 
@@ -92,7 +92,7 @@ Un achat passe toujours par une confirmation. **Buy this car?** nomme la voiture
 
 **Vous ne pouvez pas vendre une voiture.** **Garage** marque tout ce que vous possédez **◆ Collectible** et ne propose nulle part d'action de vente. L'argent qui entre dans une voiture reste dans la voiture. Prévoyez vos achats en conséquence, surtout les gros : une voiture très chère s'achète autant pour la collection que pour la course, et elle ne vous remboursera pas son propre prix.
 
-Ce que vous pouvez vendre, ce sont les cartes de sponsors. **Sponsors** (l'onglet des cartes de sponsors) affiche **Sell for** sur chaque carte, et la note de l'écran donne le taux : *sell at 40% of price paid*. C'est le seul actif liquide de la carrière, et le fonds de secours de dernier recours. Donner une carte à une équipe pendant une négociation la détruit pour rien : vendez plutôt que d'offrir si ce qu'il vous faut, c'est de l'argent. Voir [[Sponsor-Cards]].
+Ce que vous pouvez vendre, ce sont les cartes de sponsors. **Sponsors** (l'onglet des cartes de sponsors) affiche **Sell for** sur chaque carte, et la note de l'écran donne le taux : *sell at 40% of price paid*. C'est le seul actif liquide de la carrière, et le fonds de secours de dernier recours. Donner une carte à une équipe pendant une négociation la détruit pour rien : vendez plutôt que d'offrir si ce qu'il vous faut, c'est de l'argent. Voir [Les cartes de sponsors](FR-Sponsor-Cards).
 
 Les voitures d'époque sont l'exception à toute cette économie. La première fois que vous ouvrez **Memories** (l'onglet des souvenirs), on vous en offre une — *Your first period car: a 1967 F1. It is yours, no charge* — et chaque époque suivante s'ouvre en achetant sa voiture une fois, au prix affiché sur le rail, des événements tournants mettant ces voitures en promotion.
 
@@ -114,13 +114,13 @@ Deux choses surprennent régulièrement.
 
 La bourse est réduite dans la même proportion que la longueur de course choisie. L'en-tête se met à jour quand vous déplacez le sélecteur — **50% · winner** — et la note sous les boutons le dit clairement : *Shorter duration → proportionally smaller reward*. La location, elle, ne diminue pas avec. Une location est une part de la valeur de la voiture et coûte la même chose que vous fassiez la distance entière ou un quart, si bien qu'une course raccourcie dans une voiture chère peut facilement coûter plus que la bourse réduite ne rapporte.
 
-Même sur la distance entière, le compte n'y est pas toujours. Les événements ouvrent toute la liste des voitures à l'achat et à la location, y compris des machines bien au-dessus de la bourse : comparez donc **estimated total race cost**, sous les boutons, au **PRIZE** de l'en-tête avant de vous engager — ce chiffre est le coût du fait de disputer la course, ajoutez-y donc le prix affiché sur le bouton **Buy** si vous achetez. La plupart des événements portent une pastille **BUY & RENT −N% THIS EVENT**, et cette remise est déjà appliquée aux prix que vous voyez. Si vous possédez déjà quelque chose de convenable, y aller avec votre propre voiture est presque toujours la façon rentable. Voir [[Special-Events]].
+Même sur la distance entière, le compte n'y est pas toujours. Les événements ouvrent toute la liste des voitures à l'achat et à la location, y compris des machines bien au-dessus de la bourse : comparez donc **estimated total race cost**, sous les boutons, au **PRIZE** de l'en-tête avant de vous engager — ce chiffre est le coût du fait de disputer la course, ajoutez-y donc le prix affiché sur le bouton **Buy** si vous achetez. La plupart des événements portent une pastille **BUY & RENT −N% THIS EVENT**, et cette remise est déjà appliquée aux prix que vous voyez. Si vous possédez déjà quelque chose de convenable, y aller avec votre propre voiture est presque toujours la façon rentable. Voir [Les événements spéciaux](FR-Special-Events).
 
 ## Quand l'argent vient à manquer
 
 Être fauché ne met pas fin à une carrière. Chaque endroit où vous choisissez de dépenser refuse au lieu de vous laisser dépenser plus que vous n'avez.
 
-Avant une course que vous ne pouvez pas payer, le bouton de lancement devient **Need · Cr N**, avec le chiffre exact, et ne fait rien quand on appuie dessus. La boutique de sponsoring marque les cartes **No funds**. La prime d'assurance de la saison est passée plutôt que prélevée. Une offre dont vous ne pouvez pas couvrir le droit d'entrée refuse d'être signée, avec **You can't cover this seat's buy-in**. Et le test de superlicence ne prend ses frais que si vous le réussissez : perdre ne coûte rien, et gagner sans le sou laisse simplement la licence fermée sans rien prélever, de sorte que vous pouvez revenir avec l'argent et la gagner à nouveau. Voir [[Superlicenses]].
+Avant une course que vous ne pouvez pas payer, le bouton de lancement devient **Need · Cr N**, avec le chiffre exact, et ne fait rien quand on appuie dessus. La boutique de sponsoring marque les cartes **No funds**. La prime d'assurance de la saison est passée plutôt que prélevée. Une offre dont vous ne pouvez pas couvrir le droit d'entrée refuse d'être signée, avec **You can't cover this seat's buy-in**. Et le test de superlicence ne prend ses frais que si vous le réussissez : perdre ne coûte rien, et gagner sans le sou laisse simplement la licence fermée sans rien prélever, de sorte que vous pouvez revenir avec l'argent et la gagner à nouveau. Voir [Superlicences](FR-Superlicenses).
 
 Vous êtes aussi prévenu. Quand une course à laquelle vous êtes attendu approche et que son coût minimal dépasse ce que vous détenez, votre manager vous écrit : **Money check before {track}**, en nommant le coût et votre solde.
 
@@ -131,7 +131,7 @@ Pour remonter la pente :
 - Descendre d'une catégorie. Les frais d'engagement et les locations des séries d'entrée ne sont qu'une petite fraction de ce que facturent les classes rapides, et le panneau d'avant-course montre le chiffre avant que vous ne vous engagiez.
 - Louer plutôt qu'acheter. Une location coûte une fraction d'un achat et vous met sur la grille ce week-end.
 - Vendre une carte de sponsor. **Sell for** rend 40 % de ce que vous y avez mis, tout de suite.
-- Prendre un contrat qui couvre le baquet. Sur un baquet couvert ou d'usine, le panneau d'avant-course affiche un salaire au lieu d'une facture : on vous paie pour venir au lieu de vous facturer. **Garage** liste exactement ce que couvre votre accord actuel — **seat**, **consumables**, **repairs**, **travel** — face à ce que vous payez. Voir [[Contracts]].
+- Prendre un contrat qui couvre le baquet. Sur un baquet couvert ou d'usine, le panneau d'avant-course affiche un salaire au lieu d'une facture : on vous paie pour venir au lieu de vous facturer. **Garage** liste exactement ce que couvre votre accord actuel — **seat**, **consumables**, **repairs**, **travel** — face à ce que vous payez. Voir [Contrats](FR-Contracts).
 - Courir les gratuites. Un essai ne coûte rien et l'équipe fournit la voiture.
 
 ## Si quelque chose cloche
@@ -149,20 +149,20 @@ Pour remonter la pente :
 
 ## Voir aussi
 
-- [[Pre-Race]]
-- [[Reading-Your-Results]]
-- [[Contracts]]
-- [[Negotiating]]
-- [[Sponsor-Cards]]
-- [[Card-Shop]]
-- [[Garage]]
-- [[Memories]]
-- [[Special-Events]]
-- [[Season-Rollover]]
-- [[Superlicenses]]
-- [[Series-And-Eras]]
-- [[Fictional-Tracks]]
-- [[Glossary]]
+- [L'écran de préparation de course](FR-Pre-Race)
+- [Lire vos résultats](FR-Reading-Your-Results)
+- [Contrats](FR-Contracts)
+- [Négocier](FR-Negotiating)
+- [Les cartes de sponsors](FR-Sponsor-Cards)
+- [La boutique de sponsors](FR-Card-Shop)
+- [**Garage**](FR-Garage)
+- [**Memories**](FR-Memories)
+- [Les événements spéciaux](FR-Special-Events)
+- [Le changement de saison](FR-Season-Rollover)
+- [Superlicences](FR-Superlicenses)
+- [Séries et époques](FR-Series-And-Eras)
+- [Les circuits fictifs](FR-Fictional-Tracks)
+- [Glossaire](FR-Glossary)
 
 ---
 

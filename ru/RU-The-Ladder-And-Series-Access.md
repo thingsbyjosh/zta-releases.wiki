@@ -87,16 +87,16 @@
 
 ## Смотри также
 
-- [[Glossary]]
-- [[Tree]]
-- [[Superlicenses]]
-- [[The-Driver-Market]]
-- [[Contracts]]
-- [[Championships]]
-- [[Memories]]
-- [[Series-And-Eras]]
-- [[DLC-And-Missing-Content]]
-- [[The-Clock-And-The-Calendar]]
+- [Словарь терминов](RU-Glossary)
+- [Дерево](RU-Tree)
+- [Суперлицензии](RU-Superlicenses)
+- [Рынок пилотов](RU-The-Driver-Market)
+- [Контракты](RU-Contracts)
+- [Чемпионаты](RU-Championships)
+- [Вкладка **Memories**](RU-Memories)
+- [Серии и эпохи](RU-Series-And-Eras)
+- [DLC и недостающий контент](RU-DLC-And-Missing-Content)
+- [Часы и календарь](RU-The-Clock-And-The-Calendar)
 
 ---
 

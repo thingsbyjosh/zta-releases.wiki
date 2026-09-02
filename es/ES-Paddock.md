@@ -38,7 +38,7 @@ Pulsa un equipo para desplegarlo. Cada uno de sus coches muestra el piloto, su e
 
 Sobre el mundo está **EN JUEGO**: los asientos que esta ventana ha puesto sobre la mesa, agrupados por serie con **NIVEL {n}** al lado y el nivel más alto primero. Fuera de la ventana no hay ninguno, y el bloque explica por qué en lugar de quedarse en blanco: **No hay asientos en juego: la ventana abre más adelante en el año.** No hay nada roto; no es el momento.
 
-No todos los asientos libres del mundo llegan a esta lista. Las series de época, esas que corres como [[Memories]] en vez de unirte a ellas, nunca abren ventana. Tampoco las series cuyos coches o circuitos no tienes instalados, ni las categorías muy por debajo del nivel al que has llegado. Todas siguen ahí abajo para consultarlas.
+No todos los asientos libres del mundo llegan a esta lista. Las series de época, esas que corres como [Recuerdos](ES-Memories) en vez de unirte a ellas, nunca abren ventana. Tampoco las series cuyos coches o circuitos no tienes instalados, ni las categorías muy por debajo del nivel al que has llegado. Todas siguen ahí abajo para consultarlas.
 
 Cada fila de asiento muestra el equipo, después el piloto que lo ocupa ahora con **hasta {año}**, y después un distintivo de estado:
 
@@ -164,7 +164,7 @@ Firmar saca a un piloto real de un coche real, y AMS2 solo lee las parrillas al 
 - **«Un equipo preguntó por mí y luego el asiento fue para otro»** - **HAN PREGUNTADO POR TI** es una invitación, no una postulación. Un asiento al que nunca te postulaste no se juzga contigo dentro.
 - **«La pestaña EL PADDOCK parece vacía»** - si dice **No hay asientos en juego: la ventana abre más adelante en el año**, es la fase de **TEMPORADA** y todavía no hay nada en juego. **No hay asientos en juego ahora mismo.** significa que la ventana está abierta pero este año no ha soltado nada cerca de ti. En cualquier caso, el mundo de abajo sigue ahí para consultarlo.
 - **«El asiento de mi propio equipo está en la lista y no tiene Postularse»** - esa es tu renovación. En la última temporada de tu contrato, tu asiento pasa por la ventana como cualquier otro, y la semana de decisión lo juzga por tu **OBJETIVO ACORDADO** en vez de por una lista de candidatos.
-- **«Una serie que quiero no está en la ventana»** - las series de época no abren ninguna; esas se corren como [[Memories]]. Tampoco las series cuyos coches o circuitos no tienes instalados, ni las categorías muy por debajo de donde has llegado. Véase [[DLC-And-Missing-Content]].
+- **«Una serie que quiero no está en la ventana»** - las series de época no abren ninguna; esas se corren como [Recuerdos](ES-Memories). Tampoco las series cuyos coches o circuitos no tienes instalados, ni las categorías muy por debajo de donde has llegado. Véase [DLC y contenido que falta](ES-DLC-And-Missing-Content).
 - **«Mi carta de contrato muestra un objetivo pero ningún EN OBJETIVO ni EN RIESGO»** - todavía no hay tabla de campeonato de esa serie este año. Corre una ronda y aparece el veredicto.
 - **«En mi contrato no hay fila de COMPAÑERO»** - tu equipo lleva un solo coche en esa serie. Fuera de las categorías grandes es lo normal.
 - **«He firmado y los pilotos en pista son los de antes»** - reinicia AMS2. Solo lee las parrillas al arrancar.
@@ -172,18 +172,18 @@ Firmar saca a un piloto real de un coche real, y AMS2 solo lee las parrillas al 
 
 ## Véase también
 
-- [[The-Driver-Market]]
-- [[Market]]
-- [[Offers]]
-- [[Contracts]]
-- [[Negotiating]]
-- [[Season-Rollover]]
-- [[The-Clock-And-The-Calendar]]
-- [[The-Ladder-And-Series-Access]]
-- [[Superlicenses]]
-- [[The-Living-World]]
-- [[Profile]]
-- [[Glossary]]
+- [El mercado de pilotos](ES-The-Driver-Market)
+- [La pantalla de Mercado](ES-Market)
+- [Ofertas](ES-Offers)
+- [Contratos](ES-Contracts)
+- [Negociar](ES-Negotiating)
+- [Fin de temporada](ES-Season-Rollover)
+- [El reloj y el calendario](ES-The-Clock-And-The-Calendar)
+- [La escalera y el acceso a las series](ES-The-Ladder-And-Series-Access)
+- [Superlicencias](ES-Superlicenses)
+- [El mundo vivo](ES-The-Living-World)
+- [Perfil](ES-Profile)
+- [Glosario](ES-Glossary)
 
 ---
 

@@ -66,15 +66,15 @@
 
 ## См. также
 
-- [[Creating-Your-Driver]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Pre-Race]]
-- [[Reading-Your-Results]]
-- [[Settings]]
-- [[Required-AMS2-Settings]]
-- [[Glossary]]
-- [[Troubleshooting]]
+- [Создание пилота](RU-Creating-Your-Driver)
+- [Первая гонка от начала до конца](RU-Your-First-Race-Start-To-Finish)
+- [Сложность и адаптивный ИИ](RU-Difficulty-And-Adaptive-AI)
+- [Предгоночный экран](RU-Pre-Race)
+- [Как читать итоги гонки](RU-Reading-Your-Results)
+- [Вкладка **Settings**](RU-Settings)
+- [Обязательные настройки AMS2](RU-Required-AMS2-Settings)
+- [Словарь терминов](RU-Glossary)
+- [Решение проблем](RU-Troubleshooting)
 
 ---
 

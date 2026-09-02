@@ -129,13 +129,13 @@
 
 ## 함께 보기
 
-- [[Card-Shop]]
-- [[Sponsor-Cards]]
-- [[Money]]
-- [[Reading-Your-Results]]
-- [[Negotiating]]
-- [[Glossary]]
-- [[The-Ladder-And-Series-Access]]
+- [스폰서십 상점](KO-Card-Shop)
+- [스폰서 카드](KO-Sponsor-Cards)
+- [돈](KO-Money)
+- [결과 화면 읽는 법](KO-Reading-Your-Results)
+- [협상](KO-Negotiating)
+- [용어집](KO-Glossary)
+- [사다리와 시리즈 출전 조건](KO-The-Ladder-And-Series-Access)
 
 ---
 

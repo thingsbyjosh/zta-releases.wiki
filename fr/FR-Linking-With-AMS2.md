@@ -83,14 +83,14 @@ Fermer l'application alors que le jeu est ouvert demande **Close AMS2 too?**, av
 
 ## Voir aussi
 
-- [[Installing]]
-- [[Requirements-And-Compatibility]]
-- [[Required-AMS2-Settings]]
-- [[Playing-In-VR]]
-- [[VR-Troubleshooting]]
-- [[Troubleshooting]]
-- [[Reporting-A-Bug]]
-- [[Glossary]]
+- [Installation](FR-Installing)
+- [Configuration requise et compatibilité](FR-Requirements-And-Compatibility)
+- [Réglages AMS2 obligatoires](FR-Required-AMS2-Settings)
+- [Jouer en VR](FR-Playing-In-VR)
+- [Dépannage de la VR](FR-VR-Troubleshooting)
+- [Dépannage](FR-Troubleshooting)
+- [Signaler un bug](FR-Reporting-A-Bug)
+- [Glossaire](FR-Glossary)
 
 ---
 

@@ -12,7 +12,7 @@ O que o Zero to Apex precisa no seu PC, contra quais versões do Automobilista 2
 | Cerca de 10 GB livres no disco que o Windows usa para arquivos temporários, e cerca de 450 MB que ficam depois | A primeira execução gera as fotos dos carros e os mapas das pistas a partir da sua própria instalação. Os 10 GB são temporários e são liberados sozinhos quando o passo termina. |
 | O .NET Runtime para Windows 64 bits | Só para esse passo das imagens. Sem ele você recebe uma mensagem com a página de download, e dá para pular o passo e jogar com imagens provisórias. |
 
-Dois ajustes dentro do AMS2 também precisam estar certos: o **Shared Memory** em **Project CARS 2**, e a janela sem bordas. [[Required-AMS2-Settings]] cobre os dois; o assistente de primeira execução confere o das bordas para você.
+Dois ajustes dentro do AMS2 também precisam estar certos: o **Shared Memory** em **Project CARS 2**, e a janela sem bordas. [Ajustes obrigatórios no AMS2](PT-Required-AMS2-Settings) cobre os dois; o assistente de primeira execução confere o das bordas para você.
 
 Tudo o que o mod faz é para um jogador só. Ele escreve a sua corrida no **Custom Race** do próprio jogo e lê o resultado de volta; não tem nada a ver com salas on-line.
 
@@ -101,16 +101,16 @@ VR é suportado e tem páginas próprias. Em resumo: a linha na tela do **Play**
 
 ## Veja também
 
-- [[Installing]]
-- [[Linking-With-AMS2]]
-- [[Required-AMS2-Settings]]
-- [[Updating-And-Uninstalling]]
-- [[Playing-In-VR]]
-- [[DLC-And-Missing-Content]]
-- [[Where-Your-Save-Lives]]
-- [[Versions-And-Updates]]
-- [[Troubleshooting]]
-- [[Known-Limitations]]
+- [Instalação](PT-Installing)
+- [Conectar com o AMS2](PT-Linking-With-AMS2)
+- [Ajustes obrigatórios no AMS2](PT-Required-AMS2-Settings)
+- [Atualizar e desinstalar](PT-Updating-And-Uninstalling)
+- [Jogando em VR](PT-Playing-In-VR)
+- [DLC e conteúdo que falta](PT-DLC-And-Missing-Content)
+- [Onde fica o seu save](PT-Where-Your-Save-Lives)
+- [Versões e atualizações](PT-Versions-And-Updates)
+- [Resolvendo problemas](PT-Troubleshooting)
+- [Limitações conhecidas](PT-Known-Limitations)
 
 ---
 

@@ -6,7 +6,7 @@ La pantalla con la que abre la app: quién eres, dónde estás, qué corres a co
 
 Arriba a la izquierda. Tus iniciales, tu nombre y dos chapas que es fácil confundir.
 
-La chapa gris dice **Tier 3 · Regional**: tu nivel de carrera, de 1 a 7, y su nombre. Eso es lo que decide a qué series puedes entrar. La chapa de color con una estrella es tu nivel de reputación: **Desconocido**, **Promesa**, **Conocido**, **Consolidado**, **Estrella** o **Leyenda**. Dos escaleras distintas, una al lado de otra. [[Glossary]] las separa.
+La chapa gris dice **Tier 3 · Regional**: tu nivel de carrera, de 1 a 7, y su nombre. Eso es lo que decide a qué series puedes entrar. La chapa de color con una estrella es tu nivel de reputación: **Desconocido**, **Promesa**, **Conocido**, **Consolidado**, **Estrella** o **Leyenda**. Dos escaleras distintas, una al lado de otra. [Glosario](ES-Glossary) las separa.
 
 Debajo, tres contadores: **VICTORIAS**, **PODIOS** y **CARRERAS**, sumados en todas las categorías en las que hayas corrido. Luego la barra **AFICIÓN**: seis segmentos, uno por nivel de reputación, rellenos hasta el que ocupas, con tu número de seguidores al lado. Los seguidores siguen a tu reputación y a nada más.
 
@@ -43,7 +43,7 @@ Cuatro casillas pequeñas bajo el panel **Rating**. Lo que merece una acción se
 
 El panel **Sesión** te dice que la app está hablando con el juego. Su chapa dice **Conectado**, y debajo: *AMS2 está en marcha y enlazado. Cambia a la ventana del juego para conducir.*
 
-Lo dice porque no hay otra forma de llegar a Inicio. La app arranca en su propia pantalla, con las ranuras de perfil y el botón **Jugar**, y solo cambia a las pestañas cuando AMS2 está abierto y enlazado. Cierra el juego y la app vuelve directa a esa pantalla con **AMS2 se ha cerrado. Pulsa Reconectar para volver a lanzarlo.** Así que no hay botón **Jugar** en Inicio, y aquí no hay nada que pulsar para arrancar el juego. [[Linking-With-AMS2]] cubre el lanzamiento en sí.
+Lo dice porque no hay otra forma de llegar a Inicio. La app arranca en su propia pantalla, con las ranuras de perfil y el botón **Jugar**, y solo cambia a las pestañas cuando AMS2 está abierto y enlazado. Cierra el juego y la app vuelve directa a esa pantalla con **AMS2 se ha cerrado. Pulsa Reconectar para volver a lanzarlo.** Así que no hay botón **Jugar** en Inicio, y aquí no hay nada que pulsar para arrancar el juego. [Enlazar con AMS2](ES-Linking-With-AMS2) cubre el lanzamiento en sí.
 
 La otra cosa que dice este panel es una línea ámbar: **Modo seguro: esta versión de AMS2 no es compatible; las acciones del juego están desactivadas.** La app ha encontrado el juego, pero no una versión que conozca. Puedes leer tu carrera; no puedes lanzar una carrera hasta que el mod dé soporte a esa versión.
 
@@ -74,11 +74,11 @@ Solo puedes entrar en un evento mientras su ventana está abierta. Uno que aún 
 Hay dos cosas que frenan una tarjeta en la que por lo demás podrías entrar:
 
 - **Contenido para mecenas.** Un velo rayado sobre la tarjeta que dice **CONTENIDO SUPPORTER**, luego **Disponible para Supporter** o **Disponible para Supporter Plus**, y luego **Únete al Patreon para desbloquearlo**. Pulsar el velo abre Patreon en tu navegador. Nunca te mete en el evento.
-- **Contenido que falta.** La tarjeta dice **NECESITA** seguido del nombre del pack que no tienes, o **FALTA CONTENIDO** cuando no puede nombrarlo. Un evento *es* su circuito y sus coches, así que no hay nada que sustituir; la tarjeta te lo dice de frente en vez de dejarte caer en una carrera que no se puede construir. Consulta [[DLC-And-Missing-Content]].
+- **Contenido que falta.** La tarjeta dice **NECESITA** seguido del nombre del pack que no tienes, o **FALTA CONTENIDO** cuando no puede nombrarlo. Un evento *es* su circuito y sus coches, así que no hay nada que sustituir; la tarjeta te lo dice de frente en vez de dejarte caer en una carrera que no se puede construir. Consulta [DLC y contenido que falta](ES-DLC-And-Missing-Content).
 
 Sin nada cargado, el panel recurre a la línea *Invitacionales, duelos y encuentros de leyendas: próximamente.* La chapa **PRÓXIMAMENTE** de la esquina solo sustituye a **Ver todos** cuando no hay absolutamente nada que listar, ni siquiera un evento terminado de esta temporada.
 
-Vincula tu Patreon con la app abierta y el velo cae en el acto, sin reiniciar nada. Si esa sesión caduca, el velo vuelve y tu nivel pasa a **Gratis**. [[Special-Events]] cubre el resto.
+Vincula tu Patreon con la app abierta y el velo cae en el acto, sin reiniciar nada. Si esa sesión caduca, el velo vuelve y tu nivel pasa a **Gratis**. [Eventos especiales](ES-Special-Events) cubre el resto.
 
 ## Mover el reloj desde aquí
 
@@ -90,15 +90,15 @@ Abre la misma confirmación que usa el calendario. Primero te dice dónde aterri
 
 Luego, o bien *De aquí a allí no estás inscrito en nada. No pierdes nada por saltar.*, o bien un bloque rojo, **Carreras que te perderás**, con todas las carreras por clase, con su serie, su circuito y su fecha. Perdérselas no sale gratis: cada una es un DNF en la clasificación, un golpe a tu reputación y una penalización de contrato.
 
-**Continuar** te lleva a una segunda pantalla que vuelve a preguntar, y solo **Confirmar salto** mueve el reloj. **Cancelar** y **Atrás** lo dejan donde estaba. Si falla, sale *El salto no se ha completado. Inténtalo de nuevo.* y no se ha movido nada. [[The-Clock-And-The-Calendar]] cubre lo que cuesta un salto.
+**Continuar** te lleva a una segunda pantalla que vuelve a preguntar, y solo **Confirmar salto** mueve el reloj. **Cancelar** y **Atrás** lo dejan donde estaba. Si falla, sale *El salto no se ha completado. Inténtalo de nuevo.* y no se ha movido nada. [El reloj y el calendario](ES-The-Clock-And-The-Calendar) cubre lo que cuesta un salto.
 
 ## La barra de arriba y la fila de abajo
 
-A lo largo de la parte superior de todas las pantallas: tus créditos en **₡**, actualizados en el momento en que ganas o gastas; el botón **EN**/**ES**; minimizar, ventana y cerrar; y tu nombre con el número **REP** del que se ha hablado arriba. Las pestañas quedan a la izquierda, y se ocultan mientras hay una carrera lanzada. [[Home]] enumera lo que hay en cada una.
+A lo largo de la parte superior de todas las pantallas: tus créditos en **₡**, actualizados en el momento en que ganas o gastas; el botón **EN**/**ES**; minimizar, ventana y cerrar; y tu nombre con el número **REP** del que se ha hablado arriba. Las pestañas quedan a la izquierda, y se ocultan mientras hay una carrera lanzada. [Zero to Apex](ES-Home) enumera lo que hay en cada una.
 
 Bajo esa barra pueden caer dos avisos, e Inicio suele ser donde te los encuentras.
 
-- **Shared Memory desactivada en AMS2** — sin ella el mod no puede leer resultados ni cerrar tus carreras. El aviso lleva el arreglo: en AMS2, **Options → System → Shared Memory = "Project CARS 2"**, y luego reinicia el juego. Consulta [[Required-AMS2-Settings]].
+- **Shared Memory desactivada en AMS2** — sin ella el mod no puede leer resultados ni cerrar tus carreras. El aviso lleva el arreglo: en AMS2, **Options → System → Shared Memory = "Project CARS 2"**, y luego reinicia el juego. Consulta [Ajustes necesarios en AMS2](ES-Required-AMS2-Settings).
 - **Las parrillas en pista están desactualizadas** — ha habido cambios de asiento desde que arrancó AMS2, y el juego solo lee las parrillas al iniciarse. **Reiniciar AMS2 ahora** te lo hace todo.
 
 **Descartar** oculta cualquiera de los dos hasta la próxima vez que abras la app.
@@ -113,7 +113,7 @@ El globo titulado **Reputación** apunta a la esquina **REP** y llama a ese núm
 
 ## Cuando cambia el año
 
-Mueve el reloj más allá del 31 de diciembre y aquí cambia el año. En cuanto Inicio lee el año nuevo, la pantalla de **Fin de temporada** se adueña de toda la app: retiradas, ascensos, movimientos de mercado, lo que te ofrece tu equipo para la temporada siguiente y la factura del seguro. No hay forma de posponerla. [[Season-Rollover]] cubre lo que decide.
+Mueve el reloj más allá del 31 de diciembre y aquí cambia el año. En cuanto Inicio lee el año nuevo, la pantalla de **Fin de temporada** se adueña de toda la app: retiradas, ascensos, movimientos de mercado, lo que te ofrece tu equipo para la temporada siguiente y la factura del seguro. No hay forma de posponerla. [Fin de temporada](ES-Season-Rollover) cubre lo que decide.
 
 ## Si algo parece raro
 
@@ -128,20 +128,20 @@ Mueve el reloj más allá del 31 de diciembre y aquí cambia el año. En cuanto 
 - **«Vinculé Patreon y el evento sigue bloqueado»** - mira en **Ajustes** → **Cuenta**. **Conectado** con un nivel significa que salió bien; **Sesión caducada — reconecta** significa que expiró y el evento se volvió a bloquear.
 - **«Eventos especiales solo dice próximamente»** - no se ha cargado ningún evento. Si además falta **Ver todos** en la esquina, es que no hay nada que listar, ni siquiera uno terminado.
 - **«No hay botón Jugar en Inicio»** - nunca lo hay. **Jugar** vive en la pantalla con la que arranca la app, antes de que aparezcan las pestañas, y a Inicio solo se llega con AMS2 ya enlazado.
-- **«Pulsé Jugar y no se corrió nada»** - **Jugar** lanza AMS2 y se enlaza con él, nada más. La ronda la eliges y la inscripción la pagas en **Carreras**. Consulta [[Your-First-Race-Start-To-Finish]].
+- **«Pulsé Jugar y no se corrió nada»** - **Jugar** lanza AMS2 y se enlaza con él, nada más. La ronda la eliges y la inscripción la pagas en **Carreras**. Consulta [Tu primera carrera, de principio a fin](ES-Your-First-Race-Start-To-Finish).
 
 ## Ver también
 
-- [[Home]]
-- [[Glossary]]
-- [[Special-Events]]
-- [[The-Clock-And-The-Calendar]]
-- [[Race]]
-- [[Linking-With-AMS2]]
-- [[Reading-Your-Results]]
-- [[Paddock]]
-- [[Profile]]
-- [[Season-Rollover]]
+- [Zero to Apex](ES-Home)
+- [Glosario](ES-Glossary)
+- [Eventos especiales](ES-Special-Events)
+- [El reloj y el calendario](ES-The-Clock-And-The-Calendar)
+- [Carreras](ES-Race)
+- [Enlazar con AMS2](ES-Linking-With-AMS2)
+- [Leer tus resultados](ES-Reading-Your-Results)
+- [Paddock](ES-Paddock)
+- [Perfil](ES-Profile)
+- [Fin de temporada](ES-Season-Rollover)
 
 ---
 

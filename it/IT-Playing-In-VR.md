@@ -121,14 +121,14 @@ Quello che puoi scegliere è come parte. **Choose in Steam** ti consegna la fine
 
 ## Vedi anche
 
-- [[VR-Troubleshooting]]
-- [[Navigating-Without-A-Mouse]]
-- [[Linking-With-AMS2]]
-- [[Required-AMS2-Settings]]
-- [[Settings]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Glossary]]
-- [[Troubleshooting]]
+- [Risoluzione dei problemi in VR](IT-VR-Troubleshooting)
+- [Navigare senza mouse](IT-Navigating-Without-A-Mouse)
+- [Agganciarsi ad AMS2](IT-Linking-With-AMS2)
+- [Impostazioni obbligatorie di AMS2](IT-Required-AMS2-Settings)
+- [Settings](IT-Settings)
+- [La tua prima gara, dall'inizio alla fine](IT-Your-First-Race-Start-To-Finish)
+- [Glossario](IT-Glossary)
+- [Risoluzione dei problemi](IT-Troubleshooting)
 
 ---
 

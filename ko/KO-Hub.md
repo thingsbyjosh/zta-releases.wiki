@@ -6,7 +6,7 @@
 
 왼쪽 위입니다. 이니셜과 이름, 그리고 헷갈리기 쉬운 칩 두 개가 있습니다.
 
-회색 칩에는 **Tier 3 · Regional**처럼 표시됩니다. 1부터 7까지의 커리어 등급과 그 이름이고, 어떤 시리즈에 들어갈 수 있는지를 결정하는 값입니다. 별이 붙은 색 칩은 평판 등급으로, **Unknown**, **Prospect**, **Known**, **Established**, **Star**, **Legend** 중 하나입니다. 서로 다른 두 사다리가 나란히 놓여 있는 셈입니다. [[Glossary]]가 둘을 분리해 설명합니다.
+회색 칩에는 **Tier 3 · Regional**처럼 표시됩니다. 1부터 7까지의 커리어 등급과 그 이름이고, 어떤 시리즈에 들어갈 수 있는지를 결정하는 값입니다. 별이 붙은 색 칩은 평판 등급으로, **Unknown**, **Prospect**, **Known**, **Established**, **Star**, **Legend** 중 하나입니다. 서로 다른 두 사다리가 나란히 놓여 있는 셈입니다. [용어집](KO-Glossary)가 둘을 분리해 설명합니다.
 
 그 아래에는 카운터가 셋 있습니다. **WINS**, **PODIUMS**, **RACES**이고, 지금까지 뛴 모든 카테고리를 합산한 값입니다. 이어서 **FANBASE** 띠가 있습니다. 평판 등급마다 한 칸씩 총 여섯 칸이 현재 등급까지 채워지고 옆에 팔로워 수가 붙습니다. 팔로워는 평판만을 따라갑니다.
 
@@ -43,7 +43,7 @@ Hub 위쪽, 이름 아래에 앱은 **REP**과 네 자리 숫자를 표시합니
 
 **Session** 패널은 앱이 게임과 대화하고 있음을 알려 줍니다. 칩에는 **Connected**라고 나오고, 그 아래에 *AMS2 is running and attached. Switch to the game window to drive.*가 붙습니다.
 
-그렇게 적혀 있는 이유는 다른 방법으로는 Hub에 올 수 없기 때문입니다. 앱은 프로필 슬롯과 **Play** 버튼이 있는 자기 화면에서 시작하고, AMS2가 켜져 연결된 뒤에야 탭 화면으로 넘어갑니다. 게임을 닫으면 앱은 **AMS2 has closed. Press Reconnect to launch it again.**과 함께 곧바로 그 화면으로 돌아갑니다. 그래서 Hub에는 **Play** 버튼이 없고, 여기서 게임을 시작하기 위해 누를 것도 없습니다. 실행 자체는 [[Linking-With-AMS2]]에서 다룹니다.
+그렇게 적혀 있는 이유는 다른 방법으로는 Hub에 올 수 없기 때문입니다. 앱은 프로필 슬롯과 **Play** 버튼이 있는 자기 화면에서 시작하고, AMS2가 켜져 연결된 뒤에야 탭 화면으로 넘어갑니다. 게임을 닫으면 앱은 **AMS2 has closed. Press Reconnect to launch it again.**과 함께 곧바로 그 화면으로 돌아갑니다. 그래서 Hub에는 **Play** 버튼이 없고, 여기서 게임을 시작하기 위해 누를 것도 없습니다. 실행 자체는 [AMS2와 연결하기](KO-Linking-With-AMS2)에서 다룹니다.
 
 이 패널이 말하는 다른 한 가지는 호박색 문장입니다. **Safe mode: this AMS2 build is not supported; game actions are disabled.** 앱이 게임은 찾았지만 아는 빌드가 아니라는 뜻입니다. 커리어를 읽는 것은 가능하지만, 모드가 그 빌드를 지원하기 전까지 경기를 시작할 수는 없습니다.
 
@@ -74,11 +74,11 @@ Hub 위쪽, 이름 아래에 앱은 **REP**과 네 자리 숫자를 표시합니
 들어갈 수 있었을 카드를 막는 것은 둘입니다.
 
 - **서포터 전용 콘텐츠.** 카드 위에 빗금 베일이 덮이면서 **SUPPORTER CONTENT**, 이어서 **Available for Supporter** 또는 **Available for Supporter Plus**, 그리고 **Join the Patreon to unlock it**이 표시됩니다. 베일을 누르면 브라우저에서 Patreon이 열립니다. 이벤트로 데려다주지는 않습니다.
-- **누락된 콘텐츠.** 카드에 **NEEDS**와 함께 보유하지 않은 팩 이름이 나오거나, 이름을 특정할 수 없으면 **MISSING CONTENT**라고 표시됩니다. 이벤트는 곧 그 트랙과 그 차들이므로 대체할 것이 없습니다. 그래서 구성할 수 없는 경기로 밀어 넣는 대신 카드가 미리 알려 줍니다. [[DLC-And-Missing-Content]]를 보십시오.
+- **누락된 콘텐츠.** 카드에 **NEEDS**와 함께 보유하지 않은 팩 이름이 나오거나, 이름을 특정할 수 없으면 **MISSING CONTENT**라고 표시됩니다. 이벤트는 곧 그 트랙과 그 차들이므로 대체할 것이 없습니다. 그래서 구성할 수 없는 경기로 밀어 넣는 대신 카드가 미리 알려 줍니다. [DLC와 없는 콘텐츠](KO-DLC-And-Missing-Content)를 보십시오.
 
 아무것도 올라와 있지 않으면 패널은 *Invitationals, showdowns and legend duels — coming soon.* 문구로 대체됩니다. 구석의 **COMING SOON** 칩이 **View all** 자리를 대신하는 것은 이번 시즌에 이미 끝난 이벤트까지 포함해 나열할 것이 정말 하나도 없을 때뿐입니다.
 
-앱이 켜져 있는 동안 Patreon을 연결하면 재시작 없이 그 자리에서 베일이 걷힙니다. 세션이 만료되면 베일이 다시 덮이고 등급도 **Free**로 돌아갑니다. 나머지는 [[Special-Events]]에서 다룹니다.
+앱이 켜져 있는 동안 Patreon을 연결하면 재시작 없이 그 자리에서 베일이 걷힙니다. 세션이 만료되면 베일이 다시 덮이고 등급도 **Free**로 돌아갑니다. 나머지는 [스페셜 이벤트](KO-Special-Events)에서 다룹니다.
 
 ## 여기서 시계 옮기기
 
@@ -90,15 +90,15 @@ Hub 위쪽, 이름 아래에 앱은 **REP**과 네 자리 숫자를 표시합니
 
 그다음에는 *Between now and then you're not enrolled in anything. Nothing lost by jumping there.*가 나오거나, 빨간 블록 **Races you'll miss**가 나오면서 놓치게 될 모든 경기를 클래스별로 시리즈, 서킷, 날짜와 함께 나열합니다. 놓치는 데는 대가가 따릅니다. 하나하나가 순위표의 DNF이고, 평판 손실이며, 계약 위약입니다.
 
-**Continue**를 누르면 한 번 더 묻는 두 번째 화면이 나오고, **Confirm jump**만이 시계를 움직입니다. **Cancel**과 **Back**은 그대로 둡니다. 실패하면 *The jump didn't go through. Try again.*이 나오고 아무것도 움직이지 않습니다. 이동의 대가는 [[The-Clock-And-The-Calendar]]에서 다룹니다.
+**Continue**를 누르면 한 번 더 묻는 두 번째 화면이 나오고, **Confirm jump**만이 시계를 움직입니다. **Cancel**과 **Back**은 그대로 둡니다. 실패하면 *The jump didn't go through. Try again.*이 나오고 아무것도 움직이지 않습니다. 이동의 대가는 [시계와 달력](KO-The-Clock-And-The-Calendar)에서 다룹니다.
 
 ## 위쪽 바와 아래쪽 줄
 
-모든 화면 상단에는 **₡** 단위의 크레딧이 벌거나 쓰는 즉시 갱신되어 표시되고, **EN**/**ES** 버튼, 최소화·창모드·닫기 버튼, 그리고 앞서 이야기한 **REP** 숫자와 함께 이름이 놓입니다. 탭은 왼쪽에 있고, 경기가 실행되는 동안에는 숨습니다. 각 탭에 무엇이 있는지는 [[Home]]에 정리되어 있습니다.
+모든 화면 상단에는 **₡** 단위의 크레딧이 벌거나 쓰는 즉시 갱신되어 표시되고, **EN**/**ES** 버튼, 최소화·창모드·닫기 버튼, 그리고 앞서 이야기한 **REP** 숫자와 함께 이름이 놓입니다. 탭은 왼쪽에 있고, 경기가 실행되는 동안에는 숨습니다. 각 탭에 무엇이 있는지는 [Zero to Apex](KO-Home)에 정리되어 있습니다.
 
 그 바 아래로 경고 띠가 둘 내려올 수 있는데, 보통 Hub에서 만나게 됩니다.
 
-- **Shared Memory disabled in AMS2** — 이것이 없으면 모드가 결과를 읽거나 경기를 정산할 수 없습니다. 띠에 해결 방법이 함께 나옵니다. AMS2에서 **Options → System → Shared Memory = "Project CARS 2"**로 설정한 뒤 게임을 재시작하십시오. [[Required-AMS2-Settings]]를 보십시오.
+- **Shared Memory disabled in AMS2** — 이것이 없으면 모드가 결과를 읽거나 경기를 정산할 수 없습니다. 띠에 해결 방법이 함께 나옵니다. AMS2에서 **Options → System → Shared Memory = "Project CARS 2"**로 설정한 뒤 게임을 재시작하십시오. [필수 AMS2 설정](KO-Required-AMS2-Settings)를 보십시오.
 - **The grids on track are out of date** — AMS2가 켜진 뒤 드라이버들이 시트를 옮겼는데, 게임은 시작할 때만 그리드를 읽습니다. **Restart AMS2 now**가 전 과정을 대신 처리해 줍니다.
 
 **Dismiss**는 앱을 다시 열 때까지 어느 쪽이든 감춰 둡니다.
@@ -113,7 +113,7 @@ Hub 위쪽, 이름 아래에 앱은 **REP**과 네 자리 숫자를 표시합니
 
 ## 해가 바뀔 때
 
-시계를 12월 31일 너머로 옮기면 여기서 연도가 바뀝니다. Hub가 새 연도를 읽는 즉시 **Season end** 화면이 앱 전체를 차지합니다. 은퇴, 승격, 이적, 다음 시즌에 대해 팀이 제시하는 조건, 그리고 보험 청구서입니다. 미룰 방법은 없습니다. 무엇이 결정되는지는 [[Season-Rollover]]에서 다룹니다.
+시계를 12월 31일 너머로 옮기면 여기서 연도가 바뀝니다. Hub가 새 연도를 읽는 즉시 **Season end** 화면이 앱 전체를 차지합니다. 은퇴, 승격, 이적, 다음 시즌에 대해 팀이 제시하는 조건, 그리고 보험 청구서입니다. 미룰 방법은 없습니다. 무엇이 결정되는지는 [시즌 전환](KO-Season-Rollover)에서 다룹니다.
 
 ## 뭔가 이상해 보인다면
 
@@ -128,20 +128,20 @@ Hub 위쪽, 이름 아래에 앱은 **REP**과 네 자리 숫자를 표시합니
 - **"Patreon을 연결했는데 이벤트가 여전히 잠겨 있습니다"** - **Settings** → **Account**를 확인하십시오. 등급과 함께 **Connected**가 나오면 연결된 것이고, **Session expired — reconnect**는 만료되어 이벤트가 다시 잠겼다는 뜻입니다.
 - **"스페셜 이벤트에 coming soon만 나옵니다"** - 아직 불러온 이벤트가 없습니다. 구석에 **View all**까지 없다면 끝난 것을 포함해 나열할 것이 하나도 없다는 뜻입니다.
 - **"Hub에 Play 버튼이 없습니다"** - 원래 없습니다. **Play**는 탭이 나타나기 전, 앱이 시작되는 화면에 있고, AMS2가 연결된 뒤에야 Hub에 도달합니다.
-- **"Play를 눌렀는데 아무 경기도 안 뜹니다"** - **Play**는 AMS2를 실행하고 연결할 뿐 그 이상은 하지 않습니다. 라운드를 고르고 참가비를 내는 것은 **Race**에서 합니다. [[Your-First-Race-Start-To-Finish]]를 보십시오.
+- **"Play를 눌렀는데 아무 경기도 안 뜹니다"** - **Play**는 AMS2를 실행하고 연결할 뿐 그 이상은 하지 않습니다. 라운드를 고르고 참가비를 내는 것은 **Race**에서 합니다. [첫 레이스, 처음부터 끝까지](KO-Your-First-Race-Start-To-Finish)를 보십시오.
 
 ## 함께 보기
 
-- [[Home]]
-- [[Glossary]]
-- [[Special-Events]]
-- [[The-Clock-And-The-Calendar]]
-- [[Race]]
-- [[Linking-With-AMS2]]
-- [[Reading-Your-Results]]
-- [[Paddock]]
-- [[Profile]]
-- [[Season-Rollover]]
+- [Zero to Apex](KO-Home)
+- [용어집](KO-Glossary)
+- [스페셜 이벤트](KO-Special-Events)
+- [시계와 달력](KO-The-Clock-And-The-Calendar)
+- [Race](KO-Race)
+- [AMS2와 연결하기](KO-Linking-With-AMS2)
+- [결과 화면 읽는 법](KO-Reading-Your-Results)
+- [Paddock](KO-Paddock)
+- [Profile](KO-Profile)
+- [시즌 전환](KO-Season-Rollover)
 
 ---
 

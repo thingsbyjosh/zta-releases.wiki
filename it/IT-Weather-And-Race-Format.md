@@ -14,7 +14,7 @@ Ogni gara che lanci viene scritta dentro Automobilista 2 al posto tuo: durata, m
 | **Auto race multipliers** | Usura gomme e consumo scalati sulla durata reale della gara. L'interruttore **Safety car / Full Course Yellow** sta sull'ultima riga di questo blocco |
 | **Weather** | Da dove arriva il meteo e quali tipi possono presentarsi |
 
-La riga sotto il primo blocco ne traccia il confine: vale per le gare di calendario, mentre la gara di calibrazione, le prove per un contratto e gli eventi speciali usano sempre la propria configurazione. Quei tre casi hanno un formato proprio perché lì il formato è il punto della prova — vedi [[The-Calibration-Race]], [[Tryouts]] e [[Special-Events]]. Il blocco del meteo ha una riga di confine tutta sua, poco più in basso. I moltiplicatori e la safety car non hanno confini: valgono per ogni gara che il mod lancia per te.
+La riga sotto il primo blocco ne traccia il confine: vale per le gare di calendario, mentre la gara di calibrazione, le prove per un contratto e gli eventi speciali usano sempre la propria configurazione. Quei tre casi hanno un formato proprio perché lì il formato è il punto della prova — vedi [La gara di calibrazione](IT-The-Calibration-Race), [I provini](IT-Tryouts) e [Gli eventi speciali](IT-Special-Events). Il blocco del meteo ha una riga di confine tutta sua, poco più in basso. I moltiplicatori e la safety car non hanno confini: valgono per ogni gara che il mod lancia per te.
 
 ## Auto or Inherited
 
@@ -53,7 +53,7 @@ Un contratto da pilota ufficiale **non** è uno di questi, e nemmeno un evento s
 
 ### Sprint, Feature, Endurance
 
-Ogni scheda di calendario indica il proprio formato accanto al circuito: **Sprint**, **Feature** o **Endurance**. Non è un fregio, cambia le regole. Un round di durata prende sosta obbligatoria e rifornimento anche dove il regolamento della categoria vietava il rifornimento, perché sei ore senza sosta non sono una gara. Un round sprint toglie la sosta obbligatoria anche in una categoria che normalmente ce l'ha. Un round feature corre le regole della categoria senza toccarle. Qualche scheda porta anche **(1/2 points)**, che è l'altra conseguenza del formato — vedi [[Championships]].
+Ogni scheda di calendario indica il proprio formato accanto al circuito: **Sprint**, **Feature** o **Endurance**. Non è un fregio, cambia le regole. Un round di durata prende sosta obbligatoria e rifornimento anche dove il regolamento della categoria vietava il rifornimento, perché sei ore senza sosta non sono una gara. Un round sprint toglie la sosta obbligatoria anche in una categoria che normalmente ce l'ha. Un round feature corre le regole della categoria senza toccarle. Qualche scheda porta anche **(1/2 points)**, che è l'altra conseguenza del formato — vedi [Championships](IT-Championships).
 
 ## Usura gomme e benzina
 
@@ -91,7 +91,7 @@ Un solo round di tutto il calendario ha il meteo scritto a mano, e batte tutte e
 
 Quando sulla scheda c'è pioggia, l'IA porta una penalizzazione sul bagnato che cresce con l'intensità, da piccola con **Drizzle** a grande con **Thunderstorm**. È ciò che impedisce al gruppo di girare sul bagnato come se la pista fosse asciutta.
 
-C'è un effetto collaterale da conoscere. Su **Random** il mod non può sapere che cosa cadrà, quindi prepara il gruppo alla pioggia in ogni caso. Se vuoi l'IA al pieno passo dell'asciutto, usa **Your picks** con spuntato solo meteo asciutto. **Inherited** taglia dall'altra parte: il mod non scrive meteo, quindi non applica nemmeno la penalizzazione sul bagnato — imposta un diluvio nella tua Custom Race e il gruppo lo guiderà come se la pista fosse asciutta. Il numero della difficoltà è trattato in [[Difficulty-And-Adaptive-AI]].
+C'è un effetto collaterale da conoscere. Su **Random** il mod non può sapere che cosa cadrà, quindi prepara il gruppo alla pioggia in ogni caso. Se vuoi l'IA al pieno passo dell'asciutto, usa **Your picks** con spuntato solo meteo asciutto. **Inherited** taglia dall'altra parte: il mod non scrive meteo, quindi non applica nemmeno la penalizzazione sul bagnato — imposta un diluvio nella tua Custom Race e il gruppo lo guiderà come se la pista fosse asciutta. Il numero della difficoltà è trattato in [Difficoltà e IA adattiva](IT-Difficulty-And-Adaptive-AI).
 
 ## La safety car
 
@@ -137,22 +137,22 @@ Se qualcosa non è stato possibile applicarlo, il pannello diventa **CHECK THE S
 - **«Le prove libere non compaiono mai»** — il mod ne imposta la durata ma non le accende mai. Abilita le prove nella tua configurazione del weekend. Per questo la schermata di caricamento scrive **if enabled**.
 - **«La gara era tre volte più lunga del previsto»** — il numero grande sotto **RACE LENGTH** è la distanza che guiderai; la distanza piena della serie non viene più mostrata. Tutto ciò che supera l'ora è indicato in ore e minuti.
 - **«CHECK THE SETUP ha nominato WEATHER»** — uno o più valori del meteo non sono arrivati nella sessione del gioco. Esci dalla gara e rilanciala invece di partire.
-- **«Il pannello di caricamento non se ne va più»** — è un problema di Shared Memory, non di formato. In quel caso il pannello dice **SHARED MEMORY OFF**, e il rimedio è in [[Linking-With-AMS2]].
+- **«Il pannello di caricamento non se ne va più»** — è un problema di Shared Memory, non di formato. In quel caso il pannello dice **SHARED MEMORY OFF**, e il rimedio è in [Agganciarsi ad AMS2](IT-Linking-With-AMS2).
 
 ## Vedi anche
 
-- [[Pre-Race]]
-- [[Settings]]
-- [[Race]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Special-Events]]
-- [[Series-And-Eras]]
-- [[Championships]]
-- [[The-Calibration-Race]]
-- [[Tryouts]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Linking-With-AMS2]]
-- [[Glossary]]
+- [La schermata di pre-gara](IT-Pre-Race)
+- [Settings](IT-Settings)
+- [Race](IT-Race)
+- [Difficoltà e IA adattiva](IT-Difficulty-And-Adaptive-AI)
+- [Gli eventi speciali](IT-Special-Events)
+- [Serie ed epoche](IT-Series-And-Eras)
+- [Championships](IT-Championships)
+- [La gara di calibrazione](IT-The-Calibration-Race)
+- [I provini](IT-Tryouts)
+- [La tua prima gara, dall'inizio alla fine](IT-Your-First-Race-Start-To-Finish)
+- [Agganciarsi ad AMS2](IT-Linking-With-AMS2)
+- [Glossario](IT-Glossary)
 
 ---
 

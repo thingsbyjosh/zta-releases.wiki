@@ -2,85 +2,85 @@
 
 ---
 
-**Start here**
+**여기서 시작하기**
 
-- [[KO-Home]]
-- [[KO-What-Is-Zero-To-Apex]]
-- [[KO-Requirements-And-Compatibility]]
-- [[KO-Installing]]
-- [[KO-Linking-With-AMS2]]
-- [[KO-Required-AMS2-Settings]]
-- [[KO-Updating-And-Uninstalling]]
-- [[KO-Where-Your-Save-Lives]]
+- [Zero to Apex](KO-Home)
+- [Zero to Apex란](KO-What-Is-Zero-To-Apex)
+- [요구 사항과 호환성](KO-Requirements-And-Compatibility)
+- [설치](KO-Installing)
+- [AMS2와 연결하기](KO-Linking-With-AMS2)
+- [필수 AMS2 설정](KO-Required-AMS2-Settings)
+- [업데이트와 제거](KO-Updating-And-Uninstalling)
+- [세이브가 저장되는 곳](KO-Where-Your-Save-Lives)
 
-**Your first 30 minutes**
+**첫 30분**
 
-- [[KO-Creating-Your-Driver]]
-- [[KO-The-Calibration-Race]]
-- [[KO-Your-First-Race-Start-To-Finish]]
-- [[KO-Reading-Your-Results]]
+- [드라이버 만들기](KO-Creating-Your-Driver)
+- [측정 레이스](KO-The-Calibration-Race)
+- [첫 레이스, 처음부터 끝까지](KO-Your-First-Race-Start-To-Finish)
+- [결과 화면 읽는 법](KO-Reading-Your-Results)
 
-**How it works**
+**작동 방식**
 
-- [[KO-Glossary]]
-- [[KO-The-Ladder-And-Series-Access]]
-- [[KO-The-Clock-And-The-Calendar]]
-- [[KO-Contracts]]
-- [[KO-The-Driver-Market]]
-- [[KO-Negotiating]]
-- [[KO-Money]]
-- [[KO-Sponsor-Cards]]
-- [[KO-Difficulty-And-Adaptive-AI]]
-- [[KO-Rivals-And-Grids]]
-- [[KO-Weather-And-Race-Format]]
-- [[KO-The-Living-World]]
-- [[KO-Superlicenses]]
+- [용어집](KO-Glossary)
+- [사다리와 시리즈 출전 조건](KO-The-Ladder-And-Series-Access)
+- [시계와 달력](KO-The-Clock-And-The-Calendar)
+- [계약](KO-Contracts)
+- [드라이버 시장](KO-The-Driver-Market)
+- [협상](KO-Negotiating)
+- [돈](KO-Money)
+- [스폰서 카드](KO-Sponsor-Cards)
+- [난이도와 적응형 AI](KO-Difficulty-And-Adaptive-AI)
+- [라이벌과 그리드](KO-Rivals-And-Grids)
+- [날씨와 레이스 포맷](KO-Weather-And-Race-Format)
+- [살아 있는 세계](KO-The-Living-World)
+- [슈퍼라이선스](KO-Superlicenses)
 
-**The app, screen by screen**
+**화면별 앱 둘러보기**
 
-- [[KO-Hub]]
-- [[KO-Tree]]
-- [[KO-Race]]
-- [[KO-Championships]]
-- [[KO-Times]]
-- [[KO-Market]]
-- [[KO-Paddock]]
-- [[KO-Sponsors]]
-- [[KO-Memories]]
-- [[KO-Profile]]
-- [[KO-Inbox]]
-- [[KO-Garage]]
-- [[KO-Skins]]
-- [[KO-Settings]]
-- [[KO-Pre-Race]]
-- [[KO-Negotiation]]
-- [[KO-Offers]]
-- [[KO-Tryouts]]
-- [[KO-Card-Shop]]
-- [[KO-Season-Rollover]]
-- [[KO-Special-Events]]
+- [Hub](KO-Hub)
+- [Tree](KO-Tree)
+- [Race](KO-Race)
+- [Championships](KO-Championships)
+- [Race Times](KO-Times)
+- [Market 화면](KO-Market)
+- [Paddock](KO-Paddock)
+- [Sponsors](KO-Sponsors)
+- [Memories](KO-Memories)
+- [Profile](KO-Profile)
+- [Inbox](KO-Inbox)
+- [Garage](KO-Garage)
+- [Skins](KO-Skins)
+- [Settings](KO-Settings)
+- [레이스 전 화면](KO-Pre-Race)
+- [협상 화면](KO-Negotiation)
+- [오퍼](KO-Offers)
+- [트라이아웃](KO-Tryouts)
+- [스폰서십 상점](KO-Card-Shop)
+- [시즌 전환](KO-Season-Rollover)
+- [스페셜 이벤트](KO-Special-Events)
 
-**Content**
+**콘텐츠**
 
-- [[KO-Series-And-Eras]]
-- [[KO-DLC-And-Missing-Content]]
-- [[KO-Fictional-Tracks]]
-- [[KO-Skins-And-Liveries]]
+- [시리즈와 시대](KO-Series-And-Eras)
+- [DLC와 없는 콘텐츠](KO-DLC-And-Missing-Content)
+- [가상 서킷](KO-Fictional-Tracks)
+- [리버리와 스킨 팩](KO-Skins-And-Liveries)
 
 **VR**
 
-- [[KO-Playing-In-VR]]
-- [[KO-Navigating-Without-A-Mouse]]
-- [[KO-VR-Troubleshooting]]
+- [VR로 플레이하기](KO-Playing-In-VR)
+- [마우스 없이 조작하기](KO-Navigating-Without-A-Mouse)
+- [VR 문제 해결](KO-VR-Troubleshooting)
 
-**When something breaks**
+**문제가 생겼을 때**
 
-- [[KO-Troubleshooting]]
-- [[KO-FAQ]]
-- [[KO-Known-Limitations]]
+- [문제 해결](KO-Troubleshooting)
+- [자주 묻는 질문](KO-FAQ)
+- [알려진 한계](KO-Known-Limitations)
 
-**Meta**
+**프로젝트 정보**
 
-- [[KO-Reporting-A-Bug]]
-- [[KO-Versions-And-Updates]]
-- [[KO-Helping-With-Your-Language]]
+- [버그 신고하기](KO-Reporting-A-Bug)
+- [버전과 업데이트](KO-Versions-And-Updates)
+- [언어에 도움 주기](KO-Helping-With-Your-Language)

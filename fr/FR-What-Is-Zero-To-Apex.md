@@ -45,23 +45,23 @@ Treize onglets courent en haut de la fenêtre, dans cet ordre.
 
 | Onglet | À quoi il sert |
 |---|---|
-| [[Hub]] | Votre carrière d'un coup d'œil : contrats, crédits, rating, ce qui arrive. |
-| [[Race]] | Le calendrier maître. C'est de là que partent les courses. |
-| [[Tree]] | Toute l'échelle en une seule grille, discipline par discipline, avec ce qu'exige chaque série verrouillée. |
-| [[Championships]] | Les saisons où vous êtes engagé, celles que vous pourriez rejoindre, et les classements. |
-| [[Times]] | Toutes les courses que vous avez disputées, avec la grille complète et les temps au tour. |
-| [[Paddock]] | Les offres, qui pilote où et jusqu'à quand, et ce à quoi vous êtes engagé. Trois sous-onglets : **OPPORTUNITIES**, **THE PADDOCK**, **MY CONTRACTS**. |
-| [[Sponsors]] | Vos cartes de sponsors : celles qui rapportent et celles qui sont sur le banc. |
-| [[Memories]] | Les époques historiques. Vous entrez dans l'une d'elles dès que vous possédez une voiture qui en vient. |
-| [[Profile]] | Votre palmarès complet : tranche de rating, rang mondial, arc de carrière, superlicences. |
-| [[Inbox]] | Le courrier d'Atenea, votre manager, plus les offres, les renouvellements et les interviews de presse. |
-| [[Garage]] | Les voitures que vous possédez. Un baquet d'équipe vous prête une voiture ; en posséder une vous laisse vous engager par vous-même. |
-| [[Skins]] | Les livrées de vos voitures, et les packs que vous pouvez installer dans le jeu. |
-| [[Settings]] | Difficulté, préférences de l'application, profils, fichiers et images du jeu, votre compte et le journal d'assistance. |
+| [Le Hub](FR-Hub) | Votre carrière d'un coup d'œil : contrats, crédits, rating, ce qui arrive. |
+| [Race](FR-Race) | Le calendrier maître. C'est de là que partent les courses. |
+| [L'arbre](FR-Tree) | Toute l'échelle en une seule grille, discipline par discipline, avec ce qu'exige chaque série verrouillée. |
+| [Championships](FR-Championships) | Les saisons où vous êtes engagé, celles que vous pourriez rejoindre, et les classements. |
+| [Temps de course](FR-Times) | Toutes les courses que vous avez disputées, avec la grille complète et les temps au tour. |
+| [**Paddock**](FR-Paddock) | Les offres, qui pilote où et jusqu'à quand, et ce à quoi vous êtes engagé. Trois sous-onglets : **OPPORTUNITIES**, **THE PADDOCK**, **MY CONTRACTS**. |
+| [**Sponsors**](FR-Sponsors) | Vos cartes de sponsors : celles qui rapportent et celles qui sont sur le banc. |
+| [**Memories**](FR-Memories) | Les époques historiques. Vous entrez dans l'une d'elles dès que vous possédez une voiture qui en vient. |
+| [**Profile**](FR-Profile) | Votre palmarès complet : tranche de rating, rang mondial, arc de carrière, superlicences. |
+| [**Inbox**](FR-Inbox) | Le courrier d'Atenea, votre manager, plus les offres, les renouvellements et les interviews de presse. |
+| [**Garage**](FR-Garage) | Les voitures que vous possédez. Un baquet d'équipe vous prête une voiture ; en posséder une vous laisse vous engager par vous-même. |
+| [**Skins**](FR-Skins) | Les livrées de vos voitures, et les packs que vous pouvez installer dans le jeu. |
+| [**Settings**](FR-Settings) | Difficulté, préférences de l'application, profils, fichiers et images du jeu, votre compte et le journal d'assistance. |
 
-Il n'y a pas d'onglet **Market**. Le marché des pilotes vit dans **Paddock**, sur son premier sous-onglet, **OPPORTUNITIES** — c'est là qu'arrivent les offres et c'est là que le reste de l'application vous envoie quand elle vous dit d'aller les regarder. [[Market]] en traite.
+Il n'y a pas d'onglet **Market**. Le marché des pilotes vit dans **Paddock**, sur son premier sous-onglet, **OPPORTUNITIES** — c'est là qu'arrivent les offres et c'est là que le reste de l'application vous envoie quand elle vous dit d'aller les regarder. [L'écran **Market**](FR-Market) en traite.
 
-Certains écrans ne sont pas des onglets et n'apparaissent qu'au bon moment : [[Pre-Race]] avant de sortir, [[Negotiation]] quand vous répondez à une offre, [[Tryouts]] quand une équipe veut d'abord vous voir rouler, [[Card-Shop]] après un podium, et [[Season-Rollover]] fin décembre.
+Certains écrans ne sont pas des onglets et n'apparaissent qu'au bon moment : [L'écran de préparation de course](FR-Pre-Race) avant de sortir, [L'écran de négociation](FR-Negotiation) quand vous répondez à une offre, [La course d'essai](FR-Tryouts) quand une équipe veut d'abord vous voir rouler, [La boutique de sponsors](FR-Card-Shop) après un podium, et [Le changement de saison](FR-Season-Rollover) fin décembre.
 
 ## Rating et réputation, et une étiquette qui ment
 
@@ -69,7 +69,7 @@ La carrière tourne sur deux nombres distincts, et c'est là que la plupart des 
 
 Votre **Rating** est votre niveau sportif. Il part de 1250, il a toujours quatre chiffres, et il bouge selon les pilotes que vous devancez. Votre **réputation** dit à quel point on vous connaît, et se compte en points. Elle part de 0, reste longtemps petite, et bouge selon vos places à l'arrivée et ce que vous dites à la presse.
 
-Le coin supérieur droit de l'application, sous votre nom, affiche l'étiquette **REP** suivie d'un nombre à quatre chiffres. **Ce nombre est votre Rating, pas vos points de réputation.** L'étiquette est mal placée et sera corrigée. En attendant, lisez ce coin comme votre Rating ; vos points de réputation sont le petit chiffre dans **Paddock** → **OPPORTUNITIES**, sous le titre **REPUTATION**. [[Glossary]] pose les deux échelles côte à côte, avec l'**XP**, qui est encore un troisième nombre et le seul à faire monter votre niveau de carrière.
+Le coin supérieur droit de l'application, sous votre nom, affiche l'étiquette **REP** suivie d'un nombre à quatre chiffres. **Ce nombre est votre Rating, pas vos points de réputation.** L'étiquette est mal placée et sera corrigée. En attendant, lisez ce coin comme votre Rating ; vos points de réputation sont le petit chiffre dans **Paddock** → **OPPORTUNITIES**, sous le titre **REPUTATION**. [Glossaire](FR-Glossary) pose les deux échelles côte à côte, avec l'**XP**, qui est encore un troisième nombre et le seul à faire monter votre niveau de carrière.
 
 ## Ce qu'il ne fait pas
 
@@ -92,17 +92,17 @@ Il ne touche pas aux voitures, aux circuits ni à la physique du jeu. Ce qu'il a
 
 ## Voir aussi
 
-- [[Requirements-And-Compatibility]]
-- [[Installing]]
-- [[Linking-With-AMS2]]
-- [[Required-AMS2-Settings]]
-- [[Creating-Your-Driver]]
-- [[The-Calibration-Race]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Glossary]]
-- [[The-Ladder-And-Series-Access]]
-- [[Where-Your-Save-Lives]]
-- [[Known-Limitations]]
+- [Configuration requise et compatibilité](FR-Requirements-And-Compatibility)
+- [Installation](FR-Installing)
+- [Se raccrocher à AMS2](FR-Linking-With-AMS2)
+- [Réglages AMS2 obligatoires](FR-Required-AMS2-Settings)
+- [Créer votre pilote](FR-Creating-Your-Driver)
+- [La course de calibration](FR-The-Calibration-Race)
+- [Votre première course, du début à la fin](FR-Your-First-Race-Start-To-Finish)
+- [Glossaire](FR-Glossary)
+- [L'échelle et l'accès aux séries](FR-The-Ladder-And-Series-Access)
+- [Où vit votre sauvegarde](FR-Where-Your-Save-Lives)
+- [Limites connues](FR-Known-Limitations)
 
 ---
 

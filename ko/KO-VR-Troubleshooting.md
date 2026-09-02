@@ -80,7 +80,7 @@ VR이든 평면이든, 게임을 직접 켜 놓고 나중에 붙일 방법은 �
 
 게임이 테두리 없는 창 모드로 돌고 있지 않은 것입니다. VR이 아니라 평면 화면 쪽 요구 사항인데, 앱이 관리 모드에서 게임 창을 덮고 레이스가 시작되면 포커스를 돌려주기 때문이며, 게임이 독점하는 창에서는 둘 다 되지 않습니다. 그럼에도 VR 사용자가 이 문제를 더 자주 겪는데, 이유는 앞 절과 같습니다. 마법사의 확인은 데스크톱 창 쪽만 보고, VR 실행은 그 설정을 읽지 않습니다.
 
-이 확인은 마법사에서 한 번만 돌고 다시는 돌지 않습니다. 몇 달 뒤 전체 화면으로 되돌려도 알려 주는 것이 없어서, 결국 포인터로 알게 됩니다. 마법사 쪽 이야기는 **Fix it for me**와 **Re-check**를 포함해 [[Required-AMS2-Settings]]에 있습니다.
+이 확인은 마법사에서 한 번만 돌고 다시는 돌지 않습니다. 몇 달 뒤 전체 화면으로 되돌려도 알려 주는 것이 없어서, 결국 포인터로 알게 됩니다. 마법사 쪽 이야기는 **Fix it for me**와 **Re-check**를 포함해 [필수 AMS2 설정](KO-Required-AMS2-Settings)에 있습니다.
 
 ## 헤드셋 안에서 읽는 Shared Memory 경고
 
@@ -124,15 +124,15 @@ VR에서 가장 중요한 경고는 레이스 전체를 무의미하게 만드�
 
 ## 함께 보기
 
-- [[Playing-In-VR]]
-- [[Navigating-Without-A-Mouse]]
-- [[Required-AMS2-Settings]]
-- [[Linking-With-AMS2]]
-- [[Settings]]
-- [[Pre-Race]]
-- [[Known-Limitations]]
-- [[Troubleshooting]]
-- [[Reporting-A-Bug]]
+- [VR로 플레이하기](KO-Playing-In-VR)
+- [마우스 없이 조작하기](KO-Navigating-Without-A-Mouse)
+- [필수 AMS2 설정](KO-Required-AMS2-Settings)
+- [AMS2와 연결하기](KO-Linking-With-AMS2)
+- [Settings](KO-Settings)
+- [레이스 전 화면](KO-Pre-Race)
+- [알려진 한계](KO-Known-Limitations)
+- [문제 해결](KO-Troubleshooting)
+- [버그 신고하기](KO-Reporting-A-Bug)
 
 ---
 

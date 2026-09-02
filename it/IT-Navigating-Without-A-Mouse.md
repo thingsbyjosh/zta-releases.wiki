@@ -98,13 +98,13 @@ C'è un momento in cui non devi proprio cambiare finestra a mano. Mentre è su l
 
 ## Vedi anche
 
-- [[Playing-In-VR]]
-- [[VR-Troubleshooting]]
-- [[Settings]]
-- [[Required-AMS2-Settings]]
-- [[Linking-With-AMS2]]
-- [[Reading-Your-Results]]
-- [[Troubleshooting]]
+- [Giocare in VR](IT-Playing-In-VR)
+- [Risoluzione dei problemi in VR](IT-VR-Troubleshooting)
+- [Settings](IT-Settings)
+- [Impostazioni obbligatorie di AMS2](IT-Required-AMS2-Settings)
+- [Agganciarsi ad AMS2](IT-Linking-With-AMS2)
+- [Leggere i tuoi risultati](IT-Reading-Your-Results)
+- [Risoluzione dei problemi](IT-Troubleshooting)
 
 ---
 

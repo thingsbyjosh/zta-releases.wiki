@@ -104,17 +104,17 @@ L'auto non è venduta, non è persa e non è rimborsata. La proprietà vive nel 
 
 ## Vedi anche
 
-- [[Tree]]
-- [[Race]]
-- [[Championships]]
-- [[Garage]]
-- [[Settings]]
-- [[Special-Events]]
-- [[Fictional-Tracks]]
-- [[Series-And-Eras]]
-- [[Rivals-And-Grids]]
-- [[The-Driver-Market]]
-- [[Troubleshooting]]
+- [Tree](IT-Tree)
+- [Race](IT-Race)
+- [Championships](IT-Championships)
+- [Garage](IT-Garage)
+- [Settings](IT-Settings)
+- [Gli eventi speciali](IT-Special-Events)
+- [I circuiti inventati](IT-Fictional-Tracks)
+- [Serie ed epoche](IT-Series-And-Eras)
+- [Rivali e griglie](IT-Rivals-And-Grids)
+- [Il mercato piloti](IT-The-Driver-Market)
+- [Risoluzione dei problemi](IT-Troubleshooting)
 
 ---
 

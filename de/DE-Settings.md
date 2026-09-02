@@ -4,7 +4,7 @@ Der letzte Reiter: wie stark die KI ist, was in jedes Rennen geschrieben wird, w
 
 ## Wie du hinkommst
 
-**Settings** (Einstellungen) ist der letzte Reiter, und die Reiter existieren überhaupt erst, wenn die App mit Automobilista 2 verbunden ist. Davor gibt es nur den Play-Bildschirm, ein Bedienelement, das du nicht findest, kann also schlicht einen Bildschirm zurückliegen – siehe [[Linking-With-AMS2]].
+**Settings** (Einstellungen) ist der letzte Reiter, und die Reiter existieren überhaupt erst, wenn die App mit Automobilista 2 verbunden ist. Davor gibt es nur den Play-Bildschirm, ein Bedienelement, das du nicht findest, kann also schlicht einen Bildschirm zurückliegen – siehe [Die Verbindung mit AMS2](DE-Linking-With-AMS2).
 
 Der Bildschirm ist eine einzige lange Spalte zum Scrollen, überschrieben mit **SETTINGS**, darüber der Kicker **Difficulty** und die Zeile *Sets the overall challenge*. Eine Speichern-Schaltfläche gibt es nirgends: Jede Schaltfläche schreibt in dem Moment, in dem du sie drückst.
 
@@ -27,7 +27,7 @@ Der Bildschirm ist eine einzige lange Spalte zum Scrollen, überschrieben mit **
 | **Updates** | Deine Version und die Installation der nächsten | — |
 | **Account** | Deine Patreon-Verknüpfung | der Installation |
 
-Alles, was zur *Karriere* gehört, steckt im Spielstand, deine drei Karrieren können also jeweils eigene Werte haben. Alles, was zur *Installation* gehört, teilen sich alle und überlebt das Löschen jeder einzelnen Karriere. [[Where-Your-Save-Lives]] zeigt, in welcher Datei was landet.
+Alles, was zur *Karriere* gehört, steckt im Spielstand, deine drei Karrieren können also jeweils eigene Werte haben. Alles, was zur *Installation* gehört, teilen sich alle und überlebt das Löschen jeder einzelnen Karriere. [Wo dein Speicherstand liegt](DE-Where-Your-Save-Lives) zeigt, in welcher Datei was landet.
 
 Zwei Blöcke können ganz fehlen: **Share race data** und **Content & DLC** erscheinen nur, wenn der im Spiel laufende Mod so neu ist wie die App. Hast du die App aktualisiert, während AMS2 noch einen älteren Build geladen hat, schließ das Spiel und starte es erneut.
 
@@ -37,7 +37,7 @@ Sechs Karten – **Easy**, **Medium**, **Hard**, **Extreme**, **Adaptive** und *
 
 Fährst du auf **Adaptive** über diese Zahl, öffnet sich **BY CATEGORY**, eine Zeile je Kategorie. **See more** öffnet **Difficulty by category**, ein seitliches Feld mit der Skala von 70 bis 120, einem Vorhängeschloss in jeder Zeile und einem Schalter **Lock all** oben. Escape oder ein Klick daneben schließt es.
 
-Der ganze Block ist [[Difficulty-And-Adaptive-AI]]: welcher Modus wo landet, was ein Rennen dem adaptiven Modus beibringt und was ein Schloss einfriert und was nicht.
+Der ganze Block ist [Schwierigkeit und adaptive KI](DE-Difficulty-And-Adaptive-AI): welcher Modus wo landet, was ein Rennen dem adaptiven Modus beibringt und was ein Schloss einfriert und was nicht.
 
 Die Kartenbeschreibungen erwähnen Hilfen, Schaden und Strafen. Ignorier diesen Teil: Der Mod schreibt sie nie, in keinem Modus. Sie bleiben genau dort, wo du sie in den Optionen von AMS2 eingestellt hast.
 
@@ -45,13 +45,13 @@ Die Kartenbeschreibungen erwähnen Hilfen, Schaden und Strafen. Ignorier diesen 
 
 Fünf Schaltflächen: **Auto**, **Low**, **Medium**, **High** und **Max**, unter der Zeile *How hard rivals attack and defend*.
 
-**Auto** geht nie über **Medium** hinaus, auf keiner Stufe der Leiter, und das ist Absicht: Oberhalb von **Medium** ersetzt das Spiel den eigenen Charakter jedes Rivalen durch einen einzigen Wert für das ganze Feld, und das Feld verhält sich nicht mehr wie eine Ansammlung von Individuen. Superlizenz-Tests sind die Ausnahme, und die App sagt es – *gate qualifiers always run at maximum*. Die Begründung steht in [[Difficulty-And-Adaptive-AI]].
+**Auto** geht nie über **Medium** hinaus, auf keiner Stufe der Leiter, und das ist Absicht: Oberhalb von **Medium** ersetzt das Spiel den eigenen Charakter jedes Rivalen durch einen einzigen Wert für das ganze Feld, und das Feld verhält sich nicht mehr wie eine Ansammlung von Individuen. Superlizenz-Tests sind die Ausnahme, und die App sagt es – *gate qualifiers always run at maximum*. Die Begründung steht in [Schwierigkeit und adaptive KI](DE-Difficulty-And-Adaptive-AI).
 
 ## Race setup
 
 Eine einzelne Zeile mit einer Schaltfläche **Open**, die den Bildschirm übernimmt. Darin liegen vier Blöcke: **Auto or Inherited** Feld für Feld (**Start time**, **Time progression**, **Start type**, **Pit rules**, **AI difficulty**, **Practice & qualifying**), **Auto race multipliers** für Reifenverschleiß und Spritverbrauch, **Safety car / Full Course Yellow** als **On**, **Off** oder **Inherited**, und **Weather** mit seiner **Weather source** und dem Bildraster der Wetterlagen, die du zulässt. **← SETTINGS** oben links bringt dich zurück.
 
-Alles darin behandelt [[Weather-And-Race-Format]]. Die Zeile, die man mitnehmen sollte, ist der Hinweis unter dem ersten Block: *Gilt für Kalenderrennen. Das Einstufungsrennen, Vertragsproben und Sonderevents verwenden immer ihre eigene Konfiguration. „Inherited“ heißt, dass das Spiel behält, worauf dieses Feld zuletzt in Custom Race stand.*
+Alles darin behandelt [Wetter und Rennformat](DE-Weather-And-Race-Format). Die Zeile, die man mitnehmen sollte, ist der Hinweis unter dem ersten Block: *Gilt für Kalenderrennen. Das Einstufungsrennen, Vertragsproben und Sonderevents verwenden immer ihre eigene Konfiguration. „Inherited“ heißt, dass das Spiel behält, worauf dieses Feld zuletzt in Custom Race stand.*
 
 ### Career pace lässt sich nur lesen
 
@@ -63,7 +63,7 @@ Was es tut, steht daneben: *Skaliert das Geld, die REP und die XP, die du verdie
 
 Das REP dieser Zeile sind deine Reputationspunkte – der kleine Wert in **Market** unter **REPUTATION**.
 
-Es ist **nicht** die vierstellige Zahl oben rechts in der App, die unter deinem Namen mit **REP** beschriftet ist. Diese Zahl ist dein **Rating**. Die Beschriftung sitzt an der falschen Stelle und wird korrigiert. Bis dahin: Lies die Ecke als dein Rating und **Market** für deine Reputationspunkte. [[Glossary]] stellt beide Zahlen nebeneinander und erklärt, warum ein Angebot, das „REP 1400“ verlangt, und ein Cockpit, das „REP 400“ verlangt, nach zwei verschiedenen Dingen fragen.
+Es ist **nicht** die vierstellige Zahl oben rechts in der App, die unter deinem Namen mit **REP** beschriftet ist. Diese Zahl ist dein **Rating**. Die Beschriftung sitzt an der falschen Stelle und wird korrigiert. Bis dahin: Lies die Ecke als dein Rating und **Market** für deine Reputationspunkte. [Glossar](DE-Glossary) stellt beide Zahlen nebeneinander und erklärt, warum ein Angebot, das „REP 1400“ verlangt, und ein Cockpit, das „REP 400“ verlangt, nach zwei verschiedenen Dingen fragen.
 
 ## Share race data
 
@@ -84,7 +84,7 @@ Sechs Zeilen, alle über Sitzungen hinweg gemerkt und von jeder Karriere geteilt
 | **Race simulation (debug)** | **On** / **Off** | Siehe unten. |
 | **Interface tutorial** | **Show again** | Spielt jede geführte Sprechblase auf jedem Bildschirm von vorn ab. Sie werden pro Installation gemerkt, eine neue Karriere spielt sie also nicht von selbst erneut ab. |
 
-**SteamVR** und **Oculus VR** sind nicht zwei Namen für dieselbe Sache: Das eine startet den OpenVR-Modus des Spiels, das andere seinen nativen Meta-/Oculus-Modus, und was zu dir passt, hängt davon ab, wie dein Headset angebunden ist. **Choose in Steam** öffnet die Startauswahl von Steam, der einzige Weg zum OpenXR-Eintrag des Spiels. Das Feld im Headset, seine Größe, sein Abstand und seine Bestätigungstaste stehen nicht hier – sie liegen neben der Schaltfläche **Play**. Siehe [[Playing-In-VR]].
+**SteamVR** und **Oculus VR** sind nicht zwei Namen für dieselbe Sache: Das eine startet den OpenVR-Modus des Spiels, das andere seinen nativen Meta-/Oculus-Modus, und was zu dir passt, hängt davon ab, wie dein Headset angebunden ist. **Choose in Steam** öffnet die Startauswahl von Steam, der einzige Weg zum OpenXR-Eintrag des Spiels. Das Feld im Headset, seine Größe, sein Abstand und seine Bestätigungstaste stehen nicht hier – sie liegen neben der Schaltfläche **Play**. Siehe [Im VR spielen](DE-Playing-In-VR).
 
 ### Race simulation (debug)
 
@@ -106,7 +106,7 @@ Ihn auszuschalten verhindert, dass das nächste Rennen erfunden wird. Es macht d
 
 Eine Zeile und eine Schaltfläche **Edit profile**, die dieselbe Karte öffnet, die du beim Anlegen des Fahrers ausgefüllt hast: Name, Geschlecht, Nationalität, Geburtsdatum. Das Feld für die Nationalität ist ein Suchfeld und nimmt ein Länderkürzel oder den Namen auf Englisch oder Spanisch.
 
-Das Bearbeiten richtet keinen Schaden an – *Deine Credits, dein Kalender und dein Karrierefortschritt bleiben unangetastet.* Ein Name, der bereits einem Fahrer im Feld gehört, wird abgewiesen, mit **That name belongs to a driver on the grid. Pick another one.** Siehe [[Creating-Your-Driver]].
+Das Bearbeiten richtet keinen Schaden an – *Deine Credits, dein Kalender und dein Karrierefortschritt bleiben unangetastet.* Ein Name, der bereits einem Fahrer im Feld gehört, wird abgewiesen, mit **That name belongs to a driver on the grid. Pick another one.** Siehe [Deinen Fahrer anlegen](DE-Creating-Your-Driver).
 
 ## Profiles
 
@@ -129,7 +129,7 @@ Eine Zeile mit einer Schaltfläche **Manage**, die eine Liste aller AMS2-Pakete 
 
 **Auto** folgt dem, was der Mod in deiner Installation findet, und die Zeile unter dem Paketnamen sagt dir das Ergebnis – **Detected** oder **Not detected**, dann **on by detection** oder **off by detection**. **On** und **Off** sind deine eigene Entscheidung und überstehen Spielaktualisierungen und erneute Erkennungen.
 
-Ein Paket auf **Off** lässt den ganzen Mod so tun, als besäßest du es nicht: Seine Autos verschwinden aus den Startfeldern, seine Serien sperren, und Läufe auf seinen Strecken werden auf eine Ersatzstrecke verlegt. Genau dafür ist es da – um zu prüfen, was ein Freund ohne dieses Paket sieht, oder um eine Ersetzung zu erzwingen, die dir lieber ist. Wie diese Ersetzungen im Kalender aussehen, behandelt [[DLC-And-Missing-Content]].
+Ein Paket auf **Off** lässt den ganzen Mod so tun, als besäßest du es nicht: Seine Autos verschwinden aus den Startfeldern, seine Serien sperren, und Läufe auf seinen Strecken werden auf eine Ersatzstrecke verlegt. Genau dafür ist es da – um zu prüfen, was ein Freund ohne dieses Paket sieht, oder um eine Ersetzung zu erzwingen, die dir lieber ist. Wie diese Ersetzungen im Kalender aussehen, behandelt [DLC und fehlende Inhalte](DE-DLC-And-Missing-Content).
 
 Ein Paket, das dein Steam-Konto nicht hat, trägt ein bernsteinfarbenes **Not in your Steam account**, und seine Schaltfläche **On** lässt sich nicht drücken: Der Mod fährt keine Inhalte, die das Konto nicht gekauft hat. **Off** und **Auto** funktionieren daran weiterhin.
 
@@ -147,7 +147,7 @@ Eine leere Liste heißt nicht, dass dein Controller kaputt ist, und die App sagt
 
 Jedes Gerät behält seine eigene Belegung, und alle arbeiten gleichzeitig, ein Lenkrad und ein Gamepad am selben PC streiten sich also nicht darum, wer aktiv ist. Ein Gerät mit eigener Belegung wird in der Liste als **custom** markiert, und **Reset to defaults** setzt nur das gerade ausgewählte zurück.
 
-Die Tastatur ist davon getrennt und immer aktiv, Schalter hin oder her: Die Pfeiltasten bewegen den Fokus, Enter aktiviert, Escape geht zurück, und Q und E wechseln die Reiter. Reiter sind bewusst nicht mit den Pfeiltasten erreichbar. Siehe [[Navigating-Without-A-Mouse]].
+Die Tastatur ist davon getrennt und immer aktiv, Schalter hin oder her: Die Pfeiltasten bewegen den Fokus, Enter aktiviert, Escape geht zurück, und Q und E wechseln die Reiter. Reiter sind bewusst nicht mit den Pfeiltasten erreichbar. Siehe [Ohne Maus navigieren](DE-Navigating-Without-A-Mouse).
 
 ## Performance
 
@@ -155,7 +155,7 @@ Eine einzige Einstellung: **Most cars on track**, mit **No limit**, **32**, **24
 
 *Größere Startfelder werden auf diese Zahl gestutzt. Kleinere bleiben unangetastet, und ein Mehrklassenwochenende teilt das Limit unter seinen Klassen auf.* Es ist eine Einstellung zu deinem PC und nicht zu einer Karriere, alle drei Karrieren teilen sie sich also.
 
-Sie greift nicht mitten im Flug. Das Kleingedruckte lautet **Applies the next time you launch the game**, und in dem Moment, in dem du sie änderst, wird die Zeile bernsteinfarben und benennt die Falle: **New limit saved. AMS2 reads it when it starts — if the game is open right now, restart it to race with this limit.** Wie das Feld bis zu dieser Zahl aufgefüllt wird, behandelt [[Rivals-And-Grids]].
+Sie greift nicht mitten im Flug. Das Kleingedruckte lautet **Applies the next time you launch the game**, und in dem Moment, in dem du sie änderst, wird die Zeile bernsteinfarben und benennt die Falle: **New limit saved. AMS2 reads it when it starts — if the game is open right now, restart it to race with this limit.** Wie das Feld bis zu dieser Zahl aufgefüllt wird, behandelt [Gegner und Startfelder](DE-Rivals-And-Grids).
 
 ## Game assets
 
@@ -167,7 +167,7 @@ Während der Arbeit meldet es **Generating… 12/340** und endet mit einer Zähl
 
 **Activity log** und eine Schaltfläche **View log**, die `%LOCALAPPDATA%\ZeroToApex\logs` im Explorer öffnet. In diesem Ordner liegen die Dateien, die du an einen Problembericht hängst: Rennen, Käufe, Änderungen der Schwierigkeit, Aktionen der App und der genaue Pfad jedes Bildes, das nicht geladen werden konnte.
 
-Die Schaltfläche öffnet den Ordner auch dann, wenn noch nichts hineingeschrieben wurde. [[Reporting-A-Bug]] sagt, welche Datei welche ist und was du schicken sollst.
+Die Schaltfläche öffnet den Ordner auch dann, wenn noch nichts hineingeschrieben wurde. [Einen Fehler melden](DE-Reporting-A-Bug) sagt, welche Datei welche ist und was du schicken sollst.
 
 ## Updates
 
@@ -182,7 +182,7 @@ Die Schaltfläche öffnet den Ordner auch dann, wenn noch nichts hineingeschrieb
 | **Restarting to apply the update…** | **Check for updates**, deaktiviert |
 | **Update error:** mit dem Grund | **Check for updates** |
 
-Steht ein Update bereit, öffnet sich darunter eine Zusammenfassung **What's new** mit einer Überschrift je Änderung und einem Änderungszähler; **Show the detail** klappt den Absatz hinter jeder Überschrift auf, **Headlines only** faltet ihn wieder zusammen. Es ist dieselbe Zusammenfassung, die die App dir beim Start zeigt. **Install now** lädt herunter und startet die App neu, um es zu übernehmen. Siehe [[Updating-And-Uninstalling]].
+Steht ein Update bereit, öffnet sich darunter eine Zusammenfassung **What's new** mit einer Überschrift je Änderung und einem Änderungszähler; **Show the detail** klappt den Absatz hinter jeder Überschrift auf, **Headlines only** faltet ihn wieder zusammen. Es ist dieselbe Zusammenfassung, die die App dir beim Start zeigt. **Install now** lädt herunter und startet die App neu, um es zu übernehmen. Siehe [Aktualisieren und deinstallieren](DE-Updating-And-Uninstalling).
 
 ## Account
 
@@ -190,7 +190,7 @@ Ob dein Patreon verknüpft ist, und die Schaltfläche, das zu ändern. Die Zeile
 
 **Connect Patreon** öffnet Patreon in deinem Browser, und die Zeile wechselt in den Wartezustand, mit **Cancel** daneben. Nach dem Verbinden wird die Schaltfläche zu **Disconnect**. Die Verknüpfung bleibt über Starts hinweg erhalten, das wird also einmal gefragt und nicht bei jedem Öffnen der App.
 
-Die Stufe entscheidet, ob ein Sonderevent für Unterstützer spielbar oder nur eine gesperrte Vorschau ist; Verbinden und Trennen schaltet es auf der Stelle frei oder wieder zu, ohne Neustart der App. Läuft eine Sitzung ab, fällst du von selbst auf **Free** zurück, und das Event sperrt mit. Siehe [[Special-Events]].
+Die Stufe entscheidet, ob ein Sonderevent für Unterstützer spielbar oder nur eine gesperrte Vorschau ist; Verbinden und Trennen schaltet es auf der Stelle frei oder wieder zu, ohne Neustart der App. Läuft eine Sitzung ab, fällst du von selbst auf **Free** zurück, und das Event sperrt mit. Siehe [Special Events](DE-Special-Events).
 
 ## Was nicht in Settings steht
 
@@ -220,18 +220,18 @@ Die Stufe entscheidet, ob ein Sonderevent für Unterstützer spielbar oder nur e
 
 ## Siehe auch
 
-- [[Difficulty-And-Adaptive-AI]]
-- [[Weather-And-Race-Format]]
-- [[Where-Your-Save-Lives]]
-- [[DLC-And-Missing-Content]]
-- [[Rivals-And-Grids]]
-- [[Navigating-Without-A-Mouse]]
-- [[Playing-In-VR]]
-- [[Special-Events]]
-- [[Updating-And-Uninstalling]]
-- [[Reporting-A-Bug]]
-- [[Glossary]]
-- [[Troubleshooting]]
+- [Schwierigkeit und adaptive KI](DE-Difficulty-And-Adaptive-AI)
+- [Wetter und Rennformat](DE-Weather-And-Race-Format)
+- [Wo dein Speicherstand liegt](DE-Where-Your-Save-Lives)
+- [DLC und fehlende Inhalte](DE-DLC-And-Missing-Content)
+- [Gegner und Startfelder](DE-Rivals-And-Grids)
+- [Ohne Maus navigieren](DE-Navigating-Without-A-Mouse)
+- [Im VR spielen](DE-Playing-In-VR)
+- [Special Events](DE-Special-Events)
+- [Aktualisieren und deinstallieren](DE-Updating-And-Uninstalling)
+- [Einen Fehler melden](DE-Reporting-A-Bug)
+- [Glossar](DE-Glossary)
+- [Fehlersuche](DE-Troubleshooting)
 
 ---
 

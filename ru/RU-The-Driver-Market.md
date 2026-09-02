@@ -112,18 +112,18 @@
 
 ## Смотри также
 
-- [[Paddock]]
-- [[Market]]
-- [[Offers]]
-- [[Contracts]]
-- [[Negotiating]]
-- [[Tryouts]]
-- [[Season-Rollover]]
-- [[Superlicenses]]
-- [[The-Ladder-And-Series-Access]]
-- [[The-Clock-And-The-Calendar]]
-- [[The-Living-World]]
-- [[Glossary]]
+- [Вкладка **Paddock**](RU-Paddock)
+- [Экран **Market**](RU-Market)
+- [Предложения](RU-Offers)
+- [Контракты](RU-Contracts)
+- [Переговоры](RU-Negotiating)
+- [Отборочные заезды](RU-Tryouts)
+- [Смена сезона](RU-Season-Rollover)
+- [Суперлицензии](RU-Superlicenses)
+- [Лестница и доступ к сериям](RU-The-Ladder-And-Series-Access)
+- [Часы и календарь](RU-The-Clock-And-The-Calendar)
+- [Живой мир](RU-The-Living-World)
+- [Словарь терминов](RU-Glossary)
 
 ---
 

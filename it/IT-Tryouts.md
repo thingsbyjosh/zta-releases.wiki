@@ -59,18 +59,18 @@ Se la schermata del provino si apre senza un verdetto da mostrare, mostra il bri
 - **«L'IA non somigliava per niente a quella delle mie gare»** — un provino gira a 80 qualunque sia la tua difficoltà, quindi sembra facile in una categoria in cui corri alto e difficile in una in cui corri basso. Il tuo livello adattivo, in ogni caso, resta intatto.
 - **«Non posso scegliere l'auto, la livrea né la lunghezza della gara»** — qui tutte e tre appartengono al team, ed è quello che vuol dire la pastiglia **Tryout — team car** nell'intestazione.
 - **«Cinque giri e quattro rivali non sono la serie a cui mi sono candidato»** — il provino è corto e monomarca apposta, così fra te e il gruppo non c'è altro che la tua guida. Il sedile, quello, corre tutto il calendario.
-- **«Il saldo si è mosso dopo una gara che diceva Free audition»** — **Free audition** copre la guida: l'auto la mette il team, quindi non c'è niente da comprare, niente da noleggiare e nessuna quota chiesta prima di scendere in pista. Se dei crediti escono comunque dal tuo conto, vale la pena segnalarlo — vedi [[Reporting-A-Bug]].
+- **«Il saldo si è mosso dopo una gara che diceva Free audition»** — **Free audition** copre la guida: l'auto la mette il team, quindi non c'è niente da comprare, niente da noleggiare e nessuna quota chiesta prima di scendere in pista. Se dei crediti escono comunque dal tuo conto, vale la pena segnalarlo — vedi [Segnalare un problema](IT-Reporting-A-Bug).
 
 ## Vedi anche
 
-- [[Offers]]
-- [[Market]]
-- [[Paddock]]
-- [[Negotiating]]
-- [[Contracts]]
-- [[Pre-Race]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Glossary]]
+- [Le offerte](IT-Offers)
+- [La schermata Market](IT-Market)
+- [Paddock](IT-Paddock)
+- [Trattare](IT-Negotiating)
+- [Contratti](IT-Contracts)
+- [La schermata di pre-gara](IT-Pre-Race)
+- [Difficoltà e IA adattiva](IT-Difficulty-And-Adaptive-AI)
+- [Glossario](IT-Glossary)
 
 ---
 

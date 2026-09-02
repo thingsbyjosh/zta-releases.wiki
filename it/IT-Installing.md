@@ -87,16 +87,16 @@ Una volta agganciato, quando l'app mostra le sue schede, guarda l'angolo in alto
 
 ## Vedi anche
 
-- [[Requirements-And-Compatibility]]
-- [[Linking-With-AMS2]]
-- [[Required-AMS2-Settings]]
-- [[Creating-Your-Driver]]
-- [[Where-Your-Save-Lives]]
-- [[Updating-And-Uninstalling]]
-- [[Settings]]
-- [[Troubleshooting]]
-- [[Reporting-A-Bug]]
-- [[Glossary]]
+- [Requisiti e compatibilità](IT-Requirements-And-Compatibility)
+- [Agganciarsi ad AMS2](IT-Linking-With-AMS2)
+- [Impostazioni obbligatorie di AMS2](IT-Required-AMS2-Settings)
+- [Creare il tuo pilota](IT-Creating-Your-Driver)
+- [Dove vive il tuo salvataggio](IT-Where-Your-Save-Lives)
+- [Aggiornare e disinstallare](IT-Updating-And-Uninstalling)
+- [Settings](IT-Settings)
+- [Risoluzione dei problemi](IT-Troubleshooting)
+- [Segnalare un problema](IT-Reporting-A-Bug)
+- [Glossario](IT-Glossary)
 
 ---
 

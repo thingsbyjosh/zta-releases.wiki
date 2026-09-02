@@ -241,18 +241,18 @@ Los descuentos de coste solo se aplican a facturas que pagas de verdad. En un as
 
 ## Ver también
 
-- [[Profile]]
-- [[The-Ladder-And-Series-Access]]
-- [[The-Driver-Market]]
-- [[Contracts]]
-- [[Negotiating]]
-- [[Tryouts]]
-- [[Superlicenses]]
-- [[Season-Rollover]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Sponsor-Cards]]
-- [[Reading-Your-Results]]
-- [[Money]]
+- [Perfil](ES-Profile)
+- [La escalera y el acceso a las series](ES-The-Ladder-And-Series-Access)
+- [El mercado de pilotos](ES-The-Driver-Market)
+- [Contratos](ES-Contracts)
+- [Negociar](ES-Negotiating)
+- [Pruebas](ES-Tryouts)
+- [Superlicencias](ES-Superlicenses)
+- [Fin de temporada](ES-Season-Rollover)
+- [Dificultad e IA adaptativa](ES-Difficulty-And-Adaptive-AI)
+- [Cartas de sponsor](ES-Sponsor-Cards)
+- [Leer tus resultados](ES-Reading-Your-Results)
+- [Dinero](ES-Money)
 
 ---
 

@@ -139,19 +139,19 @@
 
 ## 함께 보기
 
-- [[The-Driver-Market]]
-- [[Negotiating]]
-- [[Paddock]]
-- [[Offers]]
-- [[Season-Rollover]]
-- [[Money]]
-- [[The-Clock-And-The-Calendar]]
-- [[The-Ladder-And-Series-Access]]
-- [[Superlicenses]]
-- [[Tryouts]]
-- [[Garage]]
-- [[Skins]]
-- [[Glossary]]
+- [드라이버 시장](KO-The-Driver-Market)
+- [협상](KO-Negotiating)
+- [Paddock](KO-Paddock)
+- [오퍼](KO-Offers)
+- [시즌 전환](KO-Season-Rollover)
+- [돈](KO-Money)
+- [시계와 달력](KO-The-Clock-And-The-Calendar)
+- [사다리와 시리즈 출전 조건](KO-The-Ladder-And-Series-Access)
+- [슈퍼라이선스](KO-Superlicenses)
+- [트라이아웃](KO-Tryouts)
+- [Garage](KO-Garage)
+- [Skins](KO-Skins)
+- [용어집](KO-Glossary)
 
 ---
 

@@ -73,13 +73,13 @@ Entrar en la ronda 5 de un campeonato que no has corrido nunca registra las rond
 
 ## Véase también
 
-- [[Series-And-Eras]]
-- [[Garage]]
-- [[Pre-Race]]
-- [[The-Clock-And-The-Calendar]]
-- [[Skins-And-Liveries]]
-- [[Special-Events]]
-- [[DLC-And-Missing-Content]]
+- [Series y épocas](ES-Series-And-Eras)
+- [Garaje](ES-Garage)
+- [La pantalla de precarrera](ES-Pre-Race)
+- [El reloj y el calendario](ES-The-Clock-And-The-Calendar)
+- [Libreas y packs de skins](ES-Skins-And-Liveries)
+- [Eventos especiales](ES-Special-Events)
+- [DLC y contenido que falta](ES-DLC-And-Missing-Content)
 
 ---
 

@@ -61,7 +61,7 @@ Uma série de superlicença acrescenta um painel acima disso, o **ACCESS · 2 WA
 - **WIN THE TEST**, seguido do nome da corrida de prova e da data em que ela aparece pela primeira vez no seu calendário. Se ela ainda não tem datas, a linha diz **pending**.
 - **BY SEASON RESULT**, com a exigência na linha de baixo, algo como **Finish top-3 in a F3-class season**. Se você já estiver correndo naquela classe, ela acrescenta a sua posição, destacada em cor: **currently P2 in Formula Trainer**.
 
-Vencer a prova cobra uma taxa e concede a licença em definitivo. Nada a tira de você. [[Superlicenses]] traz o resto.
+Vencer a prova cobra uma taxa e concede a licença em definitivo. Nada a tira de você. [Superlicenças](PT-Superlicenses) traz o resto.
 
 ## Quando uma temporada fecha
 
@@ -85,16 +85,16 @@ Na virada de ano todas as tabelas desta tela são zeradas, e as séries de que v
 
 ## Veja também
 
-- [[The-Clock-And-The-Calendar]]
-- [[Race]]
-- [[Superlicenses]]
-- [[Season-Rollover]]
-- [[Reading-Your-Results]]
-- [[The-Ladder-And-Series-Access]]
-- [[Series-And-Eras]]
-- [[Contracts]]
-- [[Market]]
-- [[Glossary]]
+- [O relógio e o calendário](PT-The-Clock-And-The-Calendar)
+- [Race](PT-Race)
+- [Superlicenças](PT-Superlicenses)
+- [A virada de temporada](PT-Season-Rollover)
+- [Como ler os seus resultados](PT-Reading-Your-Results)
+- [A escada e o acesso às séries](PT-The-Ladder-And-Series-Access)
+- [Séries e eras](PT-Series-And-Eras)
+- [Contratos](PT-Contracts)
+- [A tela **Market**](PT-Market)
+- [Glossário](PT-Glossary)
 
 ---
 

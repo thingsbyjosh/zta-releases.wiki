@@ -73,9 +73,9 @@ Ele muda a aparência dos carros. É só isso.
 
 Na pista, o grid assume os nomes reais que aquelas pinturas carregam, e cada piloto acaba no carro que leva o nome dele — chega de encontrar um piloto nas cores de uma equipe rival só porque a vaga de fábrica calhava de estar ali. Os pilotos que a sua carreira já moveu são a exceção: uma vez que o mercado coloca alguém numa vaga, ele fica com o carro daquela vaga, porque essa transferência é justamente a coisa que você deve ver.
 
-Ele não renomeia equipes, não muda quem se alinha ao seu lado, não acrescenta nem remove carros ou pinturas, e não encosta nos seus créditos, no seu Rating nem nos seus pontos de reputação. Esses dois últimos são o par que o app facilita confundir: o número de quatro dígitos atrás do rótulo **REP** no canto superior direito é o seu **Rating**, não os seus pontos de reputação. O rótulo está no lugar errado e vai ser corrigido — [[Glossary]] põe os dois números lado a lado.
+Ele não renomeia equipes, não muda quem se alinha ao seu lado, não acrescenta nem remove carros ou pinturas, e não encosta nos seus créditos, no seu Rating nem nos seus pontos de reputação. Esses dois últimos são o par que o app facilita confundir: o número de quatro dígitos atrás do rótulo **REP** no canto superior direito é o seu **Rating**, não os seus pontos de reputação. O rótulo está no lugar errado e vai ser corrigido — [Glossário](PT-Glossary) põe os dois números lado a lado.
 
-Pacotes que você instalou na mão, fora desta tela, contam exatamente igual. O mod lê a pasta de pinturas do jogo, não este catálogo, então qualquer coisa que esteja lá aparece nas fotos e nos nomes do grid. O que ela não vai fazer é acender uma carta aqui, porque pode não existir carta para ela. [[Skins-And-Liveries]] cobre as suas próprias pinturas, e o que é uma pintura dentro da sua carreira.
+Pacotes que você instalou na mão, fora desta tela, contam exatamente igual. O mod lê a pasta de pinturas do jogo, não este catálogo, então qualquer coisa que esteja lá aparece nas fotos e nos nomes do grid. O que ela não vai fazer é acender uma carta aqui, porque pode não existir carta para ela. [Pinturas e pacotes de skins](PT-Skins-And-Liveries) cobre as suas próprias pinturas, e o que é uma pintura dentro da sua carreira.
 
 ## O que o selo INSTALLED está realmente conferindo
 
@@ -99,26 +99,26 @@ O **Restore originals**, no canto inferior esquerdo da tela onde fica o botão *
 - **"Tenho dois pacotes para um carro e só um diz INSTALLED"** - o selo vai para o que casa com mais pinturas suas. É esse que o seu jogo está usando.
 - **"Diz que o arquivo não parece um pacote de pinturas do AMS2"** - não há árvore `Overrides` dentro dele. Alguns downloads são um leiame ou um manual, e alguns embrulham um segundo arquivo compactado dentro; descompacte esse você mesmo e solte o arquivo de dentro.
 - **"Unpacking the file needs 7-Zip"** - aperte **Get 7-Zip**, instale e arraste o pacote de novo. Nada foi escrito no seu jogo.
-- **"Couldn't install: game install path not configured"** - o app não sabe onde o AMS2 mora. Essa pasta é escolhida uma vez, no assistente de primeira execução. Veja [[Linking-With-AMS2]].
+- **"Couldn't install: game install path not configured"** - o app não sabe onde o AMS2 mora. Essa pasta é escolhida uma vez, no assistente de primeira execução. Veja [Conectar com o AMS2](PT-Linking-With-AMS2).
 - **"Soltei o arquivo e não aconteceu nada"** - ele tem de ser **.zip**, **.rar** ou **.7z**, e você tem de estar na aba **Skins**. As outras abas não ficam ouvindo.
-- **"A carta diz NO PREVIEW"** - não existe foto daquele carro no seu PC. **Settings** → **Game assets** → **Regenerate** monta as que faltam a partir da sua própria instalação do AMS2. Se o carro for de um DLC que você não tem, não há de onde montar: veja [[DLC-And-Missing-Content]].
+- **"A carta diz NO PREVIEW"** - não existe foto daquele carro no seu PC. **Settings** → **Game assets** → **Regenerate** monta as que faltam a partir da sua própria instalação do AMS2. Se o carro for de um DLC que você não tem, não há de onde montar: veja [DLC e conteúdo que falta](PT-DLC-And-Missing-Content).
 - **"A carta mostra um carro que não está no título"** - a foto é um carro do pacote, escolhido por ter imagem. Abra a página do pacote para ver o conjunto todo.
 - **"O selo de ano diz varios ou ficticio"** - o pacote não está preso a uma só temporada: são vários anos, ou pinturas fictícias. O catálogo carrega essas duas palavras sem tradução.
 - **"A grade inteira diz No results e eu não digitei nada"** - o catálogo não carregou. Aperte **ALL** para limpar o filtro de classe; se continuar vazia, reporte com o log de **Settings** → **Support**.
-- **"O balão do tutorial diz que dá para comprar pinturas aqui"** - o balão **Catalog** está errado; nada nesta tela é comprado. Escolher a pintura que o seu carro veste é de graça, na tela de pré-corrida. O que custa créditos ali é o carro. Veja [[Pre-Race]].
+- **"O balão do tutorial diz que dá para comprar pinturas aqui"** - o balão **Catalog** está errado; nada nesta tela é comprado. Escolher a pintura que o seu carro veste é de graça, na tela de pré-corrida. O que custa créditos ali é o carro. Veja [A tela de pré-corrida](PT-Pre-Race).
 - **"A legenda diz SETTINGS · CONTENT e eu não estou em Settings"** - rótulo antigo. Esta tela morava lá.
-- **"Meus rivais saíram com nomes genéricos depois que eu instalei um pacote"** - o pacote renomeou posições com as quais o grid contava, e o jogo descartou a entrada de grid daquele carro sem avisar. [[Rivals-And-Grids]] tem o que fazer a respeito.
+- **"Meus rivais saíram com nomes genéricos depois que eu instalei um pacote"** - o pacote renomeou posições com as quais o grid contava, e o jogo descartou a entrada de grid daquele carro sem avisar. [Rivais e grids](PT-Rivals-And-Grids) tem o que fazer a respeito.
 
 ## Veja também
 
-- [[Skins-And-Liveries]]
-- [[Garage]]
-- [[Pre-Race]]
-- [[Rivals-And-Grids]]
-- [[Glossary]]
-- [[Settings]]
-- [[Linking-With-AMS2]]
-- [[DLC-And-Missing-Content]]
+- [Pinturas e pacotes de skins](PT-Skins-And-Liveries)
+- [Garage](PT-Garage)
+- [A tela de pré-corrida](PT-Pre-Race)
+- [Rivais e grids](PT-Rivals-And-Grids)
+- [Glossário](PT-Glossary)
+- [Settings](PT-Settings)
+- [Conectar com o AMS2](PT-Linking-With-AMS2)
+- [DLC e conteúdo que falta](PT-DLC-And-Missing-Content)
 
 ---
 

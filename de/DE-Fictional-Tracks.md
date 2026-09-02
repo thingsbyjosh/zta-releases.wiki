@@ -58,7 +58,7 @@ Das Paket in **Settings** → **Content & DLC** auf **Off** zu stellen lässt di
 
 Der Verkehr läuft auch andersherum. Azure, Buskerud und die vier Kansai-Layouts sind Grundinhalt von AMS2 und stehen deshalb immer bereit, um für eine Strecke einzuspringen, die dir fehlt. Bei Buskerud ist das der einzige Grund, aus dem du sie je laden wirst.
 
-Ein fehlender Lauf zieht auf eine andere Strecke derselben Art um, ein Stadtkurs für einen Stadtkurs und ein Rundkurs für einen Rundkurs. Mit dem reinen Grundspiel sind die Stadtkurse, die dir gehören, **Azure Circuit** und **Salvador Street Circuit**, ein Lauf in **Long Beach** oder **Cleveland GP** ohne sein Paket landet also auf einem dieser beiden. Wenn das passiert, trägt die Karte in **Race** ein kleines **⇄ swapped** neben dem Streckennamen, und ein Zeiger darauf sagt *Runs here instead of {original} — that circuit belongs to {pack}, which is not on your Steam account.* Die vollständigen Regeln stehen in [[DLC-And-Missing-Content]].
+Ein fehlender Lauf zieht auf eine andere Strecke derselben Art um, ein Stadtkurs für einen Stadtkurs und ein Rundkurs für einen Rundkurs. Mit dem reinen Grundspiel sind die Stadtkurse, die dir gehören, **Azure Circuit** und **Salvador Street Circuit**, ein Lauf in **Long Beach** oder **Cleveland GP** ohne sein Paket landet also auf einem dieser beiden. Wenn das passiert, trägt die Karte in **Race** ein kleines **⇄ swapped** neben dem Streckennamen, und ein Zeiger darauf sagt *Runs here instead of {original} — that circuit belongs to {pack}, which is not on your Steam account.* Die vollständigen Regeln stehen in [DLC und fehlende Inhalte](DE-DLC-And-Missing-Content).
 
 **Kansai West**, beide **Buskerud**-Layouts, **Tykki Dirt 1**, **Ortona Kart Dos** und **Ortona Kart Cuatro** haben nirgends geschriebene Läufe. Ein Tausch ist der einzige Weg, auf dem eine davon in deinem Kalender auftaucht.
 
@@ -66,7 +66,7 @@ Ein fehlender Lauf zieht auf eine andere Strecke derselben Art um, ein Stadtkurs
 
 Die Zeile **Travel** in den Kosten vor dem Rennen ist die Etappe von der Strecke, auf der du zuletzt gefahren bist, zu dieser hier, und sie wird danach bepreist, wo die Karriere die Strecke verortet – nicht danach, dass die Strecke erfunden ist. Dasselbe Land ist billig, ein anderes Land auf demselben Kontinent kostet mehr, ein anderer Kontinent kostet am meisten. Die erste Etappe einer Karriere startet bei der Nationalität auf deiner Fahrerkarte.
 
-Azure wird also als Europareise bepreist und Kansai als der Langstreckenflug: Aus einer Saison, die in Europa oder Amerika spielt, ist der Japan-Lauf meist die größte **Travel**-Summe des Jahres. Tykki, Buskerud, Speedland und Ortona werden als gewöhnliche Läufe in Finnland, Norwegen, Brasilien und Italien bepreist. Ob du überhaupt zahlst, hängt vom Vertrag ab: Das Feld **Includes** eines Angebots führt **Travel** entweder als **Covered by the team** oder als **You pay**. [[Money]] hat den Rest.
+Azure wird also als Europareise bepreist und Kansai als der Langstreckenflug: Aus einer Saison, die in Europa oder Amerika spielt, ist der Japan-Lauf meist die größte **Travel**-Summe des Jahres. Tykki, Buskerud, Speedland und Ortona werden als gewöhnliche Läufe in Finnland, Norwegen, Brasilien und Italien bepreist. Ob du überhaupt zahlst, hängt vom Vertrag ab: Das Feld **Includes** eines Angebots führt **Travel** entweder als **Covered by the team** oder als **You pay**. [Geld](DE-Money) hat den Rest.
 
 ## Die Karte auf der Laufkarte ist ihre eigene
 
@@ -90,14 +90,14 @@ Die Karten werden bei der ersten Einrichtung der App aus deiner eigenen AMS2-Kop
 
 ## Siehe auch
 
-- [[DLC-And-Missing-Content]]
-- [[Race]]
-- [[The-Clock-And-The-Calendar]]
-- [[Championships]]
-- [[Money]]
-- [[Memories]]
-- [[Series-And-Eras]]
-- [[Settings]]
+- [DLC und fehlende Inhalte](DE-DLC-And-Missing-Content)
+- [Race](DE-Race)
+- [Die Uhr und der Kalender](DE-The-Clock-And-The-Calendar)
+- [Championships](DE-Championships)
+- [Geld](DE-Money)
+- [Memories](DE-Memories)
+- [Serien und Epochen](DE-Series-And-Eras)
+- [Settings](DE-Settings)
 
 ---
 

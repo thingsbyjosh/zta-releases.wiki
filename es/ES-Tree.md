@@ -28,7 +28,7 @@ Una tarjeta encendida y desbloqueada no es la promesa de que puedas ir a correrl
 - **Requiere superlicencia**. El campeonato pide un permiso que no has conseguido. Ese distintivo sí se pulsa y te lleva al **TEST DE SUPERLICENCIA** que lo abre.
 - **Requiere DLC**, con el nombre del pack detrás. No tienes el contenido sobre el que se corre la ronda.
 
-Las categorías de patrimonio funcionan al revés. Un campeonato anterior al 2000 ignora tu nivel por completo y te pide tener uno de sus coches; [[Memories]] es donde se compra la entrada.
+Las categorías de patrimonio funcionan al revés. Un campeonato anterior al 2000 ignora tu nivel por completo y te pide tener uno de sus coches; [Recuerdos](ES-Memories) es donde se compra la entrada.
 
 Conviene separar la barrera de DLC de la etiqueta de la tarjeta. La etiqueta **DLC** de una tarjeta del Árbol significa *esta categoría es contenido de pago*. Nunca comprueba si lo tienes, así que se queda en la tarjeta en cualquier caso. Para saber qué tienes de verdad, abre **Ajustes** → **Contenido y DLC** → **Gestionar**: cada pack aparece como **Detectado** o **No detectado**.
 
@@ -58,7 +58,7 @@ Los nombres difieren por el mismo motivo. Una tarjeta dice **Stock USA Gen 3**; 
 
 A su lado hay un distintivo etiquetado **NIVEL DE RATING**, con un punto de color y uno de seis nombres: **Desconocido**, **Promesa**, **Conocido**, **Consolidado**, **Estrella**, **Leyenda**. Esos seis nombres son los niveles de reputación: los mismos que la chapa ★ de **Inicio** y el nombre de nivel grande de **Mercado**. Así que el distintivo sigue a tus puntos de reputación, diga lo que diga la etiqueta.
 
-La barra superior lleva el mismo error en espejo. Bajo tu nombre la app escribe **REP** y un número de cuatro dígitos, y **ese número es tu Rating, no tus puntos de reputación**. El Rating es tu nivel deportivo y arranca en 1250; la reputación es prestigio público, se cuenta en puntos y arranca en 0. Se mueven por motivos distintos y no son intercambiables. Las dos etiquetas están sobre el número equivocado, y la de **REP** se corregirá. Hasta entonces, lee la esquina como tu Rating y este distintivo como tu nivel de reputación. [[Glossary]] separa los dos números en detalle.
+La barra superior lleva el mismo error en espejo. Bajo tu nombre la app escribe **REP** y un número de cuatro dígitos, y **ese número es tu Rating, no tus puntos de reputación**. El Rating es tu nivel deportivo y arranca en 1250; la reputación es prestigio público, se cuenta en puntos y arranca en 0. Se mueven por motivos distintos y no son intercambiables. Las dos etiquetas están sobre el número equivocado, y la de **REP** se corregirá. Hasta entonces, lee la esquina como tu Rating y este distintivo como tu nivel de reputación. [Glosario](ES-Glossary) separa los dos números en detalle.
 
 ## Si algo parece raro
 
@@ -75,13 +75,13 @@ La barra superior lleva el mismo error en espejo. Bajo tu nombre la app escribe 
 
 ## Ver también
 
-- [[The-Ladder-And-Series-Access]]
-- [[Race]]
-- [[Championships]]
-- [[Superlicenses]]
-- [[DLC-And-Missing-Content]]
-- [[Memories]]
-- [[Glossary]]
+- [La escalera y el acceso a las series](ES-The-Ladder-And-Series-Access)
+- [Carreras](ES-Race)
+- [Campeonatos](ES-Championships)
+- [Superlicencias](ES-Superlicenses)
+- [DLC y contenido que falta](ES-DLC-And-Missing-Content)
+- [Recuerdos](ES-Memories)
+- [Glosario](ES-Glossary)
 
 ---
 

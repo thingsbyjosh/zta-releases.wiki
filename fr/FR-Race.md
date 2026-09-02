@@ -2,7 +2,7 @@
 
 **Race** (les courses), c'est votre calendrier. Toutes les manches datées que vous avez le droit de voir s'y trouvent, groupées par jour, et c'est sur cet écran que se presse le bouton qui en lance une.
 
-L'onglet n'apparaît qu'une fois la course d'étalonnage courue ou sautée. Voir [[The-Calibration-Race]].
+L'onglet n'apparaît qu'une fois la course d'étalonnage courue ou sautée. Voir [La course de calibration](FR-The-Calibration-Race).
 
 ## Ce qu'il y a à l'écran
 
@@ -12,7 +12,7 @@ Plus bas, **YOUR COMMITMENTS** et un décompte : **{{enrolled}} enrolled · {{cl
 
 Au milieu se tient la pastille **TODAY** avec le jour de la semaine, la date et l'année. La liste s'ouvre déjà sur aujourd'hui à votre arrivée ; cliquez sur la pastille pour y revenir après avoir fait défiler.
 
-À droite, les commandes du temps : sélecteurs de jour, de mois et d'année avec **GO TO DATE**, puis **NEXT AVAILABLE** et **NEXT ENROLLED**. Toutes ouvrent la même confirmation en deux temps. Leur fonctionnement, le coût d'un saut et la mécanique de l'horloge sont traités dans [[The-Clock-And-The-Calendar]].
+À droite, les commandes du temps : sélecteurs de jour, de mois et d'année avec **GO TO DATE**, puis **NEXT AVAILABLE** et **NEXT ENROLLED**. Toutes ouvrent la même confirmation en deux temps. Leur fonctionnement, le coût d'un saut et la mécanique de l'horloge sont traités dans [L'horloge et le calendrier](FR-The-Clock-And-The-Calendar).
 
 Vient ensuite la barre de filtres, puis la liste des jours. Une carte **SEASON RESULT** peut s'empiler dans le coin en bas à gauche, et dès que vous approchez du bas, un bouton **Jump to year {{year}}** apparaît en bas à droite.
 
@@ -52,10 +52,10 @@ Les insignes se placent à gauche de la ligne du haut, à côté de la catégori
 |---|---|
 | **Enrolled** (petit, à côté de la catégorie) | Vous êtes dans cette série ; il s'affiche sur les manches dont la pastille d'état dit déjà autre chose — une manche courue, ou une manche plus loin dans la saison. |
 | **MULTICLASS** | Plusieurs championnats partagent cette date et ce circuit et roulent ensemble. Le nombre **Grid** compte alors toute la réunion, pas seulement votre catégorie. |
-| **SUPERLICENSE TEST** | La manche est une épreuve unique qui délivre une superlicence. Au survol : *Win this one-off test to earn the superlicense it guards*. Voir [[Superlicenses]]. |
+| **SUPERLICENSE TEST** | La manche est une épreuve unique qui délivre une superlicence. Au survol : *Win this one-off test to earn the superlicense it guards*. Voir [Superlicences](FR-Superlicenses). |
 | **NEXT SEASON** | Une manche du calendrier de l'an prochain, montrée en aperçu. Jamais cliquable. |
-| **Free time · no clock** | Une manche historique. Elle ne fait pas avancer la date et n'entre jamais en conflit avec quoi que ce soit. Voir [[Memories]]. |
-| **SPECIAL** | Un événement spécial injecté dans le calendrier. Voir [[Special-Events]]. |
+| **Free time · no clock** | Une manche historique. Elle ne fait pas avancer la date et n'entre jamais en conflit avec quoi que ce soit. Voir [**Memories**](FR-Memories). |
+| **SPECIAL** | Un événement spécial injecté dans le calendrier. Voir [Les événements spéciaux](FR-Special-Events). |
 
 ### Format, longueur et points
 
@@ -63,18 +63,18 @@ Le format est l'un de ces trois : **Sprint**, **Feature** ou **Endurance**. À c
 
 La longueur s'exprime en tours ou en temps — **42 laps**, **45min**, **2h**, **1h30**. C'est la longueur de référence complète de la manche. Ce que vous parcourez réellement en est un pourcentage, que vous choisissez sur l'écran suivant.
 
-Un ⇄ à côté du circuit signifie que la manche ne se dispute pas sur le circuit prévu par ses auteurs. Il vous manque un DLC, et elle s'est donc déplacée vers un circuit de remplacement. Survolez les flèches et elles nomment le circuit remplacé ainsi que le produit manquant. La manche compte quand même pour tout. Voir [[DLC-And-Missing-Content]].
+Un ⇄ à côté du circuit signifie que la manche ne se dispute pas sur le circuit prévu par ses auteurs. Il vous manque un DLC, et elle s'est donc déplacée vers un circuit de remplacement. Survolez les flèches et elles nomment le circuit remplacé ainsi que le produit manquant. La manche compte quand même pour tout. Voir [Les DLC et le contenu manquant](FR-DLC-And-Missing-Content).
 
 ### Pourquoi une manche est verrouillée
 
 Quatre choses différentes produisent une pastille **Locked**, et elles appellent des réponses différentes.
 
-- **Votre niveau de carrière est inférieur à celui de la série.** Rien sur la carte ne le dit, parce qu'il n'y a rien à corriger sur le moment : elle s'ouvrira quand votre niveau l'aura rattrapée. L'XP fait monter votre niveau ; voir [[Glossary]].
+- **Votre niveau de carrière est inférieur à celui de la série.** Rien sur la carte ne le dit, parce qu'il n'y a rien à corriger sur le moment : elle s'ouvrira quand votre niveau l'aura rattrapée. L'XP fait monter votre niveau ; voir [Glossaire](FR-Glossary).
 - **Une superlicence que vous n'avez pas obtenue.** La carte affiche une pastille dorée **Requires superlicense**. Quand l'épreuve qui l'ouvre figure au calendrier, la pastille est cliquable : elle efface vos filtres, défile jusqu'à la carte de l'épreuve et la fait clignoter en or une ou deux secondes.
 - **Du contenu que vous n'avez pas installé.** La carte affiche **Requires DLC** avec le nom du pack quand il est connu. Cela concerne une série ou un circuit sans remplacement possible : tout ce qui pouvait être substitué l'a déjà été, et porte le ⇄ à la place.
 - **Une série historique dont vous ne possédez pas la voiture.** Les manches d'époque ne sont pas verrouillées par le niveau. Elles s'ouvrent dès qu'une voiture de cette catégorie est dans votre garage, et jusque-là elles restent verrouillées avec l'insigne **Free time · no clock**.
 
-**By invitation** est à part de tout cela. Ces grilles sont fermées : ni le niveau, ni la licence, ni l'argent n'y font entrer, et louer ou acheter une voiture non plus. La seule porte est un contrat avec une équipe de cette série, depuis [[Market]]. Les sauts dans le temps le savent aussi : **NEXT AVAILABLE** ne vous posera jamais sur l'une d'elles tant que vous n'avez pas de contrat.
+**By invitation** est à part de tout cela. Ces grilles sont fermées : ni le niveau, ni la licence, ni l'argent n'y font entrer, et louer ou acheter une voiture non plus. La seule porte est un contrat avec une équipe de cette série, depuis [L'écran **Market**](FR-Market). Les sauts dans le temps le savent aussi : **NEXT AVAILABLE** ne vous posera jamais sur l'une d'elles tant que vous n'avez pas de contrat.
 
 ## Ce qui ouvre une manche, c'est votre niveau, pas le nombre du coin
 
@@ -82,7 +82,7 @@ Cela vaut la peine d'être dit clairement, parce que le coin en haut à droite d
 
 Ce coin affiche l'étiquette **REP** suivie d'un nombre à quatre chiffres. **Ce nombre est votre Rating, pas vos points de réputation.** L'étiquette est mal placée et elle sera corrigée. Rien sur cet écran ne la lit : aucune manche du calendrier ne se déverrouille parce que votre Rating a monté. C'est votre niveau de carrière qui ouvre les manches, une superlicence qui ouvre celles qui sont sous permis, et un contrat qui ouvre celles qui sont fermées.
 
-Votre Rating compte quand même ici, mais plus tard : c'est lui que lisent les équipes quand elles décident de vous proposer un baquet, et c'est un baquet qui vous fait entrer dans une grille fermée. Vos points de réputation sont le petit nombre de **Market** (le marché), sous **REPUTATION**. [[Glossary]] détaille la distinction.
+Votre Rating compte quand même ici, mais plus tard : c'est lui que lisent les équipes quand elles décident de vous proposer un baquet, et c'est un baquet qui vous fait entrer dans une grille fermée. Vos points de réputation sont le petit nombre de **Market** (le marché), sous **REPUTATION**. [Glossaire](FR-Glossary) détaille la distinction.
 
 ## Les filtres
 
@@ -112,11 +112,11 @@ La colonne de gauche de chaque bande donne le quantième et le mois. Quand un jo
 
 Une barre d'accent marquée **TODAY** signale où vous êtes. Les jours au-dessus sont estompés. Les jours dont toutes les manches sont réglées — courues ou soldées en abandon — reçoivent un fond gris doux : un week-end clos se lit donc comme terminé d'un simple coup d'œil.
 
-Certains jours n'ont aucune carte et portent quand même une étiquette. Le jour d'ouverture de la fenêtre de transferts est marqué **Paddock open** en gris, et chaque jour de la semaine de décision est marqué **Teams are deciding** en or. Ce sont les dates du marché, tracées jour par jour pour qu'une portion d'intersaison ne se lise pas comme une semaine où il ne se passe rien. Voir [[Paddock]] et [[The-Driver-Market]].
+Certains jours n'ont aucune carte et portent quand même une étiquette. Le jour d'ouverture de la fenêtre de transferts est marqué **Paddock open** en gris, et chaque jour de la semaine de décision est marqué **Teams are deciding** en or. Ce sont les dates du marché, tracées jour par jour pour qu'une portion d'intersaison ne se lise pas comme une semaine où il ne se passe rien. Voir [**Paddock**](FR-Paddock) et [Le marché des pilotes](FR-The-Driver-Market).
 
 Tout en bas, après un séparateur **SEASON {{year}}**, vous obtenez un aperçu des premières manches de l'an prochain — six au maximum, chacune portant l'insigne **NEXT SEASON**, estompée et non cliquable.
 
-Les règles complètes sur ce qu'est un « jour », sur le fait que deux manches séparées de plusieurs jours peuvent quand même entrer en conflit, et sur ce que coûte une manche manquée sont dans [[The-Clock-And-The-Calendar]].
+Les règles complètes sur ce qu'est un « jour », sur le fait que deux manches séparées de plusieurs jours peuvent quand même entrer en conflit, et sur ce que coûte une manche manquée sont dans [L'horloge et le calendrier](FR-The-Clock-And-The-Calendar).
 
 ## Entrer en course
 
@@ -124,15 +124,15 @@ Cliquer sur une carte munie d'une pastille **ENTER →** produit l'une de deux c
 
 Si cette manche devait empiéter sur une manche à laquelle vous êtes déjà engagé, vous obtenez d'abord **Schedule conflict** : *You already have {{series}} that day. Racing this will mark that race as a DNF. Continue?* Vos options sont **Race anyway** et **Cancel**. Rien n'est dépensé et rien n'est perdu tant que vous n'avez pas choisi.
 
-Rien ne vous empêche d'entrer dans une manche datée dans plusieurs mois. La courir tire l'horloge jusqu'à son jour, et chaque manche où vous étiez inscrit entre ici et là est soldée en **DNF** — avec les mêmes conséquences de réputation et de contrat que n'importe quelle absence. Contrairement à un saut dans le temps, ce chemin ne vous montre aucune liste de ce que vous allez manquer : la boîte de dialogue **Schedule conflict** ne regarde que les courses qui chevauchent celle sur laquelle vous avez cliqué. Si vous sautez loin, passez d'abord par **GO TO DATE** ou **NEXT AVAILABLE** et lisez ce que la boîte annonce comme coût. Voir [[The-Clock-And-The-Calendar]]. Les manches historiques font exception : elles ne font jamais avancer la date.
+Rien ne vous empêche d'entrer dans une manche datée dans plusieurs mois. La courir tire l'horloge jusqu'à son jour, et chaque manche où vous étiez inscrit entre ici et là est soldée en **DNF** — avec les mêmes conséquences de réputation et de contrat que n'importe quelle absence. Contrairement à un saut dans le temps, ce chemin ne vous montre aucune liste de ce que vous allez manquer : la boîte de dialogue **Schedule conflict** ne regarde que les courses qui chevauchent celle sur laquelle vous avez cliqué. Si vous sautez loin, passez d'abord par **GO TO DATE** ou **NEXT AVAILABLE** et lisez ce que la boîte annonce comme coût. Voir [L'horloge et le calendrier](FR-The-Clock-And-The-Calendar). Les manches historiques font exception : elles ne font jamais avancer la date.
 
-Sinon, le clic vous emmène directement à l'écran d'avant-course. C'est là que vous choisissez votre voiture et votre livrée, que **PER-RACE COSTS** chiffre le week-end et que **YOU PAY** en donne le total, et c'est là que les frais d'engagement sont réellement prélevés. La carte du calendrier affiche le **PRIZE** que touche le vainqueur, jamais ce que l'engagement vous coûte : cela vit sur l'écran suivant. Voir [[Pre-Race]] et [[Money]].
+Sinon, le clic vous emmène directement à l'écran d'avant-course. C'est là que vous choisissez votre voiture et votre livrée, que **PER-RACE COSTS** chiffre le week-end et que **YOU PAY** en donne le total, et c'est là que les frais d'engagement sont réellement prélevés. La carte du calendrier affiche le **PRIZE** que touche le vainqueur, jamais ce que l'engagement vous coûte : cela vit sur l'écran suivant. Voir [L'écran de préparation de course](FR-Pre-Race) et [L'argent](FR-Money).
 
 ### La longueur de course se choisit sur l'écran d'avant-course
 
 La longueur imprimée sur la carte du calendrier est la longueur de référence de la manche. Le sélecteur **RACE LENGTH** de l'écran d'avant-course la met à l'échelle : **5%**, **10%**, **25%**, **50%**, **75%**, **100%**, avec la distance que vous allez réellement parcourir affichée en dessous, en gros caractères.
 
-Sur une manche de calendrier, le pourcentage raccourcit la course et rien d'autre. Le **PRIZE** de la carte est ce que touche le vainqueur quelle que soit la longueur, et ce qui vous est versé pour votre place à l'arrivée n'est pas divisé par le pourcentage choisi. Une course plus courte vous achète une soirée plus courte, pas un chèque plus petit. Les événements spéciaux fonctionnent à l'inverse : là, la récompense suit bel et bien la longueur choisie. Voir [[Special-Events]].
+Sur une manche de calendrier, le pourcentage raccourcit la course et rien d'autre. Le **PRIZE** de la carte est ce que touche le vainqueur quelle que soit la longueur, et ce qui vous est versé pour votre place à l'arrivée n'est pas divisé par le pourcentage choisi. Une course plus courte vous achète une soirée plus courte, pas un chèque plus petit. Les événements spéciaux fonctionnent à l'inverse : là, la récompense suit bel et bien la longueur choisie. Voir [Les événements spéciaux](FR-Special-Events).
 
 Deux choses seulement peuvent vous retirer ce choix.
 
@@ -146,7 +146,7 @@ En particulier, **signer un contrat ne fige pas votre longueur de course**. C'é
 
 L'app s'efface et **Race launched** apparaît : *Switch to Automobilista 2 to drive. Your result appears here once the race settles.*
 
-Franchir la ligne d'arrivée n'est pas la dernière étape. Quand le résultat arrive, l'écran passe à **Race scored** : *Your result is in. Exit the race in Automobilista 2 to get back to the main menu, and it opens here.* Quittez la session dans le jeu et l'écran de résultats s'ouvre tout seul. Si le jeu se ferme ou plante en chemin, le résultat est affiché quand même plutôt que laissé en plan. Voir [[Reading-Your-Results]].
+Franchir la ligne d'arrivée n'est pas la dernière étape. Quand le résultat arrive, l'écran passe à **Race scored** : *Your result is in. Exit the race in Automobilista 2 to get back to the main menu, and it opens here.* Quittez la session dans le jeu et l'écran de résultats s'ouvre tout seul. Si le jeu se ferme ou plante en chemin, le résultat est affiché quand même plutôt que laissé en plan. Voir [Lire vos résultats](FR-Reading-Your-Results).
 
 ## Les cartes de résultat de saison
 
@@ -159,7 +159,7 @@ Quand un championnat où vous étiez engagé termine sa saison, une carte **SEAS
 - **« Je ne peux plus changer ma distance de course, alors que je le pouvais la saison dernière »** - le sélecteur de longueur est sur l'écran d'avant-course, pas ici, et un contrat ne le verrouille plus. Vérifiez si les pourcentages que vous visez sont grisés parce qu'ils passeraient sous trois tours ou huit minutes, et si vous êtes dans une course d'étalonnage, un essai ou un remplacement, les trois seuls cas où la longueur est figée. Le conseil du tutoriel qui dit que les contrats figent la longueur est périmé.
 - **« La discipline dans Race ne correspond pas à celle de Tree »** - **Tree** classe des catégories de voitures, **Race** classe des championnats. Une GT qui dispute une saison d'endurance est **GT** dans l'un et **Endurance** dans l'autre, et les deux ont raison. Quelques catégories sont en outre franchement mal rangées dans **Tree** ; le filtre de **Race** suit le championnat.
 - **« Le filtre de discipline cache une manche dont je sais qu'elle est là »** - il filtre sur la discipline du championnat : **WEC LMGTE Pro** se trouve donc sous **Endurance**, même si la catégorie affichée à côté indique GTE. Appuyez sur **Clear** et faites défiler.
-- **« J'ai cliqué sur Enter et rien ne s'est passé »** - cela devrait toujours ouvrir l'écran d'avant-course. Si l'écran ne change pas, rien n'a été prélevé ; notez la manche et signalez-le. Voir [[Reporting-A-Bug]].
+- **« J'ai cliqué sur Enter et rien ne s'est passé »** - cela devrait toujours ouvrir l'écran d'avant-course. Si l'écran ne change pas, rien n'a été prélevé ; notez la manche et signalez-le. Voir [Signaler un bug](FR-Reporting-A-Bug).
 - **« Une manche que je peux payer affiche Locked et ne dit pas pourquoi »** - l'argent ne verrouille jamais une carte ici. C'est votre niveau de carrière, sauf si la carte affiche aussi **Requires superlicense** ou **Requires DLC**. Les manches historiques se déverrouillent, elles, en possédant une voiture de la catégorie.
 - **« Cette série est déverrouillée dans Tree mais je ne peux pas y entrer depuis Race »** - les grilles fermées affichent **By invitation** et ne sont jamais cliquables. La porte d'entrée est un contrat depuis **Market**. **Tree** montre ce qui existe à votre niveau, pas ce qui vous laissera entrer.
 - **« La prime sur la carte est bien supérieure à ce que j'ai touché »** - **PRIZE** est ce que touche le vainqueur. Ce que vous avez gagné, déduction faite du coût du week-end, figure sur le détail des résultats.
@@ -174,20 +174,20 @@ Quand un championnat où vous étiez engagé termine sa saison, une carte **SEAS
 
 ## Voir aussi
 
-- [[The-Clock-And-The-Calendar]]
-- [[Pre-Race]]
-- [[Reading-Your-Results]]
-- [[Tree]]
-- [[Championships]]
-- [[Superlicenses]]
-- [[The-Ladder-And-Series-Access]]
-- [[Market]]
-- [[Memories]]
-- [[Special-Events]]
-- [[DLC-And-Missing-Content]]
-- [[The-Calibration-Race]]
-- [[Money]]
-- [[Glossary]]
+- [L'horloge et le calendrier](FR-The-Clock-And-The-Calendar)
+- [L'écran de préparation de course](FR-Pre-Race)
+- [Lire vos résultats](FR-Reading-Your-Results)
+- [L'arbre](FR-Tree)
+- [Championships](FR-Championships)
+- [Superlicences](FR-Superlicenses)
+- [L'échelle et l'accès aux séries](FR-The-Ladder-And-Series-Access)
+- [L'écran **Market**](FR-Market)
+- [**Memories**](FR-Memories)
+- [Les événements spéciaux](FR-Special-Events)
+- [Les DLC et le contenu manquant](FR-DLC-And-Missing-Content)
+- [La course de calibration](FR-The-Calibration-Race)
+- [L'argent](FR-Money)
+- [Glossaire](FR-Glossary)
 
 ---
 

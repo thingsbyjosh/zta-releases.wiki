@@ -12,7 +12,7 @@ Ce que Zero to Apex demande à votre PC, les versions d'Automobilista 2 contre l
 | Environ 10 Go libres sur le disque que Windows utilise pour ses fichiers temporaires, et environ 450 Mo conservés ensuite | Le premier démarrage fabrique les photos de voitures et les plans de circuits depuis votre propre installation. Les 10 Go sont temporaires et sont libérés automatiquement à la fin de l'étape. |
 | Le .NET Runtime pour Windows 64 bits | Uniquement pour cette étape d'images. Sans lui, vous obtenez un message qui indique la page de téléchargement, et vous pouvez sauter l'étape et jouer avec des images provisoires. |
 
-Deux réglages dans AMS2 doivent également être corrects : **Shared Memory** sur **Project CARS 2**, et la fenêtre sans bordure. [[Required-AMS2-Settings]] traite des deux ; l'assistant de premier démarrage vérifie celui de la fenêtre à votre place.
+Deux réglages dans AMS2 doivent également être corrects : **Shared Memory** sur **Project CARS 2**, et la fenêtre sans bordure. [Réglages AMS2 obligatoires](FR-Required-AMS2-Settings) traite des deux ; l'assistant de premier démarrage vérifie celui de la fenêtre à votre place.
 
 Tout ce que fait le mod est en solo. Il écrit votre course dans le **Custom Race** du jeu et en relit le résultat ; il n'a rien à voir avec les salons en ligne.
 
@@ -101,16 +101,16 @@ La VR est prise en charge et a ses propres pages. En résumé : la ligne de l'é
 
 ## Voir aussi
 
-- [[Installing]]
-- [[Linking-With-AMS2]]
-- [[Required-AMS2-Settings]]
-- [[Updating-And-Uninstalling]]
-- [[Playing-In-VR]]
-- [[DLC-And-Missing-Content]]
-- [[Where-Your-Save-Lives]]
-- [[Versions-And-Updates]]
-- [[Troubleshooting]]
-- [[Known-Limitations]]
+- [Installation](FR-Installing)
+- [Se raccrocher à AMS2](FR-Linking-With-AMS2)
+- [Réglages AMS2 obligatoires](FR-Required-AMS2-Settings)
+- [Mise à jour et désinstallation](FR-Updating-And-Uninstalling)
+- [Jouer en VR](FR-Playing-In-VR)
+- [Les DLC et le contenu manquant](FR-DLC-And-Missing-Content)
+- [Où vit votre sauvegarde](FR-Where-Your-Save-Lives)
+- [Versions et mises à jour](FR-Versions-And-Updates)
+- [Dépannage](FR-Troubleshooting)
+- [Limites connues](FR-Known-Limitations)
 
 ---
 

@@ -98,13 +98,13 @@ Il y a un moment où il ne faut surtout pas basculer à la main. Tant que l'aver
 
 ## Voir aussi
 
-- [[Playing-In-VR]]
-- [[VR-Troubleshooting]]
-- [[Settings]]
-- [[Required-AMS2-Settings]]
-- [[Linking-With-AMS2]]
-- [[Reading-Your-Results]]
-- [[Troubleshooting]]
+- [Jouer en VR](FR-Playing-In-VR)
+- [Dépannage de la VR](FR-VR-Troubleshooting)
+- [**Settings**](FR-Settings)
+- [Réglages AMS2 obligatoires](FR-Required-AMS2-Settings)
+- [Se raccrocher à AMS2](FR-Linking-With-AMS2)
+- [Lire vos résultats](FR-Reading-Your-Results)
+- [Dépannage](FR-Troubleshooting)
 
 ---
 

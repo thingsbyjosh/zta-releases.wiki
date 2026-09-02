@@ -21,7 +21,7 @@ Se arrivi su un sedile di cui non c'è nulla da discutere, la schermata è una r
 
 A destra, due numeri: **Your rating** e **Relationship**. Sono entrambi su scala da 0 a 100 ed entrambi dicono come questo team legge te: quanto ti considera bravo e quanto siete andati d'accordo finora. **Relationship** passa al verde sopra 60 e resta ambra sotto. Questa intestazione è l'unico punto dell'app che mette un numero su un rapporto.
 
-**Your rating** non è il numero a quattro cifre nell'angolo dell'app. Già che li hai davanti tutti e due: quell'angolo mostra l'etichetta **REP** seguita da quattro cifre, e **quel numero è il tuo Rating, non i tuoi punti reputazione**. L'etichetta è al posto sbagliato e verrà corretta. I punti reputazione sono la cifra più piccola che trovi in **Market** sotto **REPUTATION**. [[Glossary]] separa le due cose come si deve.
+**Your rating** non è il numero a quattro cifre nell'angolo dell'app. Già che li hai davanti tutti e due: quell'angolo mostra l'etichetta **REP** seguita da quattro cifre, e **quel numero è il tuo Rating, non i tuoi punti reputazione**. L'etichetta è al posto sbagliato e verrà corretta. I punti reputazione sono la cifra più piccola che trovi in **Market** sotto **REPUTATION**. [Glossario](IT-Glossary) separa le due cose come si deve.
 
 ## Le due colonne
 
@@ -62,7 +62,7 @@ Quante righe puoi spuntare insieme lo decide il sedile, non tu. Alcuni ne permet
 
 Tre pulsanti — **More coverage**, **Neutral 50/50**, **More salary** — con il costo corrente in percentuale nell'intestazione del pannello e la ripartizione scritta sotto come **Coverage** e **Salary**.
 
-La posizione neutra non costa nulla. **More salary** consuma budget, **More coverage** ne restituisce un po'. Nessuno dei due tocca il **Bonus** o il **Per race** che firmi: la copertura riguarda quanta parte delle spese di gestione si prende il team. [[Contracts]] spiega cosa finisce poi nel contratto.
+La posizione neutra non costa nulla. **More salary** consuma budget, **More coverage** ne restituisce un po'. Nessuno dei due tocca il **Bonus** o il **Per race** che firmi: la copertura riguarda quanta parte delle spese di gestione si prende il team. [Contratti](IT-Contracts) spiega cosa finisce poi nel contratto.
 
 ### Offer a sponsor
 
@@ -70,7 +70,7 @@ La posizione neutra non costa nulla. **More salary** consuma budget, **More cove
 
 Scegli una carta e nell'intestazione compare una percentuale, verde o rossa. Una carta debole esce in rosso e aggiunge un avviso: **Weak sponsor: offends the team**. Cliccando di nuovo la carta già scelta si torna a **None**.
 
-Prendi *cedi* alla lettera. Firma un accordo con una carta sul tavolo e quella carta lascia **Sponsors** per sempre, senza rimborso. Se ti alzi dal tavolo, o se la trattativa muore lì, la tieni. [[Sponsor-Cards]] parla delle carte in sé.
+Prendi *cedi* alla lettera. Firma un accordo con una carta sul tavolo e quella carta lascia **Sponsors** per sempre, senza rimborso. Se ti alzi dal tavolo, o se la trattativa muore lì, la tieni. [Carte sponsor](IT-Sponsor-Cards) parla delle carte in sé.
 
 ## La colonna di destra
 
@@ -80,7 +80,7 @@ Due pastiglie, presenti ogni volta che tocca a te inviare una proposta.
 
 La prima recita **Likely**, **Risky** o **Very risky**: la tua proposta misurata su quello che il tuo agente pensa che questo team concederà. È una fascia, mai una cifra, e diventa più precisa man mano che la conversazione va avanti.
 
-La seconda è la pazienza del team: **Receptive**, **Tense** o **At the limit**. È una cosa distinta dal budget. Una proposta **Likely** a un team **At the limit** può comunque chiudere la trattativa, perché la pazienza si consuma sui giri di tavolo e sui silenzi, non sui soldi. [[Negotiating]] entra nel dettaglio di cosa consuma l'una e cosa l'altra.
+La seconda è la pazienza del team: **Receptive**, **Tense** o **At the limit**. È una cosa distinta dal budget. Una proposta **Likely** a un team **At the limit** può comunque chiudere la trattativa, perché la pazienza si consuma sui giri di tavolo e sui silenzi, non sui soldi. [Trattare](IT-Negotiating) entra nel dettaglio di cosa consuma l'una e cosa l'altra.
 
 ### Cosa mostra il pannello, stato per stato
 
@@ -112,7 +112,7 @@ Rosso, con un motivo al posto della spunta:
 - **You already have a contract with this series for that season** — un solo accordo per serie e per stagione.
 - **Your exclusive contract blocks signing for that season** — il sedile che già occupi vieta di prenderne un secondo.
 - **You can't cover this seat's buy-in** — il sedile si paga alla firma e il tuo saldo non basta.
-- **You need this championship's superlicense first** — vedi [[Superlicenses]].
+- **You need this championship's superlicense first** — vedi [Superlicenze](IT-Superlicenses).
 - **The signing window is closed** — si firma solo dentro la finestra di mercato.
 - **This offer is no longer available** — è scaduta, oppure il sedile è stato occupato mentre leggevi.
 - **Negotiation closed** — questa trattativa non è più aperta.
@@ -133,15 +133,15 @@ Rosso, con un motivo al posto della spunta:
 
 ## Vedi anche
 
-- [[Negotiating]]
-- [[Offers]]
-- [[Market]]
-- [[Inbox]]
-- [[Contracts]]
-- [[Tryouts]]
-- [[Sponsor-Cards]]
-- [[The-Driver-Market]]
-- [[Glossary]]
+- [Trattare](IT-Negotiating)
+- [Le offerte](IT-Offers)
+- [La schermata Market](IT-Market)
+- [Inbox](IT-Inbox)
+- [Contratti](IT-Contracts)
+- [I provini](IT-Tryouts)
+- [Carte sponsor](IT-Sponsor-Cards)
+- [Il mercato piloti](IT-The-Driver-Market)
+- [Glossario](IT-Glossary)
 
 ---
 

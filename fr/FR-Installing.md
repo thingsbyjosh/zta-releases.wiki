@@ -87,16 +87,16 @@ Une fois raccroché et les onglets affichés, regardez le coin supérieur droit.
 
 ## Voir aussi
 
-- [[Requirements-And-Compatibility]]
-- [[Linking-With-AMS2]]
-- [[Required-AMS2-Settings]]
-- [[Creating-Your-Driver]]
-- [[Where-Your-Save-Lives]]
-- [[Updating-And-Uninstalling]]
-- [[Settings]]
-- [[Troubleshooting]]
-- [[Reporting-A-Bug]]
-- [[Glossary]]
+- [Configuration requise et compatibilité](FR-Requirements-And-Compatibility)
+- [Se raccrocher à AMS2](FR-Linking-With-AMS2)
+- [Réglages AMS2 obligatoires](FR-Required-AMS2-Settings)
+- [Créer votre pilote](FR-Creating-Your-Driver)
+- [Où vit votre sauvegarde](FR-Where-Your-Save-Lives)
+- [Mise à jour et désinstallation](FR-Updating-And-Uninstalling)
+- [**Settings**](FR-Settings)
+- [Dépannage](FR-Troubleshooting)
+- [Signaler un bug](FR-Reporting-A-Bug)
+- [Glossaire](FR-Glossary)
 
 ---
 

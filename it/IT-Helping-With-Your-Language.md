@@ -6,7 +6,7 @@ L'app esiste in inglese e in spagnolo, e questa pagina spiega come se ne sceglie
 
 Inglese e spagnolo. L'elenco è tutto qui. Non c'è nessun'altra lingua che aspetta dietro a un'impostazione, e non c'è niente che tu possa mettere nella tua cartella per aggiungerne una: sono tutte e due dentro all'app.
 
-Se la tua lingua non c'è, la cosa utile da fare è dirlo sui canali indicati in [[Reporting-A-Bug]], nominando la lingua. È lo stesso posto in cui va una riga scritta male, e una riga scritta male vale più di quanto sembri.
+Se la tua lingua non c'è, la cosa utile da fare è dirlo sui canali indicati in [Segnalare un problema](IT-Reporting-A-Bug), nominando la lingua. È lo stesso posto in cui va una riga scritta male, e una riga scritta male vale più di quanto sembri.
 
 L'app non legge la lingua in cui è Windows. Si apre in inglese e ci resta finché non dici altro. Se la tua macchina è in italiano e l'app è comparsa in inglese, non c'è niente di rotto.
 
@@ -66,13 +66,13 @@ Un messaggio si comporta diversamente dagli altri. L'invito a un evento speciale
 
 ## Le etichette di questa wiki sono in inglese
 
-Questa wiki cita ogni etichetta in inglese, cioè come compare sullo schermo, comprese le pagine che leggeresti con l'app impostata in spagnolo. La tabella qui sopra è la corrispondenza per le schede; [[Glossary]] contiene il resto del vocabolario della carriera.
+Questa wiki cita ogni etichetta in inglese, cioè come compare sullo schermo, comprese le pagine che leggeresti con l'app impostata in spagnolo. La tabella qui sopra è la corrispondenza per le schede; [Glossario](IT-Glossary) contiene il resto del vocabolario della carriera.
 
 ## Un'etichetta sbagliata in tutte e due le lingue
 
 L'angolo in alto a destra, sotto il tuo nome, stampa **REP** e un numero di quattro cifre. Quel numero è il tuo Rating, non i tuoi punti reputazione. Non è una svista di traduzione: è proprio l'etichetta a stare nel posto sbagliato, e dice **REP** in inglese come in spagnolo, perché quelle tre lettere restano tali e quali in entrambe.
 
-Verrà corretta. Fino ad allora leggi quell'angolo come il tuo Rating. I punti reputazione sono il numero piccolo sotto l'intestazione **REPUTATION**, in **Paddock** (dove vedi i sedili e chi li occupa) → **OPPORTUNITIES**, e dopo una gara **Results** (i risultati) te li mette uno accanto all'altro come una scheda **ELO** e una scheda **REP**, così puoi vederli muoversi separatamente. [[Glossary]] li distingue per bene.
+Verrà corretta. Fino ad allora leggi quell'angolo come il tuo Rating. I punti reputazione sono il numero piccolo sotto l'intestazione **REPUTATION**, in **Paddock** (dove vedi i sedili e chi li occupa) → **OPPORTUNITIES**, e dopo una gara **Results** (i risultati) te li mette uno accanto all'altro come una scheda **ELO** e una scheda **REP**, così puoi vederli muoversi separatamente. [Glossario](IT-Glossary) li distingue per bene.
 
 ## Quando una riga si legge male, segnalala
 
@@ -100,13 +100,13 @@ Manda la schermata in cui si trova, in che lingua eri e una fotografia dello sch
 
 ## Vedi anche
 
-- [[Installing]]
-- [[Settings]]
-- [[Inbox]]
-- [[Glossary]]
-- [[Reporting-A-Bug]]
-- [[Known-Limitations]]
-- [[Special-Events]]
+- [Installazione](IT-Installing)
+- [Settings](IT-Settings)
+- [Inbox](IT-Inbox)
+- [Glossario](IT-Glossary)
+- [Segnalare un problema](IT-Reporting-A-Bug)
+- [Limiti noti](IT-Known-Limitations)
+- [Gli eventi speciali](IT-Special-Events)
 
 ---
 

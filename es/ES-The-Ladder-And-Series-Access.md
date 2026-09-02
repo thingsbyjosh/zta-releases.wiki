@@ -87,16 +87,16 @@ El nivel de una serie no es solo una puerta. Ancla el dinero: inscripciones, pre
 
 ## Ver también
 
-- [[Glossary]]
-- [[Tree]]
-- [[Superlicenses]]
-- [[The-Driver-Market]]
-- [[Contracts]]
-- [[Championships]]
-- [[Memories]]
-- [[Series-And-Eras]]
-- [[DLC-And-Missing-Content]]
-- [[The-Clock-And-The-Calendar]]
+- [Glosario](ES-Glossary)
+- [El Árbol](ES-Tree)
+- [Superlicencias](ES-Superlicenses)
+- [El mercado de pilotos](ES-The-Driver-Market)
+- [Contratos](ES-Contracts)
+- [Campeonatos](ES-Championships)
+- [Recuerdos](ES-Memories)
+- [Series y épocas](ES-Series-And-Eras)
+- [DLC y contenido que falta](ES-DLC-And-Missing-Content)
+- [El reloj y el calendario](ES-The-Clock-And-The-Calendar)
 
 ---
 

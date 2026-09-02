@@ -28,7 +28,7 @@ Elegir un coche llena el lado derecho con una foto de ese coche exacto con esa l
 
 Hay tres casos que sustituyen la lista entera. Una audición dice **Prueba gratuita** —*Sin coste: el coche lo pone el equipo. Termina dentro del objetivo para ganarte el asiento.*—. La carrera de calibración dice **Gratis (calibración)**. Un asiento de fábrica bajo contrato dice lo contrario: un **Sueldo de fábrica / carrera** en verde y *el equipo cubre los costes del asiento*.
 
-Esas cifras son una estimación para la ronda. Cuando la carrera se liquida, **Neumáticos** y **Combustible** se ajustan a lo que gastaste de verdad, así que una tarde dura cuesta más de lo que decía la pantalla y una cuidadosa cuesta menos. [[Money]] repasa la liquidación línea a línea.
+Esas cifras son una estimación para la ronda. Cuando la carrera se liquida, **Neumáticos** y **Combustible** se ajustan a lo que gastaste de verdad, así que una tarde dura cuesta más de lo que decía la pantalla y una cuidadosa cuesta menos. [Dinero](ES-Money) repasa la liquidación línea a línea.
 
 ## Libreas
 
@@ -89,9 +89,9 @@ El botón que te toca depende de lo que tengas seleccionado.
 - **Necesitas · Cr n** — no puedes cubrirlo. El botón está muerto y el número es el total que te costaría la carrera, no lo que te falta.
 - **Requiere reputación de Título (REP 400)** — un coche de fábrica por encima de tu posición. Ese filtro lee puntos de reputación, y 400 es la cifra de puntos que pide. Tus puntos son el número pequeño de **Mercado**, bajo **REPUTACIÓN**, no la cifra de cuatro dígitos de la esquina superior derecha.
 
-Esa esquina merece un párrafo aparte. Muestra la etiqueta **REP** seguida de un número de cuatro cifras, y **ese número es tu Rating, no tus puntos de reputación**. Son dos escalas distintas que comparten etiqueta por accidente: el Rating empieza en 1250 y se mueve con a quién terminas por delante, y los puntos empiezan en 0 y se mueven con dónde terminas. La etiqueta está en el sitio equivocado y se corregirá. Hasta entonces, lee la esquina como tu Rating y lee **Mercado** para tu reputación. [[Glossary]] tiene los dos uno al lado del otro.
+Esa esquina merece un párrafo aparte. Muestra la etiqueta **REP** seguida de un número de cuatro cifras, y **ese número es tu Rating, no tus puntos de reputación**. Son dos escalas distintas que comparten etiqueta por accidente: el Rating empieza en 1250 y se mueve con a quién terminas por delante, y los puntos empiezan en 0 y se mueven con dónde terminas. La etiqueta está en el sitio equivocado y se corregirá. Hasta entonces, lee la esquina como tu Rating y lee **Mercado** para tu reputación. [Glosario](ES-Glossary) tiene los dos uno al lado del otro.
 
-Bajo los botones puede aparecer una línea más, con un **−Cr n** a juego dentro del propio botón. Si corres con tu dinero y ya has decidido coche y librea esta temporada, cambiar cualquiera de los dos se cobra: *Cambiar de colores a mitad de temporada cuesta −Cr n, se liquida después de la carrera, y tu imagen ante los patrocinadores se resiente. El coche y la librea nuevos pasan a ser los tuyos.* Entre temporadas el cambio es gratis. [[Glossary]] cubre el emparejamiento bajo **Privado**.
+Bajo los botones puede aparecer una línea más, con un **−Cr n** a juego dentro del propio botón. Si corres con tu dinero y ya has decidido coche y librea esta temporada, cambiar cualquiera de los dos se cobra: *Cambiar de colores a mitad de temporada cuesta −Cr n, se liquida después de la carrera, y tu imagen ante los patrocinadores se resiente. El coche y la librea nuevos pasan a ser los tuyos.* Entre temporadas el cambio es gratis. [Glosario](ES-Glossary) cubre el emparejamiento bajo **Privado**.
 
 ## Pulsar Correr, y los segundos siguientes
 
@@ -107,9 +107,9 @@ Cuando se levanta, una píldora pequeña arriba de la pantalla te dice cómo ha 
 |---|---|
 | **TODO LISTO** | Todo ha entrado. *Parte de ello no se verá aquí hasta que cargue la carrera, así que no te preocupes si algo parece raro: déjalo y dale a Start.* |
 | **REVISA LA CONFIGURACIÓN** | *No hemos podido aplicarlo todo. Revisa esto antes de darle a Start:* Una segunda línea dice qué. |
-| **SHARED MEMORY DESACTIVADA** | La carrera no se va a puntuar en absoluto. Arregla eso antes que nada; véase [[Required-AMS2-Settings]]. |
+| **SHARED MEMORY DESACTIVADA** | La carrera no se va a puntuar en absoluto. Arregla eso antes que nada; véase [Ajustes necesarios en AMS2](ES-Required-AMS2-Settings). |
 
-En VR nada de eso llega al casco, así que la app dibuja esos mismos tres estados en su propio panel. Véase [[Playing-In-VR]].
+En VR nada de eso llega al casco, así que la app dibuja esos mismos tres estados en su propio panel. Véase [Jugar en VR](ES-Playing-In-VR).
 
 ## REVISA LA CONFIGURACIÓN
 
@@ -146,13 +146,13 @@ Una carrera que sale con la mitad de tus ajustes, o con ninguno, casi siempre ti
 
 **Un campo puesto en Heredado.** **Ajustes** → **Configuración de carrera** → **Auto o Heredado** decide campo por campo quién manda: *Auto = lo pone la carrera profesional por ti; Heredado = lo dejamos en paz y se aplica tu propia configuración de Custom Race.* Los seis campos son **Hora de inicio**, **Progresión del tiempo**, **Tipo de salida**, **Reglas de boxes**, **Dificultad de la IA** y **Libres y clasificación**. La meteorología tiene su propio control en la sección **Meteorología**, y el safety car su propia fila bajo **Multiplicadores automáticos de carrera**. Todo lo que esté en **Heredado** aparece en la cortina como **Tu configuración** y no se va a mover nunca, por diseño; esto es lo primero que hay que mirar y con mucho la respuesta más frecuente.
 
-**Un preset dejado activo en el juego.** Un preset escribe sus propias reglas en la misma pantalla de Custom Race en la que escribe el mod, y un campo en **Heredado** heredará encantado lo que el preset dejara ahí. [[Required-AMS2-Settings]] explica cómo detectar uno y desactivarlo.
+**Un preset dejado activo en el juego.** Un preset escribe sus propias reglas en la misma pantalla de Custom Race en la que escribe el mod, y un campo en **Heredado** heredará encantado lo que el preset dejara ahí. [Ajustes necesarios en AMS2](ES-Required-AMS2-Settings) explica cómo detectar uno y desactivarlo.
 
 **Algo tocado durante la cuenta atrás.** Un clic, una tecla o un Alt+Tab a mano mientras está **Manos fuera unos segundos** cae en los menús en los que el mod está escribiendo. Espera al **TODO LISTO**.
 
 **La pantalla de Custom Race editada a mano después.** Una vez levantada la cortina, la carrera está escrita. Cambiar tú el coche, el circuito o los oponentes sustituye partes de ella, y la app no tiene manera de saberlo.
 
-**La ventana del juego fuera de pantalla mientras corre la configuración.** El mod maneja la ventana de escritorio del juego. Si está minimizada u oculta, las escrituras entran a medias. Esta es la causa habitual en VR; véase [[Playing-In-VR]].
+**La ventana del juego fuera de pantalla mientras corre la configuración.** El mod maneja la ventana de escritorio del juego. Si está minimizada u oculta, las escrituras entran a medias. Esta es la causa habitual en VR; véase [Jugar en VR](ES-Playing-In-VR).
 
 **Los entrenamientos libres.** El mod nunca los activa; solo fija su duración. La cortina lo dice, imprimiendo o bien **Desactivados** o bien los minutos seguidos de *si están activados*. La clasificación es distinta: todas las carreras que lanza la app llevan una, y no es opcional.
 
@@ -162,7 +162,7 @@ Una carrera que sale con la mitad de tus ajustes, o con ninguno, casi siempre ti
 
 Los eventos desde **Inicio**, y las sustituciones que aceptas en **Correos**, abren una versión de esta pantalla con otro aspecto: una imagen de portada con **CONDICIONES** —tiempo, hora de inicio, parrilla, distancia—, una etiqueta **EVENTO ESPECIAL**, los días que quedan, pestañas de clase en un evento multiclase, y la misma lista de coches, tira de libreas y botones de duración bajo **TU INSCRIPCIÓN**. Importan dos diferencias. Todos los coches de ahí se pueden comprar o alquilar, haya contrato o no, y un distintivo **COMPRA Y ALQUILER −n% EN ESTE EVENTO** los rebaja mientras dura el evento. Y la duración divide el premio: *Menos duración → recompensa proporcionalmente menor*.
 
-En lugar de la lista de coches también puedes encontrarte un único mensaje, que es la pantalla diciéndote por qué no va a abrirse en vez de dejarte mirando un círculo girando: **Este evento aún no ha empezado**, **Este evento ha terminado**, **Necesitas {producto}** para contenido que no tienes, **Falta contenido**, o **No se pudo preparar este evento**. Véase [[Special-Events]] y [[DLC-And-Missing-Content]].
+En lugar de la lista de coches también puedes encontrarte un único mensaje, que es la pantalla diciéndote por qué no va a abrirse en vez de dejarte mirando un círculo girando: **Este evento aún no ha empezado**, **Este evento ha terminado**, **Necesitas {producto}** para contenido que no tienes, **Falta contenido**, o **No se pudo preparar este evento**. Véase [Eventos especiales](ES-Special-Events) y [DLC y contenido que falta](ES-DLC-And-Missing-Content).
 
 ## Si algo parece que no cuadra
 
@@ -182,20 +182,20 @@ En lugar de la lista de coches también puedes encontrarte un único mensaje, qu
 
 ## Véase también
 
-- [[Your-First-Race-Start-To-Finish]]
-- [[Race]]
-- [[Money]]
-- [[Weather-And-Race-Format]]
-- [[Required-AMS2-Settings]]
-- [[Settings]]
-- [[Skins]]
-- [[Garage]]
-- [[Special-Events]]
-- [[Tryouts]]
-- [[The-Calibration-Race]]
-- [[Playing-In-VR]]
-- [[Glossary]]
-- [[Troubleshooting]]
+- [Tu primera carrera, de principio a fin](ES-Your-First-Race-Start-To-Finish)
+- [Carreras](ES-Race)
+- [Dinero](ES-Money)
+- [Clima y formato de carrera](ES-Weather-And-Race-Format)
+- [Ajustes necesarios en AMS2](ES-Required-AMS2-Settings)
+- [Ajustes](ES-Settings)
+- [Skins](ES-Skins)
+- [Garaje](ES-Garage)
+- [Eventos especiales](ES-Special-Events)
+- [Pruebas](ES-Tryouts)
+- [La carrera de calibración](ES-The-Calibration-Race)
+- [Jugar en VR](ES-Playing-In-VR)
+- [Glosario](ES-Glossary)
+- [Resolución de problemas](ES-Troubleshooting)
 
 ---
 

@@ -87,16 +87,16 @@ Zero to Apex устанавливается как любая другая пр�
 
 ## См. также
 
-- [[Requirements-And-Compatibility]]
-- [[Linking-With-AMS2]]
-- [[Required-AMS2-Settings]]
-- [[Creating-Your-Driver]]
-- [[Where-Your-Save-Lives]]
-- [[Updating-And-Uninstalling]]
-- [[Settings]]
-- [[Troubleshooting]]
-- [[Reporting-A-Bug]]
-- [[Glossary]]
+- [Требования и совместимость](RU-Requirements-And-Compatibility)
+- [Связь с AMS2](RU-Linking-With-AMS2)
+- [Обязательные настройки AMS2](RU-Required-AMS2-Settings)
+- [Создание пилота](RU-Creating-Your-Driver)
+- [Где лежит ваше сохранение](RU-Where-Your-Save-Lives)
+- [Обновление и удаление](RU-Updating-And-Uninstalling)
+- [Вкладка **Settings**](RU-Settings)
+- [Решение проблем](RU-Troubleshooting)
+- [Как сообщить об ошибке](RU-Reporting-A-Bug)
+- [Словарь терминов](RU-Glossary)
 
 ---
 

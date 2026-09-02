@@ -58,7 +58,7 @@ Mettere il pacchetto su **Off** in **Settings** → **Content & DLC** fa comport
 
 Il traffico va anche nell'altra direzione. Azure, Buskerud e i quattro tracciati di Kansai sono contenuto base di AMS2, quindi sono sempre disponibili a fare da riserva per un circuito che ti manca. Nel caso di Buskerud è l'unico motivo per cui lo caricherai mai.
 
-Un round senza il suo circuito si sposta su un altro dello stesso tipo, un cittadino per un cittadino e un permanente per un permanente. Con il solo gioco base i cittadini che possiedi sono **Azure Circuit** e **Salvador Street Circuit**, quindi un round a **Long Beach** o a **Cleveland GP** senza il suo pacchetto atterra su uno dei due. Quando succede, la scheda in **Race** porta un piccolo **⇄ swapped** accanto al nome del circuito e passandoci sopra dice *Runs here instead of {original} — that circuit belongs to {pack}, which is not on your Steam account.* Le regole complete stanno in [[DLC-And-Missing-Content]].
+Un round senza il suo circuito si sposta su un altro dello stesso tipo, un cittadino per un cittadino e un permanente per un permanente. Con il solo gioco base i cittadini che possiedi sono **Azure Circuit** e **Salvador Street Circuit**, quindi un round a **Long Beach** o a **Cleveland GP** senza il suo pacchetto atterra su uno dei due. Quando succede, la scheda in **Race** porta un piccolo **⇄ swapped** accanto al nome del circuito e passandoci sopra dice *Runs here instead of {original} — that circuit belongs to {pack}, which is not on your Steam account.* Le regole complete stanno in [DLC e contenuti mancanti](IT-DLC-And-Missing-Content).
 
 **Kansai West**, entrambi i tracciati di **Buskerud**, **Tykki Dirt 1**, **Ortona Kart Dos** e **Ortona Kart Cuatro** non hanno round scritti da nessuna parte. Una sostituzione è l'unico modo in cui uno di loro può comparire sul tuo calendario.
 
@@ -66,7 +66,7 @@ Un round senza il suo circuito si sposta su un altro dello stesso tipo, un citta
 
 La riga **Travel** fra i costi di pre-gara è la tratta dal circuito in cui hai corso l'ultima volta a questo, ed è calcolata su dove la carriera colloca il circuito, non sul fatto che il circuito sia inventato. Stessa nazione costa poco, un'altra nazione dello stesso continente costa di più, un altro continente costa il massimo. La prima tratta di una carriera parte dalla nazionalità scritta sulla tua scheda pilota.
 
-Quindi Azure si paga come una trasferta europea e Kansai come quella lunga: da una stagione che vive in Europa o nelle Americhe, il round giapponese è di solito la cifra di **Travel** più alta di tutto l'anno. Tykki, Buskerud, Speedland e Ortona si pagano come normali round in Finlandia, Norvegia, Brasile e Italia. Se poi lo paghi tu dipende dall'accordo, e il pannello **Includes** di un'offerta mostra **Travel** come **Covered by the team** oppure come **You pay**. Il resto sta in [[Money]].
+Quindi Azure si paga come una trasferta europea e Kansai come quella lunga: da una stagione che vive in Europa o nelle Americhe, il round giapponese è di solito la cifra di **Travel** più alta di tutto l'anno. Tykki, Buskerud, Speedland e Ortona si pagano come normali round in Finlandia, Norvegia, Brasile e Italia. Se poi lo paghi tu dipende dall'accordo, e il pannello **Includes** di un'offerta mostra **Travel** come **Covered by the team** oppure come **You pay**. Il resto sta in [Soldi](IT-Money).
 
 ## La mappa sulla scheda è la sua
 
@@ -90,14 +90,14 @@ Le mappe vengono generate dalla tua copia di AMS2 la prima volta che configuri l
 
 ## Vedi anche
 
-- [[DLC-And-Missing-Content]]
-- [[Race]]
-- [[The-Clock-And-The-Calendar]]
-- [[Championships]]
-- [[Money]]
-- [[Memories]]
-- [[Series-And-Eras]]
-- [[Settings]]
+- [DLC e contenuti mancanti](IT-DLC-And-Missing-Content)
+- [Race](IT-Race)
+- [L'orologio e il calendario](IT-The-Clock-And-The-Calendar)
+- [Championships](IT-Championships)
+- [Soldi](IT-Money)
+- [Memories](IT-Memories)
+- [Serie ed epoche](IT-Series-And-Eras)
+- [Settings](IT-Settings)
 
 ---
 

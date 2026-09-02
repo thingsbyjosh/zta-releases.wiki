@@ -168,18 +168,18 @@
 
 ## Смотрите также
 
-- [[Market]]
-- [[The-Driver-Market]]
-- [[Negotiation]]
-- [[Negotiating]]
-- [[Tryouts]]
-- [[Contracts]]
-- [[Inbox]]
-- [[Paddock]]
-- [[Superlicenses]]
-- [[The-Clock-And-The-Calendar]]
-- [[Money]]
-- [[Glossary]]
+- [Экран **Market**](RU-Market)
+- [Рынок пилотов](RU-The-Driver-Market)
+- [Экран переговоров](RU-Negotiation)
+- [Переговоры](RU-Negotiating)
+- [Отборочные заезды](RU-Tryouts)
+- [Контракты](RU-Contracts)
+- [Вкладка **Inbox**](RU-Inbox)
+- [Вкладка **Paddock**](RU-Paddock)
+- [Суперлицензии](RU-Superlicenses)
+- [Часы и календарь](RU-The-Clock-And-The-Calendar)
+- [Деньги](RU-Money)
+- [Словарь терминов](RU-Glossary)
 
 ---
 

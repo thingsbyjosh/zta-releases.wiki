@@ -130,12 +130,12 @@
 
 ## 함께 보기
 
-- [[Card-Shop]]
-- [[Sponsors]]
-- [[Reading-Your-Results]]
-- [[Money]]
-- [[Negotiating]]
-- [[Glossary]]
+- [스폰서십 상점](KO-Card-Shop)
+- [Sponsors](KO-Sponsors)
+- [결과 화면 읽는 법](KO-Reading-Your-Results)
+- [돈](KO-Money)
+- [협상](KO-Negotiating)
+- [용어집](KO-Glossary)
 
 ---
 

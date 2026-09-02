@@ -139,19 +139,19 @@
 
 ## Смотри также
 
-- [[The-Driver-Market]]
-- [[Negotiating]]
-- [[Paddock]]
-- [[Offers]]
-- [[Season-Rollover]]
-- [[Money]]
-- [[The-Clock-And-The-Calendar]]
-- [[The-Ladder-And-Series-Access]]
-- [[Superlicenses]]
-- [[Tryouts]]
-- [[Garage]]
-- [[Skins]]
-- [[Glossary]]
+- [Рынок пилотов](RU-The-Driver-Market)
+- [Переговоры](RU-Negotiating)
+- [Вкладка **Paddock**](RU-Paddock)
+- [Предложения](RU-Offers)
+- [Смена сезона](RU-Season-Rollover)
+- [Деньги](RU-Money)
+- [Часы и календарь](RU-The-Clock-And-The-Calendar)
+- [Лестница и доступ к сериям](RU-The-Ladder-And-Series-Access)
+- [Суперлицензии](RU-Superlicenses)
+- [Отборочные заезды](RU-Tryouts)
+- [Вкладка **Garage**](RU-Garage)
+- [Вкладка **Skins**](RU-Skins)
+- [Словарь терминов](RU-Glossary)
 
 ---
 

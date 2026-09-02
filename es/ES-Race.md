@@ -2,7 +2,7 @@
 
 **Carreras** es tu calendario. Aquí están todas las rondas con fecha que tienes permitido ver, agrupadas por día, y esta es la pantalla donde pulsas el botón que arranca una.
 
-La pestaña no aparece hasta que hayas corrido o saltado la carrera de calibración. Consulta [[The-Calibration-Race]].
+La pestaña no aparece hasta que hayas corrido o saltado la carrera de calibración. Consulta [La carrera de calibración](ES-The-Calibration-Race).
 
 ## Qué hay en la pantalla
 
@@ -12,7 +12,7 @@ Bajo eso, **TUS COMPROMISOS** y un recuento: **{{enrolled}} inscritas · {{clash
 
 En el centro está la píldora **HOY** con el día de la semana, la fecha y el año. La lista ya se abre en el día de hoy cuando llegas; pulsa la píldora para volver a él después de desplazarte.
 
-A la derecha están los controles de tiempo: selectores de día, mes y año con **IR A LA FECHA**, y luego **SIGUIENTE DISPONIBLE** y **SIGUIENTE INSCRITA**. Todos abren la misma confirmación en dos pasos. Todo lo relativo a cómo se comportan, qué cuesta un salto y cómo funciona el reloj está en [[The-Clock-And-The-Calendar]].
+A la derecha están los controles de tiempo: selectores de día, mes y año con **IR A LA FECHA**, y luego **SIGUIENTE DISPONIBLE** y **SIGUIENTE INSCRITA**. Todos abren la misma confirmación en dos pasos. Todo lo relativo a cómo se comportan, qué cuesta un salto y cómo funciona el reloj está en [El reloj y el calendario](ES-The-Clock-And-The-Calendar).
 
 Luego la barra de filtros y luego la lista de días. En la esquina inferior izquierda puede apilarse una tarjeta de **RESULTADO DE TEMPORADA**, y cuando te acercas al final aparece abajo a la derecha un botón **Saltar al año {{year}}**.
 
@@ -52,10 +52,10 @@ Los distintivos van a la izquierda de la línea superior, junto a la clase, y un
 |---|---|
 | **Inscrito** (pequeño, junto a la clase) | Estás en esa serie; aparece en rondas cuya chapa de estado ya dice otra cosa: una ronda completada, o una más adelante en la temporada. |
 | **MULTICLASE** | Más de un campeonato comparte esa fecha y ese circuito y corren juntos. El número de **Parrilla** cuenta entonces la reunión entera, no solo tu clase. |
-| **TEST DE SUPERLICENCIA** | La ronda es un test único que otorga una superlicencia. Pasa el ratón: *Gana este test único para conseguir la superlicencia que protege*. Consulta [[Superlicenses]]. |
+| **TEST DE SUPERLICENCIA** | La ronda es un test único que otorga una superlicencia. Pasa el ratón: *Gana este test único para conseguir la superlicencia que protege*. Consulta [Superlicencias](ES-Superlicenses). |
 | **PRÓXIMA TEMPORADA** | Una ronda del calendario del año que viene, mostrada como adelanto. Nunca se puede pulsar. |
-| **Tiempo libre · sin reloj** | Una ronda histórica. No mueve la fecha y nunca se solapa con nada. Consulta [[Memories]]. |
-| **ESPECIAL** | Un evento especial inyectado en el calendario. Consulta [[Special-Events]]. |
+| **Tiempo libre · sin reloj** | Una ronda histórica. No mueve la fecha y nunca se solapa con nada. Consulta [Recuerdos](ES-Memories). |
+| **ESPECIAL** | Un evento especial inyectado en el calendario. Consulta [Eventos especiales](ES-Special-Events). |
 
 ### Formato, duración y puntos
 
@@ -63,18 +63,18 @@ El formato es **Sprint**, **Feature** o **Endurance**. Al lado, **(1/2 puntos)**
 
 La duración son vueltas o un tiempo: **42 vueltas**, **45min**, **2h**, **1h30**. Esa es la duración completa de referencia de la ronda. Lo que conduces de verdad es un porcentaje de ella que eliges en la pantalla siguiente.
 
-Un ⇄ junto al circuito significa que esa ronda no se está corriendo en el circuito para el que fue escrita. Te falta un DLC, así que se ha mudado a un suplente. Pasa el ratón por las flechas y te nombra el circuito al que sustituye y el producto que falta. La ronda sigue contando para todo. Consulta [[DLC-And-Missing-Content]].
+Un ⇄ junto al circuito significa que esa ronda no se está corriendo en el circuito para el que fue escrita. Te falta un DLC, así que se ha mudado a un suplente. Pasa el ratón por las flechas y te nombra el circuito al que sustituye y el producto que falta. La ronda sigue contando para todo. Consulta [DLC y contenido que falta](ES-DLC-And-Missing-Content).
 
 ### Por qué una ronda está bloqueada
 
 Hay cuatro cosas distintas que producen una chapa **Bloqueada**, y tienen respuestas distintas.
 
-- **Tu nivel de carrera está por debajo de la serie.** La tarjeta no lo dice, porque no hay nada que arreglar en el momento: se abre cuando tu nivel llegue. La XP sube tu nivel; consulta [[Glossary]].
+- **Tu nivel de carrera está por debajo de la serie.** La tarjeta no lo dice, porque no hay nada que arreglar en el momento: se abre cuando tu nivel llegue. La XP sube tu nivel; consulta [Glosario](ES-Glossary).
 - **Una superlicencia que no has conseguido.** La tarjeta muestra una chapa dorada **Requiere superlicencia**. Cuando el test que la abre está en el calendario, la chapa se puede pulsar: limpia tus filtros, se desplaza directamente a la tarjeta del test y la hace parpadear en dorado un par de segundos.
 - **Contenido que no has instalado.** La tarjeta muestra **Requiere DLC** con el nombre del pack cuando se conoce. Esto es para una serie o un circuito sin suplente posible: todo lo que se podía sustituir ya se sustituyó y lleva el ⇄ en su lugar.
 - **Una serie histórica cuyo coche no tienes.** Las rondas de época no dependen del nivel. Se abren cuando tienes en el garaje un coche de esa clase, y hasta entonces siguen bloqueadas con el distintivo **Tiempo libre · sin reloj**.
 
-**Por invitación** va aparte de todo eso. Esas parrillas están cerradas: no hay nivel, licencia ni dinero que te meta, y alquilar o comprar un coche tampoco. La única puerta es un contrato con un equipo de esa serie, desde [[Market]]. Los saltos de tiempo también lo saben: **SIGUIENTE DISPONIBLE** nunca te dejará en una mientras no tengas contrato.
+**Por invitación** va aparte de todo eso. Esas parrillas están cerradas: no hay nivel, licencia ni dinero que te meta, y alquilar o comprar un coche tampoco. La única puerta es un contrato con un equipo de esa serie, desde [La pantalla de Mercado](ES-Market). Los saltos de tiempo también lo saben: **SIGUIENTE DISPONIBLE** nunca te dejará en una mientras no tengas contrato.
 
 ## Lo que abre una ronda es tu nivel, no el número de la esquina
 
@@ -82,7 +82,7 @@ Conviene decirlo con claridad, porque la esquina superior derecha de la app invi
 
 Esa esquina muestra la etiqueta **REP** seguida de un número de cuatro dígitos. **Ese número es tu Rating, no tus puntos de reputación.** La etiqueta está mal puesta y se corregirá. Nada de esta pantalla lo lee: ninguna ronda del calendario se desbloquea porque tu Rating haya subido. Tu nivel de carrera abre las rondas, una superlicencia abre las restringidas y un contrato abre las cerradas.
 
-Tu Rating sí importa aquí, pero más tarde: es lo que leen los equipos cuando deciden si te ofrecen un asiento, y un asiento es la forma de entrar en una parrilla cerrada. Tus puntos de reputación son la cifra pequeña de **Mercado**, bajo **REPUTACIÓN**. [[Glossary]] tiene el desglose completo.
+Tu Rating sí importa aquí, pero más tarde: es lo que leen los equipos cuando deciden si te ofrecen un asiento, y un asiento es la forma de entrar en una parrilla cerrada. Tus puntos de reputación son la cifra pequeña de **Mercado**, bajo **REPUTACIÓN**. [Glosario](ES-Glossary) tiene el desglose completo.
 
 ## Filtros
 
@@ -112,11 +112,11 @@ La columna izquierda de cada banda da el número de día y el mes. Cuando un dí
 
 Una barra de acento etiquetada **HOY** marca dónde estás. Los días de arriba salen atenuados. Los días en los que todas las rondas están resueltas —corridas o descontadas como DNF— reciben un fondo gris suave, para que un fin de semana cerrado se lea como acabado de un vistazo.
 
-Algunos días no tienen tarjetas y llevan etiqueta igualmente. El día en que se abre la ventana de fichajes está marcado como **Paddock abierto** en gris, y cada día de la semana de decisión va marcado como **Los equipos deciden** en dorado. Son las fechas del mercado, dibujadas día a día para que un tramo de pretemporada no se lea como una semana en la que no pasa nada. Consulta [[Paddock]] y [[The-Driver-Market]].
+Algunos días no tienen tarjetas y llevan etiqueta igualmente. El día en que se abre la ventana de fichajes está marcado como **Paddock abierto** en gris, y cada día de la semana de decisión va marcado como **Los equipos deciden** en dorado. Son las fechas del mercado, dibujadas día a día para que un tramo de pretemporada no se lea como una semana en la que no pasa nada. Consulta [Paddock](ES-Paddock) y [El mercado de pilotos](ES-The-Driver-Market).
 
 Al final, tras un separador de **TEMPORADA {{year}}**, tienes un adelanto de las primeras rondas del año que viene: hasta seis, cada una con el distintivo **PRÓXIMA TEMPORADA**, atenuadas y sin poder pulsarse.
 
-Las reglas completas de qué significa un «día», por qué dos rondas separadas por días pueden solaparse igualmente y qué cuesta una ronda perdida están en [[The-Clock-And-The-Calendar]].
+Las reglas completas de qué significa un «día», por qué dos rondas separadas por días pueden solaparse igualmente y qué cuesta una ronda perdida están en [El reloj y el calendario](ES-The-Clock-And-The-Calendar).
 
 ## Entrar en una carrera
 
@@ -124,15 +124,15 @@ Pulsar una tarjeta con píldora de **ENTRAR →** hace una de dos cosas.
 
 Si esa ronda pisaría una ronda con la que ya estás comprometido, primero te sale **Conflicto de calendario**: *Ya tienes {{series}} ese día. Correr esta marcará aquella como DNF. ¿Continuar?* Tus opciones son **Correr igualmente** y **Cancelar**. No se gasta ni se pierde nada hasta que elijas.
 
-Nada te impide entrar en una ronda fechada con meses de antelación. Correrla arrastra el reloj hasta su día, y todas las rondas en las que estuvieras inscrito de aquí a allí se descuentan como **DNF**, con las mismas consecuencias de reputación y contrato que cualquier otra ausencia. A diferencia de un salto de tiempo, esta ruta no te muestra ninguna lista de lo que te vas a perder: el diálogo de **Conflicto de calendario** solo mira las carreras que se solapan con la que has pulsado. Si vas a saltar muy lejos, usa antes **IR A LA FECHA** o **SIGUIENTE DISPONIBLE** y lee lo que el diálogo dice que va a costar. Consulta [[The-Clock-And-The-Calendar]]. Las rondas históricas son la excepción: nunca mueven la fecha.
+Nada te impide entrar en una ronda fechada con meses de antelación. Correrla arrastra el reloj hasta su día, y todas las rondas en las que estuvieras inscrito de aquí a allí se descuentan como **DNF**, con las mismas consecuencias de reputación y contrato que cualquier otra ausencia. A diferencia de un salto de tiempo, esta ruta no te muestra ninguna lista de lo que te vas a perder: el diálogo de **Conflicto de calendario** solo mira las carreras que se solapan con la que has pulsado. Si vas a saltar muy lejos, usa antes **IR A LA FECHA** o **SIGUIENTE DISPONIBLE** y lee lo que el diálogo dice que va a costar. Consulta [El reloj y el calendario](ES-The-Clock-And-The-Calendar). Las rondas históricas son la excepción: nunca mueven la fecha.
 
-Si no, te lleva directamente a la pantalla previa a la carrera. Ahí es donde eliges coche y librea, donde **COSTES DE LA CARRERA** pone precio al fin de semana y **PAGAS** da el total, y donde se cobra de verdad la inscripción. La tarjeta del calendario muestra el **PREMIO** que se lleva el ganador, nunca lo que te cuesta entrar: eso vive en la pantalla siguiente. Consulta [[Pre-Race]] y [[Money]].
+Si no, te lleva directamente a la pantalla previa a la carrera. Ahí es donde eliges coche y librea, donde **COSTES DE LA CARRERA** pone precio al fin de semana y **PAGAS** da el total, y donde se cobra de verdad la inscripción. La tarjeta del calendario muestra el **PREMIO** que se lleva el ganador, nunca lo que te cuesta entrar: eso vive en la pantalla siguiente. Consulta [La pantalla de precarrera](ES-Pre-Race) y [Dinero](ES-Money).
 
 ### La duración se elige en la pantalla previa
 
 La duración impresa en la tarjeta del calendario es la duración de referencia de la ronda. El selector llamado **DURACIÓN DE CARRERA** de la pantalla previa la escala: **5 %**, **10 %**, **25 %**, **50 %**, **75 %**, **100 %**, con la distancia que vas a conducir de verdad mostrada debajo en letra grande.
 
-En una ronda de calendario el porcentaje acorta la carrera y nada más. El **PREMIO** de la tarjeta es lo que se lleva el ganador a cualquier duración, y lo que te pagan por tu puesto no se divide por el porcentaje que elegiste. Una carrera más corta te compra una tarde más corta, no un cheque más pequeño. Los eventos especiales funcionan al revés: ahí la recompensa sí escala con la duración que elijas. Consulta [[Special-Events]].
+En una ronda de calendario el porcentaje acorta la carrera y nada más. El **PREMIO** de la tarjeta es lo que se lleva el ganador a cualquier duración, y lo que te pagan por tu puesto no se divide por el porcentaje que elegiste. Una carrera más corta te compra una tarde más corta, no un cheque más pequeño. Los eventos especiales funcionan al revés: ahí la recompensa sí escala con la duración que elijas. Consulta [Eventos especiales](ES-Special-Events).
 
 Hay dos cosas que pueden quitarte la elección, y solo dos.
 
@@ -146,7 +146,7 @@ En particular, **firmar un contrato no fija tu duración de carrera**. Antes sí
 
 La app se aparta y aparece **Carrera lanzada**: *Cambia a Automobilista 2 para conducir. Tu resultado aparecerá aquí en cuanto se cierre la carrera.*
 
-Cruzar la meta no es el último paso. Cuando llega el resultado, la pantalla cambia a **Carrera puntuada**: *Tu resultado ya está. Sal de la carrera en Automobilista 2 para volver al menú principal, y se abrirá aquí.* Abandona la sesión en el juego y la pantalla de resultados se abre sola. Si el juego se cierra o falla por el camino, el resultado se muestra igualmente en vez de quedarse colgado. Consulta [[Reading-Your-Results]].
+Cruzar la meta no es el último paso. Cuando llega el resultado, la pantalla cambia a **Carrera puntuada**: *Tu resultado ya está. Sal de la carrera en Automobilista 2 para volver al menú principal, y se abrirá aquí.* Abandona la sesión en el juego y la pantalla de resultados se abre sola. Si el juego se cierra o falla por el camino, el resultado se muestra igualmente en vez de quedarse colgado. Consulta [Leer tus resultados](ES-Reading-Your-Results).
 
 ## Tarjetas de resultado de temporada
 
@@ -159,7 +159,7 @@ Cuando un campeonato en el que estabas termina su temporada, aparece una tarjeta
 - **«Ya no puedo cambiar mi distancia de carrera, y la temporada pasada sí podía»** - el selector de duración está en la pantalla previa, no aquí, y un contrato ya no lo bloquea. Comprueba si los porcentajes que quieres están en gris por quedar bajo tres vueltas u ocho minutos, y si estás en una carrera de calibración, una prueba o una suplencia, que son las tres que sí la fijan. El consejo del tutorial que dice que los contratos fijan la duración está caducado.
 - **«La disciplina en Carreras no coincide con la del Árbol»** - el **Árbol** archiva clases de coche, **Carreras** archiva campeonatos. Un GT que corre una temporada de resistencia es **GT** en uno y **Endurance** en el otro, y los dos tienen razón. Además hay unas cuantas clases claramente mal archivadas en el **Árbol**; el filtro de **Carreras** sigue al campeonato.
 - **«El filtro de disciplina me esconde una ronda que sé que está»** - filtra por la disciplina del campeonato, así que **WEC LMGTE Pro** está bajo **Endurance** aunque la clase de al lado diga GTE. Pulsa **Limpiar** y desplázate.
-- **«Pulsé Entrar y no pasó nada»** - siempre debería abrir la pantalla previa. Si la pantalla no cambia, no se ha cobrado nada; apunta la ronda y repórtalo. Consulta [[Reporting-A-Bug]].
+- **«Pulsé Entrar y no pasó nada»** - siempre debería abrir la pantalla previa. Si la pantalla no cambia, no se ha cobrado nada; apunta la ronda y repórtalo. Consulta [Reportar un fallo](ES-Reporting-A-Bug).
 - **«Una ronda que me puedo permitir dice Bloqueada y no dice por qué»** - aquí el dinero nunca bloquea una tarjeta. Es tu nivel de carrera, salvo que la tarjeta muestre además **Requiere superlicencia** o **Requiere DLC**. Las rondas históricas se desbloquean teniendo un coche de esa clase.
 - **«Esta serie está desbloqueada en el Árbol pero no puedo entrar en Carreras»** - las parrillas cerradas muestran **Por invitación** y nunca se pueden pulsar. La entrada es un contrato desde **Mercado**. El **Árbol** muestra lo que existe a tu nivel, no lo que te va a dejar entrar.
 - **«El premio de la tarjeta es mucho más de lo que me pagaron»** - **PREMIO** es lo que se lleva el ganador. Lo que ganaste tú, menos lo que costó el fin de semana, está en el desglose de resultados.
@@ -174,20 +174,20 @@ Cuando un campeonato en el que estabas termina su temporada, aparece una tarjeta
 
 ## Ver también
 
-- [[The-Clock-And-The-Calendar]]
-- [[Pre-Race]]
-- [[Reading-Your-Results]]
-- [[Tree]]
-- [[Championships]]
-- [[Superlicenses]]
-- [[The-Ladder-And-Series-Access]]
-- [[Market]]
-- [[Memories]]
-- [[Special-Events]]
-- [[DLC-And-Missing-Content]]
-- [[The-Calibration-Race]]
-- [[Money]]
-- [[Glossary]]
+- [El reloj y el calendario](ES-The-Clock-And-The-Calendar)
+- [La pantalla de precarrera](ES-Pre-Race)
+- [Leer tus resultados](ES-Reading-Your-Results)
+- [El Árbol](ES-Tree)
+- [Campeonatos](ES-Championships)
+- [Superlicencias](ES-Superlicenses)
+- [La escalera y el acceso a las series](ES-The-Ladder-And-Series-Access)
+- [La pantalla de Mercado](ES-Market)
+- [Recuerdos](ES-Memories)
+- [Eventos especiales](ES-Special-Events)
+- [DLC y contenido que falta](ES-DLC-And-Missing-Content)
+- [La carrera de calibración](ES-The-Calibration-Race)
+- [Dinero](ES-Money)
+- [Glosario](ES-Glossary)
 
 ---
 

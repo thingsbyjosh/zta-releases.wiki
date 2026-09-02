@@ -28,7 +28,7 @@ Alcune carte del tuo portafoglio cambiano questa schermata, ma solo mentre stann
 | **The shop shows a 4th card** | vengono distribuite quattro carte invece di tre |
 | **First reroll of every shop is free** | il primo rilancio di ogni negozio dice **↻ Reroll · FREE** |
 
-Mandane una in panchina e il negozio torna normale all'istante. Vedi [[Sponsor-Cards]].
+Mandane una in panchina e il negozio torna normale all'istante. Vedi [Carte sponsor](IT-Sponsor-Cards).
 
 La prima volta che arrivi qui, tre fumetti ti accompagnano: **Card shop**, **The offer** e **Reroll or leave**. Da soli non tornano più. **Settings** → **Interface tutorial** → **Show again** li rimette in scena.
 
@@ -36,7 +36,7 @@ La prima volta che arrivi qui, tre fumetti ti accompagnano: **Card shop**, **The
 
 Ogni faccia porta le stesse cose. In alto a sinistra la rarità — **Local**, **Regional**, **National**, **International** o **Elite** — e in alto a destra la durata, o **∞ PERMANENT** o un conto alla rovescia in **RACES** o in **USES**. Poi il marchio e il suo slogan. Poi la condizione che serve alla carta per fare qualcosa, e sotto l'effetto: un moltiplicatore sul premio della gara, un pagamento fisso, uno sconto in percentuale su una delle tue spese, oppure un moltiplicatore su **XP** o su **REP**. Una ★ al posto di quel numero vuol dire che l'effetto è scritto a parole — le tre carte che cambiano questa stessa schermata sono tutte carte ★.
 
-Una seconda riga, più piccola, sotto l'effetto è uno svantaggio, non un bonus: una quota per gara, o un moltiplicatore sotto l'uno. Una riga ⚠ è una clausola, ed è la parte che può costarti soldi (**DNF → fine of…**) o la carta stessa (**No top-10 in … races → card is lost**). I puntini lungo il bordo inferiore sono i livelli a cui la carta potrà essere migliorata più avanti. [[Sponsor-Cards]] spiega tutto per esteso.
+Una seconda riga, più piccola, sotto l'effetto è uno svantaggio, non un bonus: una quota per gara, o un moltiplicatore sotto l'uno. Una riga ⚠ è una clausola, ed è la parte che può costarti soldi (**DNF → fine of…**) o la carta stessa (**No top-10 in … races → card is lost**). I puntini lungo il bordo inferiore sono i livelli a cui la carta potrà essere migliorata più avanti. [Carte sponsor](IT-Sponsor-Cards) spiega tutto per esteso.
 
 La rarità decide il prezzo e decide quanto spesso una carta di quel tipo compare in una distribuzione. Non dice quanto ti sarà utile: una carta **Local** che taglia una spesa che paghi ogni fine settimana batte una **Elite** la cui condizione si avvera due volte l'anno.
 
@@ -44,13 +44,13 @@ Quello che il negozio può distribuirti si allarga con il tuo livello di carrier
 
 ### La carta che dice REP
 
-Una carta la cui riga dell'effetto finisce con **REP** moltiplica i tuoi punti reputazione: la scheda **REP** in **Results**, il pannello **REPUTATION** in **Market**. Non ha niente a che vedere con il numero a quattro cifre accanto a **REP** nell'angolo in alto a destra dell'app. Quell'angolo mostra il tuo **Rating**, sotto un'etichetta che è semplicemente al posto sbagliato, e verrà corretta. Due numeri diversi, un'etichetta sola in mezzo. Vedi [[Glossary]].
+Una carta la cui riga dell'effetto finisce con **REP** moltiplica i tuoi punti reputazione: la scheda **REP** in **Results**, il pannello **REPUTATION** in **Market**. Non ha niente a che vedere con il numero a quattro cifre accanto a **REP** nell'angolo in alto a destra dell'app. Quell'angolo mostra il tuo **Rating**, sotto un'etichetta che è semplicemente al posto sbagliato, e verrà corretta. Due numeri diversi, un'etichetta sola in mezzo. Vedi [Glossario](IT-Glossary).
 
 ## Firmare una carta
 
 Il pulsante sotto una carta dice **Sign** con il prezzo. Premilo e i soldi escono subito, la carta prende il timbro **SIGNED**, il suo pulsante diventa **✓ Signed**, la pastiglia scende a **0/1 BUY** e le altre carte si spengono con i pulsanti che dicono **Shop max reached**. Una carta che non puoi pagare dice **No funds** già prima che tu tocchi qualcosa.
 
-La carta arriva nel portafoglio all'istante, nel primo slot numerato libero. Se sono tutti pieni finisce in panchina, dove non frutta niente finché non la sposti: dopo un acquisto conviene fare un salto in **Sponsors**. Vedi [[Sponsors]].
+La carta arriva nel portafoglio all'istante, nel primo slot numerato libero. Se sono tutti pieni finisce in panchina, dove non frutta niente finché non la sposti: dopo un acquisto conviene fare un salto in **Sponsors**. Vedi [Sponsors](IT-Sponsors).
 
 ## Rilanciare
 
@@ -83,12 +83,12 @@ Una volta chiuso, **Sponsors** non mostra più il pulsante di attesa, e il pross
 
 ## Vedi anche
 
-- [[Sponsor-Cards]]
-- [[Sponsors]]
-- [[Reading-Your-Results]]
-- [[Money]]
-- [[Tryouts]]
-- [[Glossary]]
+- [Carte sponsor](IT-Sponsor-Cards)
+- [Sponsors](IT-Sponsors)
+- [Leggere i tuoi risultati](IT-Reading-Your-Results)
+- [Soldi](IT-Money)
+- [I provini](IT-Tryouts)
+- [Glossario](IT-Glossary)
 
 ---
 

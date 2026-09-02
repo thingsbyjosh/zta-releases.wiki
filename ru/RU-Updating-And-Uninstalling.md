@@ -100,13 +100,13 @@ Automobilista 2 должна быть закрыта. При работающе�
 
 ## См. также
 
-- [[Installing]]
-- [[Where-Your-Save-Lives]]
-- [[Requirements-And-Compatibility]]
-- [[Skins-And-Liveries]]
-- [[Rivals-And-Grids]]
-- [[Versions-And-Updates]]
-- [[Troubleshooting]]
+- [Установка](RU-Installing)
+- [Где лежит ваше сохранение](RU-Where-Your-Save-Lives)
+- [Требования и совместимость](RU-Requirements-And-Compatibility)
+- [Ливреи и паки скинов](RU-Skins-And-Liveries)
+- [Соперники и стартовые решётки](RU-Rivals-And-Grids)
+- [Версии и обновления](RU-Versions-And-Updates)
+- [Решение проблем](RU-Troubleshooting)
 
 ---
 

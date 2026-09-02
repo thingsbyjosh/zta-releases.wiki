@@ -8,7 +8,7 @@ Una carrera nueva empieza con 20.000. Si la creas en modo **Sandbox**, empieza c
 
 La barra superior lo lleva en todas las pantallas, en forma de píldora: **₡ 20,000**. Se refresca sola a los pocos segundos de cualquier cobro, y de inmediato en cuanto pulsas un botón, así que un coche que acabas de comprar o una carta que acabas de firmar se ven ahí sin salir de la pantalla.
 
-A la derecha de la píldora, pasados los botones de ventana, está tu nombre con la etiqueta **REP** y un número de cuatro cifras debajo. **Ese número no es dinero, y tampoco son tus puntos de reputación: es tu Rating.** La etiqueta está en el sitio equivocado y se corregirá. Tus puntos de reputación son el número pequeño de **Paddock** → **OPORTUNIDADES**, bajo **REPUTACIÓN**. [[Glossary]] separa los dos como es debido.
+A la derecha de la píldora, pasados los botones de ventana, está tu nombre con la etiqueta **REP** y un número de cuatro cifras debajo. **Ese número no es dinero, y tampoco son tus puntos de reputación: es tu Rating.** La etiqueta está en el sitio equivocado y se corregirá. Tus puntos de reputación son el número pequeño de **Paddock** → **OPORTUNIDADES**, bajo **REPUTACIÓN**. [Glosario](ES-Glossary) separa los dos como es debido.
 
 | Dónde | Qué muestra |
 |---|---|
@@ -62,11 +62,11 @@ Unos cuantos detalles que conviene saber antes de que te sorprendan:
 - La **Inscripción de temporada** sale en tu primera carrera de una serie en un año dado y no vuelve a salir ese año, así que la cita inaugural de una temporada cuesta más que el resto.
 - **Neumáticos**, **Combustible** y **Fluidos** escalan con la duración de la carrera. Una cita de cuarenta vueltas cuesta más de correr que una de dieciocho con el mismo coche.
 - **Neumáticos** y **Combustible** se cobran además por lo que la carrera le haya sacado de verdad al coche. Cuídalos y la factura baja; maltrátalos y sube. **Fluidos** y **Seguro** no se mueven. Nada de esto vale para un alquiler, que va a precio cerrado y con todo incluido.
-- **Viajes** es el trayecto desde el último circuito en el que corriste hasta este. Dentro del mismo país es poca cosa, otro país del mismo continente cuesta más, y cruzar continentes es lo más caro. El primer trayecto de una carrera deportiva sale de la nacionalidad de tu ficha de piloto. Los circuitos ficticios se facturan como el sitio real al que sustituyen, así que una carrera en Azure Circuit es un viaje a Mónaco; ver [[Fictional-Tracks]].
+- **Viajes** es el trayecto desde el último circuito en el que corriste hasta este. Dentro del mismo país es poca cosa, otro país del mismo continente cuesta más, y cruzar continentes es lo más caro. El primer trayecto de una carrera deportiva sale de la nacionalidad de tu ficha de piloto. Los circuitos ficticios se facturan como el sitio real al que sustituyen, así que una carrera en Azure Circuit es un viaje a Mónaco; ver [Circuitos ficticios](ES-Fictional-Tracks).
 - La **Cobertura** nunca puede ser mayor que la inscripción y los costes de coche que de verdad te hayan cobrado. Reembolsa una factura, no se convierte en dinero encima de ella.
 - El descuento de coste de una carta de sponsor solo recorta una línea que te hayan facturado de verdad. A un asiento de fábrica no se le cobran costes de coche, así que ahí un descuento de neumáticos o de combustible no encuentra nada; un alquiler se factura como la única línea **Alquiler del coche (todo incluido)**, y a esa solo la toca un **Descuento de alquiler**.
 
-Cambiar de coche o de librea a mitad de temporada cuesta dinero aparte: la pantalla de precarrera dice la cifra y avisa con *Cambiar de colores a mitad de temporada cuesta −Cr N, se liquida después de la carrera, y tu imagen ante los sponsors se resiente.* Entre temporadas el cambio es gratis. Romper un contrato cuesta indemnización además de reputación, y **Paddock** imprime el precio en tu asiento antes de que toques nada: **Rescindir cuesta ₡ N**. [[Contracts]] cubre las dos cosas.
+Cambiar de coche o de librea a mitad de temporada cuesta dinero aparte: la pantalla de precarrera dice la cifra y avisa con *Cambiar de colores a mitad de temporada cuesta −Cr N, se liquida después de la carrera, y tu imagen ante los sponsors se resiente.* Entre temporadas el cambio es gratis. Romper un contrato cuesta indemnización además de reputación, y **Paddock** imprime el precio en tu asiento antes de que toques nada: **Rescindir cuesta ₡ N**. [Contratos](ES-Contracts) cubre las dos cosas.
 
 ## Daños, franquicia y prima
 
@@ -74,7 +74,7 @@ Los daños llegan a tu cuenta dos veces, por dos vías distintas, y es fácil co
 
 La línea **Franquicia** de **Resultados** es la de cada carrera. Es tu parte de la factura de reparación de ese fin de semana, y escala con el castigo real que se haya llevado el coche: termina limpio y es cero o casi; cuanto más fuerte sea el golpe, mayor será. Lo que recibe el coche se mide desde el propio juego, componente a componente, y el componente peor parado es el que marca la cifra.
 
-La franquicia siempre es en parte tuya. El panel **Incluye** de una oferta tiene una fila de **Daños** que pone **Lo cubre el equipo** o **Pagas tú**, y aun poniendo que lo cubre, en **Resultados** sigue apareciendo una línea de **Franquicia**: mucho menor que la de un privado, pero nunca cero si ha habido daños. Esa fila gobierna la factura de reparación; la franquicia es otra cosa, y ningún contrato la elimina del todo. Lo único que la reduce más es la exigencia de responsabilidad por daños en la mesa de negociación, que deja en la mitad lo que pagas tras un golpe. Ver [[Negotiating]].
+La franquicia siempre es en parte tuya. El panel **Incluye** de una oferta tiene una fila de **Daños** que pone **Lo cubre el equipo** o **Pagas tú**, y aun poniendo que lo cubre, en **Resultados** sigue apareciendo una línea de **Franquicia**: mucho menor que la de un privado, pero nunca cero si ha habido daños. Esa fila gobierna la factura de reparación; la franquicia es otra cosa, y ningún contrato la elimina del todo. Lo único que la reduce más es la exigencia de responsabilidad por daños en la mesa de negociación, que deja en la mitad lo que pagas tras un golpe. Ver [Negociar](ES-Negotiating).
 
 Reiniciar una carrera borra la cuenta. Los daños de un intento que has abandonado no se arrastran a la liquidación del que sí terminas, así que un accidente, un reinicio y una segunda tanda limpia no te cuestan nada en reparaciones.
 
@@ -92,7 +92,7 @@ Comprar pasa siempre por una confirmación. **¿Comprar este coche?** nombra el 
 
 **No se puede vender un coche.** **Garaje** marca todo lo tuyo con **◆ Coleccionable** y no ofrece acción de venta por ninguna parte. El dinero que entra en un coche se queda en el coche. Planifica las compras en consecuencia, sobre todo las caras: un coche carísimo se compra tanto por la colección como por correr, y no va a devolverte su propio precio.
 
-Lo que sí puedes vender son cartas de sponsor. **Sponsors** enseña **Vender por** en cada carta, y la nota de la pantalla dice la tasa: *vendes al 40% de lo pagado*. Ese es el único activo líquido de la carrera deportiva, y el fondo de emergencia de último recurso. Entregarle una carta a un equipo durante una negociación la destruye sin nada a cambio, así que, si lo que necesitas es efectivo, vende en vez de regalar. Ver [[Sponsor-Cards]].
+Lo que sí puedes vender son cartas de sponsor. **Sponsors** enseña **Vender por** en cada carta, y la nota de la pantalla dice la tasa: *vendes al 40% de lo pagado*. Ese es el único activo líquido de la carrera deportiva, y el fondo de emergencia de último recurso. Entregarle una carta a un equipo durante una negociación la destruye sin nada a cambio, así que, si lo que necesitas es efectivo, vende en vez de regalar. Ver [Cartas de sponsor](ES-Sponsor-Cards).
 
 Los coches de época son la excepción a toda esta economía. La primera vez que abres **Recuerdos** te regalan uno —*Tu primer coche de época: un F1 de 1967. Es tuyo, sin coste*—, y cada época posterior se abre comprando su coche una vez, con el precio a la vista en la barra lateral y con eventos rotatorios que ponen esos coches de oferta.
 
@@ -114,13 +114,13 @@ Hay dos cosas que pillan a la gente.
 
 La bolsa se recorta en la misma proporción que la duración de carrera que elijas. La cabecera se actualiza al mover el selector —**50% · ganador**— y la nota de debajo de los botones lo dice claro: *Menos duración → recompensa proporcionalmente menor*. El alquiler no se encoge con ella. Un alquiler es una parte del valor del coche y cuesta lo mismo corras la distancia entera o un cuarto de ella, así que una tanda acortada con un coche caro puede costar sin problema más de lo que paga la bolsa reducida.
 
-Ni siquiera a distancia completa salen siempre las cuentas. Los eventos abren la lista entera de coches a la compra y al alquiler, incluida maquinaria muy por encima de la bolsa, así que compara el **coste total estimado de la carrera** de debajo de los botones con el **PREMIO** de la cabecera antes de comprometerte. Esa cifra es el coste de correr la carrera, así que súmale el precio del botón **COMPRAR** si vas a comprar. La mayoría de los eventos lleva una chapa que pone **COMPRA Y ALQUILER −N% EN ESTE EVENTO**, y ese descuento ya está aplicado a los precios que ves. Si ya tienes algo adecuado, correr con tu propio coche es casi siempre la entrada rentable. Ver [[Special-Events]].
+Ni siquiera a distancia completa salen siempre las cuentas. Los eventos abren la lista entera de coches a la compra y al alquiler, incluida maquinaria muy por encima de la bolsa, así que compara el **coste total estimado de la carrera** de debajo de los botones con el **PREMIO** de la cabecera antes de comprometerte. Esa cifra es el coste de correr la carrera, así que súmale el precio del botón **COMPRAR** si vas a comprar. La mayoría de los eventos lleva una chapa que pone **COMPRA Y ALQUILER −N% EN ESTE EVENTO**, y ese descuento ya está aplicado a los precios que ves. Si ya tienes algo adecuado, correr con tu propio coche es casi siempre la entrada rentable. Ver [Eventos especiales](ES-Special-Events).
 
 ## Quedarse sin dinero
 
 Estar sin blanca no termina una carrera deportiva. Todos los sitios donde eliges gastar te rechazan en vez de dejarte gastar de más.
 
-Antes de una carrera que no puedes pagar, el botón de lanzamiento pasa a **Faltan · Cr N**, con la cifra exacta, y no hace nada al pulsarlo. La tienda de patrocinio marca las cartas con **Sin fondos**. La prima anual del seguro se salta en vez de cobrarse. Una oferta cuya aportación no puedas cubrir se niega a firmarse, con **No puedes cubrir la aportación de este asiento**. Y el test de superlicencia cobra su tasa solo cuando lo apruebas: perder no cuesta nada, y ganarlo sin dinero deja sencillamente la licencia sin abrir y sin cobrarte nada, así que puedes volver con el dinero y ganarlo otra vez. Ver [[Superlicenses]].
+Antes de una carrera que no puedes pagar, el botón de lanzamiento pasa a **Faltan · Cr N**, con la cifra exacta, y no hace nada al pulsarlo. La tienda de patrocinio marca las cartas con **Sin fondos**. La prima anual del seguro se salta en vez de cobrarse. Una oferta cuya aportación no puedas cubrir se niega a firmarse, con **No puedes cubrir la aportación de este asiento**. Y el test de superlicencia cobra su tasa solo cuando lo apruebas: perder no cuesta nada, y ganarlo sin dinero deja sencillamente la licencia sin abrir y sin cobrarte nada, así que puedes volver con el dinero y ganarlo otra vez. Ver [Superlicencias](ES-Superlicenses).
 
 También te avisan. Cuando se acerca una carrera a la que se te espera y su coste mínimo pasa de lo que tienes, tu mánager escribe: **Revisión de fondos antes de {track}**, con el coste y tu saldo.
 
@@ -131,7 +131,7 @@ Maneras de remontar:
 - Baja de categoría. Las inscripciones y los alquileres de las series de acceso son una fracción de lo que cobran las clases rápidas, y el panel de precarrera enseña el número antes de que te comprometas.
 - Alquila en vez de comprar. Un alquiler cuesta una fracción de una compra y te pone en la parrilla este mismo fin de semana.
 - Vende una carta de sponsor. **Vender por** te devuelve al instante el 40% de lo que hayas metido en ella.
-- Coge un contrato que cubra el asiento. En un asiento cubierto o de fábrica, el panel de precarrera enseña un sueldo en vez de una factura: te pagan por presentarte en lugar de cobrarte. **Garaje** enumera exactamente lo que cubre tu acuerdo actual —**asiento**, **consumibles**, **reparaciones**, **viajes**— frente a lo que pagas tú. Ver [[Contracts]].
+- Coge un contrato que cubra el asiento. En un asiento cubierto o de fábrica, el panel de precarrera enseña un sueldo en vez de una factura: te pagan por presentarte en lugar de cobrarte. **Garaje** enumera exactamente lo que cubre tu acuerdo actual —**asiento**, **consumibles**, **reparaciones**, **viajes**— frente a lo que pagas tú. Ver [Contratos](ES-Contracts).
 - Corre las gratuitas. Una prueba no cuesta nada y el coche lo pone el equipo.
 
 ## Si algo parece raro
@@ -149,20 +149,20 @@ Maneras de remontar:
 
 ## Ver también
 
-- [[Pre-Race]]
-- [[Reading-Your-Results]]
-- [[Contracts]]
-- [[Negotiating]]
-- [[Sponsor-Cards]]
-- [[Card-Shop]]
-- [[Garage]]
-- [[Memories]]
-- [[Special-Events]]
-- [[Season-Rollover]]
-- [[Superlicenses]]
-- [[Series-And-Eras]]
-- [[Fictional-Tracks]]
-- [[Glossary]]
+- [La pantalla de precarrera](ES-Pre-Race)
+- [Leer tus resultados](ES-Reading-Your-Results)
+- [Contratos](ES-Contracts)
+- [Negociar](ES-Negotiating)
+- [Cartas de sponsor](ES-Sponsor-Cards)
+- [La tienda de sponsors](ES-Card-Shop)
+- [Garaje](ES-Garage)
+- [Recuerdos](ES-Memories)
+- [Eventos especiales](ES-Special-Events)
+- [Fin de temporada](ES-Season-Rollover)
+- [Superlicencias](ES-Superlicenses)
+- [Series y épocas](ES-Series-And-Eras)
+- [Circuitos ficticios](ES-Fictional-Tracks)
+- [Glosario](ES-Glossary)
 
 ---
 

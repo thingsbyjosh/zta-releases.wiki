@@ -73,13 +73,13 @@ Wenn du in Lauf 5 einer Meisterschaft einsteigst, die du nie gefahren bist, werd
 
 ## Siehe auch
 
-- [[Series-And-Eras]]
-- [[Garage]]
-- [[Pre-Race]]
-- [[The-Clock-And-The-Calendar]]
-- [[Skins-And-Liveries]]
-- [[Special-Events]]
-- [[DLC-And-Missing-Content]]
+- [Serien und Epochen](DE-Series-And-Eras)
+- [Garage](DE-Garage)
+- [Der Vorstartbildschirm](DE-Pre-Race)
+- [Die Uhr und der Kalender](DE-The-Clock-And-The-Calendar)
+- [Lackierungen und Skin-Packs](DE-Skins-And-Liveries)
+- [Special Events](DE-Special-Events)
+- [DLC und fehlende Inhalte](DE-DLC-And-Missing-Content)
 
 ---
 

@@ -73,9 +73,9 @@ Cambia el aspecto de los coches. Eso es todo.
 
 En pista, la parrilla toma los nombres reales que llevan esas pinturas, y cada piloto acaba en el coche que lleva su nombre; se acabó encontrarse a un piloto con los colores de un equipo rival porque la ranura de fábrica cayó ahí. La excepción son los pilotos que tu carrera ya ha movido: cuando el mercado sienta a alguien en un asiento, se queda con el coche de ese asiento, porque ese traspaso es justo lo que quieres ver.
 
-No renombra equipos, no cambia quién se alinea a tu lado, no añade ni quita coches ni pinturas, y no toca tus créditos, tu Rating ni tus puntos de reputación. Estos dos últimos son el par que la app pone fácil de confundir: el número de cuatro cifras que hay tras la etiqueta **REP** de la esquina superior derecha es tu **Rating**, no tus puntos de reputación. La etiqueta está en el sitio equivocado y se corregirá; [[Glossary]] pone los dos números uno al lado del otro.
+No renombra equipos, no cambia quién se alinea a tu lado, no añade ni quita coches ni pinturas, y no toca tus créditos, tu Rating ni tus puntos de reputación. Estos dos últimos son el par que la app pone fácil de confundir: el número de cuatro cifras que hay tras la etiqueta **REP** de la esquina superior derecha es tu **Rating**, no tus puntos de reputación. La etiqueta está en el sitio equivocado y se corregirá; [Glosario](ES-Glossary) pone los dos números uno al lado del otro.
 
-Los packs que instalaste a mano, fuera de esta pantalla, cuentan exactamente igual. El mod lee la carpeta de libreas del juego, no este catálogo, así que cualquier cosa que esté ahí sale en las fotos y en los nombres de la parrilla. Lo que no va a hacer es encender una carta de aquí, porque puede que no haya carta para ella. [[Skins-And-Liveries]] cubre tus propias pinturas y qué es una librea dentro de tu carrera profesional.
+Los packs que instalaste a mano, fuera de esta pantalla, cuentan exactamente igual. El mod lee la carpeta de libreas del juego, no este catálogo, así que cualquier cosa que esté ahí sale en las fotos y en los nombres de la parrilla. Lo que no va a hacer es encender una carta de aquí, porque puede que no haya carta para ella. [Libreas y packs de skins](ES-Skins-And-Liveries) cubre tus propias pinturas y qué es una librea dentro de tu carrera profesional.
 
 ## Qué comprueba realmente el distintivo INSTALADO
 
@@ -99,26 +99,26 @@ Aquí no hay botón de desinstalar. Borra la carpeta del coche de `Vehicles\Text
 - **«Tengo dos packs de un coche y solo uno dice INSTALADO»** - el distintivo va al que coincide con más pinturas tuyas. Ese es el que está usando tu juego.
 - **«Dice que el archivo no parece un pack de skins de AMS2»** - no hay ningún árbol `Overrides` dentro. Algunas descargas son un léeme o un manual, y otras envuelven un segundo archivo comprimido; descomprime ese tú y suelta el archivo interior.
 - **«Descomprimir el archivo necesita 7-Zip»** - pulsa **Obtener 7-Zip**, instálalo y vuelve a arrastrar el pack. No se escribió nada en tu juego.
-- **«No se pudo instalar: la ruta del juego no está configurada»** - la app no sabe dónde vive AMS2. Esa carpeta se elige una vez, en el asistente de primer arranque. Véase [[Linking-With-AMS2]].
+- **«No se pudo instalar: la ruta del juego no está configurada»** - la app no sabe dónde vive AMS2. Esa carpeta se elige una vez, en el asistente de primer arranque. Véase [Enlazar con AMS2](ES-Linking-With-AMS2).
 - **«Solté el archivo y no pasó nada»** - tiene que ser un **.zip**, un **.rar** o un **.7z**, y tienes que estar en la pestaña **Skins**. Las demás pestañas no lo escuchan.
-- **«La carta dice SIN IMAGEN»** - no existe foto de ese coche en tu PC. **Ajustes** → **Recursos del juego** → **Regenerar** construye las que faltan desde tu propia instalación de AMS2. Si el coche es de un DLC que no tienes, no hay nada de lo que construirla: véase [[DLC-And-Missing-Content]].
+- **«La carta dice SIN IMAGEN»** - no existe foto de ese coche en tu PC. **Ajustes** → **Recursos del juego** → **Regenerar** construye las que faltan desde tu propia instalación de AMS2. Si el coche es de un DLC que no tienes, no hay nada de lo que construirla: véase [DLC y contenido que falta](ES-DLC-And-Missing-Content).
 - **«La carta muestra un coche que no es el del título»** - la foto es uno de los coches del pack, elegido por tener imagen. Abre la ficha del pack para ver el conjunto entero.
 - **«El distintivo de año dice varios o ficticio»** - el pack no está atado a una sola temporada: son varios años, o libreas ficticias. El catálogo usa esas dos palabras tal cual.
 - **«Toda la cuadrícula dice Sin resultados y no he escrito nada»** - el catálogo no se ha cargado. Pulsa **TODAS** para limpiar el filtro de clase; si sigue vacío, repórtalo con el registro de **Ajustes** → **Soporte**.
-- **«El tutorial dice que aquí puedo comprar libreas»** - la burbuja de **Catálogo** está equivocada; en esta pantalla no se compra nada. Elegir qué pintura lleva tu coche es gratis, en la pantalla de precarrera. Lo que cuesta créditos ahí es el coche. Véase [[Pre-Race]].
+- **«El tutorial dice que aquí puedo comprar libreas»** - la burbuja de **Catálogo** está equivocada; en esta pantalla no se compra nada. Elegir qué pintura lleva tu coche es gratis, en la pantalla de precarrera. Lo que cuesta créditos ahí es el coche. Véase [La pantalla de precarrera](ES-Pre-Race).
 - **«El rótulo dice AJUSTES · CONTENIDO y no estoy en Ajustes»** - etiqueta obsoleta. Esta pantalla vivía ahí antes.
-- **«Mis rivales salieron con nombres genéricos después de instalar un pack»** - el pack renombró ranuras con las que contaba la parrilla, y el juego descartó la entrada de parrilla de ese coche sin decir nada. [[Rivals-And-Grids]] explica qué hacer.
+- **«Mis rivales salieron con nombres genéricos después de instalar un pack»** - el pack renombró ranuras con las que contaba la parrilla, y el juego descartó la entrada de parrilla de ese coche sin decir nada. [Rivales y parrillas](ES-Rivals-And-Grids) explica qué hacer.
 
 ## Véase también
 
-- [[Skins-And-Liveries]]
-- [[Garage]]
-- [[Pre-Race]]
-- [[Rivals-And-Grids]]
-- [[Glossary]]
-- [[Settings]]
-- [[Linking-With-AMS2]]
-- [[DLC-And-Missing-Content]]
+- [Libreas y packs de skins](ES-Skins-And-Liveries)
+- [Garaje](ES-Garage)
+- [La pantalla de precarrera](ES-Pre-Race)
+- [Rivales y parrillas](ES-Rivals-And-Grids)
+- [Glosario](ES-Glossary)
+- [Ajustes](ES-Settings)
+- [Enlazar con AMS2](ES-Linking-With-AMS2)
+- [DLC y contenido que falta](ES-DLC-And-Missing-Content)
 
 ---
 

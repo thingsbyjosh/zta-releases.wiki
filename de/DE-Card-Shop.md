@@ -28,7 +28,7 @@ Manche Karten in deinem Bestand verändern diesen Bildschirm, aber nur, solange 
 | **The shop shows a 4th card** | es werden vier Karten ausgeteilt statt drei |
 | **First reroll of every shop is free** | die erste Neuverteilung jedes Shops zeigt **↻ Reroll · FREE** |
 
-Legst du eine davon auf die Bank, ist der Shop sofort wieder normal. Siehe [[Sponsor-Cards]].
+Legst du eine davon auf die Bank, ist der Shop sofort wieder normal. Siehe [Sponsorenkarten](DE-Sponsor-Cards).
 
 Wenn du zum ersten Mal hier landest, führen dich drei Sprechblasen hindurch: **Card shop**, **The offer** und **Reroll or leave**. Von allein kommen sie nicht wieder. **Settings** → **Interface tutorial** → **Show again** spielt sie erneut ab.
 
@@ -36,7 +36,7 @@ Wenn du zum ersten Mal hier landest, führen dich drei Sprechblasen hindurch: **
 
 Jede Vorderseite trägt dasselbe. Oben links die Seltenheit – **Local**, **Regional**, **National**, **International** oder **Elite** –, oben rechts die Lebensdauer, entweder **∞ PERMANENT** oder ein Countdown in **RACES** oder **USES**. Dann die Marke und ihr Slogan. Dann der Auslöser, also die Bedingung, die die Karte braucht, bevor sie überhaupt etwas tut, und darunter die Wirkung: ein Faktor auf das Renn-Preisgeld, eine feste Zahlung, ein Prozentsatz auf eine deiner Rechnungen oder ein Faktor auf **XP** oder **REP**. Steht dort statt einer Zahl ein ★, ist die Wirkung in Worten ausgeschrieben – die drei Karten, die genau diesen Bildschirm verändern, sind alle ★-Karten.
 
-Eine zweite, kleinere Zeile unter der Wirkung ist ein Nachteil, kein Bonus: eine Gebühr pro Rennen oder ein Faktor unter eins. Eine Zeile mit ⚠ ist eine Klausel, und sie ist der Teil, der dich Geld kosten kann (**DNF → fine of…**) oder die Karte selbst (**No top-10 in … races → card is lost**). Die Punkte am unteren Rand sind die Stufen, über die sich die Karte später ausbauen lässt. [[Sponsor-Cards]] erklärt das alles ausführlich.
+Eine zweite, kleinere Zeile unter der Wirkung ist ein Nachteil, kein Bonus: eine Gebühr pro Rennen oder ein Faktor unter eins. Eine Zeile mit ⚠ ist eine Klausel, und sie ist der Teil, der dich Geld kosten kann (**DNF → fine of…**) oder die Karte selbst (**No top-10 in … races → card is lost**). Die Punkte am unteren Rand sind die Stufen, über die sich die Karte später ausbauen lässt. [Sponsorenkarten](DE-Sponsor-Cards) erklärt das alles ausführlich.
 
 Die Seltenheit legt den Preis fest, und sie legt fest, wie oft eine Karte dieser Art überhaupt auftaucht. Sie sagt nichts darüber, wie nützlich die Karte für dich ist: Eine **Local**-Karte, die eine Rechnung drückt, die du jedes Wochenende zahlst, schlägt eine **Elite**-Karte, deren Auslöser zweimal im Jahr eintritt.
 
@@ -44,13 +44,13 @@ Was der Shop dir austeilen darf, wird mit deiner Karrierestufe breiter. Am Anfan
 
 ### Die Karte, auf der REP steht
 
-Eine Karte, deren Wirkungszeile auf **REP** endet, vervielfacht deine Reputationspunkte – die **REP**-Kachel in **Results**, die Anzeige **REPUTATION** in **Market**. Mit der vierstelligen Zahl neben **REP** oben rechts in der Ecke der App hat sie nichts zu tun. Diese Ecke zeigt dein **Rating**, unter einem Kürzel, das schlicht an der falschen Stelle steht und korrigiert wird. Zwei verschiedene Zahlen, ein Kürzel dazwischen. Siehe [[Glossary]].
+Eine Karte, deren Wirkungszeile auf **REP** endet, vervielfacht deine Reputationspunkte – die **REP**-Kachel in **Results**, die Anzeige **REPUTATION** in **Market**. Mit der vierstelligen Zahl neben **REP** oben rechts in der Ecke der App hat sie nichts zu tun. Diese Ecke zeigt dein **Rating**, unter einem Kürzel, das schlicht an der falschen Stelle steht und korrigiert wird. Zwei verschiedene Zahlen, ein Kürzel dazwischen. Siehe [Glossar](DE-Glossary).
 
 ## Eine Karte unterschreiben
 
 Der Knopf unter einer Karte heißt **Sign** und nennt den Preis. Drückst du ihn, ist das Geld sofort weg, die Karte bekommt den Stempel **SIGNED**, ihr Knopf wird zu **✓ Signed**, der Chip fällt auf **0/1 BUY**, und die anderen Karten dunkeln ab, ihre Knöpfe zeigen **Shop max reached**. Eine Karte, die du nicht bezahlen kannst, sagt **No funds**, noch bevor du etwas anfasst.
 
-Die Karte landet sofort in deinem Bestand, im ersten freien nummerierten Slot. Sind alle Slots belegt, geht sie auf die Bank, wo sie nichts einbringt, bis du sie umsetzt – nach einem Kauf lohnt sich also ein Blick in **Sponsors**. Siehe [[Sponsors]].
+Die Karte landet sofort in deinem Bestand, im ersten freien nummerierten Slot. Sind alle Slots belegt, geht sie auf die Bank, wo sie nichts einbringt, bis du sie umsetzt – nach einem Kauf lohnt sich also ein Blick in **Sponsors**. Siehe [Sponsors](DE-Sponsors).
 
 ## Neu verteilen
 
@@ -83,12 +83,12 @@ Ist er einmal geschlossen, zeigt **Sponsors** den Wartehinweis nicht mehr, und d
 
 ## Siehe auch
 
-- [[Sponsor-Cards]]
-- [[Sponsors]]
-- [[Reading-Your-Results]]
-- [[Money]]
-- [[Tryouts]]
-- [[Glossary]]
+- [Sponsorenkarten](DE-Sponsor-Cards)
+- [Sponsors](DE-Sponsors)
+- [Dein Ergebnis lesen](DE-Reading-Your-Results)
+- [Geld](DE-Money)
+- [Tryouts](DE-Tryouts)
+- [Glossar](DE-Glossary)
 
 ---
 

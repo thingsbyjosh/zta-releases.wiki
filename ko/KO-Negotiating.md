@@ -16,7 +16,7 @@
 
 화면 위쪽에는 **NEGOTIATION WITH**와 팀 이름이 나오고, 오른쪽에 숫자 둘이 놓입니다. **Your rating**과 **Relationship**이며, 둘 다 0에서 100까지의 척도입니다. **Your rating**은 이 팀에게 여러분의 경기력 수준이 어떻게 읽히는지이지, 앱 구석의 네 자리 숫자가 아닙니다. **Relationship**은 여러분과 이 팀이 지금까지 얼마나 잘 지냈는지이며, 앱에서 이것에 숫자를 붙이는 곳은 이 머리글뿐입니다.
 
-온 김에 구석의 숫자도 정리하고 가겠습니다. 앱 오른쪽 위에는 **REP**라는 이름표와 네 자리 숫자가 나옵니다. **그 숫자는 여러분의 레이팅이지 평판 점수가 아닙니다.** 이름표가 잘못 붙어 있고, 앞으로 수정될 예정입니다. 평판 점수는 **Market**의 **REPUTATION** 아래에 있는 작은 값입니다. 어느 것이 어느 것인지는 [[Glossary]]에 전부 정리되어 있습니다.
+온 김에 구석의 숫자도 정리하고 가겠습니다. 앱 오른쪽 위에는 **REP**라는 이름표와 네 자리 숫자가 나옵니다. **그 숫자는 여러분의 레이팅이지 평판 점수가 아닙니다.** 이름표가 잘못 붙어 있고, 앞으로 수정될 예정입니다. 평판 점수는 **Market**의 **REPUTATION** 아래에 있는 작은 값입니다. 어느 것이 어느 것인지는 [용어집](KO-Glossary)에 전부 정리되어 있습니다.
 
 ## 출발점
 
@@ -69,7 +69,7 @@
 
 두 번째는 인내심입니다. **Receptive**, **Tense**, **At the limit**입니다. 인내심은 예산과 다릅니다. 제안을 한 번 보내는 것이 가장 크게 소모하고, 그들의 역제안을 방치하면 매주 조금씩 더 소모되며, 그들이 지불할 선을 크게 넘어선 제안은 그 한 번의 왕복에 추가 비용을 얹습니다. 제안의 수명 끝자락, 즉 **Expires in {n} wk**가 3주 미만일 때는 왕복 한 번의 비용이 두 배가 됩니다. 인내심이 다하면 팀은 받아들일 수 있었던 제안이라도 물러납니다. 한 번에 그들의 한계를 충분히 크게 넘어서면 모욕으로 받아들이고 그 자리에서 떠나며, 첫 왕복도 예외가 아닙니다.
 
-쓸 수 있는 여유는 다음에서 늘어납니다. **They want you at** 아래에 답하지 않은 다른 팀의 제안이 쌓여 있을 때, 이 팀이 여러분을 정말로 원할 때, 그들이 요구한 트라이아웃을 통과했을 때, 그리고 대화가 열려 있는 동안 좋은 성적을 낼 때입니다. **Special effect**가 **+10 leverage in contract talks**인 스폰서 카드도 보태 주지만, 그 카드가 슬롯에 들어 있는 동안에만 그렇습니다. 협상력 항목 전체는 [[Glossary]]에 정리되어 있습니다.
+쓸 수 있는 여유는 다음에서 늘어납니다. **They want you at** 아래에 답하지 않은 다른 팀의 제안이 쌓여 있을 때, 이 팀이 여러분을 정말로 원할 때, 그들이 요구한 트라이아웃을 통과했을 때, 그리고 대화가 열려 있는 동안 좋은 성적을 낼 때입니다. **Special effect**가 **+10 leverage in contract talks**인 스폰서 카드도 보태 주지만, 그 카드가 슬롯에 들어 있는 동안에만 그렇습니다. 협상력 항목 전체는 [용어집](KO-Glossary)에 정리되어 있습니다.
 
 ## 보내기, 그리고 기다리기
 
@@ -115,7 +115,7 @@
 - **You already have a contract with this series for that season** — 시리즈당 시즌당 계약 하나입니다.
 - **Your exclusive contract blocks signing for that season** — 현재 시트가 두 번째 계약을 금지합니다.
 - **You can't cover this seat's buy-in** — 페이 드라이버 시트는 서명 시 청구하는데 잔고가 모자랍니다.
-- **You need this championship's superlicense first** — [[Superlicenses]]를 참고하세요.
+- **You need this championship's superlicense first** — [슈퍼라이선스](KO-Superlicenses)를 참고하세요.
 - **The signing window is closed** — 서명은 이적 기간 안에서만 이루어집니다.
 - **This offer is no longer available** — 만료되었거나, 읽는 사이에 시트가 채워졌습니다.
 - **Negotiation closed** — 스레드가 끝났습니다. 보통 철회되었거나 다른 곳의 서명으로 닫힌 경우입니다.
@@ -136,17 +136,17 @@
 
 ## 함께 보기
 
-- [[Negotiation]]
-- [[Offers]]
-- [[The-Driver-Market]]
-- [[Contracts]]
-- [[Tryouts]]
-- [[Sponsor-Cards]]
-- [[Season-Rollover]]
-- [[Money]]
-- [[Inbox]]
-- [[Market]]
-- [[Glossary]]
+- [협상 화면](KO-Negotiation)
+- [오퍼](KO-Offers)
+- [드라이버 시장](KO-The-Driver-Market)
+- [계약](KO-Contracts)
+- [트라이아웃](KO-Tryouts)
+- [스폰서 카드](KO-Sponsor-Cards)
+- [시즌 전환](KO-Season-Rollover)
+- [돈](KO-Money)
+- [Inbox](KO-Inbox)
+- [Market 화면](KO-Market)
+- [용어집](KO-Glossary)
 
 ---
 

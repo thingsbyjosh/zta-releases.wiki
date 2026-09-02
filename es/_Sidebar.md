@@ -2,85 +2,85 @@
 
 ---
 
-**Start here**
+**Empieza aquí**
 
-- [[ES-Home]]
-- [[ES-What-Is-Zero-To-Apex]]
-- [[ES-Requirements-And-Compatibility]]
-- [[ES-Installing]]
-- [[ES-Linking-With-AMS2]]
-- [[ES-Required-AMS2-Settings]]
-- [[ES-Updating-And-Uninstalling]]
-- [[ES-Where-Your-Save-Lives]]
+- [Zero to Apex](ES-Home)
+- [Qué es Zero to Apex](ES-What-Is-Zero-To-Apex)
+- [Requisitos y compatibilidad](ES-Requirements-And-Compatibility)
+- [Instalación](ES-Installing)
+- [Enlazar con AMS2](ES-Linking-With-AMS2)
+- [Ajustes necesarios en AMS2](ES-Required-AMS2-Settings)
+- [Actualizar y desinstalar](ES-Updating-And-Uninstalling)
+- [Dónde vive tu partida](ES-Where-Your-Save-Lives)
 
-**Your first 30 minutes**
+**Tus primeros 30 minutos**
 
-- [[ES-Creating-Your-Driver]]
-- [[ES-The-Calibration-Race]]
-- [[ES-Your-First-Race-Start-To-Finish]]
-- [[ES-Reading-Your-Results]]
+- [Crear tu piloto](ES-Creating-Your-Driver)
+- [La carrera de calibración](ES-The-Calibration-Race)
+- [Tu primera carrera, de principio a fin](ES-Your-First-Race-Start-To-Finish)
+- [Leer tus resultados](ES-Reading-Your-Results)
 
-**How it works**
+**Cómo funciona**
 
-- [[ES-Glossary]]
-- [[ES-The-Ladder-And-Series-Access]]
-- [[ES-The-Clock-And-The-Calendar]]
-- [[ES-Contracts]]
-- [[ES-The-Driver-Market]]
-- [[ES-Negotiating]]
-- [[ES-Money]]
-- [[ES-Sponsor-Cards]]
-- [[ES-Difficulty-And-Adaptive-AI]]
-- [[ES-Rivals-And-Grids]]
-- [[ES-Weather-And-Race-Format]]
-- [[ES-The-Living-World]]
-- [[ES-Superlicenses]]
+- [Glosario](ES-Glossary)
+- [La escalera y el acceso a las series](ES-The-Ladder-And-Series-Access)
+- [El reloj y el calendario](ES-The-Clock-And-The-Calendar)
+- [Contratos](ES-Contracts)
+- [El mercado de pilotos](ES-The-Driver-Market)
+- [Negociar](ES-Negotiating)
+- [Dinero](ES-Money)
+- [Cartas de sponsor](ES-Sponsor-Cards)
+- [Dificultad e IA adaptativa](ES-Difficulty-And-Adaptive-AI)
+- [Rivales y parrillas](ES-Rivals-And-Grids)
+- [Clima y formato de carrera](ES-Weather-And-Race-Format)
+- [El mundo vivo](ES-The-Living-World)
+- [Superlicencias](ES-Superlicenses)
 
-**The app, screen by screen**
+**La app, pantalla a pantalla**
 
-- [[ES-Hub]]
-- [[ES-Tree]]
-- [[ES-Race]]
-- [[ES-Championships]]
-- [[ES-Times]]
-- [[ES-Market]]
-- [[ES-Paddock]]
-- [[ES-Sponsors]]
-- [[ES-Memories]]
-- [[ES-Profile]]
-- [[ES-Inbox]]
-- [[ES-Garage]]
-- [[ES-Skins]]
-- [[ES-Settings]]
-- [[ES-Pre-Race]]
-- [[ES-Negotiation]]
-- [[ES-Offers]]
-- [[ES-Tryouts]]
-- [[ES-Card-Shop]]
-- [[ES-Season-Rollover]]
-- [[ES-Special-Events]]
+- [Inicio](ES-Hub)
+- [El Árbol](ES-Tree)
+- [Carreras](ES-Race)
+- [Campeonatos](ES-Championships)
+- [Tiempos de carrera](ES-Times)
+- [La pantalla de Mercado](ES-Market)
+- [Paddock](ES-Paddock)
+- [Sponsors](ES-Sponsors)
+- [Recuerdos](ES-Memories)
+- [Perfil](ES-Profile)
+- [Correos](ES-Inbox)
+- [Garaje](ES-Garage)
+- [Skins](ES-Skins)
+- [Ajustes](ES-Settings)
+- [La pantalla de precarrera](ES-Pre-Race)
+- [La pantalla de negociación](ES-Negotiation)
+- [Ofertas](ES-Offers)
+- [Pruebas](ES-Tryouts)
+- [La tienda de sponsors](ES-Card-Shop)
+- [Fin de temporada](ES-Season-Rollover)
+- [Eventos especiales](ES-Special-Events)
 
-**Content**
+**Contenido**
 
-- [[ES-Series-And-Eras]]
-- [[ES-DLC-And-Missing-Content]]
-- [[ES-Fictional-Tracks]]
-- [[ES-Skins-And-Liveries]]
+- [Series y épocas](ES-Series-And-Eras)
+- [DLC y contenido que falta](ES-DLC-And-Missing-Content)
+- [Circuitos ficticios](ES-Fictional-Tracks)
+- [Libreas y packs de skins](ES-Skins-And-Liveries)
 
 **VR**
 
-- [[ES-Playing-In-VR]]
-- [[ES-Navigating-Without-A-Mouse]]
-- [[ES-VR-Troubleshooting]]
+- [Jugar en VR](ES-Playing-In-VR)
+- [Navegar sin ratón](ES-Navigating-Without-A-Mouse)
+- [Problemas en VR](ES-VR-Troubleshooting)
 
-**When something breaks**
+**Si algo falla**
 
-- [[ES-Troubleshooting]]
-- [[ES-FAQ]]
-- [[ES-Known-Limitations]]
+- [Resolución de problemas](ES-Troubleshooting)
+- [Preguntas frecuentes](ES-FAQ)
+- [Limitaciones conocidas](ES-Known-Limitations)
 
-**Meta**
+**El proyecto**
 
-- [[ES-Reporting-A-Bug]]
-- [[ES-Versions-And-Updates]]
-- [[ES-Helping-With-Your-Language]]
+- [Reportar un fallo](ES-Reporting-A-Bug)
+- [Versiones y actualizaciones](ES-Versions-And-Updates)
+- [Ayudar con tu idioma](ES-Helping-With-Your-Language)

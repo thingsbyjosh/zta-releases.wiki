@@ -168,18 +168,18 @@ Para qual temporada você acabou de assinar depende de quando assinou. Dentro da
 
 ## Veja também
 
-- [[Market]]
-- [[The-Driver-Market]]
-- [[Negotiation]]
-- [[Negotiating]]
-- [[Tryouts]]
-- [[Contracts]]
-- [[Inbox]]
-- [[Paddock]]
-- [[Superlicenses]]
-- [[The-Clock-And-The-Calendar]]
-- [[Money]]
-- [[Glossary]]
+- [A tela **Market**](PT-Market)
+- [O mercado de pilotos](PT-The-Driver-Market)
+- [A tela de negociação](PT-Negotiation)
+- [Negociar](PT-Negotiating)
+- [Testes de avaliação](PT-Tryouts)
+- [Contratos](PT-Contracts)
+- [Inbox](PT-Inbox)
+- [Paddock](PT-Paddock)
+- [Superlicenças](PT-Superlicenses)
+- [O relógio e o calendário](PT-The-Clock-And-The-Calendar)
+- [Dinheiro](PT-Money)
+- [Glossário](PT-Glossary)
 
 ---
 

@@ -59,7 +59,7 @@ O **Start** cria a carreira e entrega três coisas de uma vez.
 
 Você recebe **₡ 20,000** no canto superior direito, para começar. O calendário abre em 1º de janeiro da primeira temporada, o que põe você na pré-temporada, então a janela de transferências está aberta desde o primeiro dia e o **Market** já tem vagas de entrada em vez de ficar vazio até a virada do ano.
 
-Depois o app vai direto para a mensagem da sua empresária sobre uma vaga na **Caterham Academy**. Essa é a corrida de calibração e, até você correr — ou usar o link pequeno embaixo do botão, **Skip the measurement (default difficulty)** — nenhuma aba aparece. Aquela tela tem um controle que vale ler antes de arrastar, e [[The-Calibration-Race]] cuida disso.
+Depois o app vai direto para a mensagem da sua empresária sobre uma vaga na **Caterham Academy**. Essa é a corrida de calibração e, até você correr — ou usar o link pequeno embaixo do botão, **Skip the measurement (default difficulty)** — nenhuma aba aparece. Aquela tela tem um controle que vale ler antes de arrastar, e [A corrida de calibração](PT-The-Calibration-Race) cuida disso.
 
 A partir da sua data de nascimento, mais uma coisa chega todo ano: um recado de aniversário da sua empresária no **Inbox**, uma vez por ano e nunca duas.
 
@@ -75,7 +75,7 @@ O que você não pode mudar depois é o **Career pace** e em que espaço a carre
 
 Embaixo do seu nome, no canto superior direito, o app escreve **REP** e um número de quatro dígitos. **Esse número é o seu Rating, não os seus pontos de reputação.** A etiqueta está no lugar errado e vai ser corrigida. Até lá, leia aquele canto como o seu Rating: ele começa em 1250 e se move conforme quem você deixa para trás.
 
-Os seus pontos de reputação são um número diferente e bem menor, e ficam em **Market**, sob o título **REPUTATION**. O [[Glossary]] põe os dois lado a lado.
+Os seus pontos de reputação são um número diferente e bem menor, e ficam em **Market**, sob o título **REPUTATION**. O [Glossário](PT-Glossary) põe os dois lado a lado.
 
 ## Digitar o seu nome com o headset
 
@@ -98,16 +98,16 @@ Não há letras acentuadas nem Ç, de propósito. Se o seu nome tiver uma, digit
 
 ## Veja também
 
-- [[The-Calibration-Race]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Glossary]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Money]]
-- [[Profile]]
-- [[Settings]]
-- [[Championships]]
-- [[Where-Your-Save-Lives]]
-- [[Playing-In-VR]]
+- [A corrida de calibração](PT-The-Calibration-Race)
+- [Sua primeira corrida, do início ao fim](PT-Your-First-Race-Start-To-Finish)
+- [Glossário](PT-Glossary)
+- [Dificuldade e IA adaptativa](PT-Difficulty-And-Adaptive-AI)
+- [Dinheiro](PT-Money)
+- [Profile](PT-Profile)
+- [Settings](PT-Settings)
+- [Championships](PT-Championships)
+- [Onde fica o seu save](PT-Where-Your-Save-Lives)
+- [Jogando em VR](PT-Playing-In-VR)
 
 ---
 

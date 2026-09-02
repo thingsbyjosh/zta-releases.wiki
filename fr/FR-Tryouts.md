@@ -59,18 +59,18 @@ Si l'écran d'essai s'ouvre sans verdict à montrer, il affiche le briefing à l
 - **« L'IA n'avait rien à voir avec mes courses habituelles »** - une audition tourne à 80 quel que soit votre réglage : elle paraît donc facile dans une catégorie que vous courez haut, et difficile dans une catégorie que vous courez bas. Votre niveau adaptatif reste intact dans les deux cas.
 - **« Je ne peux choisir ni la voiture, ni la livrée, ni la distance »** - les trois appartiennent à l'équipe ici, et c'est exactement ce que signifie la pastille **Tryout — team car** dans l'en-tête.
 - **« Cinq tours et quatre rivaux, ce n'est pas la série à laquelle j'ai postulé »** - l'audition est courte et monotype exprès, pour que rien d'autre que votre pilotage ne vous sépare du plateau. Le baquet, lui, dispute le calendrier complet.
-- **« Mon solde a bougé après une course annoncée Free audition »** - **Free audition** couvre la sortie : l'équipe vous confie la voiture, il n'y a donc rien à acheter, rien à louer et aucun frais réclamé avant de sortir. Si des crédits quittent quand même votre compte ensuite, cela mérite d'être signalé — voir [[Reporting-A-Bug]].
+- **« Mon solde a bougé après une course annoncée Free audition »** - **Free audition** couvre la sortie : l'équipe vous confie la voiture, il n'y a donc rien à acheter, rien à louer et aucun frais réclamé avant de sortir. Si des crédits quittent quand même votre compte ensuite, cela mérite d'être signalé — voir [Signaler un bug](FR-Reporting-A-Bug).
 
 ## Voir aussi
 
-- [[Offers]]
-- [[Market]]
-- [[Paddock]]
-- [[Negotiating]]
-- [[Contracts]]
-- [[Pre-Race]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Glossary]]
+- [Les offres](FR-Offers)
+- [L'écran **Market**](FR-Market)
+- [**Paddock**](FR-Paddock)
+- [Négocier](FR-Negotiating)
+- [Contrats](FR-Contracts)
+- [L'écran de préparation de course](FR-Pre-Race)
+- [Difficulté et IA adaptative](FR-Difficulty-And-Adaptive-AI)
+- [Glossaire](FR-Glossary)
 
 ---
 

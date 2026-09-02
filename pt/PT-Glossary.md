@@ -241,18 +241,18 @@ Descontos de custo só se aplicam a contas que você realmente paga. Numa vaga d
 
 ## Veja também
 
-- [[Profile]]
-- [[The-Ladder-And-Series-Access]]
-- [[The-Driver-Market]]
-- [[Contracts]]
-- [[Negotiating]]
-- [[Tryouts]]
-- [[Superlicenses]]
-- [[Season-Rollover]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Sponsor-Cards]]
-- [[Reading-Your-Results]]
-- [[Money]]
+- [Profile](PT-Profile)
+- [A escada e o acesso às séries](PT-The-Ladder-And-Series-Access)
+- [O mercado de pilotos](PT-The-Driver-Market)
+- [Contratos](PT-Contracts)
+- [Negociar](PT-Negotiating)
+- [Testes de avaliação](PT-Tryouts)
+- [Superlicenças](PT-Superlicenses)
+- [A virada de temporada](PT-Season-Rollover)
+- [Dificuldade e IA adaptativa](PT-Difficulty-And-Adaptive-AI)
+- [Cartas de patrocinador](PT-Sponsor-Cards)
+- [Como ler os seus resultados](PT-Reading-Your-Results)
+- [Dinheiro](PT-Money)
 
 ---
 

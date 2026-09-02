@@ -87,16 +87,16 @@ Una vez enlazado y con la app mostrando sus pestañas, mira la esquina superior 
 
 ## Ver también
 
-- [[Requirements-And-Compatibility]]
-- [[Linking-With-AMS2]]
-- [[Required-AMS2-Settings]]
-- [[Creating-Your-Driver]]
-- [[Where-Your-Save-Lives]]
-- [[Updating-And-Uninstalling]]
-- [[Settings]]
-- [[Troubleshooting]]
-- [[Reporting-A-Bug]]
-- [[Glossary]]
+- [Requisitos y compatibilidad](ES-Requirements-And-Compatibility)
+- [Enlazar con AMS2](ES-Linking-With-AMS2)
+- [Ajustes necesarios en AMS2](ES-Required-AMS2-Settings)
+- [Crear tu piloto](ES-Creating-Your-Driver)
+- [Dónde vive tu partida](ES-Where-Your-Save-Lives)
+- [Actualizar y desinstalar](ES-Updating-And-Uninstalling)
+- [Ajustes](ES-Settings)
+- [Resolución de problemas](ES-Troubleshooting)
+- [Reportar un fallo](ES-Reporting-A-Bug)
+- [Glosario](ES-Glossary)
 
 ---
 

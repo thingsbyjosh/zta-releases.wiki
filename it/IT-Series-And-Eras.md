@@ -48,7 +48,7 @@ Il filtro **Discipline** offre soltanto le discipline effettivamente presenti ne
 
 Adesso è tutto catalogato a mano. Se vedi ancora una Ginetta con il pallino azzurro, o una Caterham vestita del rosso GT invece del verde **Entry**, stai usando una versione vecchia: aggiorna l'app e i colori vanno al loro posto.
 
-Un disaccordo sopravvive di proposito, ed è fra due schermate, non dentro una. Cinque categorie stanno in **Tree** in una riga diversa dalla disciplina che i loro campionati portano in **Race**: **Copa Truck** e **GTE** nell'albero sono GT, **Sprint Race** è Offroad, **Garage 56 Le Mans 2023** è Endurance e **Copa Uno** è Entry. [[Tree]] le raccoglie in una tabella con quello che diventano. Quando le due schermate non concordano, è **Race** a decidere cosa puoi correre e come si comporta il filtro **Discipline**.
+Un disaccordo sopravvive di proposito, ed è fra due schermate, non dentro una. Cinque categorie stanno in **Tree** in una riga diversa dalla disciplina che i loro campionati portano in **Race**: **Copa Truck** e **GTE** nell'albero sono GT, **Sprint Race** è Offroad, **Garage 56 Le Mans 2023** è Endurance e **Copa Uno** è Entry. [Tree](IT-Tree) le raccoglie in una tabella con quello che diventano. Quando le due schermate non concordano, è **Race** a decidere cosa puoi correre e come si comporta il filtro **Discipline**.
 
 ## Stagioni attuali e stagioni d'epoca
 
@@ -89,7 +89,7 @@ Ti iscrivi a una classe, fai punti nella classifica di quella classe, e ogni cam
 
 ## I numeri dei prototipi contano all'indietro
 
-La scala endurance brasiliana va **P4**, **P3**, **P2**, **P1**, e la cifra rimpicciolisce man mano che la categoria cresce. La P4 è il prototipo d'accesso; la P1 è il vertice della famiglia. La carriera le cataloga in quest'ordine — **L3**, **L4**, **L5**, **L6** — e i soldi dicono la stessa cosa: ogni gradino costa di più da comprare e da noleggiare, chiede una quota d'iscrizione più alta e paga un premio di vittoria e un bonus titolo più grandi. Le versioni più vecchie avevano P3 e P4 invertite, sia nell'albero sia nei prezzi. Era un errore nei dati, è risolto, e aggiornare l'app le rimette a posto. [[The-Ladder-And-Series-Access]] ha i livelli in tabella.
+La scala endurance brasiliana va **P4**, **P3**, **P2**, **P1**, e la cifra rimpicciolisce man mano che la categoria cresce. La P4 è il prototipo d'accesso; la P1 è il vertice della famiglia. La carriera le cataloga in quest'ordine — **L3**, **L4**, **L5**, **L6** — e i soldi dicono la stessa cosa: ogni gradino costa di più da comprare e da noleggiare, chiede una quota d'iscrizione più alta e paga un premio di vittoria e un bonus titolo più grandi. Le versioni più vecchie avevano P3 e P4 invertite, sia nell'albero sia nei prezzi. Era un errore nei dati, è risolto, e aggiornare l'app le rimette a posto. [La scala e l'accesso alle serie](IT-The-Ladder-And-Series-Access) ha i livelli in tabella.
 
 Ci sono due modi di correrle, ed esistono entrambi di proposito:
 
@@ -100,20 +100,20 @@ Ci sono due modi di correrle, ed esistono entrambi di proposito:
 
 Quattro cancelli, e uno solo è il tuo livello.
 
-Il tuo **livello di carriera**, da **L1** a **L7**, è quello che spegne le schede in **Tree** ed è quello che **Championships** usa per decidere se una serie è alla tua portata. Quel livello non ha niente a che vedere con il numero a quattro cifre nell'angolo in alto a destra dell'app. Quell'angolo è etichettato **REP**, ma il numero sotto è il tuo **Rating**, non i tuoi punti reputazione. Sono due numeri diversi su due scale diverse; l'etichetta è al posto sbagliato e verrà corretta. Fino ad allora, leggi quell'angolo come il tuo Rating e prendi i punti reputazione da **Market**. [[Glossary]] separa le due cose come si deve.
+Il tuo **livello di carriera**, da **L1** a **L7**, è quello che spegne le schede in **Tree** ed è quello che **Championships** usa per decidere se una serie è alla tua portata. Quel livello non ha niente a che vedere con il numero a quattro cifre nell'angolo in alto a destra dell'app. Quell'angolo è etichettato **REP**, ma il numero sotto è il tuo **Rating**, non i tuoi punti reputazione. Sono due numeri diversi su due scale diverse; l'etichetta è al posto sbagliato e verrà corretta. Fino ad allora, leggi quell'angolo come il tuo Rating e prendi i punti reputazione da **Market**. [Glossario](IT-Glossary) separa le due cose come si deve.
 
 Poi vengono tre cancelli che il tuo livello non apre:
 
 - Una **griglia chiusa** mostra **By invitation** e non risponde ai clic. In quei campionati i team assumono da **Market**; comprare o noleggiare l'auto di tasca tua non ti porta da nessuna parte. Funziona così circa metà del catalogo, e non è solo la metà cara: tutta la scala delle formule da **Formula Vee Brasil** in su è chiusa, insieme alle stagioni Stock Car e NASCAR e ai campionati prototipi ufficiali.
-- Una **superlicenza** chiude una manciata dei campionati più grandi dietro una gara a sé. Ne esistono tre — **F1 Superlicense Test (Rookie)**, **WEC Superlicense Test (Prologue)** e **IMSA Superlicense Test (GTP)** — e ogni scheda di round che ne richiede una porta una pastiglia dorata **SUPERLICENSE TEST** che ti ci porta dritto. Le spiega [[Superlicenses]].
-- **Requires DLC**, con il nome del pacchetto. Un round il cui circuito manca fa una di due cose: si sposta su una pista di riserva dello stesso tipo e della stessa epoca, marcata con un piccolo **⇄ swapped** il cui suggerimento nomina il circuito che sta sostituendo, oppure si blocca del tutto. Una categoria che non possiedi smette proprio di offrirti sedili. [[DLC-And-Missing-Content]] copre tutta la faccenda.
+- Una **superlicenza** chiude una manciata dei campionati più grandi dietro una gara a sé. Ne esistono tre — **F1 Superlicense Test (Rookie)**, **WEC Superlicense Test (Prologue)** e **IMSA Superlicense Test (GTP)** — e ogni scheda di round che ne richiede una porta una pastiglia dorata **SUPERLICENSE TEST** che ti ci porta dritto. Le spiega [Superlicenze](IT-Superlicenses).
+- **Requires DLC**, con il nome del pacchetto. Un round il cui circuito manca fa una di due cose: si sposta su una pista di riserva dello stesso tipo e della stessa epoca, marcata con un piccolo **⇄ swapped** il cui suggerimento nomina il circuito che sta sostituendo, oppure si blocca del tutto. Una categoria che non possiedi smette proprio di offrirti sedili. [DLC e contenuti mancanti](IT-DLC-And-Missing-Content) copre tutta la faccenda.
 
-I ricordi d'epoca ignorano tutti e quattro. Un campionato precedente al 2000 ti chiede di possedere una delle sue auto e nient'altro — vedi [[Memories]].
+I ricordi d'epoca ignorano tutti e quattro. Un campionato precedente al 2000 ti chiede di possedere una delle sue auto e nient'altro — vedi [Memories](IT-Memories).
 
 ## Se qualcosa non torna
 
 - **«Una Caterham o una Ginetta mostra il pallino azzurro delle monoposto»** — una versione vecchia catalogava come monoposto tutto quello che non riconosceva. Aggiorna l'app.
-- **«Race lo chiama Touring e l'albero lo aveva messo sotto GT»** — etichettano cose diverse: una categoria in **Tree**, un campionato in **Race**. È **Race** a decidere cosa puoi correre e cosa trova il filtro **Discipline**. [[Tree]] elenca le cinque che non concordano.
+- **«Race lo chiama Touring e l'albero lo aveva messo sotto GT»** — etichettano cose diverse: una categoria in **Tree**, un campionato in **Race**. È **Race** a decidere cosa puoi correre e cosa trova il filtro **Discipline**. [Tree](IT-Tree) elenca le cinque che non concordano.
 - **«L'angolo della scheda è ambra e il pallino è rosso»** — l'angolo diventa ambra quando quel round si sovrappone a un'altra gara a cui sei iscritto. Il pallino accanto alla classe è sempre il colore della disciplina; l'angolo prende quel colore solo finché non c'è conflitto.
 - **«Questa serie fa correre auto degli anni Sessanta e non ha la pastiglia del tempo libero»** — la catalogazione va per la stagione che il campionato ricostruisce, non per l'età delle auto. Un campionato inventato di auto vecchie è un campionato attuale, e consuma tempo di calendario.
 - **«Ho trovato due campionati con esattamente le stesse auto»** — una categoria, più campionati. Guarda il codice di regione davanti al circuito: sono stagioni separate con classifiche separate e quote d'iscrizione separate.
@@ -127,17 +127,17 @@ I ricordi d'epoca ignorano tutti e quattro. Un campionato precedente al 2000 ti 
 
 ## Vedi anche
 
-- [[Tree]]
-- [[The-Ladder-And-Series-Access]]
-- [[Championships]]
-- [[Race]]
-- [[Memories]]
-- [[Superlicenses]]
-- [[DLC-And-Missing-Content]]
-- [[The-Clock-And-The-Calendar]]
-- [[Rivals-And-Grids]]
-- [[The-Living-World]]
-- [[Glossary]]
+- [Tree](IT-Tree)
+- [La scala e l'accesso alle serie](IT-The-Ladder-And-Series-Access)
+- [Championships](IT-Championships)
+- [Race](IT-Race)
+- [Memories](IT-Memories)
+- [Superlicenze](IT-Superlicenses)
+- [DLC e contenuti mancanti](IT-DLC-And-Missing-Content)
+- [L'orologio e il calendario](IT-The-Clock-And-The-Calendar)
+- [Rivali e griglie](IT-Rivals-And-Grids)
+- [Il mondo vivo](IT-The-Living-World)
+- [Glossario](IT-Glossary)
 
 ---
 

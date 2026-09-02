@@ -104,17 +104,17 @@ O carro não foi vendido, nem perdido, nem reembolsado. A posse fica no save da 
 
 ## Veja também
 
-- [[Tree]]
-- [[Race]]
-- [[Championships]]
-- [[Garage]]
-- [[Settings]]
-- [[Special-Events]]
-- [[Fictional-Tracks]]
-- [[Series-And-Eras]]
-- [[Rivals-And-Grids]]
-- [[The-Driver-Market]]
-- [[Troubleshooting]]
+- [O Tree](PT-Tree)
+- [Race](PT-Race)
+- [Championships](PT-Championships)
+- [Garage](PT-Garage)
+- [Settings](PT-Settings)
+- [Eventos especiais](PT-Special-Events)
+- [Circuitos fictícios](PT-Fictional-Tracks)
+- [Séries e eras](PT-Series-And-Eras)
+- [Rivais e grids](PT-Rivals-And-Grids)
+- [O mercado de pilotos](PT-The-Driver-Market)
+- [Resolvendo problemas](PT-Troubleshooting)
 
 ---
 

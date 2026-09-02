@@ -89,14 +89,14 @@ O **Times** não mostra nenhum dos dois números. O seu rating corrida a corrida
 
 ## Veja também
 
-- [[Reading-Your-Results]]
-- [[Championships]]
-- [[Hub]]
-- [[Profile]]
-- [[Glossary]]
-- [[Where-Your-Save-Lives]]
-- [[Troubleshooting]]
-- [[Known-Limitations]]
+- [Como ler os seus resultados](PT-Reading-Your-Results)
+- [Championships](PT-Championships)
+- [O Hub](PT-Hub)
+- [Profile](PT-Profile)
+- [Glossário](PT-Glossary)
+- [Onde fica o seu save](PT-Where-Your-Save-Lives)
+- [Resolvendo problemas](PT-Troubleshooting)
+- [Limitações conhecidas](PT-Known-Limitations)
 
 ---
 

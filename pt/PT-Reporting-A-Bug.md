@@ -64,13 +64,13 @@ Um arquivo chamado `zta_crash_<data>_<hora>.dmp` também pode aparecer ao lado d
 
 Reportar de novo custa o seu tempo e não nos diz nada de novo.
 
-**O número REP do canto superior direito.** Embaixo do seu nome, o app mostra o rótulo **REP** seguido de um número de quatro dígitos. Esse número é o seu Rating, não os seus pontos de reputação. São duas coisas diferentes: o Rating é o seu nível esportivo e tem sempre quatro dígitos, enquanto os pontos de reputação começam em zero e ficam pequenos por muito tempo. O rótulo está no lugar errado e vai ser corrigido. Até lá, leia aquele canto como o seu Rating, e leia os seus pontos de reputação em **Market** (o mercado), embaixo de **REPUTATION**. A página [[Glossary]] explica qual número é qual e onde cada um aparece.
+**O número REP do canto superior direito.** Embaixo do seu nome, o app mostra o rótulo **REP** seguido de um número de quatro dígitos. Esse número é o seu Rating, não os seus pontos de reputação. São duas coisas diferentes: o Rating é o seu nível esportivo e tem sempre quatro dígitos, enquanto os pontos de reputação começam em zero e ficam pequenos por muito tempo. O rótulo está no lugar errado e vai ser corrigido. Até lá, leia aquele canto como o seu Rating, e leia os seus pontos de reputação em **Market** (o mercado), embaixo de **REPUTATION**. A página [Glossário](PT-Glossary) explica qual número é qual e onde cada um aparece.
 
 **Safe mode: this AMS2 build is not supported; game actions are disabled.** e o aviso **AMS2 version not supported** são o mod se recusando a rodar contra uma versão do AMS2 com a qual ele não foi verificado. Isso é proteção, não falha. O que vale nos contar é em qual versão do AMS2 você está.
 
 **Requires DLC** numa série, e uma etapa travada num circuito que você não tem, são conteúdo que você não possui, e não defeito. O log nomeia o pacote.
 
-A página [[Known-Limitations]] traz o resto da lista.
+A página [Limitações conhecidas](PT-Known-Limitations) traz o resto da lista.
 
 ## Para onde mandar
 
@@ -92,13 +92,13 @@ Compartilhar dados de corrida é outra coisa. **Settings** → **Send race data*
 
 ## Veja também
 
-- [[Troubleshooting]]
-- [[Known-Limitations]]
-- [[Where-Your-Save-Lives]]
-- [[Settings]]
-- [[Glossary]]
-- [[Versions-And-Updates]]
-- [[VR-Troubleshooting]]
+- [Resolvendo problemas](PT-Troubleshooting)
+- [Limitações conhecidas](PT-Known-Limitations)
+- [Onde fica o seu save](PT-Where-Your-Save-Lives)
+- [Settings](PT-Settings)
+- [Glossário](PT-Glossary)
+- [Versões e atualizações](PT-Versions-And-Updates)
+- [Resolvendo problemas em VR](PT-VR-Troubleshooting)
 
 ---
 

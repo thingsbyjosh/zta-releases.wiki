@@ -87,16 +87,16 @@ Depois de conectado e com as abas à mostra, olhe o canto superior direito. Ele 
 
 ## Veja também
 
-- [[Requirements-And-Compatibility]]
-- [[Linking-With-AMS2]]
-- [[Required-AMS2-Settings]]
-- [[Creating-Your-Driver]]
-- [[Where-Your-Save-Lives]]
-- [[Updating-And-Uninstalling]]
-- [[Settings]]
-- [[Troubleshooting]]
-- [[Reporting-A-Bug]]
-- [[Glossary]]
+- [Requisitos e compatibilidade](PT-Requirements-And-Compatibility)
+- [Conectar com o AMS2](PT-Linking-With-AMS2)
+- [Ajustes obrigatórios no AMS2](PT-Required-AMS2-Settings)
+- [Criar o seu piloto](PT-Creating-Your-Driver)
+- [Onde fica o seu save](PT-Where-Your-Save-Lives)
+- [Atualizar e desinstalar](PT-Updating-And-Uninstalling)
+- [Settings](PT-Settings)
+- [Resolvendo problemas](PT-Troubleshooting)
+- [Reportando um bug](PT-Reporting-A-Bug)
+- [Glossário](PT-Glossary)
 
 ---
 

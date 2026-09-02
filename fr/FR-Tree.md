@@ -28,7 +28,7 @@ Une carte vive et déverrouillée n'est pas la promesse que vous pouvez aller la
 - **Requires superlicense**. Le championnat exige un permis que vous n'avez pas obtenu. Cet insigne-là est cliquable et vous emmène au **SUPERLICENSE TEST** qui l'ouvre.
 - **Requires DLC**, suivi du nom du pack. Vous ne possédez pas le contenu sur lequel tourne la manche.
 
-Les catégories patrimoniales fonctionnent à l'envers. Un championnat d'avant 2000 ignore complètement votre niveau et vous demande à la place de posséder l'une de ses voitures — c'est dans [[Memories]] que l'on entre.
+Les catégories patrimoniales fonctionnent à l'envers. Un championnat d'avant 2000 ignore complètement votre niveau et vous demande à la place de posséder l'une de ses voitures — c'est dans [**Memories**](FR-Memories) que l'on entre.
 
 Le verrou DLC mérite d'être distingué de l'étiquette portée par la carte. L'étiquette **DLC** d'une carte de l'arbre signifie *cette catégorie est du contenu payant*. Elle ne vérifie jamais si vous le possédez, et elle reste donc affichée dans tous les cas. Pour savoir ce que vous avez réellement, ouvrez **Settings** (les réglages) → **Content & DLC** → **Manage** : chaque pack y est indiqué **Detected** ou **Not detected**.
 
@@ -58,7 +58,7 @@ Les noms diffèrent pour la même raison. Une carte annonce **Stock USA Gen 3** 
 
 À côté se trouve un insigne intitulé **RATING TIER**, avec un point coloré et l'un de ces six noms : **Unknown**, **Prospect**, **Known**, **Established**, **Star**, **Legend**. Ces six noms sont les paliers de réputation — les mêmes que la pastille ★ du **Hub** (l'accueil) et que le grand nom de palier de **Market** (le marché). L'insigne suit donc vos points de réputation, quoi qu'en dise son étiquette.
 
-La barre du haut porte l'image inversée de la même erreur. Sous votre nom, l'app affiche **REP** et un nombre à quatre chiffres, et **ce nombre est votre Rating, pas vos points de réputation**. Le Rating est votre niveau sportif et démarre à 1250 ; la réputation est votre notoriété publique, comptée en points, et démarre à 0. Ils bougent pour des raisons différentes et ne sont pas interchangeables. Les deux étiquettes sont posées sur le mauvais nombre, et celle du **REP** sera corrigée. En attendant, lisez le coin comme votre Rating et cet insigne comme votre palier de réputation. [[Glossary]] démêle les deux nombres en détail.
+La barre du haut porte l'image inversée de la même erreur. Sous votre nom, l'app affiche **REP** et un nombre à quatre chiffres, et **ce nombre est votre Rating, pas vos points de réputation**. Le Rating est votre niveau sportif et démarre à 1250 ; la réputation est votre notoriété publique, comptée en points, et démarre à 0. Ils bougent pour des raisons différentes et ne sont pas interchangeables. Les deux étiquettes sont posées sur le mauvais nombre, et celle du **REP** sera corrigée. En attendant, lisez le coin comme votre Rating et cet insigne comme votre palier de réputation. [Glossaire](FR-Glossary) démêle les deux nombres en détail.
 
 ## Si quelque chose cloche
 
@@ -75,13 +75,13 @@ La barre du haut porte l'image inversée de la même erreur. Sous votre nom, l'a
 
 ## Voir aussi
 
-- [[The-Ladder-And-Series-Access]]
-- [[Race]]
-- [[Championships]]
-- [[Superlicenses]]
-- [[DLC-And-Missing-Content]]
-- [[Memories]]
-- [[Glossary]]
+- [L'échelle et l'accès aux séries](FR-The-Ladder-And-Series-Access)
+- [Race](FR-Race)
+- [Championships](FR-Championships)
+- [Superlicences](FR-Superlicenses)
+- [Les DLC et le contenu manquant](FR-DLC-And-Missing-Content)
+- [**Memories**](FR-Memories)
+- [Glossaire](FR-Glossary)
 
 ---
 

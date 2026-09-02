@@ -10,7 +10,7 @@
 
 같은 주말에 이미 다른 레이스가 잡혀 있다면 **Schedule conflict**(일정 충돌) 창이 먼저 뜹니다. *You already have {series} that day. Racing this will mark that race as a DNF.* **Race anyway**를 누르면 그대로 진행되고, 원래 잡혀 있던 레이스는 DNF로 기록됩니다. 취소하면 둘 다 그대로 남습니다.
 
-첫 라운드만은 직접 고르지 않습니다. 고를 달력 자체에 닿지 못하기 때문입니다. 새로 만든 프로필은 탭도 없고 다른 요소도 없는 전체 화면 메시지로 곧장 열립니다. 머리글은 **MESSAGE FROM YOUR MANAGER**이고, 그 아래에 **AI level for this run** 슬라이더, **Take the shot →** 버튼, 그리고 그보다 작은 **Skip the measurement (default difficulty)** 링크가 있습니다. 버튼을 누르면 모든 설정이 이미 고정된 채로 레이스 전 화면에 도착합니다. [[The-Calibration-Race]]를 참고하세요.
+첫 라운드만은 직접 고르지 않습니다. 고를 달력 자체에 닿지 못하기 때문입니다. 새로 만든 프로필은 탭도 없고 다른 요소도 없는 전체 화면 메시지로 곧장 열립니다. 머리글은 **MESSAGE FROM YOUR MANAGER**이고, 그 아래에 **AI level for this run** 슬라이더, **Take the shot →** 버튼, 그리고 그보다 작은 **Skip the measurement (default difficulty)** 링크가 있습니다. 버튼을 누르면 모든 설정이 이미 고정된 채로 레이스 전 화면에 도착합니다. [측정 레이스](KO-The-Calibration-Race)를 참고하세요.
 
 ## 레이스 전 화면
 
@@ -54,7 +54,7 @@
 
 그다음은 평소처럼 게임에서 Start를 누르면 됩니다.
 
-VR에서는 게임 쪽 두 화면이 헤드셋에 닿지 않으므로, 앱이 자체 패널에 같은 내용을 그립니다. *Setting up your race…*가 먼저 나오고, 같은 판정이 몇 초 표시된 뒤, 패널이 접히고 콕핏만 남습니다. [[Playing-In-VR]]를 참고하세요.
+VR에서는 게임 쪽 두 화면이 헤드셋에 닿지 않으므로, 앱이 자체 패널에 같은 내용을 그립니다. *Setting up your race…*가 먼저 나오고, 같은 판정이 몇 초 표시된 뒤, 패널이 접히고 콕핏만 남습니다. [VR로 플레이하기](KO-Playing-In-VR)를 참고하세요.
 
 ## 달리고, 세션에서 나오기
 
@@ -70,11 +70,11 @@ VR에서는 게임 쪽 두 화면이 헤드셋에 닿지 않으므로, 앱이 �
 
 ## **Results**
 
-**Results**는 완주 순위를 아주 큰 글씨로, 또는 **DNF**를 띄우며 열리고, 그 아래에 그리드 규모가 놓입니다. 멀티클래스 레이스였다면 종합 순위도 함께 나옵니다. 그 아래로는 **Timing**, 항목별로 나뉘어 **Net**으로 끝나는 금액, 이번에 발동했거나 만료된 스폰서 카드, 그리고 **ELO**, **REP**, **EXP**, **Balance** 네 개의 카드가 각각 이전 값, 이후 값, 변화량과 함께 놓입니다. 챔피언십이 걸린 레이스였다면 오른쪽에 순위표가 붙습니다. 자세한 내용은 [[Reading-Your-Results]]에서 다룹니다.
+**Results**는 완주 순위를 아주 큰 글씨로, 또는 **DNF**를 띄우며 열리고, 그 아래에 그리드 규모가 놓입니다. 멀티클래스 레이스였다면 종합 순위도 함께 나옵니다. 그 아래로는 **Timing**, 항목별로 나뉘어 **Net**으로 끝나는 금액, 이번에 발동했거나 만료된 스폰서 카드, 그리고 **ELO**, **REP**, **EXP**, **Balance** 네 개의 카드가 각각 이전 값, 이후 값, 변화량과 함께 놓입니다. 챔피언십이 걸린 레이스였다면 오른쪽에 순위표가 붙습니다. 자세한 내용은 [결과 화면 읽는 법](KO-Reading-Your-Results)에서 다룹니다.
 
-여러분에게 무언가를 묻는 패널이 둘 있는데, 이 화면에만 존재합니다. **How was the AI pace in this race?**는 **Way too easy**부터 **Way too hard**까지 다섯 개 버튼이고, 아래에 선택형 이유가 붙습니다. 버튼 하나를 누르는 것 자체가 이미 답이며, **Send**는 그 사실을 확인해 주는 것이지 답을 제출하는 버튼이 아닙니다. **Unusual gap**은 측정된 차이가 액면 그대로 받아들이기에 너무 클 때만 나타납니다. 포디엄을 다투던 AI에 비해 여러분의 랩타임이 얼마나 빨랐는지 또는 느렸는지 알려 주고, 제안하는 수준으로 **Set it to** 하거나 **It was a one off**를 고르게 합니다. 답하지 않으면 이 레이스가 적응형 난이도에 반영되지 않는다는 경고가 뜬다면, 그 말은 문자 그대로입니다. [[Difficulty-And-Adaptive-AI]]를 참고하세요.
+여러분에게 무언가를 묻는 패널이 둘 있는데, 이 화면에만 존재합니다. **How was the AI pace in this race?**는 **Way too easy**부터 **Way too hard**까지 다섯 개 버튼이고, 아래에 선택형 이유가 붙습니다. 버튼 하나를 누르는 것 자체가 이미 답이며, **Send**는 그 사실을 확인해 주는 것이지 답을 제출하는 버튼이 아닙니다. **Unusual gap**은 측정된 차이가 액면 그대로 받아들이기에 너무 클 때만 나타납니다. 포디엄을 다투던 AI에 비해 여러분의 랩타임이 얼마나 빨랐는지 또는 느렸는지 알려 주고, 제안하는 수준으로 **Set it to** 하거나 **It was a one off**를 고르게 합니다. 답하지 않으면 이 레이스가 적응형 난이도에 반영되지 않는다는 경고가 뜬다면, 그 말은 문자 그대로입니다. [난이도와 적응형 AI](KO-Difficulty-And-Adaptive-AI)를 참고하세요.
 
-여기서 확실히 해 둘 것이 하나 있습니다. 앱 오른쪽 위 구석에는 **REP**라는 이름표와 네 자리 숫자가 나옵니다. **그 숫자는 여러분의 레이팅이지 평판 점수가 아닙니다.** 이름표가 잘못 붙어 있고, 앞으로 수정될 예정입니다. 평판 점수는 훨씬 작은 숫자이며, 이 화면은 그 둘을 한꺼번에 눈앞에 놓아 줍니다. **ELO** 카드가 구석의 숫자이고, **REP** 카드가 평판입니다. 평판만 따로 보려면 **Market**(계약 제안이 모이는 탭)의 **REPUTATION** 항목을 보면 됩니다. [[Glossary]]를 참고하세요.
+여기서 확실히 해 둘 것이 하나 있습니다. 앱 오른쪽 위 구석에는 **REP**라는 이름표와 네 자리 숫자가 나옵니다. **그 숫자는 여러분의 레이팅이지 평판 점수가 아닙니다.** 이름표가 잘못 붙어 있고, 앞으로 수정될 예정입니다. 평판 점수는 훨씬 작은 숫자이며, 이 화면은 그 둘을 한꺼번에 눈앞에 놓아 줍니다. **ELO** 카드가 구석의 숫자이고, **REP** 카드가 평판입니다. 평판만 따로 보려면 **Market**(계약 제안이 모이는 탭)의 **REPUTATION** 항목을 보면 됩니다. [용어집](KO-Glossary)를 참고하세요.
 
 **Results** 왼쪽 위의 **Back** 버튼은 뒤로가 아니라 앞으로 갑니다. 이 버튼이 스폰서 상점으로 데려다줍니다.
 
@@ -86,7 +86,7 @@ VR에서는 게임 쪽 두 화면이 헤드셋에 닿지 않으므로, 앱이 �
 
 이 한도를 늘려 주는 스폰서 카드가 있고, 그 경우 줄은 **Max 2 buys per shop**으로 바뀌며 계수도 따라갑니다.
 
-한 번도 열지 않은 상점은 사라지지 않습니다. 몇 번의 레이스가 걸리든 계속 남아 있다가, 다음에 연결할 때 앱이 다시 열어 줍니다. 그동안 **Sponsors**(보유 스폰서 카드 탭)에는 **Shop pending from your last race — Open** 버튼이 붙어 있습니다. [[Card-Shop]]과 [[Sponsor-Cards]]를 참고하세요.
+한 번도 열지 않은 상점은 사라지지 않습니다. 몇 번의 레이스가 걸리든 계속 남아 있다가, 다음에 연결할 때 앱이 다시 열어 줍니다. 그동안 **Sponsors**(보유 스폰서 카드 탭)에는 **Shop pending from your last race — Open** 버튼이 붙어 있습니다. [스폰서십 상점](KO-Card-Shop)과 [스폰서 카드](KO-Sponsor-Cards)를 참고하세요.
 
 ## 딱 한 번만 일어나는 일
 
@@ -102,7 +102,7 @@ VR에서는 게임 쪽 두 화면이 헤드셋에 닿지 않으므로, 앱이 �
 
 이 모든 과정 위로 경고 세 가지가 뜰 수 있습니다. 앞의 둘은 앱 상단을 가로지르는 배너이고, 세 번째는 앱을 닫을 때 나오는 질문입니다.
 
-**Shared Memory disabled in AMS2**가 심각한 쪽입니다. 이것이 꺼져 있으면 모드가 결과를 읽지도, 레이스를 정산하지도 못합니다. 배너가 정확한 설정 경로를 알려 주고 게임을 다시 시작해 달라고 요청합니다. [[Required-AMS2-Settings]]를 참고하세요.
+**Shared Memory disabled in AMS2**가 심각한 쪽입니다. 이것이 꺼져 있으면 모드가 결과를 읽지도, 레이스를 정산하지도 못합니다. 배너가 정확한 설정 경로를 알려 주고 게임을 다시 시작해 달라고 요청합니다. [필수 AMS2 설정](KO-Required-AMS2-Settings)를 참고하세요.
 
 **The grids on track are out of date**는 Automobilista 2가 실행된 뒤로 드라이버들이 자리를 옮겼다는 뜻입니다. 게임은 실행할 때만 그리드를 읽습니다. **Restart AMS2 now**를 누르면 전 과정을 대신 처리해 주므로, 실제로 달리는 필드가 패독이 말하는 그대로가 됩니다. 이 배너는 레이스 전 화면부터 상점까지, 레이스 흐름 안에 들어가 있는 동안에는 숨겨집니다.
 
@@ -123,18 +123,18 @@ VR에서는 게임 쪽 두 화면이 헤드셋에 닿지 않으므로, 앱이 �
 
 ## 함께 보기
 
-- [[The-Calibration-Race]]
-- [[Race]]
-- [[Pre-Race]]
-- [[Reading-Your-Results]]
-- [[Card-Shop]]
-- [[Money]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Required-AMS2-Settings]]
-- [[Playing-In-VR]]
-- [[Special-Events]]
-- [[Glossary]]
-- [[Troubleshooting]]
+- [측정 레이스](KO-The-Calibration-Race)
+- [Race](KO-Race)
+- [레이스 전 화면](KO-Pre-Race)
+- [결과 화면 읽는 법](KO-Reading-Your-Results)
+- [스폰서십 상점](KO-Card-Shop)
+- [돈](KO-Money)
+- [난이도와 적응형 AI](KO-Difficulty-And-Adaptive-AI)
+- [필수 AMS2 설정](KO-Required-AMS2-Settings)
+- [VR로 플레이하기](KO-Playing-In-VR)
+- [스페셜 이벤트](KO-Special-Events)
+- [용어집](KO-Glossary)
+- [문제 해결](KO-Troubleshooting)
 
 ---
 

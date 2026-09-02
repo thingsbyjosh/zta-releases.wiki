@@ -126,17 +126,17 @@ Uma punição, por si só, também não torna a corrida suja. A linha **Clean ra
 
 ## Veja também
 
-- [[Times]]
-- [[Championships]]
-- [[Money]]
-- [[Sponsor-Cards]]
-- [[Card-Shop]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Glossary]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Tryouts]]
-- [[Troubleshooting]]
-- [[Known-Limitations]]
+- [Race Times](PT-Times)
+- [Championships](PT-Championships)
+- [Dinheiro](PT-Money)
+- [Cartas de patrocinador](PT-Sponsor-Cards)
+- [A loja de patrocínio](PT-Card-Shop)
+- [Dificuldade e IA adaptativa](PT-Difficulty-And-Adaptive-AI)
+- [Glossário](PT-Glossary)
+- [Sua primeira corrida, do início ao fim](PT-Your-First-Race-Start-To-Finish)
+- [Testes de avaliação](PT-Tryouts)
+- [Resolvendo problemas](PT-Troubleshooting)
+- [Limitações conhecidas](PT-Known-Limitations)
 
 ---
 

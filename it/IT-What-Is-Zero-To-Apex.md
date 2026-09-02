@@ -45,23 +45,23 @@ In cima alla finestra corrono tredici schede, in quest'ordine.
 
 | Scheda | A che cosa serve |
 |---|---|
-| [[Hub]] | La carriera a colpo d'occhio: contratti, crediti, rating, che cosa sta arrivando. |
-| [[Race]] | Il calendario generale. È da qui che partono le gare. |
-| [[Tree]] | Tutta la scala in un'unica griglia, disciplina per disciplina, con quello che pretende ogni serie ancora chiusa. |
-| [[Championships]] | I campionati a cui sei iscritto, quelli a cui potresti iscriverti e le classifiche. |
-| [[Times]] | Tutte le gare che hai corso, con griglia completa e tempi sul giro. |
-| [[Paddock]] | Le offerte, chi guida dove e fino a quando, e a chi sei legato. Tre sotto-schede: **OPPORTUNITIES**, **THE PADDOCK**, **MY CONTRACTS**. |
-| [[Sponsors]] | Le tue carte sponsor: quelle che pagano e quelle in panchina. |
-| [[Memories]] | Le epoche storiche. Ci entri quando possiedi un'auto di quel periodo. |
-| [[Profile]] | Il tuo palmarès completo: fascia di rating, posizione mondiale, arco di carriera, superlicenze. |
-| [[Inbox]] | La posta di Atenea, il tuo manager, più offerte, rinnovi e interviste. |
-| [[Garage]] | Le auto che possiedi. Un sedile di squadra ti presta un'auto; possederne una ti permette di iscriverti per conto tuo. |
-| [[Skins]] | Le livree per le tue auto e i pacchetti che puoi installare nel gioco. |
-| [[Settings]] | Difficoltà, preferenze dell'app, profili, file e immagini del gioco, il tuo account e il registro di supporto. |
+| [Hub](IT-Hub) | La carriera a colpo d'occhio: contratti, crediti, rating, che cosa sta arrivando. |
+| [Race](IT-Race) | Il calendario generale. È da qui che partono le gare. |
+| [Tree](IT-Tree) | Tutta la scala in un'unica griglia, disciplina per disciplina, con quello che pretende ogni serie ancora chiusa. |
+| [Championships](IT-Championships) | I campionati a cui sei iscritto, quelli a cui potresti iscriverti e le classifiche. |
+| [Tempi di gara](IT-Times) | Tutte le gare che hai corso, con griglia completa e tempi sul giro. |
+| [Paddock](IT-Paddock) | Le offerte, chi guida dove e fino a quando, e a chi sei legato. Tre sotto-schede: **OPPORTUNITIES**, **THE PADDOCK**, **MY CONTRACTS**. |
+| [Sponsors](IT-Sponsors) | Le tue carte sponsor: quelle che pagano e quelle in panchina. |
+| [Memories](IT-Memories) | Le epoche storiche. Ci entri quando possiedi un'auto di quel periodo. |
+| [Profile](IT-Profile) | Il tuo palmarès completo: fascia di rating, posizione mondiale, arco di carriera, superlicenze. |
+| [Inbox](IT-Inbox) | La posta di Atenea, il tuo manager, più offerte, rinnovi e interviste. |
+| [Garage](IT-Garage) | Le auto che possiedi. Un sedile di squadra ti presta un'auto; possederne una ti permette di iscriverti per conto tuo. |
+| [Skins](IT-Skins) | Le livree per le tue auto e i pacchetti che puoi installare nel gioco. |
+| [Settings](IT-Settings) | Difficoltà, preferenze dell'app, profili, file e immagini del gioco, il tuo account e il registro di supporto. |
 
-Non esiste una scheda Market. Il mercato piloti vive dentro **Paddock**, nella sua prima sotto-scheda, **OPPORTUNITIES**: è lì che arrivano le offerte ed è lì che ti manda il resto dell'app quando ti dice di andarle a guardare. Ne parla [[Market]].
+Non esiste una scheda Market. Il mercato piloti vive dentro **Paddock**, nella sua prima sotto-scheda, **OPPORTUNITIES**: è lì che arrivano le offerte ed è lì che ti manda il resto dell'app quando ti dice di andarle a guardare. Ne parla [La schermata Market](IT-Market).
 
-Alcune schermate non sono schede e si affacciano solo quando arriva il momento: [[Pre-Race]] prima di scendere in pista, [[Negotiation]] quando rispondi a un'offerta, [[Tryouts]] quando una squadra vuole prima vederti guidare, [[Card-Shop]] dopo un podio e [[Season-Rollover]] a fine dicembre.
+Alcune schermate non sono schede e si affacciano solo quando arriva il momento: [La schermata di pre-gara](IT-Pre-Race) prima di scendere in pista, [La schermata Negotiation](IT-Negotiation) quando rispondi a un'offerta, [I provini](IT-Tryouts) quando una squadra vuole prima vederti guidare, [Il negozio degli sponsor](IT-Card-Shop) dopo un podio e [Il cambio di stagione](IT-Season-Rollover) a fine dicembre.
 
 ## Rating e reputazione, e un'etichetta che mente
 
@@ -69,7 +69,7 @@ La carriera gira su due numeri distinti, ed è qui che si incaglia la maggior pa
 
 Il tuo **Rating** è il tuo livello sportivo. Parte da 1250, ha sempre quattro cifre e si muove in base a chi ti lasci dietro. La tua **Reputation** è quanto sei conosciuto, contata in punti. Parte da 0, resta piccola a lungo e si muove in base a dove arrivi e a che cosa dici alla stampa.
 
-L'angolo in alto a destra dell'app, sotto il tuo nome, mostra l'etichetta **REP** seguita da un numero di quattro cifre. **Quel numero è il tuo Rating, non i tuoi punti reputazione.** L'etichetta è nel posto sbagliato e verrà corretta. Fino ad allora, leggi quell'angolo come il tuo Rating; i punti reputazione sono la cifra piccola in **Paddock** → **OPPORTUNITIES**, sotto l'intestazione **REPUTATION**. [[Glossary]] affianca le due scale, insieme a **XP**, che è un terzo numero ancora ed è l'unico che alza il tuo livello di carriera.
+L'angolo in alto a destra dell'app, sotto il tuo nome, mostra l'etichetta **REP** seguita da un numero di quattro cifre. **Quel numero è il tuo Rating, non i tuoi punti reputazione.** L'etichetta è nel posto sbagliato e verrà corretta. Fino ad allora, leggi quell'angolo come il tuo Rating; i punti reputazione sono la cifra piccola in **Paddock** → **OPPORTUNITIES**, sotto l'intestazione **REPUTATION**. [Glossario](IT-Glossary) affianca le due scale, insieme a **XP**, che è un terzo numero ancora ed è l'unico che alza il tuo livello di carriera.
 
 ## Che cosa non fa
 
@@ -92,17 +92,17 @@ Non tocca le auto, i circuiti o la fisica del gioco. Quello che aggiunge alle ca
 
 ## Vedi anche
 
-- [[Requirements-And-Compatibility]]
-- [[Installing]]
-- [[Linking-With-AMS2]]
-- [[Required-AMS2-Settings]]
-- [[Creating-Your-Driver]]
-- [[The-Calibration-Race]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Glossary]]
-- [[The-Ladder-And-Series-Access]]
-- [[Where-Your-Save-Lives]]
-- [[Known-Limitations]]
+- [Requisiti e compatibilità](IT-Requirements-And-Compatibility)
+- [Installazione](IT-Installing)
+- [Agganciarsi ad AMS2](IT-Linking-With-AMS2)
+- [Impostazioni obbligatorie di AMS2](IT-Required-AMS2-Settings)
+- [Creare il tuo pilota](IT-Creating-Your-Driver)
+- [La gara di calibrazione](IT-The-Calibration-Race)
+- [La tua prima gara, dall'inizio alla fine](IT-Your-First-Race-Start-To-Finish)
+- [Glossario](IT-Glossary)
+- [La scala e l'accesso alle serie](IT-The-Ladder-And-Series-Access)
+- [Dove vive il tuo salvataggio](IT-Where-Your-Save-Lives)
+- [Limiti noti](IT-Known-Limitations)
 
 ---
 

@@ -66,15 +66,15 @@ Si le niveau qu'elle vous a laissé n'est pas le bon, c'est à cela que sert **S
 
 ## Voir aussi
 
-- [[Creating-Your-Driver]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Pre-Race]]
-- [[Reading-Your-Results]]
-- [[Settings]]
-- [[Required-AMS2-Settings]]
-- [[Glossary]]
-- [[Troubleshooting]]
+- [Créer votre pilote](FR-Creating-Your-Driver)
+- [Votre première course, du début à la fin](FR-Your-First-Race-Start-To-Finish)
+- [Difficulté et IA adaptative](FR-Difficulty-And-Adaptive-AI)
+- [L'écran de préparation de course](FR-Pre-Race)
+- [Lire vos résultats](FR-Reading-Your-Results)
+- [**Settings**](FR-Settings)
+- [Réglages AMS2 obligatoires](FR-Required-AMS2-Settings)
+- [Glossaire](FR-Glossary)
+- [Dépannage](FR-Troubleshooting)
 
 ---
 

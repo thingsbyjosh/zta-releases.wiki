@@ -126,17 +126,17 @@ DNF 줄은 순위 자리에 **DNF**를, 격차 자리에 대시를 표시합니�
 
 ## 함께 보기
 
-- [[Times]]
-- [[Championships]]
-- [[Money]]
-- [[Sponsor-Cards]]
-- [[Card-Shop]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Glossary]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Tryouts]]
-- [[Troubleshooting]]
-- [[Known-Limitations]]
+- [Race Times](KO-Times)
+- [Championships](KO-Championships)
+- [돈](KO-Money)
+- [스폰서 카드](KO-Sponsor-Cards)
+- [스폰서십 상점](KO-Card-Shop)
+- [난이도와 적응형 AI](KO-Difficulty-And-Adaptive-AI)
+- [용어집](KO-Glossary)
+- [첫 레이스, 처음부터 끝까지](KO-Your-First-Race-Start-To-Finish)
+- [트라이아웃](KO-Tryouts)
+- [문제 해결](KO-Troubleshooting)
+- [알려진 한계](KO-Known-Limitations)
 
 ---
 

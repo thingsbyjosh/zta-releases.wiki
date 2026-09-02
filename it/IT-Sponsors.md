@@ -129,13 +129,13 @@ Una tassa a gara esce dal premio della gara, e le carte non possono mai spingere
 
 ## Vedi anche
 
-- [[Card-Shop]]
-- [[Sponsor-Cards]]
-- [[Money]]
-- [[Reading-Your-Results]]
-- [[Negotiating]]
-- [[Glossary]]
-- [[The-Ladder-And-Series-Access]]
+- [Il negozio degli sponsor](IT-Card-Shop)
+- [Carte sponsor](IT-Sponsor-Cards)
+- [Soldi](IT-Money)
+- [Leggere i tuoi risultati](IT-Reading-Your-Results)
+- [Trattare](IT-Negotiating)
+- [Glossario](IT-Glossary)
+- [La scala e l'accesso alle serie](IT-The-Ladder-And-Series-Access)
 
 ---
 

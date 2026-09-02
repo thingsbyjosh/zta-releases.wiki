@@ -12,7 +12,7 @@ Was Zero to Apex auf deinem PC braucht, gegen welche Versionen von Automobilista
 | Rund 10 GB frei auf dem Laufwerk, auf dem Windows seine temporären Dateien ablegt, und rund 450 MB dauerhaft | Beim ersten Start werden Fahrzeugfotos und Streckenkarten aus deiner eigenen Installation erzeugt. Die 10 GB sind vorübergehend und werden am Ende des Schritts automatisch wieder frei. |
 | Die .NET-Runtime für 64-Bit-Windows | Nur für diesen Bildschritt. Ohne sie bekommst du eine Meldung mit der Download-Seite, und du kannst den Schritt überspringen und mit Platzhalterbildern spielen. |
 
-Zwei Einstellungen in AMS2 müssen ebenfalls stimmen: **Shared Memory** auf **Project CARS 2**, und der randlose Fenstermodus. [[Required-AMS2-Settings]] behandelt beide; die zweite prüft der Einrichtungsassistent beim ersten Start für dich.
+Zwei Einstellungen in AMS2 müssen ebenfalls stimmen: **Shared Memory** auf **Project CARS 2**, und der randlose Fenstermodus. [Erforderliche AMS2-Einstellungen](DE-Required-AMS2-Settings) behandelt beide; die zweite prüft der Einrichtungsassistent beim ersten Start für dich.
 
 Alles, was der Mod tut, ist Einzelspieler. Er schreibt dein Rennen in das spieleigene **Custom Race** und liest das Ergebnis zurück; mit Online-Lobbys hat er nichts zu tun.
 
@@ -101,16 +101,16 @@ VR wird unterstützt und hat eigene Seiten. Kurz gefasst: Die Zeile auf dem **Pl
 
 ## Siehe auch
 
-- [[Installing]]
-- [[Linking-With-AMS2]]
-- [[Required-AMS2-Settings]]
-- [[Updating-And-Uninstalling]]
-- [[Playing-In-VR]]
-- [[DLC-And-Missing-Content]]
-- [[Where-Your-Save-Lives]]
-- [[Versions-And-Updates]]
-- [[Troubleshooting]]
-- [[Known-Limitations]]
+- [Installation](DE-Installing)
+- [Die Verbindung mit AMS2](DE-Linking-With-AMS2)
+- [Erforderliche AMS2-Einstellungen](DE-Required-AMS2-Settings)
+- [Aktualisieren und deinstallieren](DE-Updating-And-Uninstalling)
+- [Im VR spielen](DE-Playing-In-VR)
+- [DLC und fehlende Inhalte](DE-DLC-And-Missing-Content)
+- [Wo dein Speicherstand liegt](DE-Where-Your-Save-Lives)
+- [Versionen und Updates](DE-Versions-And-Updates)
+- [Fehlersuche](DE-Troubleshooting)
+- [Bekannte Grenzen](DE-Known-Limitations)
 
 ---
 

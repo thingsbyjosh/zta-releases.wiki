@@ -33,7 +33,7 @@ Cambiar de carrera reescribe las parrillas de IA, así que **Ajustes** te dice q
 
 Una carpeta de carrera guarda tu dinero y tus coches con las libreas con las que los compraste, tu contrato con sus objetivos y sus años restantes, tus correos, las negociaciones en curso, las disputas de asiento y las rivalidades, las clasificaciones de todas las temporadas que has cerrado, y el registro de carreras que hay detrás de **Tiempos**. También guarda tu Rating y tus puntos de reputación, que son dos números distintos.
 
-Conviene saberlo antes de ponerte a buscar cualquiera de los dos ahí dentro: la esquina superior derecha de la app muestra la etiqueta **REP** seguida de un número de cuatro cifras, y **ese número es tu Rating, no tus puntos de reputación**. La etiqueta está mal puesta y se corregirá. Tus puntos de reputación son el número más pequeño de **Mercado**, bajo **REPUTACIÓN**. [[Glossary]] deja claro cuál es cuál.
+Conviene saberlo antes de ponerte a buscar cualquiera de los dos ahí dentro: la esquina superior derecha de la app muestra la etiqueta **REP** seguida de un número de cuatro cifras, y **ese número es tu Rating, no tus puntos de reputación**. La etiqueta está mal puesta y se corregirá. Tus puntos de reputación son el número más pequeño de **Mercado**, bajo **REPUTACIÓN**. [Glosario](ES-Glossary) deja claro cuál es cuál.
 
 Algunos ajustes viven también dentro de la carrera, así que pueden ser distintos entre tus tres: la dificultad adaptativa de cada categoría, tu elección de **Fuente del clima** y la regla de **Safety car / Full Course Yellow**. El resto —idioma, las rutas a AMS2, el panel del casco, **Máximo de coches en pista**, tu respuesta a **Enviar datos de carrera**, tu enlace con Patreon— es de la app y lo comparten las tres carreras.
 
@@ -89,13 +89,13 @@ Si llevas por aquí desde antes del cambio de nombre, `AMS2Career` en ese mismo 
 
 ## Ver también
 
-- [[Installing]]
-- [[Updating-And-Uninstalling]]
-- [[Settings]]
-- [[Creating-Your-Driver]]
-- [[Glossary]]
-- [[Reporting-A-Bug]]
-- [[Troubleshooting]]
+- [Instalación](ES-Installing)
+- [Actualizar y desinstalar](ES-Updating-And-Uninstalling)
+- [Ajustes](ES-Settings)
+- [Crear tu piloto](ES-Creating-Your-Driver)
+- [Glosario](ES-Glossary)
+- [Reportar un fallo](ES-Reporting-A-Bug)
+- [Resolución de problemas](ES-Troubleshooting)
 
 ---
 

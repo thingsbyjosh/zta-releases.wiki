@@ -241,18 +241,18 @@ Gli sconti sui costi valgono solo sulle spese che paghi davvero. Su un sedile uf
 
 ## Vedi anche
 
-- [[Profile]]
-- [[The-Ladder-And-Series-Access]]
-- [[The-Driver-Market]]
-- [[Contracts]]
-- [[Negotiating]]
-- [[Tryouts]]
-- [[Superlicenses]]
-- [[Season-Rollover]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Sponsor-Cards]]
-- [[Reading-Your-Results]]
-- [[Money]]
+- [Profile](IT-Profile)
+- [La scala e l'accesso alle serie](IT-The-Ladder-And-Series-Access)
+- [Il mercato piloti](IT-The-Driver-Market)
+- [Contratti](IT-Contracts)
+- [Trattare](IT-Negotiating)
+- [I provini](IT-Tryouts)
+- [Superlicenze](IT-Superlicenses)
+- [Il cambio di stagione](IT-Season-Rollover)
+- [Difficoltà e IA adattiva](IT-Difficulty-And-Adaptive-AI)
+- [Carte sponsor](IT-Sponsor-Cards)
+- [Leggere i tuoi risultati](IT-Reading-Your-Results)
+- [Soldi](IT-Money)
 
 ---
 

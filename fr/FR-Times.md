@@ -89,14 +89,14 @@ Sur cet écran comme sur tous les autres, le coin supérieur droit affiche votre
 
 ## Voir aussi
 
-- [[Reading-Your-Results]]
-- [[Championships]]
-- [[Hub]]
-- [[Profile]]
-- [[Glossary]]
-- [[Where-Your-Save-Lives]]
-- [[Troubleshooting]]
-- [[Known-Limitations]]
+- [Lire vos résultats](FR-Reading-Your-Results)
+- [Championships](FR-Championships)
+- [Le Hub](FR-Hub)
+- [**Profile**](FR-Profile)
+- [Glossaire](FR-Glossary)
+- [Où vit votre sauvegarde](FR-Where-Your-Save-Lives)
+- [Dépannage](FR-Troubleshooting)
+- [Limites connues](FR-Known-Limitations)
 
 ---
 

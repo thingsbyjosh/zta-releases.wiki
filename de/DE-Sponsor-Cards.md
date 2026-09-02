@@ -130,12 +130,12 @@ Kommt der Vertrag zustande, ist die Karte aus deiner Brieftasche verschwunden. E
 
 ## Siehe auch
 
-- [[Card-Shop]]
-- [[Sponsors]]
-- [[Reading-Your-Results]]
-- [[Money]]
-- [[Negotiating]]
-- [[Glossary]]
+- [Der Sponsorenshop](DE-Card-Shop)
+- [Sponsors](DE-Sponsors)
+- [Dein Ergebnis lesen](DE-Reading-Your-Results)
+- [Geld](DE-Money)
+- [Verhandeln](DE-Negotiating)
+- [Glossar](DE-Glossary)
 
 ---
 

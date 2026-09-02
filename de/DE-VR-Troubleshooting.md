@@ -80,7 +80,7 @@ Das Symptom ist unverwechselbar: Du klickst in Automobilista 2 hinein, und ein p
 
 Das ist ein Spiel, das nicht im randlosen Fenster läuft. Es ist eine Anforderung fürs Spielen am Monitor und keine VR-Sache – die App legt sich im Verwaltungsmodus über das Spielfenster und gibt den Fokus zurück, wenn ein Rennen startet, und beides funktioniert nicht bei einem Fenster, das dem Spiel exklusiv gehört. VR-Spieler trifft es aus dem Grund im Abschnitt oben trotzdem häufiger: Die Prüfung des Assistenten hat immer nur die Desktop-Fensterseite angesehen, und ein VR-Start liest diese Einstellung nicht.
 
-Diese Prüfung läuft außerdem einmal, im Assistenten, und danach nie wieder. Wechselst du Monate später zurück auf Vollbild, sagt dir das niemand; du merkst es am Zeiger. [[Required-AMS2-Settings]] hat die Seite des Assistenten dazu, samt **Fix it for me** und **Re-check**.
+Diese Prüfung läuft außerdem einmal, im Assistenten, und danach nie wieder. Wechselst du Monate später zurück auf Vollbild, sagt dir das niemand; du merkst es am Zeiger. [Erforderliche AMS2-Einstellungen](DE-Required-AMS2-Settings) hat die Seite des Assistenten dazu, samt **Fix it for me** und **Re-check**.
 
 ## Shared Memory, aus dem Headset heraus gelesen
 
@@ -124,15 +124,15 @@ Das Panel ist eine Kopie des App-Fensters, also kommt die obere Leiste mit – F
 
 ## Siehe auch
 
-- [[Playing-In-VR]]
-- [[Navigating-Without-A-Mouse]]
-- [[Required-AMS2-Settings]]
-- [[Linking-With-AMS2]]
-- [[Settings]]
-- [[Pre-Race]]
-- [[Known-Limitations]]
-- [[Troubleshooting]]
-- [[Reporting-A-Bug]]
+- [Im VR spielen](DE-Playing-In-VR)
+- [Ohne Maus navigieren](DE-Navigating-Without-A-Mouse)
+- [Erforderliche AMS2-Einstellungen](DE-Required-AMS2-Settings)
+- [Die Verbindung mit AMS2](DE-Linking-With-AMS2)
+- [Settings](DE-Settings)
+- [Der Vorstartbildschirm](DE-Pre-Race)
+- [Bekannte Grenzen](DE-Known-Limitations)
+- [Fehlersuche](DE-Troubleshooting)
+- [Einen Fehler melden](DE-Reporting-A-Bug)
 
 ---
 

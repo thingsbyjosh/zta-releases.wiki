@@ -33,7 +33,7 @@ Changer de carrière réécrit les grilles d'IA : **Settings** vous dit donc de 
 
 Un dossier de carrière contient votre argent et vos voitures avec les livrées dans lesquelles vous les avez achetées, votre contrat avec ses objectifs et ses années restantes, votre messagerie, les négociations en cours, les disputes de baquet et les rivalités, les classements de toutes les saisons que vous avez bouclées, et le journal de courses derrière **Times**. Il contient aussi votre Rating et vos points de réputation, qui sont deux nombres différents.
 
-À savoir avant d'aller chercher l'un ou l'autre là-dedans : le coin supérieur droit de l'application affiche l'étiquette **REP** suivie d'un nombre à quatre chiffres, et **ce nombre est votre Rating, pas vos points de réputation**. L'étiquette est mal placée et sera corrigée. Vos points de réputation sont le nombre plus petit du **Market**, sous **REPUTATION**. [[Glossary]] dit qui est qui.
+À savoir avant d'aller chercher l'un ou l'autre là-dedans : le coin supérieur droit de l'application affiche l'étiquette **REP** suivie d'un nombre à quatre chiffres, et **ce nombre est votre Rating, pas vos points de réputation**. L'étiquette est mal placée et sera corrigée. Vos points de réputation sont le nombre plus petit du **Market**, sous **REPUTATION**. [Glossaire](FR-Glossary) dit qui est qui.
 
 Certains réglages vivent eux aussi dans la carrière, et peuvent donc différer entre vos trois : la difficulté adaptative de chaque catégorie, votre choix de **Weather source** et la règle **Safety car / Full Course Yellow**. Le reste — la langue, les chemins vers AMS2, le panneau du casque, **Most cars on track**, votre réponse à **Send race data**, votre lien Patreon — vaut pour toute l'application et est partagé par les trois carrières.
 
@@ -89,13 +89,13 @@ Si vous êtes là depuis avant le changement de nom, `AMS2Career`, au même endr
 
 ## Voir aussi
 
-- [[Installing]]
-- [[Updating-And-Uninstalling]]
-- [[Settings]]
-- [[Creating-Your-Driver]]
-- [[Glossary]]
-- [[Reporting-A-Bug]]
-- [[Troubleshooting]]
+- [Installation](FR-Installing)
+- [Mise à jour et désinstallation](FR-Updating-And-Uninstalling)
+- [**Settings**](FR-Settings)
+- [Créer votre pilote](FR-Creating-Your-Driver)
+- [Glossaire](FR-Glossary)
+- [Signaler un bug](FR-Reporting-A-Bug)
+- [Dépannage](FR-Troubleshooting)
 
 ---
 

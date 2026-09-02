@@ -102,15 +102,15 @@ AI는 여러분이 무엇을 설정했든 척도의 꼭대기에서 돕니다. *
 
 ## 함께 보기
 
-- [[The-Ladder-And-Series-Access]]
-- [[Profile]]
-- [[Championships]]
-- [[Race]]
-- [[Pre-Race]]
-- [[The-Driver-Market]]
-- [[Contracts]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Glossary]]
+- [사다리와 시리즈 출전 조건](KO-The-Ladder-And-Series-Access)
+- [Profile](KO-Profile)
+- [Championships](KO-Championships)
+- [Race](KO-Race)
+- [레이스 전 화면](KO-Pre-Race)
+- [드라이버 시장](KO-The-Driver-Market)
+- [계약](KO-Contracts)
+- [난이도와 적응형 AI](KO-Difficulty-And-Adaptive-AI)
+- [용어집](KO-Glossary)
 
 ---
 

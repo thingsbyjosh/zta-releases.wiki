@@ -35,7 +35,7 @@ Essa etiqueta é a única exceção à tabela acima. Ela tem cadeado como as out
 
 Os créditos saem quando a corrida se encerra, não quando você aperta o botão, e o carro e a pintura para os quais você mudou passam a ser aqueles a que você fica preso pelo resto da temporada. O golpe na sua imagem são pontos de reputação — o número pequeno do **Market**, embaixo de **REPUTATION**. Ele nunca é discriminado na tela; você simplesmente lê um número menor lá depois.
 
-Não é o número de quatro dígitos do canto superior direito do app. Aquele número fica atrás do rótulo **REP**, mas é o seu Rating. O rótulo está no lugar errado e será corrigido. [[Glossary]] põe os dois números lado a lado.
+Não é o número de quatro dígitos do canto superior direito do app. Aquele número fica atrás do rótulo **REP**, mas é o seu Rating. O rótulo está no lugar errado e será corrigido. [Glossário](PT-Glossary) põe os dois números lado a lado.
 
 Entre temporadas isso é de graça. O seu último par continua pré-selecionado por comodidade, e sair dele não custa nada até você ter terminado uma corrida com ele na temporada nova. Sob contrato não há nada a trocar: quem decide é a equipe.
 
@@ -43,7 +43,7 @@ Entre temporadas isso é de graça. O seu último par continua pré-selecionado 
 
 Uma pintura não é só a aparência de um carro. Todo espaço de pintura pertence a uma equipe, e é esse nome de equipe que você lê numa vaga do **Paddock** e numa oferta do **Market**. O carro retratado naquela oferta é o carro a que aquela pintura pertence, então é o carro que você vai realmente pilotar se assinar.
 
-Assine com uma equipe real e você fica com um dos carros dela nas cores dela, o que significa que o piloto que estava nele para de correr com aquele carro. Nos campeonatos que vêm com uma formação fixa, cada rival mantém a própria pintura e o próprio número o ano inteiro, então o carro ao seu lado não muda de cor de uma etapa para outra. [[Rivals-And-Grids]] trata do que isso faz com o grid.
+Assine com uma equipe real e você fica com um dos carros dela nas cores dela, o que significa que o piloto que estava nele para de correr com aquele carro. Nos campeonatos que vêm com uma formação fixa, cada rival mantém a própria pintura e o próprio número o ano inteiro, então o carro ao seu lado não muda de cor de uma etapa para outra. [Rivais e grids](PT-Rivals-And-Grids) trata do que isso faz com o grid.
 
 ## O que instalar um pacote muda, e o que não muda
 
@@ -91,7 +91,7 @@ O que vale ler é a contagem, não o selo. **19/28** está te dizendo exatamente
 
 O Automobilista 2 liga cada rival a um carro pelo nome da pintura. Renomeie a pintura para a qual o grid apontava e o jogo joga fora, sem avisar, a inscrição inteira daquele carro e põe um piloto dele próprio no lugar. A corrida roda; a IA é que fica estranha.
 
-O mod verifica isso a cada corrida e escreve o que encontrou — inclusive se um pacote é ou não a causa — no registro de suporte, que o **Settings** abre para você. O relato completo, e a solução, estão em [[Rivals-And-Grids]].
+O mod verifica isso a cada corrida e escreve o que encontrou — inclusive se um pacote é ou não a causa — no registro de suporte, que o **Settings** abre para você. O relato completo, e a solução, estão em [Rivais e grids](PT-Rivals-And-Grids).
 
 ## Se alguma coisa parecer errada
 
@@ -105,19 +105,19 @@ O mod verifica isso a cada corrida e escreve o que encontrou — inclusive se um
 - **"A pintura que eu adicionei não está no seletor"** - ela não vai ser uma miniatura a mais. Ela fica no espaço que substituiu, na posição daquele espaço.
 - **"O painel de instalação diz que o arquivo não é um pacote de skins de AMS2"** - não há árvore `Overrides` dentro do arquivo compactado. Alguns downloads são um leia-me ou um manual, e alguns envolvem um segundo arquivo compactado; descompacte você mesmo e solte o de dentro.
 - **"O painel LIVERY não está lá"** - ou o carro tem uma pintura só, ou a equipe está fornecendo sem fixar nenhuma.
-- **"Meus rivais saíram com nomes genéricos depois que eu instalei um pacote"** - o pacote renomeou espaços com os quais o grid contava. Veja [[Rivals-And-Grids]].
-- **"Couldn't install: game install path not configured"** - o app não sabe onde o jogo mora. Veja [[Linking-With-AMS2]].
+- **"Meus rivais saíram com nomes genéricos depois que eu instalei um pacote"** - o pacote renomeou espaços com os quais o grid contava. Veja [Rivais e grids](PT-Rivals-And-Grids).
+- **"Couldn't install: game install path not configured"** - o app não sabe onde o jogo mora. Veja [Conectar com o AMS2](PT-Linking-With-AMS2).
 
 ## Veja também
 
-- [[Skins]]
-- [[Pre-Race]]
-- [[Garage]]
-- [[Rivals-And-Grids]]
-- [[Contracts]]
-- [[Memories]]
-- [[Glossary]]
-- [[Linking-With-AMS2]]
+- [Skins](PT-Skins)
+- [A tela de pré-corrida](PT-Pre-Race)
+- [Garage](PT-Garage)
+- [Rivais e grids](PT-Rivals-And-Grids)
+- [Contratos](PT-Contracts)
+- [Memories](PT-Memories)
+- [Glossário](PT-Glossary)
+- [Conectar com o AMS2](PT-Linking-With-AMS2)
 
 ---
 

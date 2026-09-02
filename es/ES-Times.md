@@ -89,14 +89,14 @@ En esta pantalla, como en todas, la esquina superior derecha muestra tu nombre c
 
 ## Ver también
 
-- [[Reading-Your-Results]]
-- [[Championships]]
-- [[Hub]]
-- [[Profile]]
-- [[Glossary]]
-- [[Where-Your-Save-Lives]]
-- [[Troubleshooting]]
-- [[Known-Limitations]]
+- [Leer tus resultados](ES-Reading-Your-Results)
+- [Campeonatos](ES-Championships)
+- [Inicio](ES-Hub)
+- [Perfil](ES-Profile)
+- [Glosario](ES-Glossary)
+- [Dónde vive tu partida](ES-Where-Your-Save-Lives)
+- [Resolución de problemas](ES-Troubleshooting)
+- [Limitaciones conocidas](ES-Known-Limitations)
 
 ---
 

@@ -102,15 +102,15 @@ Ce qu'elle ne fait pas, c'est vous mettre dans une voiture. Ces trois championna
 
 ## Voir aussi
 
-- [[The-Ladder-And-Series-Access]]
-- [[Profile]]
-- [[Championships]]
-- [[Race]]
-- [[Pre-Race]]
-- [[The-Driver-Market]]
-- [[Contracts]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Glossary]]
+- [L'échelle et l'accès aux séries](FR-The-Ladder-And-Series-Access)
+- [**Profile**](FR-Profile)
+- [Championships](FR-Championships)
+- [Race](FR-Race)
+- [L'écran de préparation de course](FR-Pre-Race)
+- [Le marché des pilotes](FR-The-Driver-Market)
+- [Contrats](FR-Contracts)
+- [Difficulté et IA adaptative](FR-Difficulty-And-Adaptive-AI)
+- [Glossaire](FR-Glossary)
 
 ---
 

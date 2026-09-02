@@ -33,7 +33,7 @@ Cambiare carriera riscrive le griglie IA, quindi **Settings** ti dice di riavvia
 
 La cartella di una carriera contiene i tuoi soldi e le tue auto con le livree in cui le hai comprate, il tuo contratto con obiettivi e anni rimasti, la tua posta, le trattative in corso, le contese per un sedile e le rivalità, le classifiche di ogni stagione che hai chiuso e il registro gare dietro a **Times**. Contiene anche il tuo Rating e i tuoi punti reputazione, che sono due numeri diversi.
 
-Vale la pena saperlo prima di andarli a cercare lì dentro: l'angolo in alto a destra dell'app mostra l'etichetta **REP** seguita da un numero di quattro cifre, e **quel numero è il tuo Rating, non i tuoi punti reputazione**. L'etichetta è nel posto sbagliato e verrà corretta. I punti reputazione sono il numero più piccolo in **Market**, sotto **REPUTATION**. [[Glossary]] spiega qual è quale.
+Vale la pena saperlo prima di andarli a cercare lì dentro: l'angolo in alto a destra dell'app mostra l'etichetta **REP** seguita da un numero di quattro cifre, e **quel numero è il tuo Rating, non i tuoi punti reputazione**. L'etichetta è nel posto sbagliato e verrà corretta. I punti reputazione sono il numero più piccolo in **Market**, sotto **REPUTATION**. [Glossario](IT-Glossary) spiega qual è quale.
 
 Anche alcune impostazioni vivono dentro la carriera, così possono essere diverse fra le tue tre: la difficoltà adattiva di ogni categoria, la tua scelta di **Weather source** e la regola **Safety car / Full Course Yellow**. Il resto — lingua, i percorsi ad AMS2, il pannello del visore, **Most cars on track**, la tua risposta su **Send race data**, il collegamento a Patreon — vale per tutta l'app ed è condiviso da tutte e tre le carriere.
 
@@ -89,13 +89,13 @@ Se sei qui da prima del cambio di nome, `AMS2Career` nello stesso posto è quell
 
 ## Vedi anche
 
-- [[Installing]]
-- [[Updating-And-Uninstalling]]
-- [[Settings]]
-- [[Creating-Your-Driver]]
-- [[Glossary]]
-- [[Reporting-A-Bug]]
-- [[Troubleshooting]]
+- [Installazione](IT-Installing)
+- [Aggiornare e disinstallare](IT-Updating-And-Uninstalling)
+- [Settings](IT-Settings)
+- [Creare il tuo pilota](IT-Creating-Your-Driver)
+- [Glossario](IT-Glossary)
+- [Segnalare un problema](IT-Reporting-A-Bug)
+- [Risoluzione dei problemi](IT-Troubleshooting)
 
 ---
 

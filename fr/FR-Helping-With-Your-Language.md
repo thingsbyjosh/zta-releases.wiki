@@ -6,7 +6,7 @@ L'application est livrée en anglais et en espagnol, et cette page explique comm
 
 L'anglais et l'espagnol. C'est toute la liste. Il n'y a pas d'autre langue qui attendrait derrière un réglage, et rien à déposer dans votre dossier pour en ajouter une : les deux sont intégrées à l'application.
 
-Si votre langue n'y est pas, la chose utile à faire est de le dire sur les canaux indiqués dans [[Reporting-A-Bug]], en nommant la langue. C'est le même endroit où va une ligne mal écrite, et une ligne mal écrite vaut plus qu'il n'y paraît.
+Si votre langue n'y est pas, la chose utile à faire est de le dire sur les canaux indiqués dans [Signaler un bug](FR-Reporting-A-Bug), en nommant la langue. C'est le même endroit où va une ligne mal écrite, et une ligne mal écrite vaut plus qu'il n'y paraît.
 
 L'application ne lit pas la langue de Windows. Elle s'ouvre en anglais et y reste tant que vous ne dites pas le contraire. Si votre machine est en espagnol et que l'application s'est ouverte en anglais, rien n'est cassé.
 
@@ -66,13 +66,13 @@ Un message se comporte différemment des autres. L'invitation à un événement 
 
 ## Ce wiki est rédigé en anglais
 
-Tout le wiki est écrit en anglais et cite chaque libellé en anglais, y compris dans les pages que vous liriez avec l'application réglée en espagnol. Le tableau ci-dessus donne la correspondance des onglets ; [[Glossary]] porte le reste du vocabulaire de carrière.
+Tout le wiki est écrit en anglais et cite chaque libellé en anglais, y compris dans les pages que vous liriez avec l'application réglée en espagnol. Le tableau ci-dessus donne la correspondance des onglets ; [Glossaire](FR-Glossary) porte le reste du vocabulaire de carrière.
 
 ## Une étiquette fausse dans les deux langues
 
 Le coin supérieur droit, sous votre nom, imprime **REP** et un nombre à quatre chiffres. Ce nombre est votre Rating, pas vos points de réputation. Ce n'est pas un accident de traduction : c'est l'étiquette elle-même qui est au mauvais endroit, et elle affiche **REP** en anglais comme en espagnol, parce que ces trois lettres restent telles quelles dans les deux langues.
 
-Elle sera corrigée. D'ici là, lisez ce coin comme votre Rating. Vos points de réputation sont le petit nombre affiché sous le titre **REPUTATION**, dans **Paddock** (l'onglet des baquets et de ceux qui les occupent) → **OPPORTUNITIES**, et après une course **Results** met les deux côte à côte, sous forme d'une carte **ELO** et d'une carte **REP**, pour que vous les voyiez s'écarter. [[Glossary]] les sépare comme il faut.
+Elle sera corrigée. D'ici là, lisez ce coin comme votre Rating. Vos points de réputation sont le petit nombre affiché sous le titre **REPUTATION**, dans **Paddock** (l'onglet des baquets et de ceux qui les occupent) → **OPPORTUNITIES**, et après une course **Results** met les deux côte à côte, sous forme d'une carte **ELO** et d'une carte **REP**, pour que vous les voyiez s'écarter. [Glossaire](FR-Glossary) les sépare comme il faut.
 
 ## Quand une ligne se lit mal, envoyez-la
 
@@ -100,13 +100,13 @@ Envoyez l'écran où cela se produit, la langue dans laquelle vous étiez, et un
 
 ## Voir aussi
 
-- [[Installing]]
-- [[Settings]]
-- [[Inbox]]
-- [[Glossary]]
-- [[Reporting-A-Bug]]
-- [[Known-Limitations]]
-- [[Special-Events]]
+- [Installation](FR-Installing)
+- [**Settings**](FR-Settings)
+- [**Inbox**](FR-Inbox)
+- [Glossaire](FR-Glossary)
+- [Signaler un bug](FR-Reporting-A-Bug)
+- [Limites connues](FR-Known-Limitations)
+- [Les événements spéciaux](FR-Special-Events)
 
 ---
 

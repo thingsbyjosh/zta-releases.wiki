@@ -30,7 +30,7 @@ Sonderveranstaltungen werden bei jedem Öffnen der App abgefragt, nicht nach ein
 
 AMS2 muss im randlosen Fenstermodus laufen, geprüft im Einrichtungsassistenten, und es gibt weder einen Vollbildmodus noch einen Schalter, um die Anforderung zu umgehen. Wenn Vollbild deiner Maschine mehr Bilder pro Sekunde bringt als der randlose Modus, ist dieser Unterschied der Preis dafür, den Mod überhaupt zu betreiben: Die App legt sich im Verwaltungsmodus über das Spielfenster und gibt den Fokus zurück, wenn du auf Race drückst, und beides funktioniert nicht gegen ein Fenster, das dem Spiel exklusiv gehört.
 
-Dafür bekommst du, dass die App nicht über deinem Rennen zeichnet. Ab dem Moment, in dem ein Rennen startet, ist sie minimiert, und sie kommt erst wieder nach vorn, wenn du zurück im Hauptmenü von AMS2 bist. **Settings** → **Auto-switch focus** (Einstellungen → automatischer Fensterwechsel) schaltet diese Übergabe ab, wenn du die Fenster lieber selbst bewegst. [[Required-AMS2-Settings]] hat die vollständige Begründung und den Schritt im Assistenten.
+Dafür bekommst du, dass die App nicht über deinem Rennen zeichnet. Ab dem Moment, in dem ein Rennen startet, ist sie minimiert, und sie kommt erst wieder nach vorn, wenn du zurück im Hauptmenü von AMS2 bist. **Settings** → **Auto-switch focus** (Einstellungen → automatischer Fensterwechsel) schaltet diese Übergabe ab, wenn du die Fenster lieber selbst bewegst. [Erforderliche AMS2-Einstellungen](DE-Required-AMS2-Settings) hat die vollständige Begründung und den Schritt im Assistenten.
 
 ## Was der Mod dich während der Fahrt kostet
 
@@ -41,7 +41,7 @@ Der Mod läuft in Automobilista 2, auf demselben Thread, der deine Bilder zeichn
 
 Bei einem wiederkehrenden Hänger musst du nicht raten. Wenn ein Bild deutlich länger braucht als vorgesehen, schreibt der Mod es ins Protokoll, samt Aufschlüsselung, welcher Teil seiner eigenen Arbeit die Zeit gefressen hat. **Settings** → **Support** → **View log** (Einstellungen → Support → Protokoll ansehen) öffnet den Ordner. Leg das deiner Meldung bei, und die Ursache kommt mit.
 
-Im VR gibt es noch einen Fall. Das Headset-Panel soll in den Menüs ausklappen und sich während der Fahrt zurückziehen. Ist es überzeugt, du seist noch in den Menüs, spiegelt es das Fenster das ganze Rennen über weiter, und das spürt man als gleichmäßiges Ruckeln. Der übliche Grund ist ein ausgeschaltetes Shared Memory in AMS2, weil der Mod dann ein Rennen nicht von einem Menü unterscheiden kann – [[Required-AMS2-Settings]] hat die Einstellung.
+Im VR gibt es noch einen Fall. Das Headset-Panel soll in den Menüs ausklappen und sich während der Fahrt zurückziehen. Ist es überzeugt, du seist noch in den Menüs, spiegelt es das Fenster das ganze Rennen über weiter, und das spürt man als gleichmäßiges Ruckeln. Der übliche Grund ist ein ausgeschaltetes Shared Memory in AMS2, weil der Mod dann ein Rennen nicht von einem Menü unterscheiden kann – [Erforderliche AMS2-Einstellungen](DE-Required-AMS2-Settings) hat die Einstellung.
 
 ## Motion-Rigs brauchen das Startfenster von Steam
 
@@ -101,7 +101,7 @@ Klassen, in denen der Mod nie fährt, werden nie angefasst. Bei einer Klasse, in
 
 Schlägt das Beiseitelegen deiner Datei fehl – die Datei ist von etwas gesperrt, ein Rechteproblem, eine volle Festplatte –, schreibt der Mod für diese Klasse gar nichts, statt deine Datei zu riskieren. Du fährst diesen Lauf dann gegen die Fahrer des Spiels statt gegen unsere.
 
-Eine Art von Läufen fährt aus einem anderen Grund mit generischen Fahrern. Strecken mit wenig Abtrieb wie Monza und Le Mans sowie die Ovale setzen die Autos in ein anderes Karosserie-Kit, und AMS2 sucht das Startfeld dann unter einem anderen Klassennamen. Jede uns bekannte Variante ist abgedeckt; ist eine es nicht, sagt der Mod das auf der Strecke und nennt die Klasse im Protokoll, damit sie ergänzt werden kann. [[Rivals-And-Grids]] hat diese Prüfung vollständig.
+Eine Art von Läufen fährt aus einem anderen Grund mit generischen Fahrern. Strecken mit wenig Abtrieb wie Monza und Le Mans sowie die Ovale setzen die Autos in ein anderes Karosserie-Kit, und AMS2 sucht das Startfeld dann unter einem anderen Klassennamen. Jede uns bekannte Variante ist abgedeckt; ist eine es nicht, sagt der Mod das auf der Strecke und nennt die Klasse im Protokoll, damit sie ergänzt werden kann. [Gegner und Startfelder](DE-Rivals-And-Grids) hat diese Prüfung vollständig.
 
 ## Nur Einzelspieler
 
@@ -113,7 +113,7 @@ Nach einer Karrieresitzung online zu gehen ist ein sauberer Schnitt und kein Mod
 
 Oben rechts in der App, unter deinem Namen, steht **REP** und eine vierstellige Zahl. Diese Zahl ist dein **Rating**, nicht dein Ruf. Die Beschriftung sitzt an der falschen Stelle. Sie wird korrigiert.
 
-Bis dahin lies diese Ecke als dein Rating. Deine Ruf-Punkte sind die zwei- oder dreistellige Zahl in **Market**, unter **REPUTATION**. Es sind zwei verschiedene Zahlen, die sich aus verschiedenen Gründen bewegen, und [[Glossary]] trennt sie sauber.
+Bis dahin lies diese Ecke als dein Rating. Deine Ruf-Punkte sind die zwei- oder dreistellige Zahl in **Market**, unter **REPUTATION**. Es sind zwei verschiedene Zahlen, die sich aus verschiedenen Gründen bewegen, und [Glossar](DE-Glossary) trennt sie sauber.
 
 ## Wenn etwas nicht stimmt
 
@@ -137,17 +137,17 @@ Bis dahin lies diese Ecke als dein Rating. Deine Ruf-Punkte sind die zwei- oder 
 
 ## Siehe auch
 
-- [[Linking-With-AMS2]]
-- [[Required-AMS2-Settings]]
-- [[Requirements-And-Compatibility]]
-- [[Playing-In-VR]]
-- [[VR-Troubleshooting]]
-- [[Rivals-And-Grids]]
-- [[The-Clock-And-The-Calendar]]
-- [[Special-Events]]
-- [[Glossary]]
-- [[Troubleshooting]]
-- [[Reporting-A-Bug]]
+- [Die Verbindung mit AMS2](DE-Linking-With-AMS2)
+- [Erforderliche AMS2-Einstellungen](DE-Required-AMS2-Settings)
+- [Voraussetzungen und Kompatibilität](DE-Requirements-And-Compatibility)
+- [Im VR spielen](DE-Playing-In-VR)
+- [Fehlersuche im VR](DE-VR-Troubleshooting)
+- [Gegner und Startfelder](DE-Rivals-And-Grids)
+- [Die Uhr und der Kalender](DE-The-Clock-And-The-Calendar)
+- [Special Events](DE-Special-Events)
+- [Glossar](DE-Glossary)
+- [Fehlersuche](DE-Troubleshooting)
+- [Einen Fehler melden](DE-Reporting-A-Bug)
 
 ---
 

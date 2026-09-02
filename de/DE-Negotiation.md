@@ -21,7 +21,7 @@ Kommst du zu einem Cockpit, bei dem es nichts zu besprechen gibt, besteht der Bi
 
 Rechts stehen zwei Zahlen: **Your rating** und **Relationship**. Beide laufen auf einer Skala von 0 bis 100, und beide sind die Sicht dieses Teams auf dich – für wie gut sie dich halten und wie gut ihr bisher miteinander ausgekommen seid. **Relationship** wird über 60 grün und bleibt darunter bernsteinfarben. Diese Kopfzeile ist die einzige Stelle in der App, die eine Beziehung in eine Zahl fasst.
 
-**Your rating** ist hier nicht die vierstellige Zahl in der Ecke der App. Solange du beide nebeneinander siehst: In der Ecke steht das Kürzel **REP** und dahinter vier Ziffern, und **diese Zahl ist dein Rating, nicht deine Reputationspunkte**. Das Kürzel steht an der falschen Stelle und wird korrigiert. Deine Reputationspunkte sind die kleinere Zahl in **Market** unter **REPUTATION**. [[Glossary]] trennt beides sauber.
+**Your rating** ist hier nicht die vierstellige Zahl in der Ecke der App. Solange du beide nebeneinander siehst: In der Ecke steht das Kürzel **REP** und dahinter vier Ziffern, und **diese Zahl ist dein Rating, nicht deine Reputationspunkte**. Das Kürzel steht an der falschen Stelle und wird korrigiert. Deine Reputationspunkte sind die kleinere Zahl in **Market** unter **REPUTATION**. [Glossar](DE-Glossary) trennt beides sauber.
 
 ## Zwei Spalten
 
@@ -62,7 +62,7 @@ Wie viele Zeilen du gleichzeitig anhaken darfst, legt das Cockpit fest, nicht du
 
 Drei Knöpfe – **More coverage**, **Neutral 50/50**, **More salary** – mit den laufenden Kosten als Prozentwert in der Kopfzeile des Feldes und der Aufteilung darunter als **Coverage** und **Salary**.
 
-Neutral kostet nichts. **More salary** verbraucht Budget, **More coverage** gibt welches zurück. Weder das eine noch das andere ändert den **Bonus** oder das **Per race**, das du unterschreibst: Bei der Kostenübernahme geht es darum, wie viel vom laufenden Betrieb das Team trägt. [[Contracts]] erklärt, was davon am Ende im Vertrag landet.
+Neutral kostet nichts. **More salary** verbraucht Budget, **More coverage** gibt welches zurück. Weder das eine noch das andere ändert den **Bonus** oder das **Per race**, das du unterschreibst: Bei der Kostenübernahme geht es darum, wie viel vom laufenden Betrieb das Team trägt. [Verträge](DE-Contracts) erklärt, was davon am Ende im Vertrag landet.
 
 ### Offer a sponsor
 
@@ -70,7 +70,7 @@ Neutral kostet nichts. **More salary** verbraucht Budget, **More coverage** gibt
 
 Wählst du einen Chip, erscheint oben ein Prozentwert, grün oder rot. Eine schwache Karte kommt rot heraus und bringt eine Warnzeile mit: **Weak sponsor: offends the team**. Klickst du den bereits gewählten Chip erneut an, springt er zurück auf **None**.
 
-Nimm das *hand* wörtlich. Unterschreibst du mit einer Karte auf dem Tisch, verlässt diese Karte **Sponsors** für immer, und es fließt nichts zurück. Gehst du weg oder schläft die Verhandlung ein, behältst du sie. [[Sponsor-Cards]] behandelt die Karten selbst.
+Nimm das *hand* wörtlich. Unterschreibst du mit einer Karte auf dem Tisch, verlässt diese Karte **Sponsors** für immer, und es fließt nichts zurück. Gehst du weg oder schläft die Verhandlung ein, behältst du sie. [Sponsorenkarten](DE-Sponsor-Cards) behandelt die Karten selbst.
 
 ## Die rechte Spalte
 
@@ -80,7 +80,7 @@ Zwei Chips, immer dann sichtbar, wenn ein Vorschlag bei dir zum Absenden liegt.
 
 Der erste lautet **Likely**, **Risky** oder **Very risky**: dein Vorschlag gemessen an dem, was dein Manager diesem Team an Zugeständnissen zutraut. Das ist ein Korridor, nie eine Zahl, und er wird im Lauf des Gesprächs genauer.
 
-Der zweite ist die Geduld des Teams: **Receptive**, **Tense** oder **At the limit**. Das ist etwas anderes als das Budget. Ein **Likely**-Vorschlag an ein Team **At the limit** kann die Gespräche trotzdem beenden, denn Geduld verbraucht sich an Runden und an Schweigen, nicht am Geld. [[Negotiating]] geht darauf ein, was jeweils daran zehrt.
+Der zweite ist die Geduld des Teams: **Receptive**, **Tense** oder **At the limit**. Das ist etwas anderes als das Budget. Ein **Likely**-Vorschlag an ein Team **At the limit** kann die Gespräche trotzdem beenden, denn Geduld verbraucht sich an Runden und an Schweigen, nicht am Geld. [Verhandeln](DE-Negotiating) geht darauf ein, was jeweils daran zehrt.
 
 ### Was die Spalte zeigt, Zustand für Zustand
 
@@ -112,7 +112,7 @@ Rot, mit einem Grund an der Stelle, an der sonst der Haken stünde:
 - **You already have a contract with this series for that season** – ein Vertrag pro Serie und Saison, mehr geht nicht.
 - **Your exclusive contract blocks signing for that season** – das Cockpit, das du bereits hast, verbietet ein zweites.
 - **You can't cover this seat's buy-in** – dieses Cockpit verlangt bei Unterschrift Geld, und dein Kontostand reicht nicht.
-- **You need this championship's superlicense first** – siehe [[Superlicenses]].
+- **You need this championship's superlicense first** – siehe [Superlizenzen](DE-Superlicenses).
 - **The signing window is closed** – unterschrieben wird nur innerhalb des Transferfensters.
 - **This offer is no longer available** – es ist abgelaufen, oder das Cockpit wurde besetzt, während du gelesen hast.
 - **Negotiation closed** – dieser Thread läuft nicht mehr.
@@ -133,15 +133,15 @@ Rot, mit einem Grund an der Stelle, an der sonst der Haken stünde:
 
 ## Siehe auch
 
-- [[Negotiating]]
-- [[Offers]]
-- [[Market]]
-- [[Inbox]]
-- [[Contracts]]
-- [[Tryouts]]
-- [[Sponsor-Cards]]
-- [[The-Driver-Market]]
-- [[Glossary]]
+- [Verhandeln](DE-Negotiating)
+- [Angebote](DE-Offers)
+- [Der Market-Bildschirm](DE-Market)
+- [Inbox](DE-Inbox)
+- [Verträge](DE-Contracts)
+- [Tryouts](DE-Tryouts)
+- [Sponsorenkarten](DE-Sponsor-Cards)
+- [Der Fahrermarkt](DE-The-Driver-Market)
+- [Glossar](DE-Glossary)
 
 ---
 

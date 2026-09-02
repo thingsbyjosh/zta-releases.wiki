@@ -80,7 +80,7 @@ Il sintomo è inconfondibile: fai clic dentro ad Automobilista 2 e qualche secon
 
 È il gioco che non sta girando in modalità senza bordi. È un requisito del gioco su monitor più che della VR — l'app copre la finestra del gioco in modalità gestione e restituisce il focus quando parte una gara, e nessuna delle due cose funziona su una finestra che il gioco possiede in esclusiva. Chi gioca in VR ci sbatte comunque più spesso, per il motivo della sezione precedente: il controllo della procedura guidata ha sempre guardato solo il lato della finestra desktop, e un avvio in VR quell'impostazione non la legge.
 
-Anche il controllo, poi, viene fatto una volta sola, nella procedura guidata, e mai più. Torni a schermo intero qualche mese dopo e non te lo dice nessuno: te ne accorgi dal puntatore. [[Required-AMS2-Settings]] racconta il lato della procedura guidata, compresi **Fix it for me** e **Re-check**.
+Anche il controllo, poi, viene fatto una volta sola, nella procedura guidata, e mai più. Torni a schermo intero qualche mese dopo e non te lo dice nessuno: te ne accorgi dal puntatore. [Impostazioni obbligatorie di AMS2](IT-Required-AMS2-Settings) racconta il lato della procedura guidata, compresi **Fix it for me** e **Re-check**.
 
 ## Shared Memory, letta da dentro al visore
 
@@ -124,15 +124,15 @@ Il pannello è una copia della finestra dell'app, quindi si porta dietro la barr
 
 ## Vedi anche
 
-- [[Playing-In-VR]]
-- [[Navigating-Without-A-Mouse]]
-- [[Required-AMS2-Settings]]
-- [[Linking-With-AMS2]]
-- [[Settings]]
-- [[Pre-Race]]
-- [[Known-Limitations]]
-- [[Troubleshooting]]
-- [[Reporting-A-Bug]]
+- [Giocare in VR](IT-Playing-In-VR)
+- [Navigare senza mouse](IT-Navigating-Without-A-Mouse)
+- [Impostazioni obbligatorie di AMS2](IT-Required-AMS2-Settings)
+- [Agganciarsi ad AMS2](IT-Linking-With-AMS2)
+- [Settings](IT-Settings)
+- [La schermata di pre-gara](IT-Pre-Race)
+- [Limiti noti](IT-Known-Limitations)
+- [Risoluzione dei problemi](IT-Troubleshooting)
+- [Segnalare un problema](IT-Reporting-A-Bug)
 
 ---
 

@@ -126,17 +126,17 @@
 
 ## Смотри также
 
-- [[Times]]
-- [[Championships]]
-- [[Money]]
-- [[Sponsor-Cards]]
-- [[Card-Shop]]
-- [[Difficulty-And-Adaptive-AI]]
-- [[Glossary]]
-- [[Your-First-Race-Start-To-Finish]]
-- [[Tryouts]]
-- [[Troubleshooting]]
-- [[Known-Limitations]]
+- [Времена гонок](RU-Times)
+- [Чемпионаты](RU-Championships)
+- [Деньги](RU-Money)
+- [Спонсорские карточки](RU-Sponsor-Cards)
+- [Спонсорский магазин](RU-Card-Shop)
+- [Сложность и адаптивный ИИ](RU-Difficulty-And-Adaptive-AI)
+- [Словарь терминов](RU-Glossary)
+- [Первая гонка от начала до конца](RU-Your-First-Race-Start-To-Finish)
+- [Отборочные заезды](RU-Tryouts)
+- [Решение проблем](RU-Troubleshooting)
+- [Известные ограничения](RU-Known-Limitations)
 
 ---
 

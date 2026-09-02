@@ -6,7 +6,7 @@ A virada do ano: tudo o que o mod acerta no instante em que o seu relógio cruza
 
 Nada no app dá início a uma virada, e nada adia uma. A data da sua carreira cruzar 31 de dezembro dispara tudo na hora. Um salto de vários anos roda uma virada por ano atravessado.
 
-Você é avisado antes. O diálogo **Jump forward in time** imprime **That crosses into a new season.** embaixo da linha de destino, e só o segundo clique move o relógio. Correr uma etapa que está no ano seguinte também cruza o ano, porque terminar uma etapa leva a sua data para o dia dela. Veja [[The-Clock-And-The-Calendar]].
+Você é avisado antes. O diálogo **Jump forward in time** imprime **That crosses into a new season.** embaixo da linha de destino, e só o segundo clique move o relógio. Correr uma etapa que está no ano seguinte também cruza o ano, porque terminar uma etapa leva a sua data para o dia dela. Veja [O relógio e o calendário](PT-The-Clock-And-The-Calendar).
 
 Tudo o que vem abaixo já aconteceu quando você fica sabendo. Isso inclui a tela **Season end**, que é uma revisão, não um momento de decidir.
 
@@ -14,7 +14,7 @@ Tudo o que vem abaixo já aconteceu quando você fica sabendo. Isso inclui a tel
 
 **Seus campeonatos fecham e pagam.** Toda temporada em que você estava inscrito é encerrada e arquivada com a sua posição final, e o pagamento cai em créditos, XP e pontos de reputação. Um pagamento grande de XP pode te empurrar um nível de carreira para cima, às vezes mais de um. Vencer conta como título. O painel **SEASON COMPLETE** — **Final position** P n / grid, com os três números embaixo — só aparece quando você mesmo corre a última etapa; uma temporada que a virada do ano fecha para você paga exatamente o mesmo, sem o painel. De um jeito ou de outro, um card **SEASON RESULT** aparece no canto inferior esquerdo do **Race** com o seu **Your finish**, e um e-mail **Season closed** chega com as suas vitórias, os seus pódios e o que o ano fez com o seu saldo.
 
-Uma palavra sobre esse pagamento, porque o app facilita a confusão. O painel **SEASON COMPLETE** paga **+n REP**, e isso são *pontos de reputação*: o número pequeno do **Market**, embaixo de **REPUTATION**. O número de quatro dígitos no canto superior direito do app, também rotulado **REP**, não é esse número — é o seu Rating. O rótulo está no lugar errado e será corrigido. Até lá, leia o canto como o seu Rating e leia o **Market** para a sua reputação. [[Glossary]] tem a separação completa.
+Uma palavra sobre esse pagamento, porque o app facilita a confusão. O painel **SEASON COMPLETE** paga **+n REP**, e isso são *pontos de reputação*: o número pequeno do **Market**, embaixo de **REPUTATION**. O número de quatro dígitos no canto superior direito do app, também rotulado **REP**, não é esse número — é o seu Rating. O rótulo está no lugar errado e será corrigido. Até lá, leia o canto como o seu Rating e leia o **Market** para a sua reputação. [Glossário](PT-Glossary) tem a separação completa.
 
 **Seus contratos gastam uma temporada.** Cada acordo que você tem queima uma das temporadas dele. Um acordo com temporada ainda por correr passa para o ano novo e te reinscreve naquela série, com a inscrição coberta. Um acordo chegando ao fim do prazo é julgado pela temporada que você acabou de fazer: cumpra o **AGREED OBJECTIVE** e chega uma renovação; fique bem abaixo e não chega nenhuma — a sua vaga é liberada, volta ao mercado e um **They're not renewing** cai no **Inbox**. Uma vaga garantida ou uma cláusula antissubstituição que você tenha negociado passa por cima desse julgamento; a equipe fica obrigada a te manter e a renovação chega assim mesmo, nas condições atuais. Termine a última temporada de um contrato no pódio e equipes rivais da sua própria série disputam contra a renovação, cada uma chegando como **{team} wants to sign you**. Assinar com qualquer uma delas desliga os botões de todas as outras.
 
@@ -117,16 +117,16 @@ Quando isso acontece, aparece uma faixa: **The grids on track are out of date** 
 
 ## Veja também
 
-- [[Contracts]]
-- [[The-Clock-And-The-Calendar]]
-- [[Paddock]]
-- [[The-Driver-Market]]
-- [[Offers]]
-- [[Inbox]]
-- [[Championships]]
-- [[Money]]
-- [[The-Living-World]]
-- [[Glossary]]
+- [Contratos](PT-Contracts)
+- [O relógio e o calendário](PT-The-Clock-And-The-Calendar)
+- [Paddock](PT-Paddock)
+- [O mercado de pilotos](PT-The-Driver-Market)
+- [As ofertas](PT-Offers)
+- [Inbox](PT-Inbox)
+- [Championships](PT-Championships)
+- [Dinheiro](PT-Money)
+- [O mundo vivo](PT-The-Living-World)
+- [Glossário](PT-Glossary)
 
 ---
 

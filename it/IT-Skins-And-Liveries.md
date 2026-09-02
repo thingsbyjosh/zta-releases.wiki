@@ -37,7 +37,7 @@ Quella pastiglia è l'unica eccezione alla tabella qui sopra. Porta un lucchetto
 
 I crediti escono alla chiusura della gara, non quando premi il pulsante, e l'auto e la verniciatura su cui sei passato diventano quelle a cui sei legato per il resto della stagione. Il colpo all'immagine sono punti reputazione: il numero piccolo in **Market**, sotto **REPUTATION**. Non viene mai dettagliato a schermo; semplicemente, dopo, lì leggi un numero più basso.
 
-Non è il numero a quattro cifre nell'angolo in alto a destra dell'app. Quel numero sta dietro l'etichetta **REP**, ma è il tuo Rating. L'etichetta è al posto sbagliato e verrà corretta. [[Glossary]] mette i due numeri uno accanto all'altro.
+Non è il numero a quattro cifre nell'angolo in alto a destra dell'app. Quel numero sta dietro l'etichetta **REP**, ma è il tuo Rating. L'etichetta è al posto sbagliato e verrà corretta. [Glossario](IT-Glossary) mette i due numeri uno accanto all'altro.
 
 Fra una stagione e l'altra tutto questo è gratis. Il tuo ultimo abbinamento resta preselezionato per comodità, e spostarsi non costa nulla finché non hai finito una gara con quello nella stagione nuova. Sotto contratto non c'è proprio niente da cambiare: decide il team.
 
@@ -45,7 +45,7 @@ Fra una stagione e l'altra tutto questo è gratis. Il tuo ultimo abbinamento res
 
 Una verniciatura non è solo l'aspetto di un'auto. Ogni slot di verniciatura appartiene a una squadra, e quel nome di squadra è quello che leggi su un sedile in **Paddock** e su un'offerta in **Market**. L'auto raffigurata su quell'offerta è l'auto a cui quella verniciatura appartiene, quindi è l'auto che guiderai davvero se firmi.
 
-Firma per una squadra vera e prendi una delle sue auto nei suoi colori, il che vuol dire che il pilota che ci stava dentro smette di correrla. Nei campionati che arrivano con uno schieramento fisso, ogni rivale tiene la propria verniciatura e il proprio numero per tutto l'anno, quindi l'auto accanto a te non cambia colore da un round all'altro. [[Rivals-And-Grids]] spiega cosa comporta per il gruppo.
+Firma per una squadra vera e prendi una delle sue auto nei suoi colori, il che vuol dire che il pilota che ci stava dentro smette di correrla. Nei campionati che arrivano con uno schieramento fisso, ogni rivale tiene la propria verniciatura e il proprio numero per tutto l'anno, quindi l'auto accanto a te non cambia colore da un round all'altro. [Rivali e griglie](IT-Rivals-And-Grids) spiega cosa comporta per il gruppo.
 
 ## Cosa cambia installare un pacchetto, e cosa no
 
@@ -93,7 +93,7 @@ La cosa da leggere è il conteggio, non il distintivo. **19/28** ti sta dicendo 
 
 Automobilista 2 attacca ogni rivale a un'auto tramite il nome della sua verniciatura. Rinomina la verniciatura a cui la griglia puntava e il gioco butta via in silenzio l'intera iscrizione di quell'auto e ci mette dentro un pilota suo. La gara si corre; è l'IA che sembra sbagliata.
 
-Il mod controlla la cosa a ogni gara e scrive quello che ha trovato — compreso se la causa sia davvero un pacchetto — nel registro di supporto, che **Settings** ti apre. Il racconto completo, e il rimedio, stanno in [[Rivals-And-Grids]].
+Il mod controlla la cosa a ogni gara e scrive quello che ha trovato — compreso se la causa sia davvero un pacchetto — nel registro di supporto, che **Settings** ti apre. Il racconto completo, e il rimedio, stanno in [Rivali e griglie](IT-Rivals-And-Grids).
 
 ## Se qualcosa non torna
 
@@ -107,19 +107,19 @@ Il mod controlla la cosa a ogni gara e scrive quello che ha trovato — compreso
 - **«La verniciatura che ho aggiunto non è nel selettore»** — non sarà una miniatura in più. Sta sullo slot che ha sostituito, nella posizione di quello slot.
 - **«Il pannello di installazione dice che il file non è un pacchetto di skin per AMS2»** — dentro l'archivio non c'è un albero `Overrides`. Certi download sono un file di istruzioni o un manuale, e certi altri avvolgono un secondo archivio: spacchettalo tu e trascina quello interno.
 - **«Il pannello LIVERY non c'è»** — o l'auto ha una verniciatura sola, o il team la fornisce senza fissarne una.
-- **«Dopo aver installato un pacchetto i miei rivali sono usciti con nomi generici»** — il pacchetto ha rinominato slot su cui la griglia contava. Vedi [[Rivals-And-Grids]].
-- **«Couldn't install: game install path not configured»** — l'app non sa dove vive il gioco. Vedi [[Linking-With-AMS2]].
+- **«Dopo aver installato un pacchetto i miei rivali sono usciti con nomi generici»** — il pacchetto ha rinominato slot su cui la griglia contava. Vedi [Rivali e griglie](IT-Rivals-And-Grids).
+- **«Couldn't install: game install path not configured»** — l'app non sa dove vive il gioco. Vedi [Agganciarsi ad AMS2](IT-Linking-With-AMS2).
 
 ## Vedi anche
 
-- [[Skins]]
-- [[Pre-Race]]
-- [[Garage]]
-- [[Rivals-And-Grids]]
-- [[Contracts]]
-- [[Memories]]
-- [[Glossary]]
-- [[Linking-With-AMS2]]
+- [Skins](IT-Skins)
+- [La schermata di pre-gara](IT-Pre-Race)
+- [Garage](IT-Garage)
+- [Rivali e griglie](IT-Rivals-And-Grids)
+- [Contratti](IT-Contracts)
+- [Memories](IT-Memories)
+- [Glossario](IT-Glossary)
+- [Agganciarsi ad AMS2](IT-Linking-With-AMS2)
 
 ---
 

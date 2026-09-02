@@ -30,7 +30,7 @@ Los eventos especiales se consultan cada vez que se abre la app, no con un tempo
 
 AMS2 tiene que correr en modo de ventana sin bordes, cosa que comprueba el asistente de primer arranque, y no hay modo de pantalla completa ni interruptor para saltarse el requisito. Si la pantalla completa le da a tu máquina más frames que la ventana sin bordes, esa diferencia es el precio de poder usar el mod: la app tapa la ventana del juego en modo de gestión y le devuelve el foco cuando pulsas Carrera, y ninguna de las dos cosas funciona contra una ventana que el juego posee en exclusiva.
 
-Lo que sacas a cambio es que la app no dibuja encima de tu carrera. Desde el momento en que una carrera se lanza está minimizada, y solo vuelve al frente cuando estás de vuelta en el menú principal de AMS2. **Ajustes** → **Cambio de foco automático** apaga ese relevo si prefieres mover tú las ventanas. [[Required-AMS2-Settings]] tiene el razonamiento completo y el paso del asistente.
+Lo que sacas a cambio es que la app no dibuja encima de tu carrera. Desde el momento en que una carrera se lanza está minimizada, y solo vuelve al frente cuando estás de vuelta en el menú principal de AMS2. **Ajustes** → **Cambio de foco automático** apaga ese relevo si prefieres mover tú las ventanas. [Ajustes necesarios en AMS2](ES-Required-AMS2-Settings) tiene el razonamiento completo y el paso del asistente.
 
 ## Lo que te cuesta el mod mientras conduces
 
@@ -41,7 +41,7 @@ El mod corre dentro de Automobilista 2, en el mismo hilo que dibuja tus frames, 
 
 Un tirón que se repite no es algo que tengas que adivinar. Cuando un frame tarda mucho más de lo que debería, el mod lo anota en el registro junto con un desglose de qué parte de su propio trabajo se comió el tiempo. **Ajustes** → **Soporte** → **Ver registro** abre la carpeta. Mete eso en tu reporte y la causa viene con él.
 
-En VR hay un caso más. El panel del casco tiene que desplegarse en los menús y retirarse mientras conduces. Si está convencido de que sigues en los menús, se pasa toda la carrera reflejando la ventana, y eso se nota como un tirón constante. La razón habitual es tener Shared Memory desactivada en AMS2, lo que deja al mod sin poder distinguir una carrera de un menú: [[Required-AMS2-Settings]] tiene el ajuste.
+En VR hay un caso más. El panel del casco tiene que desplegarse en los menús y retirarse mientras conduces. Si está convencido de que sigues en los menús, se pasa toda la carrera reflejando la ventana, y eso se nota como un tirón constante. La razón habitual es tener Shared Memory desactivada en AMS2, lo que deja al mod sin poder distinguir una carrera de un menú: [Ajustes necesarios en AMS2](ES-Required-AMS2-Settings) tiene el ajuste.
 
 ## Las plataformas de movimiento necesitan el selector de arranque de Steam
 
@@ -101,7 +101,7 @@ Las clases que el mod nunca corre no se tocan nunca. En una clase que sí corre,
 
 Si apartar tu archivo falla —el archivo bloqueado por algo, un problema de permisos, un disco lleno—, el mod no escribe nada para esa clase antes que arriesgar tu archivo. Esa ronda la corres contra los pilotos del propio juego en lugar de contra los nuestros.
 
-Hay un tipo de ronda que corre con pilotos genéricos por otro motivo. Los circuitos de baja carga aerodinámica, como Monza y Le Mans, y los óvalos, ponen los coches en otro kit de carrocería, y AMS2 busca entonces la parrilla bajo otro nombre de clase. Todas las variantes que conocemos están cubiertas; si alguna no lo está, el mod lo dice en pista y nombra la clase en el registro para que se pueda añadir. [[Rivals-And-Grids]] tiene esa comprobación al completo.
+Hay un tipo de ronda que corre con pilotos genéricos por otro motivo. Los circuitos de baja carga aerodinámica, como Monza y Le Mans, y los óvalos, ponen los coches en otro kit de carrocería, y AMS2 busca entonces la parrilla bajo otro nombre de clase. Todas las variantes que conocemos están cubiertas; si alguna no lo está, el mod lo dice en pista y nombra la clase en el registro para que se pueda añadir. [Rivales y parrillas](ES-Rivals-And-Grids) tiene esa comprobación al completo.
 
 ## Solo un jugador
 
@@ -113,7 +113,7 @@ Irse a jugar en línea después de una sesión de carrera profesional es un cort
 
 La esquina superior derecha de la app, debajo de tu nombre, muestra **REP** seguido de un número de cuatro cifras. Ese número es tu **Rating**, no tus puntos de reputación. La etiqueta está en el sitio equivocado. Se corregirá.
 
-Hasta entonces, lee esa esquina como tu Rating. Tus puntos de reputación son el número de dos o tres cifras que hay en **Mercado**, bajo **REPUTACIÓN**. Son dos números distintos que se mueven por razones distintas, y [[Glossary]] los separa como es debido.
+Hasta entonces, lee esa esquina como tu Rating. Tus puntos de reputación son el número de dos o tres cifras que hay en **Mercado**, bajo **REPUTACIÓN**. Son dos números distintos que se mueven por razones distintas, y [Glosario](ES-Glossary) los separa como es debido.
 
 ## Si algo parece mal
 
@@ -137,17 +137,17 @@ Hasta entonces, lee esa esquina como tu Rating. Tus puntos de reputación son el
 
 ## Ver también
 
-- [[Linking-With-AMS2]]
-- [[Required-AMS2-Settings]]
-- [[Requirements-And-Compatibility]]
-- [[Playing-In-VR]]
-- [[VR-Troubleshooting]]
-- [[Rivals-And-Grids]]
-- [[The-Clock-And-The-Calendar]]
-- [[Special-Events]]
-- [[Glossary]]
-- [[Troubleshooting]]
-- [[Reporting-A-Bug]]
+- [Enlazar con AMS2](ES-Linking-With-AMS2)
+- [Ajustes necesarios en AMS2](ES-Required-AMS2-Settings)
+- [Requisitos y compatibilidad](ES-Requirements-And-Compatibility)
+- [Jugar en VR](ES-Playing-In-VR)
+- [Problemas en VR](ES-VR-Troubleshooting)
+- [Rivales y parrillas](ES-Rivals-And-Grids)
+- [El reloj y el calendario](ES-The-Clock-And-The-Calendar)
+- [Eventos especiales](ES-Special-Events)
+- [Glosario](ES-Glossary)
+- [Resolución de problemas](ES-Troubleshooting)
+- [Reportar un fallo](ES-Reporting-A-Bug)
 
 ---
 

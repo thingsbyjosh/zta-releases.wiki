@@ -6,7 +6,7 @@ Der Bildschirm, mit dem die App aufmacht: wer du bist, wo du stehst, was du als 
 
 Oben links. Deine Initialen, dein Name und zwei Chips, die man leicht verwechselt.
 
-Auf dem grauen Chip steht **Tier 3 · Regional**: deine Karrierestufe von 1 bis 7 und ihr Name. Sie entscheidet, welche Serien du fahren darfst. Der farbige Chip mit dem Stern ist deine Reputationsstufe — **Unknown**, **Prospect**, **Known**, **Established**, **Star** oder **Legend**. Zwei verschiedene Leitern, nebeneinander. [[Glossary]] nimmt sie auseinander.
+Auf dem grauen Chip steht **Tier 3 · Regional**: deine Karrierestufe von 1 bis 7 und ihr Name. Sie entscheidet, welche Serien du fahren darfst. Der farbige Chip mit dem Stern ist deine Reputationsstufe — **Unknown**, **Prospect**, **Known**, **Established**, **Star** oder **Legend**. Zwei verschiedene Leitern, nebeneinander. [Glossar](DE-Glossary) nimmt sie auseinander.
 
 Darunter drei Zähler: **WINS**, **PODIUMS**, **RACES**, aufsummiert über jede Kategorie, die du je gefahren bist. Dann der Streifen **FANBASE**: sechs Segmente, eines pro Reputationsstufe, gefüllt bis zu der, auf der du stehst, daneben deine Zahl an Followern. Follower folgen deiner Reputation und sonst nichts.
 
@@ -43,7 +43,7 @@ Vier kleine Kacheln unter dem Panel **Rating**. Was der Rede wert ist, färbt si
 
 Das Panel **Session** sagt dir, dass die App mit dem Spiel spricht. Sein Chip zeigt **Connected**, darunter steht: *AMS2 is running and attached. Switch to the game window to drive.*
 
-Es steht dort, weil du auf keinem anderen Weg in den Hub kommst. Die App startet auf ihrem eigenen Bildschirm, mit den Profilplätzen und der Schaltfläche **Play**, und wechselt erst zu den Reitern, wenn AMS2 läuft und verbunden ist. Schließ das Spiel, und die App geht sofort zu diesem Bildschirm zurück, mit **AMS2 has closed. Press Reconnect to launch it again.** Es gibt also keine **Play**-Schaltfläche im Hub und nichts, was man hier drücken könnte, um das Spiel zu starten. [[Linking-With-AMS2]] behandelt den Start selbst.
+Es steht dort, weil du auf keinem anderen Weg in den Hub kommst. Die App startet auf ihrem eigenen Bildschirm, mit den Profilplätzen und der Schaltfläche **Play**, und wechselt erst zu den Reitern, wenn AMS2 läuft und verbunden ist. Schließ das Spiel, und die App geht sofort zu diesem Bildschirm zurück, mit **AMS2 has closed. Press Reconnect to launch it again.** Es gibt also keine **Play**-Schaltfläche im Hub und nichts, was man hier drücken könnte, um das Spiel zu starten. [Die Verbindung mit AMS2](DE-Linking-With-AMS2) behandelt den Start selbst.
 
 Das Einzige, was dieses Panel sonst noch sagt, ist eine bernsteinfarbene Zeile: **Safe mode: this AMS2 build is not supported; game actions are disabled.** Die App hat das Spiel gefunden, aber keinen Build, den sie kennt. Du kannst deine Karriere lesen, aber kein Rennen starten, solange der Mod diesen Build nicht unterstützt.
 
@@ -74,11 +74,11 @@ In ein Event kommst du nur hinein, solange sein Fenster offen ist. Eines, das no
 Zwei Dinge halten eine Karte auf, in die du sonst hineinkämest:
 
 - **Supporter-Inhalt.** Ein schraffierter Schleier über der Karte mit **SUPPORTER CONTENT**, dann **Available for Supporter** oder **Available for Supporter Plus**, dann **Join the Patreon to unlock it**. Ein Klick auf den Schleier öffnet Patreon in deinem Browser. Ins Event bringt er dich nie.
-- **Fehlender Inhalt.** Auf der Karte steht **NEEDS** mit dem Namen des Pakets, das dir fehlt, oder **MISSING CONTENT**, wenn sie es nicht benennen kann. Ein Event *ist* seine Strecke und seine Autos, es gibt also nichts zu ersetzen; die Karte sagt es dir gleich, statt dich in ein Rennen zu werfen, das sich nicht bauen lässt. Siehe [[DLC-And-Missing-Content]].
+- **Fehlender Inhalt.** Auf der Karte steht **NEEDS** mit dem Namen des Pakets, das dir fehlt, oder **MISSING CONTENT**, wenn sie es nicht benennen kann. Ein Event *ist* seine Strecke und seine Autos, es gibt also nichts zu ersetzen; die Karte sagt es dir gleich, statt dich in ein Rennen zu werfen, das sich nicht bauen lässt. Siehe [DLC und fehlende Inhalte](DE-DLC-And-Missing-Content).
 
 Ist nichts geladen, fällt das Panel auf die Zeile *Invitationals, showdowns and legend duels — coming soon.* zurück. Der Chip **COMING SOON** in der Ecke ersetzt **View all** nur dann, wenn es überhaupt nichts aufzulisten gibt, auch keine abgeschlossenen Events dieser Saison.
 
-Verknüpfst du dein Patreon-Konto bei geöffneter App, fällt der Schleier auf der Stelle, ohne Neustart. Läuft diese Sitzung ab, geht er wieder hoch und deine Stufe liest sich wieder als **Free**. [[Special-Events]] behandelt den Rest.
+Verknüpfst du dein Patreon-Konto bei geöffneter App, fällt der Schleier auf der Stelle, ohne Neustart. Läuft diese Sitzung ab, geht er wieder hoch und deine Stufe liest sich wieder als **Free**. [Special Events](DE-Special-Events) behandelt den Rest.
 
 ## Die Uhr von hier aus bewegen
 
@@ -90,15 +90,15 @@ Sie öffnet dieselbe Bestätigung wie der Kalender. Zuerst sagt sie dir, wo du l
 
 Dann folgt entweder *Between now and then you're not enrolled in anything. Nothing lost by jumping there.* oder ein roter Block, **Races you'll miss**, der jedes Rennen nach Klasse auflistet, mit Serie, Strecke und Datum. Sie zu verpassen ist nicht umsonst: Jedes ist ein DNF in der Wertung, ein Schlag für deine Reputation und eine Vertragsstrafe.
 
-**Continue** bringt dich auf einen zweiten Bildschirm, der noch einmal fragt, und erst **Confirm jump** bewegt die Uhr. **Cancel** und **Back** lassen sie, wo sie war. Scheitert der Sprung, bekommst du *The jump didn't go through. Try again.* und nichts hat sich bewegt. [[The-Clock-And-The-Calendar]] behandelt, was ein Sprung dich kostet.
+**Continue** bringt dich auf einen zweiten Bildschirm, der noch einmal fragt, und erst **Confirm jump** bewegt die Uhr. **Cancel** und **Back** lassen sie, wo sie war. Scheitert der Sprung, bekommst du *The jump didn't go through. Try again.* und nichts hat sich bewegt. [Die Uhr und der Kalender](DE-The-Clock-And-The-Calendar) behandelt, was ein Sprung dich kostet.
 
 ## Die Leiste darüber und die Zeile darunter
 
-Am oberen Rand jedes Bildschirms: dein Guthaben in **₡**, aktualisiert in dem Moment, in dem du etwas verdienst oder ausgibst; die Schaltfläche **EN**/**ES**; Minimieren, Fenstermodus und Schließen; und dein Name mit der oben besprochenen **REP**-Zahl. Die Reiter sitzen links und verstecken sich, während ein Rennen läuft. [[Home]] listet auf, was auf jedem einzelnen liegt.
+Am oberen Rand jedes Bildschirms: dein Guthaben in **₡**, aktualisiert in dem Moment, in dem du etwas verdienst oder ausgibst; die Schaltfläche **EN**/**ES**; Minimieren, Fenstermodus und Schließen; und dein Name mit der oben besprochenen **REP**-Zahl. Die Reiter sitzen links und verstecken sich, während ein Rennen läuft. [Zero to Apex](DE-Home) listet auf, was auf jedem einzelnen liegt.
 
 Zwei Warnstreifen können unter dieser Leiste hereinfahren, und im Hub triffst du sie meistens.
 
-- **Shared Memory disabled in AMS2** — ohne sie kann der Mod keine Ergebnisse lesen und deine Rennen nicht abrechnen. Der Streifen bringt die Lösung mit: in AMS2 **Options → System → Shared Memory = "Project CARS 2"**, dann das Spiel neu starten. Siehe [[Required-AMS2-Settings]].
+- **Shared Memory disabled in AMS2** — ohne sie kann der Mod keine Ergebnisse lesen und deine Rennen nicht abrechnen. Der Streifen bringt die Lösung mit: in AMS2 **Options → System → Shared Memory = "Project CARS 2"**, dann das Spiel neu starten. Siehe [Erforderliche AMS2-Einstellungen](DE-Required-AMS2-Settings).
 - **The grids on track are out of date** — seit dem Start von AMS2 haben Fahrer die Cockpits gewechselt, und das Spiel liest die Felder nur beim Start. **Restart AMS2 now** erledigt das Ganze für dich.
 
 **Dismiss** blendet beide Streifen aus, bis du die App das nächste Mal öffnest.
@@ -113,7 +113,7 @@ Die Blase mit dem Titel **Reputation** zeigt auf die **REP**-Ecke und nennt dies
 
 ## Wenn das Jahr umspringt
 
-Bewegst du die Uhr über den 31. Dezember, wechselt hier das Jahr. Sobald der Hub das neue Jahr anzeigt, übernimmt der Bildschirm **Season end** die ganze App: Rücktritte, Aufstiege, Marktbewegungen, was dein Team dir für die nächste Saison anbietet, und die Versicherungsrechnung. Aufschieben lässt sich das nicht. [[Season-Rollover]] behandelt, was dort entschieden wird.
+Bewegst du die Uhr über den 31. Dezember, wechselt hier das Jahr. Sobald der Hub das neue Jahr anzeigt, übernimmt der Bildschirm **Season end** die ganze App: Rücktritte, Aufstiege, Marktbewegungen, was dein Team dir für die nächste Saison anbietet, und die Versicherungsrechnung. Aufschieben lässt sich das nicht. [Der Jahreswechsel](DE-Season-Rollover) behandelt, was dort entschieden wird.
 
 ## Wenn etwas nicht stimmt
 
@@ -128,20 +128,20 @@ Bewegst du die Uhr über den 31. Dezember, wechselt hier das Jahr. Sobald der Hu
 - **„Ich habe Patreon verknüpft und das Event ist weiter gesperrt"** – prüfe **Settings** → **Account**. **Connected** mit einer Stufe heißt, es hat geklappt; **Session expired — reconnect** heißt, sie ist abgelaufen und das Event ist wieder gesperrt.
 - **„Bei Special Events steht nur coming soon"** – es wurde noch kein Event geladen. Fehlt **View all** in der Ecke ebenfalls, gibt es überhaupt nichts aufzulisten, nicht einmal ein abgeschlossenes.
 - **„Es gibt keine Play-Schaltfläche im Hub"** – die gibt es dort nie. **Play** liegt auf dem Bildschirm, mit dem die App startet, bevor die Reiter erscheinen, und in den Hub kommst du erst, wenn AMS2 verbunden ist.
-- **„Ich habe Play gedrückt und es wurde nichts gefahren"** – **Play** startet AMS2 und verbindet sich damit, mehr nicht. Den Lauf wählst du und das Startgeld bezahlst du in **Race**. Siehe [[Your-First-Race-Start-To-Finish]].
+- **„Ich habe Play gedrückt und es wurde nichts gefahren"** – **Play** startet AMS2 und verbindet sich damit, mehr nicht. Den Lauf wählst du und das Startgeld bezahlst du in **Race**. Siehe [Dein erstes Rennen, von Anfang bis Ende](DE-Your-First-Race-Start-To-Finish).
 
 ## Siehe auch
 
-- [[Home]]
-- [[Glossary]]
-- [[Special-Events]]
-- [[The-Clock-And-The-Calendar]]
-- [[Race]]
-- [[Linking-With-AMS2]]
-- [[Reading-Your-Results]]
-- [[Paddock]]
-- [[Profile]]
-- [[Season-Rollover]]
+- [Zero to Apex](DE-Home)
+- [Glossar](DE-Glossary)
+- [Special Events](DE-Special-Events)
+- [Die Uhr und der Kalender](DE-The-Clock-And-The-Calendar)
+- [Race](DE-Race)
+- [Die Verbindung mit AMS2](DE-Linking-With-AMS2)
+- [Dein Ergebnis lesen](DE-Reading-Your-Results)
+- [Paddock](DE-Paddock)
+- [Profile](DE-Profile)
+- [Der Jahreswechsel](DE-Season-Rollover)
 
 ---
 

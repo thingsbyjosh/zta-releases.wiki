@@ -130,12 +130,12 @@ Si l'accord se conclut, la carte disparaît de votre portefeuille. Il n'y a pas 
 
 ## Voir aussi
 
-- [[Card-Shop]]
-- [[Sponsors]]
-- [[Reading-Your-Results]]
-- [[Money]]
-- [[Negotiating]]
-- [[Glossary]]
+- [La boutique de sponsors](FR-Card-Shop)
+- [**Sponsors**](FR-Sponsors)
+- [Lire vos résultats](FR-Reading-Your-Results)
+- [L'argent](FR-Money)
+- [Négocier](FR-Negotiating)
+- [Glossaire](FR-Glossary)
 
 ---
 

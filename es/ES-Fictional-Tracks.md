@@ -58,7 +58,7 @@ Poner el pack en **No** en **Ajustes** → **Contenido y DLC** hace que la carre
 
 El tráfico también va en el otro sentido. Azure, Buskerud y los cuatro trazados de Kansai son contenido del AMS2 base, así que siempre están disponibles para suplir a un circuito que te falte. En el caso de Buskerud, esa es la única razón por la que lo vas a cargar alguna vez.
 
-Una cita que se queda sin circuito se muda a otro del mismo tipo: un circuito urbano por un urbano y un trazado de carretera por otro de carretera. Con solo el juego base, los circuitos urbanos que tienes son **Azure Circuit** y **Salvador Street Circuit**, así que una cita de **Long Beach** o de **Cleveland GP** sin su pack cae en uno de esos dos. Cuando pasa, la ficha de **Carreras** lleva un pequeño **⇄ sustituido** junto al nombre del circuito y, al pasar el ratón, pone *Se corre aquí en lugar de {original}: ese circuito pertenece a {pack}, que no está en tu cuenta de Steam.* Las reglas completas están en [[DLC-And-Missing-Content]].
+Una cita que se queda sin circuito se muda a otro del mismo tipo: un circuito urbano por un urbano y un trazado de carretera por otro de carretera. Con solo el juego base, los circuitos urbanos que tienes son **Azure Circuit** y **Salvador Street Circuit**, así que una cita de **Long Beach** o de **Cleveland GP** sin su pack cae en uno de esos dos. Cuando pasa, la ficha de **Carreras** lleva un pequeño **⇄ sustituido** junto al nombre del circuito y, al pasar el ratón, pone *Se corre aquí en lugar de {original}: ese circuito pertenece a {pack}, que no está en tu cuenta de Steam.* Las reglas completas están en [DLC y contenido que falta](ES-DLC-And-Missing-Content).
 
 **Kansai West**, los dos trazados de **Buskerud**, **Tykki Dirt 1**, **Ortona Kart Dos** y **Ortona Kart Cuatro** no tienen ninguna cita escrita en ninguna parte. Una sustitución es la única forma de que alguno de ellos aparezca en tu calendario.
 
@@ -66,7 +66,7 @@ Una cita que se queda sin circuito se muda a otro del mismo tipo: un circuito ur
 
 La línea de **Viajes** de los costes de precarrera es el trayecto desde el circuito en el que corriste por última vez hasta este, y su precio va según dónde sitúa la carrera el circuito, no según que el circuito sea inventado. El mismo país sale barato, otro país del mismo continente cuesta más, y otro continente cuesta lo máximo. El primer trayecto de una carrera parte de la nacionalidad de tu ficha de piloto.
 
-Así que Azure se cobra como un viaje europeo y Kansai como el de larga distancia: desde una temporada que vive en Europa o en América, la cita japonesa suele ser la cifra de **Viajes** más alta que pagas en todo el año. Tykki, Buskerud, Speedland y Ortona se cobran como citas normales en Finlandia, Noruega, Brasil e Italia. Que llegues a pagarlo o no depende del acuerdo, y el panel **Incluye** de una oferta muestra **Viajes** como **Cubierto por el equipo** o como **Lo pagas tú**. En [[Money]] está el resto.
+Así que Azure se cobra como un viaje europeo y Kansai como el de larga distancia: desde una temporada que vive en Europa o en América, la cita japonesa suele ser la cifra de **Viajes** más alta que pagas en todo el año. Tykki, Buskerud, Speedland y Ortona se cobran como citas normales en Finlandia, Noruega, Brasil e Italia. Que llegues a pagarlo o no depende del acuerdo, y el panel **Incluye** de una oferta muestra **Viajes** como **Cubierto por el equipo** o como **Lo pagas tú**. En [Dinero](ES-Money) está el resto.
 
 ## El mapa de la ficha es suyo
 
@@ -90,14 +90,14 @@ Los mapas se generan a partir de tu propia copia de AMS2 cuando configuras la ap
 
 ## Ver también
 
-- [[DLC-And-Missing-Content]]
-- [[Race]]
-- [[The-Clock-And-The-Calendar]]
-- [[Championships]]
-- [[Money]]
-- [[Memories]]
-- [[Series-And-Eras]]
-- [[Settings]]
+- [DLC y contenido que falta](ES-DLC-And-Missing-Content)
+- [Carreras](ES-Race)
+- [El reloj y el calendario](ES-The-Clock-And-The-Calendar)
+- [Campeonatos](ES-Championships)
+- [Dinero](ES-Money)
+- [Recuerdos](ES-Memories)
+- [Series y épocas](ES-Series-And-Eras)
+- [Ajustes](ES-Settings)
 
 ---
 

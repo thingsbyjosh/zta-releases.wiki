@@ -18,7 +18,7 @@ Il riquadro di lettura ripete il tipo e la data come **2026 · Season S14**, poi
 
 Niente atterra mentre te ne stai fermo su una schermata. La posta nuova viene scritta in due momenti: quando una gara viene chiusa e quando fai avanzare l'orologio da **Hub** o da **Race** (la scheda delle gare). Se stai aspettando la risposta di una squadra, muovi l'orologio e riguarda.
 
-Le offerte di contratto e i messaggi di corteggiamento hanno due condizioni in più: vengono scritti solo dopo che hai corso la gara di calibrazione, e solo mentre la finestra di mercato è aperta. Avanza pure attraverso i mesi in cui è chiusa: non arriverà nessuna offerta nuova, per quante squadre ti stiano guardando. [[The-Clock-And-The-Calendar]] spiega l'anno; [[The-Driver-Market]] spiega la finestra; [[The-Calibration-Race]] spiega la prima gara.
+Le offerte di contratto e i messaggi di corteggiamento hanno due condizioni in più: vengono scritti solo dopo che hai corso la gara di calibrazione, e solo mentre la finestra di mercato è aperta. Avanza pure attraverso i mesi in cui è chiusa: non arriverà nessuna offerta nuova, per quante squadre ti stiano guardando. [L'orologio e il calendario](IT-The-Clock-And-The-Calendar) spiega l'anno; [Il mercato piloti](IT-The-Driver-Market) spiega la finestra; [La gara di calibrazione](IT-The-Calibration-Race) spiega la prima gara.
 
 Il tuo primo messaggio è già lì quando la carriera comincia: è la tua manager, Atenea Montero, che si presenta con l'oggetto **So this is real**. Da lì in poi ti scrive per il compleanno una volta l'anno, la prima volta che possiedi una macchina di una serie d'epoca e **Memories** ti si apre, a ogni traguardo, e alla chiusura e all'apertura di ogni stagione.
 
@@ -46,7 +46,7 @@ Ne esistono quattro tipi, e li distingui dall'oggetto.
 - **{team} wants to sign you** — un'offerta rivale, che arriva insieme al tuo rinnovo al cambio d'anno. Stessi pulsanti, e firmarne una chiude l'altra.
 - **We are watching you: {series}** — un messaggio di corteggiamento, senza nessun pulsante. Non c'è ancora niente sul tavolo. L'unico comando è **View in Market**, che ti porta a **Paddock** → **OPPORTUNITIES**.
 
-Un'offerta che porta **Requires tryout** mostra solo **Decline**. Non c'è niente da accettare finché non hai corso il provino: si parte dall'offerta stessa. Vedi [[Tryouts]].
+Un'offerta che porta **Requires tryout** mostra solo **Decline**. Non c'è niente da accettare finché non hai corso il provino: si parte dall'offerta stessa. Vedi [I provini](IT-Tryouts).
 
 Un'etichetta sotto il messaggio, **4 weeks to reply**, conta quanto resta. Compare sulle offerte con margine di trattativa e sugli inviti. Un'offerta scade comunque quattro settimane dopo la sua comparsa, che l'etichetta ci sia o no.
 
@@ -72,7 +72,7 @@ Un filo è una voce sola nell'elenco, segnata **NEGO** e con il conteggio dei me
 
 I tuoi fumetti vengono ricostruiti dalla trattativa viva invece di essere conservati come posta, quindi quando un filo finisce se ne vanno con lui. I messaggi della squadra restano: **Counter-offer**, **We moved for you**, **We need an answer**, **Final offer**, **Agreement reached**, **Offer withdrawn**, **Seat filled**, **Reservation lapsed**. Al cambio d'anno ogni filo aperto si chiude e ti arriva **Season turnover: {series}**.
 
-Se la trattativa dietro a un filo non esiste più, il filo resta leggibile ma **Open negotiation** sparisce. È il finale corretto, non un pulsante rotto. Il tavolo vero e proprio è spiegato in [[Negotiating]].
+Se la trattativa dietro a un filo non esiste più, il filo resta leggibile ma **Open negotiation** sparisce. È il finale corretto, non un pulsante rotto. Il tavolo vero e proprio è spiegato in [Trattare](IT-Negotiating).
 
 ## Le interviste della stampa
 
@@ -90,7 +90,7 @@ Ogni tono fa una cosa diversa, e nessuno è senza conseguenze.
 
 Dopo che hai risposto, il giornalista ti riscrive con il pezzo che ha consegnato, e quella riga prende il posto dei pulsanti.
 
-**Dove si vede l'effetto.** Rispondere muove i tuoi punti di reputazione, cioè la cifra in **Paddock** → **OPPORTUNITIES**, sotto **REPUTATION**, e il riquadro **REP** su **Results**. *Non* muove il numero a quattro cifre nell'angolo in alto a destra dell'app. Quell'angolo è etichettato **REP**, ma il numero sotto è il tuo Rating, non i punti di reputazione. L'etichetta è al posto sbagliato e verrà corretta; fino ad allora, leggi quell'angolo come il tuo Rating e aspettati che dopo un'intervista resti fermo. [[Glossary]] separa i due numeri.
+**Dove si vede l'effetto.** Rispondere muove i tuoi punti di reputazione, cioè la cifra in **Paddock** → **OPPORTUNITIES**, sotto **REPUTATION**, e il riquadro **REP** su **Results**. *Non* muove il numero a quattro cifre nell'angolo in alto a destra dell'app. Quell'angolo è etichettato **REP**, ma il numero sotto è il tuo Rating, non i punti di reputazione. L'etichetta è al posto sbagliato e verrà corretta; fino ad allora, leggi quell'angolo come il tuo Rating e aspettati che dopo un'intervista resti fermo. [Glossario](IT-Glossary) separa i due numeri.
 
 Il calore o il freddo si vedono più avanti: come **RELATIONSHIP** sulla scheda dell'offerta di quella squadra e, quando hai punzecchiato lo stesso rivale abbastanza volte, come la tua nemesi in rosso su **Profile**.
 
@@ -102,7 +102,7 @@ Oggetto **You're invited: {title}**, da **Zero to Apex Events**, con l'indicazio
 
 Un pulsante per accettare non c'è, ed è voluto. Iscriversi a un evento vuol dire scegliere una classe e una macchina, e questo succede nella pre-gara, non in una lettera. **Ignore** si limita a chiudere l'invito e si porta via anche **Open event**.
 
-Qui l'etichetta con il conto alla rovescia è la finestra dell'evento, non una scadenza della posta. Quando la finestra si chiude, l'invito si chiude da solo. Vedi [[Special-Events]].
+Qui l'etichetta con il conto alla rovescia è la finestra dell'evento, non una scadenza della posta. Quando la finestra si chiude, l'invito si chiude da solo. Vedi [Gli eventi speciali](IT-Special-Events).
 
 ### Una tappa nella macchina di un altro
 
@@ -110,7 +110,7 @@ Oggetto **A seat for one round: {track}**, scritto da un team principal il cui p
 
 Sono rare, e non arrivano mai per una tappa che è a pochi giorni né per una data che il tuo calendario ha già impegnato. Ne resta viva una alla volta.
 
-**Decline** la chiude e libera la casella per un'altra settimana. **Accept the offer** risponde *The car is yours for the round* — la macchina è tua per quella tappa — e da quel momento lo stesso messaggio porta **Take the drive**, che costruisce la gara. Puoi premerlo in qualunque giorno fra l'accettazione e il giorno della tappa: non devi far cadere l'orologio esattamente su quella data. Il compenso viene pagato quando finisci quella gara, qualunque sia il risultato, e chiudere nella metà davanti lascia una buona impressione alla squadra che hai sostituito. Dove compare lo spiega [[Money]].
+**Decline** la chiude e libera la casella per un'altra settimana. **Accept the offer** risponde *The car is yours for the round* — la macchina è tua per quella tappa — e da quel momento lo stesso messaggio porta **Take the drive**, che costruisce la gara. Puoi premerlo in qualunque giorno fra l'accettazione e il giorno della tappa: non devi far cadere l'orologio esattamente su quella data. Il compenso viene pagato quando finisci quella gara, qualunque sia il risultato, e chiudere nella metà davanti lascia una buona impressione alla squadra che hai sostituito. Dove compare lo spiega [Soldi](IT-Money).
 
 ## Il numerino, e che cosa conserva la posta
 
@@ -138,16 +138,16 @@ La posta tiene una sessantina di messaggi, con un limite per ciascun tipo perch�
 
 ## Vedi anche
 
-- [[The-Driver-Market]]
-- [[Negotiating]]
-- [[Contracts]]
-- [[Tryouts]]
-- [[Special-Events]]
-- [[Season-Rollover]]
-- [[Glossary]]
-- [[Hub]]
-- [[Money]]
-- [[The-Clock-And-The-Calendar]]
+- [Il mercato piloti](IT-The-Driver-Market)
+- [Trattare](IT-Negotiating)
+- [Contratti](IT-Contracts)
+- [I provini](IT-Tryouts)
+- [Gli eventi speciali](IT-Special-Events)
+- [Il cambio di stagione](IT-Season-Rollover)
+- [Glossario](IT-Glossary)
+- [Hub](IT-Hub)
+- [Soldi](IT-Money)
+- [L'orologio e il calendario](IT-The-Clock-And-The-Calendar)
 
 ---
 

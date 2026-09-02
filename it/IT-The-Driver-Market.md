@@ -112,18 +112,18 @@ Le offerte possono anche prosciugarsi in una categoria che hai superato. Un sedi
 
 ## Vedi anche
 
-- [[Paddock]]
-- [[Market]]
-- [[Offers]]
-- [[Contracts]]
-- [[Negotiating]]
-- [[Tryouts]]
-- [[Season-Rollover]]
-- [[Superlicenses]]
-- [[The-Ladder-And-Series-Access]]
-- [[The-Clock-And-The-Calendar]]
-- [[The-Living-World]]
-- [[Glossary]]
+- [Paddock](IT-Paddock)
+- [La schermata Market](IT-Market)
+- [Le offerte](IT-Offers)
+- [Contratti](IT-Contracts)
+- [Trattare](IT-Negotiating)
+- [I provini](IT-Tryouts)
+- [Il cambio di stagione](IT-Season-Rollover)
+- [Superlicenze](IT-Superlicenses)
+- [La scala e l'accesso alle serie](IT-The-Ladder-And-Series-Access)
+- [L'orologio e il calendario](IT-The-Clock-And-The-Calendar)
+- [Il mondo vivo](IT-The-Living-World)
+- [Glossario](IT-Glossary)
 
 ---
 

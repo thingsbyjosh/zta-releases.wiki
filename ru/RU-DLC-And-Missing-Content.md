@@ -104,17 +104,17 @@ AMS2 кладёт файлы всех паков в любую установк�
 
 ## Смотрите также
 
-- [[Tree]]
-- [[Race]]
-- [[Championships]]
-- [[Garage]]
-- [[Settings]]
-- [[Special-Events]]
-- [[Fictional-Tracks]]
-- [[Series-And-Eras]]
-- [[Rivals-And-Grids]]
-- [[The-Driver-Market]]
-- [[Troubleshooting]]
+- [Дерево](RU-Tree)
+- [Гонки](RU-Race)
+- [Чемпионаты](RU-Championships)
+- [Вкладка **Garage**](RU-Garage)
+- [Вкладка **Settings**](RU-Settings)
+- [Специальные события](RU-Special-Events)
+- [Вымышленные трассы](RU-Fictional-Tracks)
+- [Серии и эпохи](RU-Series-And-Eras)
+- [Соперники и стартовые решётки](RU-Rivals-And-Grids)
+- [Рынок пилотов](RU-The-Driver-Market)
+- [Решение проблем](RU-Troubleshooting)
 
 ---
 

@@ -33,7 +33,7 @@ Ein Karrierewechsel schreibt die KI-Startfelder neu, deshalb sagt dir **Settings
 
 Ein Karriereordner enthält dein Geld und deine Autos mit den Lackierungen, in denen du sie gekauft hast, deinen Vertrag mit seinen Zielen und Restjahren, deinen Posteingang, laufende Verhandlungen, Cockpitstreitigkeiten und Rivalitäten, die Wertungen jeder abgeschlossenen Saison und das Rennprotokoll hinter **Times**. Außerdem dein Rating und deine Reputationspunkte, und das sind zwei verschiedene Zahlen.
 
-Bevor du dort nach einer von beiden suchst: Oben rechts in der Ecke zeigt die App die Beschriftung **REP**, gefolgt von einer vierstelligen Zahl, und **diese Zahl ist dein Rating, nicht deine Reputationspunkte**. Die Beschriftung sitzt an der falschen Stelle und wird korrigiert. Deine Reputationspunkte sind die kleinere Zahl in **Market**, unter **REPUTATION**. Das [[Glossary]] legt dar, was was ist.
+Bevor du dort nach einer von beiden suchst: Oben rechts in der Ecke zeigt die App die Beschriftung **REP**, gefolgt von einer vierstelligen Zahl, und **diese Zahl ist dein Rating, nicht deine Reputationspunkte**. Die Beschriftung sitzt an der falschen Stelle und wird korrigiert. Deine Reputationspunkte sind die kleinere Zahl in **Market**, unter **REPUTATION**. Das [Glossar](DE-Glossary) legt dar, was was ist.
 
 Ein paar Einstellungen wohnen ebenfalls in der Karriere, damit sie sich zwischen deinen dreien unterscheiden können: die adaptive Schwierigkeit jeder Kategorie, deine Wahl bei **Weather source** und die Regel **Safety car / Full Course Yellow**. Der Rest – Sprache, die Pfade zu AMS2, das Panel im Headset, **Most cars on track**, deine Antwort auf **Send race data**, deine Patreon-Verknüpfung – gilt für die ganze App und wird von allen drei Karrieren geteilt.
 
@@ -89,13 +89,13 @@ Wenn du schon vor der Umbenennung dabei warst, ist `AMS2Career` am selben Ort da
 
 ## Siehe auch
 
-- [[Installing]]
-- [[Updating-And-Uninstalling]]
-- [[Settings]]
-- [[Creating-Your-Driver]]
-- [[Glossary]]
-- [[Reporting-A-Bug]]
-- [[Troubleshooting]]
+- [Installation](DE-Installing)
+- [Aktualisieren und deinstallieren](DE-Updating-And-Uninstalling)
+- [Settings](DE-Settings)
+- [Deinen Fahrer anlegen](DE-Creating-Your-Driver)
+- [Glossar](DE-Glossary)
+- [Einen Fehler melden](DE-Reporting-A-Bug)
+- [Fehlersuche](DE-Troubleshooting)
 
 ---
 

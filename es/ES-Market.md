@@ -147,19 +147,19 @@ Dentro de la ventana, una lista vacía dice **asientos libres: 0** con *Los asie
 
 ## Véase también
 
-- [[Paddock]]
-- [[Offers]]
-- [[The-Driver-Market]]
-- [[Negotiation]]
-- [[Negotiating]]
-- [[Tryouts]]
-- [[Contracts]]
-- [[Superlicenses]]
-- [[The-Ladder-And-Series-Access]]
-- [[The-Clock-And-The-Calendar]]
-- [[Season-Rollover]]
-- [[Money]]
-- [[Glossary]]
+- [Paddock](ES-Paddock)
+- [Ofertas](ES-Offers)
+- [El mercado de pilotos](ES-The-Driver-Market)
+- [La pantalla de negociación](ES-Negotiation)
+- [Negociar](ES-Negotiating)
+- [Pruebas](ES-Tryouts)
+- [Contratos](ES-Contracts)
+- [Superlicencias](ES-Superlicenses)
+- [La escalera y el acceso a las series](ES-The-Ladder-And-Series-Access)
+- [El reloj y el calendario](ES-The-Clock-And-The-Calendar)
+- [Fin de temporada](ES-Season-Rollover)
+- [Dinero](ES-Money)
+- [Glosario](ES-Glossary)
 
 ---
 

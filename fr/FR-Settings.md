@@ -4,7 +4,7 @@ Le dernier onglet : le niveau de l'IA, ce qui est écrit dans chaque course, les
 
 ## Comment y arriver
 
-**Settings** est le dernier onglet, et les onglets n'existent que tant que l'application est reliée à Automobilista 2. Avant cela, il n'y a que l'écran de lancement : un réglage introuvable est peut-être simplement un écran en arrière — voir [[Linking-With-AMS2]].
+**Settings** est le dernier onglet, et les onglets n'existent que tant que l'application est reliée à Automobilista 2. Avant cela, il n'y a que l'écran de lancement : un réglage introuvable est peut-être simplement un écran en arrière — voir [Se raccrocher à AMS2](FR-Linking-With-AMS2).
 
 L'écran est une longue colonne défilante, titrée **SETTINGS** avec l'intitulé **Difficulty** et la ligne *Sets the overall challenge*, qui règle le niveau de défi général. Il n'y a aucun bouton d'enregistrement nulle part : chaque bouton écrit au moment où vous le pressez.
 
@@ -27,7 +27,7 @@ L'écran est une longue colonne défilante, titrée **SETTINGS** avec l'intitul�
 | **Updates** | Votre version, et l'installation de la suivante | — |
 | **Account** | Votre liaison Patreon | l'installation |
 
-Tout ce qui est marqué *carrière* fait partie de la sauvegarde : vos trois carrières peuvent donc chacune avoir les leurs. Tout ce qui est marqué *installation* est partagé par toutes et survit à la suppression de toutes vos carrières. [[Where-Your-Save-Lives]] montre dans quel fichier chacun atterrit.
+Tout ce qui est marqué *carrière* fait partie de la sauvegarde : vos trois carrières peuvent donc chacune avoir les leurs. Tout ce qui est marqué *installation* est partagé par toutes et survit à la suppression de toutes vos carrières. [Où vit votre sauvegarde](FR-Where-Your-Save-Lives) montre dans quel fichier chacun atterrit.
 
 Deux blocs peuvent manquer complètement : **Share race data** et **Content & DLC** n'apparaissent que si le mod chargé dans le jeu est aussi récent que l'application. Si vous avez mis l'application à jour mais qu'AMS2 tourne encore avec une version plus ancienne, fermez le jeu et relancez-le.
 
@@ -37,7 +37,7 @@ Six cartes — **Easy**, **Medium**, **Hard**, **Extreme**, **Adaptive** et **Fi
 
 Survoler ce nombre en mode **Adaptive** ouvre **BY CATEGORY**, une ligne par catégorie. **See more** ouvre **Difficulty by category**, un panneau latéral avec la règle de 70 à 120, un cadenas sur chaque ligne et un interrupteur **Lock all** en haut. Échap ou un clic à l'extérieur le referme.
 
-Tout ce bloc est traité par [[Difficulty-And-Adaptive-AI]] : quel mode va où, ce qu'une course apprend au mode adaptatif, et ce qu'un cadenas fige ou ne fige pas.
+Tout ce bloc est traité par [Difficulté et IA adaptative](FR-Difficulty-And-Adaptive-AI) : quel mode va où, ce qu'une course apprend au mode adaptatif, et ce qu'un cadenas fige ou ne fige pas.
 
 Les descriptions des cartes mentionnent les aides, les dégâts et les pénalités. Ignorez cette partie : le mod ne les écrit jamais, dans aucun mode. Elles restent exactement là où vous les avez réglées dans les options d'AMS2.
 
@@ -45,13 +45,13 @@ Les descriptions des cartes mentionnent les aides, les dégâts et les pénalit�
 
 Cinq boutons : **Auto**, **Low**, **Medium**, **High** et **Max**, sous la ligne *How hard rivals attack and defend*, l'agressivité des rivaux en attaque et en défense.
 
-**Auto** ne dépasse jamais **Medium**, à aucun niveau de l'échelle des catégories, et c'est délibéré : au-delà de **Medium**, le jeu remplace le caractère propre de chaque rival par une valeur unique pour tout le plateau, et la grille cesse de se comporter comme un ensemble d'individus. Les tests de superlicence font exception, et l'application le dit — *gate qualifiers always run at maximum*, les épreuves d'accès se courent toujours au maximum. Le raisonnement est sur [[Difficulty-And-Adaptive-AI]].
+**Auto** ne dépasse jamais **Medium**, à aucun niveau de l'échelle des catégories, et c'est délibéré : au-delà de **Medium**, le jeu remplace le caractère propre de chaque rival par une valeur unique pour tout le plateau, et la grille cesse de se comporter comme un ensemble d'individus. Les tests de superlicence font exception, et l'application le dit — *gate qualifiers always run at maximum*, les épreuves d'accès se courent toujours au maximum. Le raisonnement est sur [Difficulté et IA adaptative](FR-Difficulty-And-Adaptive-AI).
 
 ## Race setup
 
 Une seule ligne avec un bouton **Open** qui prend tout l'écran. À l'intérieur, quatre blocs : **Auto or Inherited** champ par champ (**Start time**, **Time progression**, **Start type**, **Pit rules**, **AI difficulty**, **Practice & qualifying**), **Auto race multipliers** pour l'usure des pneus et la consommation, **Safety car / Full Course Yellow** en **On**, **Off** ou **Inherited**, et **Weather** avec sa **Weather source** et la grille d'images des météos que vous autorisez. **← SETTINGS** en haut à gauche vous ramène.
 
-Tout ce qui s'y trouve relève de [[Weather-And-Race-Format]]. La ligne à retenir est la note sous le premier bloc : ces réglages s'appliquent aux courses du calendrier ; la course d'étalonnage, les essais contractuels et les événements spéciaux utilisent toujours leur propre configuration ; et **Inherited** signifie que le jeu conserve ce que ce champ valait la dernière fois dans Custom Race.
+Tout ce qui s'y trouve relève de [Météo et format de course](FR-Weather-And-Race-Format). La ligne à retenir est la note sous le premier bloc : ces réglages s'appliquent aux courses du calendrier ; la course d'étalonnage, les essais contractuels et les événements spéciaux utilisent toujours leur propre configuration ; et **Inherited** signifie que le jeu conserve ce que ce champ valait la dernière fois dans Custom Race.
 
 ### Career pace est en lecture seule
 
@@ -63,7 +63,7 @@ Ce qu'il fait est écrit à côté : il met à l'échelle l'argent, la **REP** e
 
 La REP dont il est question ici, ce sont vos points de réputation — le petit chiffre affiché dans **Market**, sous **REPUTATION**.
 
-Ce n'est **pas** le nombre à quatre chiffres du coin supérieur droit de l'application, celui étiqueté **REP** sous votre nom. Ce nombre-là est votre **Rating**. L'étiquette est mal placée et elle sera corrigée. En attendant, lisez le coin comme votre **Rating** et lisez **Market** pour vos points de réputation. [[Glossary]] présente les deux nombres côte à côte, et explique pourquoi une offre qui demande « REP 1400 » et un baquet qui demande « REP 400 » ne demandent pas la même chose.
+Ce n'est **pas** le nombre à quatre chiffres du coin supérieur droit de l'application, celui étiqueté **REP** sous votre nom. Ce nombre-là est votre **Rating**. L'étiquette est mal placée et elle sera corrigée. En attendant, lisez le coin comme votre **Rating** et lisez **Market** pour vos points de réputation. [Glossaire](FR-Glossary) présente les deux nombres côte à côte, et explique pourquoi une offre qui demande « REP 1400 » et un baquet qui demande « REP 400 » ne demandent pas la même chose.
 
 ## Share race data
 
@@ -84,7 +84,7 @@ Six lignes, toutes retenues d'une session à l'autre et partagées par toutes le
 | **Race simulation (debug)** | **On** / **Off** | Voir ci-dessous. |
 | **Interface tutorial** | **Show again** | Rejoue depuis zéro toutes les bulles guidées, sur chaque écran. Elles sont mémorisées par installation : une nouvelle carrière ne les rejoue donc pas d'elle-même. |
 
-**SteamVR** et **Oculus VR** ne sont pas deux noms pour la même chose : l'un lance le mode OpenVR du jeu et l'autre son mode Meta/Oculus natif, et celui qui vous convient dépend du branchement de votre casque. **Choose in Steam** ouvre le sélecteur de lancement de Steam, seule route vers l'entrée OpenXR du jeu. Le panneau affiché dans le casque, sa taille, sa distance et sa touche de confirmation ne sont pas ici : ils vivent à côté du bouton **Play**. Voir [[Playing-In-VR]].
+**SteamVR** et **Oculus VR** ne sont pas deux noms pour la même chose : l'un lance le mode OpenVR du jeu et l'autre son mode Meta/Oculus natif, et celui qui vous convient dépend du branchement de votre casque. **Choose in Steam** ouvre le sélecteur de lancement de Steam, seule route vers l'entrée OpenXR du jeu. Le panneau affiché dans le casque, sa taille, sa distance et sa touche de confirmation ne sont pas ici : ils vivent à côté du bouton **Play**. Voir [Jouer en VR](FR-Playing-In-VR).
 
 ### Race simulation (debug)
 
@@ -106,7 +106,7 @@ Le désactiver empêche la prochaine course d'être inventée. Cela ne revient p
 
 Une ligne et un bouton **Edit profile**, qui ouvre la même fiche que celle remplie à la création du pilote : nom, sexe, nationalité, date de naissance. Le champ de nationalité est un champ de recherche qui accepte un code pays ou le nom en anglais ou en espagnol.
 
-La modification n'est pas destructrice — *Your credits, calendar and career progress are untouched*, vos crédits, votre calendrier et votre progression ne sont pas touchés. Un nom qui appartient déjà à un pilote de la grille est refusé, avec **That name belongs to a driver on the grid. Pick another one.** Voir [[Creating-Your-Driver]].
+La modification n'est pas destructrice — *Your credits, calendar and career progress are untouched*, vos crédits, votre calendrier et votre progression ne sont pas touchés. Un nom qui appartient déjà à un pilote de la grille est refusé, avec **That name belongs to a driver on the grid. Pick another one.** Voir [Créer votre pilote](FR-Creating-Your-Driver).
 
 ## Profiles
 
@@ -129,7 +129,7 @@ Une ligne avec un bouton **Manage** qui ouvre la liste de tous les packs AMS2, c
 
 **Auto** suit ce que le mod trouve dans votre installation, et la ligne sous le nom du pack vous dit ce que cela a donné — **Detected** ou **Not detected**, puis **on by detection** ou **off by detection**. **On** et **Off** sont vos propres décisions et tiennent bon à travers les mises à jour du jeu et les nouvelles détections.
 
-Mettre un pack sur **Off** fait se comporter tout le mod comme si vous ne le possédiez pas : ses voitures cessent d'apparaître sur les grilles, ses séries se verrouillent, et les manches sur ses circuits sont déplacées vers un circuit de remplacement. C'est à cela que ça sert : voir ce que voit un ami qui n'a pas ce pack, ou forcer un remplacement que vous préférez. [[DLC-And-Missing-Content]] traite de l'allure de ces remplacements vus depuis le calendrier.
+Mettre un pack sur **Off** fait se comporter tout le mod comme si vous ne le possédiez pas : ses voitures cessent d'apparaître sur les grilles, ses séries se verrouillent, et les manches sur ses circuits sont déplacées vers un circuit de remplacement. C'est à cela que ça sert : voir ce que voit un ami qui n'a pas ce pack, ou forcer un remplacement que vous préférez. [Les DLC et le contenu manquant](FR-DLC-And-Missing-Content) traite de l'allure de ces remplacements vus depuis le calendrier.
 
 Un pack absent de votre compte Steam porte un **Not in your Steam account** ambre et son bouton **On** ne peut pas être pressé : le mod ne fera pas courir du contenu que le compte n'a pas acheté. **Off** et **Auto** fonctionnent quand même dessus.
 
@@ -147,7 +147,7 @@ Une liste vide ne veut pas dire que votre manette est cassée, et l'application 
 
 Chaque périphérique garde ses propres affectations et tous fonctionnent en même temps : un volant et une manette sur le même PC ne se disputent donc pas la main. Un périphérique doté de ses propres affectations est marqué **custom** dans la liste, et **Reset to defaults** ne réinitialise que celui qui est sélectionné.
 
-Le clavier est indépendant et toujours actif, interrupteur ou pas : les flèches déplacent le focus, Entrée valide, Échap revient en arrière, et Q et E changent d'onglet. Les onglets sont délibérément hors de portée des flèches. Voir [[Navigating-Without-A-Mouse]].
+Le clavier est indépendant et toujours actif, interrupteur ou pas : les flèches déplacent le focus, Entrée valide, Échap revient en arrière, et Q et E changent d'onglet. Les onglets sont délibérément hors de portée des flèches. Voir [Naviguer sans souris](FR-Navigating-Without-A-Mouse).
 
 ## Performance
 
@@ -155,7 +155,7 @@ Un seul réglage : **Most cars on track**, avec **No limit**, **32**, **24**, **
 
 Les grilles plus grandes sont ramenées à ce nombre ; les plus petites sont laissées telles quelles, et un week-end multiclasse répartit la limite entre ses classes. C'est un réglage qui concerne votre PC plutôt qu'une carrière : les trois carrières le partagent donc.
 
-Il ne s'applique pas en plein vol. La mention en petits caractères indique **Applies the next time you launch the game**, et dès que vous le changez, la ligne passe à l'ambre et énonce le piège : la nouvelle limite est enregistrée, AMS2 la lit à son démarrage, et si le jeu est ouvert en ce moment, il faut le relancer pour courir avec cette limite. La façon dont la grille est remplie jusqu'à ce nombre relève de [[Rivals-And-Grids]].
+Il ne s'applique pas en plein vol. La mention en petits caractères indique **Applies the next time you launch the game**, et dès que vous le changez, la ligne passe à l'ambre et énonce le piège : la nouvelle limite est enregistrée, AMS2 la lit à son démarrage, et si le jeu est ouvert en ce moment, il faut le relancer pour courir avec cette limite. La façon dont la grille est remplie jusqu'à ce nombre relève de [Rivaux et grilles](FR-Rivals-And-Grids).
 
 ## Game assets
 
@@ -167,7 +167,7 @@ Il affiche **Generating… 12/340** pendant le travail et se termine par un déc
 
 **Activity log**, et un bouton **View log** qui ouvre `%LOCALAPPDATA%\ZeroToApex\logs` dans l'Explorateur. Ce dossier contient les fichiers à joindre lorsque vous signalez un problème : courses, achats, changements de difficulté, actions de l'application, et le chemin exact de toute image qui n'a pas pu être chargée.
 
-Le bouton ouvre le dossier même quand rien n'y a encore été écrit. [[Reporting-A-Bug]] indique quel fichier est quoi et ce qu'il faut envoyer.
+Le bouton ouvre le dossier même quand rien n'y a encore été écrit. [Signaler un bug](FR-Reporting-A-Bug) indique quel fichier est quoi et ce qu'il faut envoyer.
 
 ## Updates
 
@@ -182,7 +182,7 @@ Le bouton ouvre le dossier même quand rien n'y a encore été écrit. [[Reporti
 | **Restarting to apply the update…** | **Check for updates**, désactivé |
 | **Update error:** avec la raison | **Check for updates** |
 
-Quand une mise à jour est disponible, un résumé **What's new** s'ouvre en dessous, avec un titre par changement et un compteur de changements ; **Show the detail** déplie le paragraphe derrière chaque titre et **Headlines only** les replie. C'est le même résumé que l'application vous montre au démarrage. **Install now** télécharge et redémarre l'application pour l'appliquer. Voir [[Updating-And-Uninstalling]].
+Quand une mise à jour est disponible, un résumé **What's new** s'ouvre en dessous, avec un titre par changement et un compteur de changements ; **Show the detail** déplie le paragraphe derrière chaque titre et **Headlines only** les replie. C'est le même résumé que l'application vous montre au démarrage. **Install now** télécharge et redémarre l'application pour l'appliquer. Voir [Mise à jour et désinstallation](FR-Updating-And-Uninstalling).
 
 ## Account
 
@@ -190,7 +190,7 @@ L'état de votre liaison Patreon, et le bouton pour la changer. La ligne affiche
 
 **Connect Patreon** ouvre Patreon dans votre navigateur et la ligne passe en attente, avec **Cancel** à côté. Une fois la liaison faite, le bouton devient **Disconnect**. Le lien est conservé d'un lancement à l'autre : la question est donc posée une fois, et non à chaque ouverture de l'application.
 
-Le palier décide si un événement spécial réservé aux soutiens est jouable ou seulement un aperçu verrouillé, et se connecter ou se déconnecter le déverrouille ou le reverrouille sur-le-champ, sans redémarrer l'application. Une session qui expire vous ramène d'elle-même à **Free**, et l'événement se reverrouille avec elle. Voir [[Special-Events]].
+Le palier décide si un événement spécial réservé aux soutiens est jouable ou seulement un aperçu verrouillé, et se connecter ou se déconnecter le déverrouille ou le reverrouille sur-le-champ, sans redémarrer l'application. Une session qui expire vous ramène d'elle-même à **Free**, et l'événement se reverrouille avec elle. Voir [Les événements spéciaux](FR-Special-Events).
 
 ## Ce qui n'est pas dans Settings
 
@@ -220,18 +220,18 @@ Le palier décide si un événement spécial réservé aux soutiens est jouable 
 
 ## Voir aussi
 
-- [[Difficulty-And-Adaptive-AI]]
-- [[Weather-And-Race-Format]]
-- [[Where-Your-Save-Lives]]
-- [[DLC-And-Missing-Content]]
-- [[Rivals-And-Grids]]
-- [[Navigating-Without-A-Mouse]]
-- [[Playing-In-VR]]
-- [[Special-Events]]
-- [[Updating-And-Uninstalling]]
-- [[Reporting-A-Bug]]
-- [[Glossary]]
-- [[Troubleshooting]]
+- [Difficulté et IA adaptative](FR-Difficulty-And-Adaptive-AI)
+- [Météo et format de course](FR-Weather-And-Race-Format)
+- [Où vit votre sauvegarde](FR-Where-Your-Save-Lives)
+- [Les DLC et le contenu manquant](FR-DLC-And-Missing-Content)
+- [Rivaux et grilles](FR-Rivals-And-Grids)
+- [Naviguer sans souris](FR-Navigating-Without-A-Mouse)
+- [Jouer en VR](FR-Playing-In-VR)
+- [Les événements spéciaux](FR-Special-Events)
+- [Mise à jour et désinstallation](FR-Updating-And-Uninstalling)
+- [Signaler un bug](FR-Reporting-A-Bug)
+- [Glossaire](FR-Glossary)
+- [Dépannage](FR-Troubleshooting)
 
 ---
 

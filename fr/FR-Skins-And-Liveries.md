@@ -35,7 +35,7 @@ Cette pastille est la seule exception au tableau ci-dessus. Elle porte un cadena
 
 Les crédits sortent au moment où la course se solde, pas quand vous appuyez sur le bouton, et la voiture et la peinture que vous avez adoptées deviennent celles auxquelles vous êtes tenu pour le reste de la saison. L'atteinte à votre image, ce sont des points de réputation — le petit nombre affiché dans **Market** (l'onglet du marché des pilotes), sous **REPUTATION**. Elle n'est jamais détaillée à l'écran ; vous constatez simplement un nombre plus bas ensuite.
 
-Ce n'est pas le nombre à quatre chiffres du coin supérieur droit de l'app. Ce nombre-là se trouve derrière l'étiquette **REP**, mais c'est votre Rating. L'étiquette est mal placée et sera corrigée. [[Glossary]] met les deux nombres côte à côte.
+Ce n'est pas le nombre à quatre chiffres du coin supérieur droit de l'app. Ce nombre-là se trouve derrière l'étiquette **REP**, mais c'est votre Rating. L'étiquette est mal placée et sera corrigée. [Glossaire](FR-Glossary) met les deux nombres côte à côte.
 
 Entre deux saisons, tout cela est gratuit. Votre dernier couple reste présélectionné par commodité, et vous en écarter ne coûte rien tant que vous n'avez pas terminé une course avec lui dans la nouvelle saison. Sous contrat, il n'y a rien à changer du tout : c'est l'équipe qui décide.
 
@@ -43,7 +43,7 @@ Entre deux saisons, tout cela est gratuit. Votre dernier couple reste présélec
 
 Une peinture n'est pas seulement l'apparence d'une voiture. Chaque emplacement de peinture appartient à une équipe, et ce nom d'équipe est ce que vous lisez sur un baquet dans **Paddock** (l'onglet du paddock et du marché) et sur une offre dans **Market**. La voiture représentée sur cette offre est la voiture à laquelle cette peinture appartient : c'est donc bien la voiture que vous piloterez si vous signez.
 
-Signez pour une vraie équipe et vous prenez l'une de ses voitures dans ses couleurs, ce qui veut dire que le pilote qui l'occupait cesse de la piloter. Dans les championnats livrés avec un alignement figé, chaque rival garde sa peinture et son numéro toute l'année : la voiture à côté de vous ne change donc pas de couleur d'une manche à l'autre. [[Rivals-And-Grids]] traite de ce que cela fait au plateau.
+Signez pour une vraie équipe et vous prenez l'une de ses voitures dans ses couleurs, ce qui veut dire que le pilote qui l'occupait cesse de la piloter. Dans les championnats livrés avec un alignement figé, chaque rival garde sa peinture et son numéro toute l'année : la voiture à côté de vous ne change donc pas de couleur d'une manche à l'autre. [Rivaux et grilles](FR-Rivals-And-Grids) traite de ce que cela fait au plateau.
 
 ## Ce que change l'installation d'un pack, et ce qu'elle ne change pas
 
@@ -91,7 +91,7 @@ C'est le décompte qu'il faut lire, pas le badge. **19/28** vous dit exactement 
 
 Automobilista 2 rattache chaque rival à une voiture par le nom de sa peinture. Renommez la peinture sur laquelle le plateau pointait et le jeu jette discrètement toute l'inscription de cette voiture et y met l'un de ses propres pilotes. La course se dispute ; c'est l'IA qui semble fausse.
 
-Le mod vérifie cela à chaque course et écrit ce qu'il a trouvé — y compris si un pack est bien en cause — dans le journal de support, que **Settings** (l'onglet des réglages) ouvre pour vous. Le récit complet, et la solution, sont dans [[Rivals-And-Grids]].
+Le mod vérifie cela à chaque course et écrit ce qu'il a trouvé — y compris si un pack est bien en cause — dans le journal de support, que **Settings** (l'onglet des réglages) ouvre pour vous. Le récit complet, et la solution, sont dans [Rivaux et grilles](FR-Rivals-And-Grids).
 
 ## Si quelque chose cloche
 
@@ -105,19 +105,19 @@ Le mod vérifie cela à chaque course et écrit ce qu'il a trouvé — y compris
 - **« La peinture que j'ai ajoutée n'est pas dans le sélecteur »** - elle ne sera pas une vignette supplémentaire. Elle occupe l'emplacement qu'elle a remplacé, à la position de cet emplacement.
 - **« Le panneau d'installation dit que le fichier n'est pas un pack de skins AMS2 »** - il n'y a pas d'arborescence `Overrides` dans l'archive. Certains téléchargements sont un « lisez-moi » ou un manuel, d'autres enveloppent une seconde archive ; décompressez-la vous-même et déposez le fichier intérieur.
 - **« Le panneau LIVERY n'est pas là »** - soit la voiture n'a qu'une peinture, soit l'équipe la fournit sans en imposer une.
-- **« Mes rivaux sont sortis avec des noms génériques après l'installation d'un pack »** - le pack a renommé des emplacements sur lesquels le plateau comptait. Voir [[Rivals-And-Grids]].
-- **« Couldn't install: game install path not configured »** - l'app ne sait pas où se trouve le jeu. Voir [[Linking-With-AMS2]].
+- **« Mes rivaux sont sortis avec des noms génériques après l'installation d'un pack »** - le pack a renommé des emplacements sur lesquels le plateau comptait. Voir [Rivaux et grilles](FR-Rivals-And-Grids).
+- **« Couldn't install: game install path not configured »** - l'app ne sait pas où se trouve le jeu. Voir [Se raccrocher à AMS2](FR-Linking-With-AMS2).
 
 ## Voir aussi
 
-- [[Skins]]
-- [[Pre-Race]]
-- [[Garage]]
-- [[Rivals-And-Grids]]
-- [[Contracts]]
-- [[Memories]]
-- [[Glossary]]
-- [[Linking-With-AMS2]]
+- [**Skins**](FR-Skins)
+- [L'écran de préparation de course](FR-Pre-Race)
+- [**Garage**](FR-Garage)
+- [Rivaux et grilles](FR-Rivals-And-Grids)
+- [Contrats](FR-Contracts)
+- [**Memories**](FR-Memories)
+- [Glossaire](FR-Glossary)
+- [Se raccrocher à AMS2](FR-Linking-With-AMS2)
 
 ---
 

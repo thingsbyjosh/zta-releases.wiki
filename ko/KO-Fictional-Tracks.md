@@ -58,7 +58,7 @@ Ortona는 카팅 계약에 사인하기 전에 알아 둘 값어치가 있습니
 
 방향은 반대로도 흐릅니다. Azure, Buskerud, 그리고 네 개의 Kansai 레이아웃은 기본 AMS2 콘텐츠이므로, 내가 갖고 있지 않은 서킷의 대타로 언제나 쓸 수 있습니다. Buskerud의 경우, 그것이 그 트랙을 불러올 유일한 이유입니다.
 
-없는 라운드는 같은 종류의 다른 서킷으로 옮겨 갑니다. 시가지 서킷은 시가지 서킷으로, 로드 코스는 로드 코스로입니다. 기본 게임만 있다면 가진 시가지 서킷은 **Azure Circuit**과 **Salvador Street Circuit** 둘이므로, 팩이 없는 **Long Beach**나 **Cleveland GP** 라운드는 그 둘 중 하나에 내려앉습니다. 그럴 때 **Race**의 카드에는 서킷 이름 옆에 작은 **⇄ swapped**가 붙고, 마우스를 올리면 *Runs here instead of {original} — that circuit belongs to {pack}, which is not on your Steam account.*라고 알려 줍니다. 전체 규칙은 [[DLC-And-Missing-Content]]에 있습니다.
+없는 라운드는 같은 종류의 다른 서킷으로 옮겨 갑니다. 시가지 서킷은 시가지 서킷으로, 로드 코스는 로드 코스로입니다. 기본 게임만 있다면 가진 시가지 서킷은 **Azure Circuit**과 **Salvador Street Circuit** 둘이므로, 팩이 없는 **Long Beach**나 **Cleveland GP** 라운드는 그 둘 중 하나에 내려앉습니다. 그럴 때 **Race**의 카드에는 서킷 이름 옆에 작은 **⇄ swapped**가 붙고, 마우스를 올리면 *Runs here instead of {original} — that circuit belongs to {pack}, which is not on your Steam account.*라고 알려 줍니다. 전체 규칙은 [DLC와 없는 콘텐츠](KO-DLC-And-Missing-Content)에 있습니다.
 
 **Kansai West**, **Buskerud** 두 레이아웃, **Tykki Dirt 1**, **Ortona Kart Dos**, **Ortona Kart Cuatro**는 어디에도 배정된 라운드가 없습니다. 이들이 내 캘린더에 나타나는 길은 대체뿐입니다.
 
@@ -66,7 +66,7 @@ Ortona는 카팅 계약에 사인하기 전에 알아 둘 값어치가 있습니
 
 프리레이스 비용의 **Travel** 줄은 마지막으로 달린 서킷에서 이번 서킷까지의 이동이고, 서킷이 지어낸 것이라는 사실이 아니라 커리어가 그 서킷을 어디에 놓아두었는지를 기준으로 값이 매겨집니다. 같은 나라는 싸고, 같은 대륙의 다른 나라는 더 비싸며, 다른 대륙이 가장 비쌉니다. 커리어의 첫 이동은 내 드라이버 카드의 국적에서 출발합니다.
 
-그래서 Azure는 유럽 이동으로, Kansai는 장거리로 계산됩니다. 유럽이나 아메리카에서 도는 시즌이라면 일본 라운드가 한 해 중 가장 큰 **Travel** 금액인 경우가 많습니다. Tykki, Buskerud, Speedland, Ortona는 각각 핀란드, 노르웨이, 브라질, 이탈리아의 평범한 라운드로 계산됩니다. 그것을 내가 내는지 아닌지는 계약에 달렸고, 오퍼의 **Includes** 패널에 **Travel**이 **Covered by the team**인지 **You pay**인지 나옵니다. 나머지는 [[Money]]에 있습니다.
+그래서 Azure는 유럽 이동으로, Kansai는 장거리로 계산됩니다. 유럽이나 아메리카에서 도는 시즌이라면 일본 라운드가 한 해 중 가장 큰 **Travel** 금액인 경우가 많습니다. Tykki, Buskerud, Speedland, Ortona는 각각 핀란드, 노르웨이, 브라질, 이탈리아의 평범한 라운드로 계산됩니다. 그것을 내가 내는지 아닌지는 계약에 달렸고, 오퍼의 **Includes** 패널에 **Travel**이 **Covered by the team**인지 **You pay**인지 나옵니다. 나머지는 [돈](KO-Money)에 있습니다.
 
 ## 카드의 지도는 그 서킷 자신의 것
 
@@ -90,14 +90,14 @@ Ortona는 카팅 계약에 사인하기 전에 알아 둘 값어치가 있습니
 
 ## 함께 보기
 
-- [[DLC-And-Missing-Content]]
-- [[Race]]
-- [[The-Clock-And-The-Calendar]]
-- [[Championships]]
-- [[Money]]
-- [[Memories]]
-- [[Series-And-Eras]]
-- [[Settings]]
+- [DLC와 없는 콘텐츠](KO-DLC-And-Missing-Content)
+- [Race](KO-Race)
+- [시계와 달력](KO-The-Clock-And-The-Calendar)
+- [Championships](KO-Championships)
+- [돈](KO-Money)
+- [Memories](KO-Memories)
+- [시리즈와 시대](KO-Series-And-Eras)
+- [Settings](KO-Settings)
 
 ---
 

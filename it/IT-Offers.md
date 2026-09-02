@@ -168,18 +168,18 @@ Per quale stagione hai appena firmato dipende da quando hai firmato. Dentro la f
 
 ## Vedi anche
 
-- [[Market]]
-- [[The-Driver-Market]]
-- [[Negotiation]]
-- [[Negotiating]]
-- [[Tryouts]]
-- [[Contracts]]
-- [[Inbox]]
-- [[Paddock]]
-- [[Superlicenses]]
-- [[The-Clock-And-The-Calendar]]
-- [[Money]]
-- [[Glossary]]
+- [La schermata Market](IT-Market)
+- [Il mercato piloti](IT-The-Driver-Market)
+- [La schermata Negotiation](IT-Negotiation)
+- [Trattare](IT-Negotiating)
+- [I provini](IT-Tryouts)
+- [Contratti](IT-Contracts)
+- [Inbox](IT-Inbox)
+- [Paddock](IT-Paddock)
+- [Superlicenze](IT-Superlicenses)
+- [L'orologio e il calendario](IT-The-Clock-And-The-Calendar)
+- [Soldi](IT-Money)
+- [Glossario](IT-Glossary)
 
 ---
 

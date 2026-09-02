@@ -16,7 +16,7 @@ Si vous atterrissez sur une négociation impossible à ouvrir, l'écran affiche 
 
 Le haut de l'écran affiche **NEGOTIATION WITH** suivi du nom de l'équipe, et à droite figurent deux nombres : **Your rating** et **Relationship**. Les deux sont sur une échelle de 0 à 100. **Your rating** correspond à la façon dont votre niveau sportif est perçu par cette équipe, et non au nombre à quatre chiffres du coin de l'app. **Relationship** mesure la qualité de vos rapports avec cette équipe jusqu'ici ; cet en-tête est le seul endroit de l'app qui y met un chiffre.
 
-Autant clarifier tout de suite ce nombre du coin. En haut à droite, l'app affiche l'étiquette **REP** suivie de quatre chiffres. **Ce nombre est votre Rating, pas vos points de réputation.** L'étiquette est mal placée et sera corrigée. Vos points de réputation sont le petit chiffre affiché dans **Market**, sous **REPUTATION**. [[Glossary]] détaille entièrement qui est qui.
+Autant clarifier tout de suite ce nombre du coin. En haut à droite, l'app affiche l'étiquette **REP** suivie de quatre chiffres. **Ce nombre est votre Rating, pas vos points de réputation.** L'étiquette est mal placée et sera corrigée. Vos points de réputation sont le petit chiffre affiché dans **Market**, sous **REPUTATION**. [Glossaire](FR-Glossary) détaille entièrement qui est qui.
 
 ## Le point de départ
 
@@ -69,7 +69,7 @@ La première compare votre proposition à ce que votre agent pense que l'équipe
 
 La seconde est la patience : **Receptive**, **Tense** ou **At the limit**. La patience n'est pas le budget. Envoyer un échange coûte le plus cher ; laisser leur contre-proposition sans réponse coûte un peu plus chaque semaine ; une proposition très au-delà de ce qu'ils paieront coûte un supplément en plus de l'échange. En fin de vie d'une offre — moins de trois semaines sur **Expires in {n} wk** — chaque échange coûte double. Une fois la patience épuisée, l'équipe se retire, même face à une proposition qu'elle aurait pu accepter. Allez assez loin au-delà de leur limite d'un seul coup et ils le prennent comme une insulte et partent sur-le-champ, dès le premier échange.
 
-Vous avez plus à dépenser quand d'autres équipes vous courtisent avec des offres sans réponse classées sous **They want you at**, quand cette équipe vous veut vraiment, quand vous avez réussi l'essai qu'elle demandait, et quand vous courez bien pendant que les discussions sont ouvertes. Une carte de sponsor dont le **Special effect** indique **+10 leverage in contract talks** s'y ajoute aussi, mais uniquement tant que cette carte occupe un emplacement. [[Glossary]] liste l'ensemble sous le levier de négociation.
+Vous avez plus à dépenser quand d'autres équipes vous courtisent avec des offres sans réponse classées sous **They want you at**, quand cette équipe vous veut vraiment, quand vous avez réussi l'essai qu'elle demandait, et quand vous courez bien pendant que les discussions sont ouvertes. Une carte de sponsor dont le **Special effect** indique **+10 leverage in contract talks** s'y ajoute aussi, mais uniquement tant que cette carte occupe un emplacement. [Glossaire](FR-Glossary) liste l'ensemble sous le levier de négociation.
 
 ## Envoyer, puis attendre
 
@@ -115,7 +115,7 @@ Le motif apparaît en rouge à l'endroit où vous avez appuyé, et chacun signif
 - **You already have a contract with this series for that season** — un seul accord par série et par saison.
 - **Your exclusive contract blocks signing for that season** — votre baquet actuel en interdit un second.
 - **You can't cover this seat's buy-in** — un baquet de pilote payant prélève à la signature et votre solde est insuffisant.
-- **You need this championship's superlicense first** — voir [[Superlicenses]].
+- **You need this championship's superlicense first** — voir [Superlicences](FR-Superlicenses).
 - **The signing window is closed** — les signatures n'ont lieu que pendant le mercato.
 - **This offer is no longer available** — elle a expiré, ou le baquet a été pourvu pendant votre lecture.
 - **Negotiation closed** — le fil s'est terminé, généralement retiré ou clos par une signature ailleurs.
@@ -136,17 +136,17 @@ Le motif apparaît en rouge à l'endroit où vous avez appuyé, et chacun signif
 
 ## Voir aussi
 
-- [[Negotiation]]
-- [[Offers]]
-- [[The-Driver-Market]]
-- [[Contracts]]
-- [[Tryouts]]
-- [[Sponsor-Cards]]
-- [[Season-Rollover]]
-- [[Money]]
-- [[Inbox]]
-- [[Market]]
-- [[Glossary]]
+- [L'écran de négociation](FR-Negotiation)
+- [Les offres](FR-Offers)
+- [Le marché des pilotes](FR-The-Driver-Market)
+- [Contrats](FR-Contracts)
+- [La course d'essai](FR-Tryouts)
+- [Les cartes de sponsors](FR-Sponsor-Cards)
+- [Le changement de saison](FR-Season-Rollover)
+- [L'argent](FR-Money)
+- [**Inbox**](FR-Inbox)
+- [L'écran **Market**](FR-Market)
+- [Glossaire](FR-Glossary)
 
 ---
 

@@ -129,13 +129,13 @@ Uma taxa por corrida sai do prêmio da corrida, e as cartas nunca conseguem empu
 
 ## Veja também
 
-- [[Card-Shop]]
-- [[Sponsor-Cards]]
-- [[Money]]
-- [[Reading-Your-Results]]
-- [[Negotiating]]
-- [[Glossary]]
-- [[The-Ladder-And-Series-Access]]
+- [A loja de patrocínio](PT-Card-Shop)
+- [Cartas de patrocinador](PT-Sponsor-Cards)
+- [Dinheiro](PT-Money)
+- [Como ler os seus resultados](PT-Reading-Your-Results)
+- [Negociar](PT-Negotiating)
+- [Glossário](PT-Glossary)
+- [A escada e o acesso às séries](PT-The-Ladder-And-Series-Access)
 
 ---
 

@@ -6,7 +6,7 @@ Ce que veut dire le numéro de version affiché dans le coin, comment une versio
 
 **Zero to Apex** a le sien, et il se lit comme `0.6.5`. L'écran **Play** l'imprime dans le coin inférieur gauche avec un `v` devant, et **Settings** (l'onglet des réglages) → **Updates** imprime la même chose sous **Current version:**. C'est ce numéro-là qu'un signalement de bug réclame.
 
-**Automobilista 2** en a un aussi, et il appartient au jeu. Chaque version du mod est validée contre des versions précises du jeu, et l'application les nomme quand il le faut : appuyez sur **Play** sur une version qui n'est pas dans cette liste et vous obtenez le panneau ambre **AMS2 version not supported**, avec la version lue dans votre jeu et celles que cette version du mod prend en charge. Ce panneau ne dit pas que votre installation du mod est cassée — en général, le jeu a été mis à jour et le mod n'a pas encore suivi. [[Requirements-And-Compatibility]] explique quoi faire.
+**Automobilista 2** en a un aussi, et il appartient au jeu. Chaque version du mod est validée contre des versions précises du jeu, et l'application les nomme quand il le faut : appuyez sur **Play** sur une version qui n'est pas dans cette liste et vous obtenez le panneau ambre **AMS2 version not supported**, avec la version lue dans votre jeu et celles que cette version du mod prend en charge. Ce panneau ne dit pas que votre installation du mod est cassée — en général, le jeu a été mis à jour et le mod n'a pas encore suivi. [Configuration requise et compatibilité](FR-Requirements-And-Compatibility) explique quoi faire.
 
 ## Comment une nouvelle version vous parvient
 
@@ -45,7 +45,7 @@ Quand les notes d'une version ne sont pas écrites dans cette forme, aucune list
 
 ## Ce qu'une mise à jour fait à votre carrière
 
-Rien. Vos carrières vivent dans `%LOCALAPPDATA%\ZeroToApex\saves`, et installer une version ne touche pas à ce dossier. Une carrière écrite par une version plus ancienne est mise à jour au chargement, en conservant sa difficulté par catégorie, son mode météo, son réglage de drapeau jaune et ses contrats, et elle reste dans le même emplacement avec le même argent, le même classement et le même journal de course. La désinstallation est la seule chose qui puisse supprimer une carrière, et seulement si vous cochez la case qui le dit. [[Where-Your-Save-Lives]] détaille le dossier, et copier `saves\profiles\` ailleurs est la sauvegarde si vous en voulez une malgré tout.
+Rien. Vos carrières vivent dans `%LOCALAPPDATA%\ZeroToApex\saves`, et installer une version ne touche pas à ce dossier. Une carrière écrite par une version plus ancienne est mise à jour au chargement, en conservant sa difficulté par catégorie, son mode météo, son réglage de drapeau jaune et ses contrats, et elle reste dans le même emplacement avec le même argent, le même classement et le même journal de course. La désinstallation est la seule chose qui puisse supprimer une carrière, et seulement si vous cochez la case qui le dit. [Où vit votre sauvegarde](FR-Where-Your-Save-Lives) détaille le dossier, et copier `saves\profiles\` ailleurs est la sauvegarde si vous en voulez une malgré tout.
 
 Ce qu'une mise à jour remplace, ce sont les données propres au mod : calendriers, séries, échelle des catégories, liste des livrées recommandées. Cela arrive au premier démarrage de l'application après l'installation — c'est-à-dire le redémarrage que l'installateur fait déjà pour vous, si bien qu'au moment où vous regardez de nouveau l'application, c'est fait. Relancez également Automobilista 2 avant votre prochaine course, car le jeu lit les grilles une fois, à son démarrage.
 
@@ -61,9 +61,9 @@ Et si le mod ne prend pas encore en charge la nouvelle version du jeu, c'est le 
 
 Certaines choses à l'écran sont connues pour être fausses et attendent une version future. Elles sont écrites ici pour que vous ne passiez pas une soirée à vous demander si l'erreur vient de vous.
 
-L'étiquette **REP** dans le coin supérieur droit, sous votre nom, affiche un nombre à quatre chiffres. **Ce nombre est votre Rating, pas vos points de réputation.** L'étiquette est au mauvais endroit et elle sera corrigée. D'ici là, lisez ce coin comme votre Rating : votre niveau sportif, ce à quoi les baquets et votre rang mondial vous mesurent. Vos points de réputation sont le nombre à deux ou trois chiffres affiché dans **Market** (l'onglet du marché des pilotes), sous le titre **REPUTATION**. Après une course, **Results** montre les deux côte à côte, une carte **ELO** et une carte **REP**, ce qui est la façon la plus rapide de voir qu'il s'agit de deux nombres distincts. [[Glossary]] expose ce qui fait bouger chacun.
+L'étiquette **REP** dans le coin supérieur droit, sous votre nom, affiche un nombre à quatre chiffres. **Ce nombre est votre Rating, pas vos points de réputation.** L'étiquette est au mauvais endroit et elle sera corrigée. D'ici là, lisez ce coin comme votre Rating : votre niveau sportif, ce à quoi les baquets et votre rang mondial vous mesurent. Vos points de réputation sont le nombre à deux ou trois chiffres affiché dans **Market** (l'onglet du marché des pilotes), sous le titre **REPUTATION**. Après une course, **Results** montre les deux côte à côte, une carte **ELO** et une carte **REP**, ce qui est la façon la plus rapide de voir qu'il s'agit de deux nombres distincts. [Glossaire](FR-Glossary) expose ce qui fait bouger chacun.
 
-[[Known-Limitations]] porte le reste de ce que cette version ne fait pas encore.
+[Limites connues](FR-Known-Limitations) porte le reste de ce que cette version ne fait pas encore.
 
 ## Si quelque chose cloche
 
@@ -82,13 +82,13 @@ L'étiquette **REP** dans le coin supérieur droit, sous votre nom, affiche un n
 
 ## Voir aussi
 
-- [[Updating-And-Uninstalling]]
-- [[Requirements-And-Compatibility]]
-- [[Where-Your-Save-Lives]]
-- [[Settings]]
-- [[Known-Limitations]]
-- [[Reporting-A-Bug]]
-- [[Glossary]]
+- [Mise à jour et désinstallation](FR-Updating-And-Uninstalling)
+- [Configuration requise et compatibilité](FR-Requirements-And-Compatibility)
+- [Où vit votre sauvegarde](FR-Where-Your-Save-Lives)
+- [**Settings**](FR-Settings)
+- [Limites connues](FR-Known-Limitations)
+- [Signaler un bug](FR-Reporting-A-Bug)
+- [Glossaire](FR-Glossary)
 
 ---
 
