@@ -87,6 +87,37 @@ Votre réglage d'affichage. Si vous avez laissé l'assistant de bienvenue passer
 
 Vos propres fichiers d'IA, ce qui est tout l'objet de l'étape de restauration. Après une désinstallation, ce dossier ne contient que ce que vous y avez mis, et rien d'autre.
 
+## Repartir de zéro
+
+Il arrive que la seule réponse à un défaut qui survit à tout le reste soit de remettre le mod dans
+l'état du premier jour. L'ordre compte, et il y a un piège dedans.
+
+1. **Copiez d'abord vos carrières.** `%LOCALAPPDATA%\ZeroToApex\saves\profiles` est le dossier qui
+   les contient. Copiez-le ailleurs — le bureau fera l'affaire. Rien de ce qui suit dans cette liste
+   ne demande confirmation avant de supprimer.
+2. **Désinstallez depuis Windows**, et non en supprimant des dossiers. C'est le désinstallateur qui
+   restaure vos propres fichiers d'IA et qui retire `dinput8.dll` du dossier du jeu ; supprimer à la
+   main saute les deux. Répondez à ses invites : la section ci-dessus les passe une par une.
+3. **Supprimez ensuite les deux dossiers restants.** Voilà le piège : il y en a deux, au même
+   endroit, et leurs noms ne diffèrent que par les espaces.
+
+   | Dossier | Ce qu'il contient |
+   |---|---|
+   | `%LOCALAPPDATA%\Zero to Apex` | L'application elle-même, là où l'installateur l'a mise |
+   | `%LOCALAPPDATA%\ZeroToApex` | Vos carrières, vos réglages, vos journaux et les données téléchargées |
+
+   Supprimez aussi, si vous en trouvez un, le dossier qui traîne depuis avant le changement de nom :
+   `%LOCALAPPDATA%\AMS2Career`. Les carrières en ont été sorties automatiquement, si bien qu'il ne
+   contient plus rien dont vous ayez besoin.
+4. **Réinstallez**, et indiquez votre jeu à l'assistant de bienvenue comme la première fois.
+5. **Récupérez vos carrières** avec **Import existing save**, l'import de sauvegarde de l'assistant,
+   ou en remettant à sa place le dossier copié à l'étape 1.
+
+Deux choses qu'une réinstallation propre ne touche pas, parce qu'aucune des deux n'appartient au
+mod : les livrées que vous avez installées dans Automobilista 2, et le réglage d'affichage sans
+bordure si vous avez laissé l'assistant le modifier. Les deux sont traitées plus haut, dans ce que
+la désinstallation laisse derrière elle.
+
 ## Si quelque chose cloche
 
 - **« J'ai désinstallé et les skins du mod sont toujours dans le jeu »** — ce sont des livrées que vous avez installées dans Automobilista 2, pas des fichiers du mod, et le désinstallateur laisse le dossier de livrées du jeu tranquille exprès. Fermez le jeu et supprimez les dossiers de voitures dont vous ne voulez plus sous `Vehicles\Textures\CustomLiveries\Overrides`.

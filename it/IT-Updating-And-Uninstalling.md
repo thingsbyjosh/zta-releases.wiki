@@ -87,6 +87,25 @@ La tua impostazione video. Se hai lasciato che la procedura di benvenuto mettess
 
 I tuoi file IA, che è tutto il senso del passo di ripristino. Dopo una disinstallazione quella cartella contiene quello che ci hai messo tu e nient'altro.
 
+## Ricominciare da zero
+
+A volte, davanti a un guasto che sopravvive a tutto il resto, la risposta è rimettere il mod com'era il primo giorno. L'ordine conta, e dentro c'è una trappola.
+
+1. **Copia prima le tue carriere.** `%LOCALAPPDATA%\ZeroToApex\saves\profiles` è la cartella che le contiene. Copiala da un'altra parte — il desktop va benissimo. Da qui in avanti niente in questo elenco chiede conferma prima di cancellare.
+2. **Disinstalla da Windows**, non cancellando cartelle. È il disinstallatore a ripristinare i tuoi file IA e a ritirare `dinput8.dll` dalla cartella di gioco, e cancellare a mano salta tutti e due i passaggi. Rispondi ai suoi messaggi; la sezione qui sopra li passa in rassegna uno per uno.
+3. **Poi cancella le due cartelle rimaste.** Qui sta la trappola: sono due, nello stesso posto, e i loro nomi si distinguono solo per gli spazi.
+
+   | Cartella | Che cosa contiene |
+   |---|---|
+   | `%LOCALAPPDATA%\Zero to Apex` | L'applicazione in sé, dove l'ha messa l'installatore |
+   | `%LOCALAPPDATA%\ZeroToApex` | Le tue carriere, le impostazioni, i registri e i dati scaricati |
+
+   Cancella anche una cartella che sia lì da prima del cambio di nome, se ne trovi una: `%LOCALAPPDATA%\AMS2Career`. Le carriere ne sono state spostate fuori automaticamente, quindi ormai non contiene niente che ti serva.
+4. **Installa di nuovo**, e indica alla procedura di benvenuto dov'è il tuo gioco, come hai fatto la prima volta.
+5. **Riporta indietro le tue carriere** con l'**Import existing save** della procedura, che importa un salvataggio esistente, oppure rimettendo al suo posto la cartella che hai copiato al punto 1.
+
+Ci sono due cose che una reinstallazione pulita non tocca, perché nessuna delle due appartiene al mod: le livree che hai installato dentro Automobilista 2 e l'impostazione video senza bordi, se hai lasciato che la procedura la cambiasse. Sono trattate tutte e due qui sopra, in che cosa lascia dietro la disinstallazione.
+
 ## Se qualcosa sembra sbagliato
 
 - **"Ho disinstallato e le skin del mod sono ancora nel gioco"** - sono livree che hai installato dentro Automobilista 2, non file del mod, e il disinstallatore lascia in pace la cartella delle livree del gioco di proposito. Chiudi il gioco e cancella le cartelle delle auto che non vuoi più sotto `Vehicles\Textures\CustomLiveries\Overrides`.

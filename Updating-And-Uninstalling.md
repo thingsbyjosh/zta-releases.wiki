@@ -87,6 +87,36 @@ Your display setting. If you let the welcome wizard put the game into borderless
 
 Your own AI files, which is the point of the restore step. After an uninstall that folder holds what you put there and nothing else.
 
+## Starting over from scratch
+
+Sometimes the answer to a fault that survives everything else is to put the mod back the way it was
+on day one. The order matters, and there is one trap in it.
+
+1. **Copy your careers out first.** `%LOCALAPPDATA%\ZeroToApex\saves\profiles` is the folder that
+   holds them. Copy it somewhere else — the desktop is fine. Nothing later in this list asks before
+   deleting.
+2. **Uninstall from Windows**, not by deleting folders. The uninstaller is what restores your own AI
+   files and takes `dinput8.dll` back out of the game folder, and deleting by hand skips both.
+   Answer its prompts; the section above walks through each one.
+3. **Then delete the two leftover folders.** This is the trap: there are two, in the same place, and
+   their names differ only by the spaces.
+
+   | Folder | What it holds |
+   |---|---|
+   | `%LOCALAPPDATA%\Zero to Apex` | The application itself, where the installer put it |
+   | `%LOCALAPPDATA%\ZeroToApex` | Your careers, settings, logs and downloaded data |
+
+   Delete a folder that has been there since before the rebrand as well, if you find one:
+   `%LOCALAPPDATA%\AMS2Career`. Careers were moved out of it automatically, so by now it holds
+   nothing you need.
+4. **Install again**, and point the welcome wizard at your game as you did the first time.
+5. **Bring your careers back** with **Import existing save** in the wizard, or by putting the folder
+   you copied in step 1 back where it was.
+
+Two things a clean reinstall does not touch, because neither belongs to the mod: the liveries you
+installed into Automobilista 2, and the borderless display setting if you let the wizard change it.
+Both are covered under what uninstalling leaves behind, above.
+
 ## If something looks wrong
 
 - **"I uninstalled and the mod's skins are still in the game"** - they are liveries you installed into Automobilista 2, not mod files, and the uninstaller leaves the game's livery folder alone on purpose. Close the game and delete the car folders you no longer want under `Vehicles\Textures\CustomLiveries\Overrides`.

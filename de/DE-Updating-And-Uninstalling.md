@@ -87,16 +87,35 @@ Deine Anzeigeeinstellung. Wenn du den Willkommensassistenten mit **Fix it for me
 
 Deine eigenen KI-Dateien, worum es beim Wiederherstellungsschritt ja gerade geht. Nach einer Deinstallation enthält dieser Ordner das, was du hineingelegt hast, und nichts sonst.
 
+## Ganz von vorn anfangen
+
+Manchmal überlebt ein Fehler alles andere. Dann hilft nur noch eines: den Mod wieder in den Zustand von Tag eins versetzen. Die Reihenfolge zählt, und eine Falle steckt darin.
+
+1. **Sichere zuerst deine Karrieren.** `%LOCALAPPDATA%\ZeroToApex\saves\profiles` ist der Ordner, in dem sie liegen. Kopiere ihn woanders hin – der Desktop reicht. Nichts, was in dieser Liste noch kommt, fragt vor dem Löschen nach.
+2. **Deinstalliere über Windows**, nicht durch Löschen von Ordnern. Das Deinstallationsprogramm ist das, was deine eigenen KI-Dateien wiederherstellt und `dinput8.dll` wieder aus dem Spielordner nimmt; von Hand löschen überspringt beides. Beantworte seine Abfragen; der Abschnitt weiter oben geht jede einzelne davon durch.
+3. **Lösche dann die beiden übrig gebliebenen Ordner.** Das ist die Falle: Es sind zwei, sie liegen am selben Ort, und ihre Namen unterscheiden sich nur durch die Leerzeichen.
+
+   | Ordner | Was darin liegt |
+   |---|---|
+   | `%LOCALAPPDATA%\Zero to Apex` | Die Anwendung selbst, dort, wo das Installationsprogramm sie abgelegt hat |
+   | `%LOCALAPPDATA%\ZeroToApex` | Deine Karrieren, Einstellungen, Protokolle und heruntergeladenen Daten |
+
+   Lösche auch einen Ordner, den es noch von vor der Umbenennung gibt, falls du einen findest: `%LOCALAPPDATA%\AMS2Career`. Die Karrieren wurden automatisch aus ihm herausgeholt, er enthält also inzwischen nichts mehr, was du brauchst.
+4. **Installiere erneut** und zeige dem Willkommensassistenten dein Spiel, so wie beim ersten Mal.
+5. **Hol deine Karrieren zurück**, entweder über **Import existing save** im Assistenten oder indem du den in Schritt 1 kopierten Ordner wieder dorthin legst, wo er war.
+
+Zwei Dinge fasst eine saubere Neuinstallation nicht an, weil beide nicht zum Mod gehören: die Lackierungen, die du in Automobilista 2 installiert hast, und die randlose Anzeigeeinstellung, falls du sie den Assistenten hast ändern lassen. Beides steht weiter oben unter dem, was nach der Deinstallation zurückbleibt.
+
 ## Wenn etwas seltsam aussieht
 
-- **„Ich habe deinstalliert und die Skins des Mods sind immer noch im Spiel"** – das sind Lackierungen, die du in Automobilista 2 installiert hast, keine Mod-Dateien, und das Deinstallationsprogramm lässt den Lackierungsordner des Spiels absichtlich in Ruhe. Schließe das Spiel und lösche unter `Vehicles\Textures\CustomLiveries\Overrides` die Fahrzeugordner, die du nicht mehr willst.
-- **„Restore originals sagt, ich solle AMS2 schließen, und das Spiel ist geschlossen"** – ein zurückgebliebener Prozess zählt auch. Suche im Task-Manager nach AMS2AVX.exe und versuche es erneut. Ist die Meldung ein unbekannter Fehler statt dieser Zeile, ist die Prüfung selbst gescheitert und es wurde nichts angefasst, was so gewollt ist.
-- **„Ich habe meine Dateien wiederhergestellt und die Fahrer des Mods stehen wieder im Feld"** – **Play** schreibt die Startfelder vor jedem Start neu. Die Wiederherstellung hält bis dahin.
-- **„Die Wiederherstellung hat weniger Dateien zurückgelegt, als im Ordner liegen"** – sie gibt nur Dateien zurück, die sie zur Seite gelegt hat. Der Rest wurde nie überschrieben.
-- **„Ich habe deinstalliert und das Spiel verhält sich weiter, als wäre der Mod da"** – eine `dinput8.dll`, die im Spielordner liegen geblieben ist, und genau darauf zielt die Aufräumwarnung. Lösche sie bei geschlossenem Spiel. Hattest du eine eigene, liegt ihre Kopie mit angehängtem `.ztobak` daneben; nimm die Endung weg, um sie zurückzulegen.
-- **„Ich habe aktualisiert und ein Kalender oder eine Serie sieht immer noch aus wie vorher"** – die neuen Daten kommen beim ersten Start der App nach dem Update an. Schließe die App vollständig, öffne sie wieder und starte danach AMS2 neu, damit es die Startfelder erneut liest.
-- **„Das Update-Feld kommt immer wieder"** – **Later** blendet es nur für diese Sitzung aus, nicht dauerhaft.
-- **„Ich habe Delete the application data angehakt und will meine Karriere zurück"** – nirgendwo wurde eine Kopie aufbewahrt. Wenn du noch eine ältere `career.sav` hast, holt sie **Import existing save** im Willkommensassistenten herein.
+- **„Ich habe deinstalliert und die Skins des Mods sind immer noch im Spiel“** – das sind Lackierungen, die du in Automobilista 2 installiert hast, keine Mod-Dateien, und das Deinstallationsprogramm lässt den Lackierungsordner des Spiels absichtlich in Ruhe. Schließe das Spiel und lösche unter `Vehicles\Textures\CustomLiveries\Overrides` die Fahrzeugordner, die du nicht mehr willst.
+- **„Restore originals sagt, ich solle AMS2 schließen, und das Spiel ist geschlossen“** – ein zurückgebliebener Prozess zählt auch. Suche im Task-Manager nach AMS2AVX.exe und versuche es erneut. Ist die Meldung ein unbekannter Fehler statt dieser Zeile, ist die Prüfung selbst gescheitert und es wurde nichts angefasst, was so gewollt ist.
+- **„Ich habe meine Dateien wiederhergestellt und die Fahrer des Mods stehen wieder im Feld“** – **Play** schreibt die Startfelder vor jedem Start neu. Die Wiederherstellung hält bis dahin.
+- **„Die Wiederherstellung hat weniger Dateien zurückgelegt, als im Ordner liegen“** – sie gibt nur Dateien zurück, die sie zur Seite gelegt hat. Der Rest wurde nie überschrieben.
+- **„Ich habe deinstalliert und das Spiel verhält sich weiter, als wäre der Mod da“** – eine `dinput8.dll`, die im Spielordner liegen geblieben ist, und genau darauf zielt die Aufräumwarnung. Lösche sie bei geschlossenem Spiel. Hattest du eine eigene, liegt ihre Kopie mit angehängtem `.ztobak` daneben; nimm die Endung weg, um sie zurückzulegen.
+- **„Ich habe aktualisiert und ein Kalender oder eine Serie sieht immer noch aus wie vorher“** – die neuen Daten kommen beim ersten Start der App nach dem Update an. Schließe die App vollständig, öffne sie wieder und starte danach AMS2 neu, damit es die Startfelder erneut liest.
+- **„Das Update-Feld kommt immer wieder“** – **Later** blendet es nur für diese Sitzung aus, nicht dauerhaft.
+- **„Ich habe Delete the application data angehakt und will meine Karriere zurück“** – nirgendwo wurde eine Kopie aufbewahrt. Wenn du noch eine ältere `career.sav` hast, holt sie **Import existing save** im Willkommensassistenten herein.
 
 ## Siehe auch
 

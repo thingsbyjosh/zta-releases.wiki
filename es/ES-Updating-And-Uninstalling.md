@@ -87,6 +87,36 @@ Tu ajuste de pantalla. Si dejaste que el asistente de bienvenida pusiera el jueg
 
 Tus propios archivos de IA, que es el sentido del paso de restauración. Después de una desinstalación, esa carpeta contiene lo que tú pusiste y nada más.
 
+## Empezar de cero
+
+A veces, ante un fallo que sobrevive a todo lo demás, la única salida es dejar el mod como estaba el
+primer día. El orden importa, y hay una trampa dentro.
+
+1. **Copia tus carreras antes que nada.** La carpeta que las guarda es
+   `%LOCALAPPDATA%\ZeroToApex\saves\profiles`. Cópiala a otro sitio; el escritorio vale. Nada de lo
+   que viene después pregunta antes de borrar.
+2. **Desinstala desde Windows**, no borrando carpetas. El desinstalador es lo que restaura tus
+   propios archivos de IA y saca `dinput8.dll` de la carpeta del juego, y borrar a mano se salta las
+   dos cosas. Responde a sus avisos; la sección de arriba los repasa uno por uno.
+3. **Después borra las dos carpetas que quedan.** Aquí está la trampa: son dos, en el mismo sitio, y
+   sus nombres solo se diferencian en los espacios.
+
+   | Carpeta | Qué contiene |
+   |---|---|
+   | `%LOCALAPPDATA%\Zero to Apex` | La aplicación en sí, donde la puso el instalador |
+   | `%LOCALAPPDATA%\ZeroToApex` | Tus carreras, ajustes, registros y datos descargados |
+
+   Borra también, si te la encuentras, una carpeta que lleve ahí desde antes del cambio de nombre:
+   `%LOCALAPPDATA%\AMS2Career`. Las carreras salieron de ella automáticamente, así que a estas
+   alturas no guarda nada que necesites.
+4. **Instala otra vez**, y señálale tu juego al asistente de bienvenida como hiciste la primera vez.
+5. **Recupera tus carreras** con **Importar partida existente** en el asistente, o devolviendo a su
+   sitio la carpeta que copiaste en el paso 1.
+
+Hay dos cosas que una reinstalación limpia no toca, porque ninguna es del mod: las libreas que
+instalaste dentro de Automobilista 2, y el ajuste de pantalla sin bordes si dejaste que el asistente
+lo cambiara. Las dos están más arriba, en lo que deja atrás la desinstalación.
+
 ## Si algo no cuadra
 
 - **«He desinstalado y las skins del mod siguen en el juego»**: son libreas que instalaste dentro de Automobilista 2, no archivos del mod, y el desinstalador deja en paz la carpeta de libreas del juego a propósito. Cierra el juego y borra las carpetas de coche que ya no quieras bajo `Vehicles\Textures\CustomLiveries\Overrides`.
