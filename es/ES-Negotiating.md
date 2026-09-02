@@ -150,7 +150,7 @@ El motivo aparece en rojo donde has pulsado, y cada uno significa algo concreto.
 
 ---
 
-[English](Negotiating) · **Español** · [Italiano](IT-Negotiating) · [Deutsch](DE-Negotiating) · [Français](FR-Negotiating) · [Русский](RU-Negotiating) · [한국어](KO-Negotiating)
+[English](Negotiating) · **Español** · [Português](PT-Negotiating) · [Italiano](IT-Negotiating) · [Deutsch](DE-Negotiating) · [Français](FR-Negotiating) · [Русский](RU-Negotiating) · [한국어](KO-Negotiating)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

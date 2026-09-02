@@ -136,7 +136,7 @@ VR에서 가장 중요한 경고는 레이스 전체를 무의미하게 만드�
 
 ---
 
-[English](VR-Troubleshooting) · [Español](ES-VR-Troubleshooting) · [Italiano](IT-VR-Troubleshooting) · [Deutsch](DE-VR-Troubleshooting) · [Français](FR-VR-Troubleshooting) · [Русский](RU-VR-Troubleshooting) · **한국어**
+[English](VR-Troubleshooting) · [Español](ES-VR-Troubleshooting) · [Português](PT-VR-Troubleshooting) · [Italiano](IT-VR-Troubleshooting) · [Deutsch](DE-VR-Troubleshooting) · [Français](FR-VR-Troubleshooting) · [Русский](RU-VR-Troubleshooting) · **한국어**
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

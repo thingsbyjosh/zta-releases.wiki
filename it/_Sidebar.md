@@ -1,4 +1,4 @@
-[English](Home) · [Español](ES-Home) · **Italiano** · [Deutsch](DE-Home) · [Français](FR-Home) · [Русский](RU-Home) · [한국어](KO-Home)
+[English](Home) · [Español](ES-Home) · [Português](PT-Home) · **Italiano** · [Deutsch](DE-Home) · [Français](FR-Home) · [Русский](RU-Home) · [한국어](KO-Home)
 
 ---
 

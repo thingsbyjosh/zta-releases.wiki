@@ -1,6 +1,6 @@
 # Zero to Apex
 
-[English](Home) · [Español](ES-Home) · [Italiano](IT-Home) · **Deutsch** · [Français](FR-Home) · [Русский](RU-Home) · [한국어](KO-Home)
+[English](Home) · [Español](ES-Home) · [Português](PT-Home) · [Italiano](IT-Home) · **Deutsch** · [Français](FR-Home) · [Русский](RU-Home) · [한국어](KO-Home)
 
 
 Eine Karriereebene, die auf Automobilista 2 aufsetzt. Du bekommst einen Fahrer, einen Kalender, Verträge, Rechnungen und Rivalen mit eigener Laufbahn, und jedes Rennen fährst du selbst, in AMS2. Dieses Wiki ist das Handbuch: was du installierst, was jeder Bildschirm macht und was die Karriere hinter jeder Zahl gerade entscheidet.
@@ -111,7 +111,7 @@ Wenn etwas nicht stimmt, ist [[Troubleshooting]] die lange Liste der Symptome, [
 
 ---
 
-[English](Home) · [Español](ES-Home) · [Italiano](IT-Home) · **Deutsch** · [Français](FR-Home) · [Русский](RU-Home) · [한국어](KO-Home)
+[English](Home) · [Español](ES-Home) · [Português](PT-Home) · [Italiano](IT-Home) · **Deutsch** · [Français](FR-Home) · [Русский](RU-Home) · [한국어](KO-Home)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

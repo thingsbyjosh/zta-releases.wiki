@@ -118,7 +118,7 @@ AMS2를 한 번도 실행하지 않았다면 앱은 아무것도 걸러 내지 �
 
 ---
 
-[English](DLC-And-Missing-Content) · [Español](ES-DLC-And-Missing-Content) · [Italiano](IT-DLC-And-Missing-Content) · [Deutsch](DE-DLC-And-Missing-Content) · [Français](FR-DLC-And-Missing-Content) · [Русский](RU-DLC-And-Missing-Content) · **한국어**
+[English](DLC-And-Missing-Content) · [Español](ES-DLC-And-Missing-Content) · [Português](PT-DLC-And-Missing-Content) · [Italiano](IT-DLC-And-Missing-Content) · [Deutsch](DE-DLC-And-Missing-Content) · [Français](FR-DLC-And-Missing-Content) · [Русский](RU-DLC-And-Missing-Content) · **한국어**
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

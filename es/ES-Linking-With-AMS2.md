@@ -94,7 +94,7 @@ Cerrar la app con el juego abierto pregunta **¿Cerrar también AMS2?**, con **C
 
 ---
 
-[English](Linking-With-AMS2) · **Español** · [Italiano](IT-Linking-With-AMS2) · [Deutsch](DE-Linking-With-AMS2) · [Français](FR-Linking-With-AMS2) · [Русский](RU-Linking-With-AMS2) · [한국어](KO-Linking-With-AMS2)
+[English](Linking-With-AMS2) · **Español** · [Português](PT-Linking-With-AMS2) · [Italiano](IT-Linking-With-AMS2) · [Deutsch](DE-Linking-With-AMS2) · [Français](FR-Linking-With-AMS2) · [Русский](RU-Linking-With-AMS2) · [한국어](KO-Linking-With-AMS2)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

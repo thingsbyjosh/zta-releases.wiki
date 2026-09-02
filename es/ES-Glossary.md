@@ -256,7 +256,7 @@ Los descuentos de coste solo se aplican a facturas que pagas de verdad. En un as
 
 ---
 
-[English](Glossary) · **Español** · [Italiano](IT-Glossary) · [Deutsch](DE-Glossary) · [Français](FR-Glossary) · [Русский](RU-Glossary) · [한국어](KO-Glossary)
+[English](Glossary) · **Español** · [Português](PT-Glossary) · [Italiano](IT-Glossary) · [Deutsch](DE-Glossary) · [Français](FR-Glossary) · [Русский](RU-Glossary) · [한국어](KO-Glossary)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

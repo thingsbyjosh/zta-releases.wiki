@@ -145,7 +145,7 @@ Rojo, con un motivo donde iría la marca de visto:
 
 ---
 
-[English](Negotiation) · **Español** · [Italiano](IT-Negotiation) · [Deutsch](DE-Negotiation) · [Français](FR-Negotiation) · [Русский](RU-Negotiation) · [한국어](KO-Negotiation)
+[English](Negotiation) · **Español** · [Português](PT-Negotiation) · [Italiano](IT-Negotiation) · [Deutsch](DE-Negotiation) · [Français](FR-Negotiation) · [Русский](RU-Negotiation) · [한국어](KO-Negotiation)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

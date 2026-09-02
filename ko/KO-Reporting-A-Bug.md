@@ -102,7 +102,7 @@ AMS2가 우리 그리드를 버려서 일반 드라이버들과 달리게 되면
 
 ---
 
-[English](Reporting-A-Bug) · [Español](ES-Reporting-A-Bug) · [Italiano](IT-Reporting-A-Bug) · [Deutsch](DE-Reporting-A-Bug) · [Français](FR-Reporting-A-Bug) · [Русский](RU-Reporting-A-Bug) · **한국어**
+[English](Reporting-A-Bug) · [Español](ES-Reporting-A-Bug) · [Português](PT-Reporting-A-Bug) · [Italiano](IT-Reporting-A-Bug) · [Deutsch](DE-Reporting-A-Bug) · [Français](FR-Reporting-A-Bug) · [Русский](RU-Reporting-A-Bug) · **한국어**
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

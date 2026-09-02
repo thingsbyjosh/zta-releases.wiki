@@ -139,7 +139,7 @@
 
 ---
 
-[English](Sponsor-Cards) · [Español](ES-Sponsor-Cards) · [Italiano](IT-Sponsor-Cards) · [Deutsch](DE-Sponsor-Cards) · [Français](FR-Sponsor-Cards) · **Русский** · [한국어](KO-Sponsor-Cards)
+[English](Sponsor-Cards) · [Español](ES-Sponsor-Cards) · [Português](PT-Sponsor-Cards) · [Italiano](IT-Sponsor-Cards) · [Deutsch](DE-Sponsor-Cards) · [Français](FR-Sponsor-Cards) · **Русский** · [한국어](KO-Sponsor-Cards)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

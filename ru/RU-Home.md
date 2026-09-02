@@ -1,6 +1,6 @@
 # Zero to Apex
 
-[English](Home) · [Español](ES-Home) · [Italiano](IT-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · **Русский** · [한국어](KO-Home)
+[English](Home) · [Español](ES-Home) · [Português](PT-Home) · [Italiano](IT-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · **Русский** · [한국어](KO-Home)
 
 
 Карьерная надстройка над Automobilista 2. У вас есть пилот, календарь, контракты, счета и соперники, у которых своя карьера, а каждую гонку вы проезжаете сами, в AMS2. Эта вики — руководство: что установить, для чего нужен каждый экран и что карьера решает за каждой цифрой.
@@ -111,7 +111,7 @@
 
 ---
 
-[English](Home) · [Español](ES-Home) · [Italiano](IT-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · **Русский** · [한국어](KO-Home)
+[English](Home) · [Español](ES-Home) · [Português](PT-Home) · [Italiano](IT-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · **Русский** · [한국어](KO-Home)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

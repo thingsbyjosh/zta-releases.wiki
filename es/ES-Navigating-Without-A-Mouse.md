@@ -108,7 +108,7 @@ Hay un momento en el que no deberías cambiar a mano en absoluto. Mientras está
 
 ---
 
-[English](Navigating-Without-A-Mouse) · **Español** · [Italiano](IT-Navigating-Without-A-Mouse) · [Deutsch](DE-Navigating-Without-A-Mouse) · [Français](FR-Navigating-Without-A-Mouse) · [Русский](RU-Navigating-Without-A-Mouse) · [한국어](KO-Navigating-Without-A-Mouse)
+[English](Navigating-Without-A-Mouse) · **Español** · [Português](PT-Navigating-Without-A-Mouse) · [Italiano](IT-Navigating-Without-A-Mouse) · [Deutsch](DE-Navigating-Without-A-Mouse) · [Français](FR-Navigating-Without-A-Mouse) · [Русский](RU-Navigating-Without-A-Mouse) · [한국어](KO-Navigating-Without-A-Mouse)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

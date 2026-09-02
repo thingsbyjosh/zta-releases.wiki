@@ -145,7 +145,7 @@
 
 ---
 
-[English](Negotiation) · [Español](ES-Negotiation) · [Italiano](IT-Negotiation) · [Deutsch](DE-Negotiation) · [Français](FR-Negotiation) · **Русский** · [한국어](KO-Negotiation)
+[English](Negotiation) · [Español](ES-Negotiation) · [Português](PT-Negotiation) · [Italiano](IT-Negotiation) · [Deutsch](DE-Negotiation) · [Français](FR-Negotiation) · **Русский** · [한국어](KO-Negotiation)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

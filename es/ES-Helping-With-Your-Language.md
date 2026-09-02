@@ -110,7 +110,7 @@ Manda la pantalla en la que está, en qué idioma estabas y una captura. Para un
 
 ---
 
-[English](Helping-With-Your-Language) · **Español** · [Italiano](IT-Helping-With-Your-Language) · [Deutsch](DE-Helping-With-Your-Language) · [Français](FR-Helping-With-Your-Language) · [Русский](RU-Helping-With-Your-Language) · [한국어](KO-Helping-With-Your-Language)
+[English](Helping-With-Your-Language) · **Español** · [Português](PT-Helping-With-Your-Language) · [Italiano](IT-Helping-With-Your-Language) · [Deutsch](DE-Helping-With-Your-Language) · [Français](FR-Helping-With-Your-Language) · [Русский](RU-Helping-With-Your-Language) · [한국어](KO-Helping-With-Your-Language)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

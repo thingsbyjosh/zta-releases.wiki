@@ -191,7 +191,7 @@ When a championship you were in finishes its season, a **SEASON RESULT** card ap
 
 ---
 
-**English** · [Español](ES-Race) · [Italiano](IT-Race) · [Deutsch](DE-Race) · [Français](FR-Race) · [Русский](RU-Race) · [한국어](KO-Race)
+**English** · [Español](ES-Race) · [Português](PT-Race) · [Italiano](IT-Race) · [Deutsch](DE-Race) · [Français](FR-Race) · [Русский](RU-Race) · [한국어](KO-Race)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 

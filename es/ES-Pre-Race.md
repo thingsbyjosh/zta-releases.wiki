@@ -199,7 +199,7 @@ En lugar de la lista de coches también puedes encontrarte un único mensaje, qu
 
 ---
 
-[English](Pre-Race) · **Español** · [Italiano](IT-Pre-Race) · [Deutsch](DE-Pre-Race) · [Français](FR-Pre-Race) · [Русский](RU-Pre-Race) · [한국어](KO-Pre-Race)
+[English](Pre-Race) · **Español** · [Português](PT-Pre-Race) · [Italiano](IT-Pre-Race) · [Deutsch](DE-Pre-Race) · [Français](FR-Pre-Race) · [Русский](RU-Pre-Race) · [한국어](KO-Pre-Race)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

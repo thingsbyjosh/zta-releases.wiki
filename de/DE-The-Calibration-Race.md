@@ -78,7 +78,7 @@ Wenn die Stufe, die sie dir hinterlassen hat, falsch ist, ist genau dafür **Set
 
 ---
 
-[English](The-Calibration-Race) · [Español](ES-The-Calibration-Race) · [Italiano](IT-The-Calibration-Race) · **Deutsch** · [Français](FR-The-Calibration-Race) · [Русский](RU-The-Calibration-Race) · [한국어](KO-The-Calibration-Race)
+[English](The-Calibration-Race) · [Español](ES-The-Calibration-Race) · [Português](PT-The-Calibration-Race) · [Italiano](IT-The-Calibration-Race) · **Deutsch** · [Français](FR-The-Calibration-Race) · [Русский](RU-The-Calibration-Race) · [한국어](KO-The-Calibration-Race)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

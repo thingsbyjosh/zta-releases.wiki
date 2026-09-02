@@ -102,7 +102,7 @@ Partager des données de course est autre chose. **Settings** → **Send race da
 
 ---
 
-[English](Reporting-A-Bug) · [Español](ES-Reporting-A-Bug) · [Italiano](IT-Reporting-A-Bug) · [Deutsch](DE-Reporting-A-Bug) · **Français** · [Русский](RU-Reporting-A-Bug) · [한국어](KO-Reporting-A-Bug)
+[English](Reporting-A-Bug) · [Español](ES-Reporting-A-Bug) · [Português](PT-Reporting-A-Bug) · [Italiano](IT-Reporting-A-Bug) · [Deutsch](DE-Reporting-A-Bug) · **Français** · [Русский](RU-Reporting-A-Bug) · [한국어](KO-Reporting-A-Bug)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

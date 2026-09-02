@@ -101,7 +101,7 @@ The maps are generated from your own copy of AMS2 when you first set the app up.
 
 ---
 
-**English** · [Español](ES-Fictional-Tracks) · [Italiano](IT-Fictional-Tracks) · [Deutsch](DE-Fictional-Tracks) · [Français](FR-Fictional-Tracks) · [Русский](RU-Fictional-Tracks) · [한국어](KO-Fictional-Tracks)
+**English** · [Español](ES-Fictional-Tracks) · [Português](PT-Fictional-Tracks) · [Italiano](IT-Fictional-Tracks) · [Deutsch](DE-Fictional-Tracks) · [Français](FR-Fictional-Tracks) · [Русский](RU-Fictional-Tracks) · [한국어](KO-Fictional-Tracks)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 

@@ -98,7 +98,7 @@ At the year change every table on this screen is cleared and the series you hold
 
 ---
 
-**English** · [Español](ES-Championships) · [Italiano](IT-Championships) · [Deutsch](DE-Championships) · [Français](FR-Championships) · [Русский](RU-Championships) · [한국어](KO-Championships)
+**English** · [Español](ES-Championships) · [Português](PT-Championships) · [Italiano](IT-Championships) · [Deutsch](DE-Championships) · [Français](FR-Championships) · [Русский](RU-Championships) · [한국어](KO-Championships)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 

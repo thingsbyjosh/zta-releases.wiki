@@ -256,7 +256,7 @@ Les remises sur les coûts ne s'appliquent qu'aux factures que vous payez réell
 
 ---
 
-[English](Glossary) · [Español](ES-Glossary) · [Italiano](IT-Glossary) · [Deutsch](DE-Glossary) · **Français** · [Русский](RU-Glossary) · [한국어](KO-Glossary)
+[English](Glossary) · [Español](ES-Glossary) · [Português](PT-Glossary) · [Italiano](IT-Glossary) · [Deutsch](DE-Glossary) · **Français** · [Русский](RU-Glossary) · [한국어](KO-Glossary)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

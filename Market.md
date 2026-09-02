@@ -163,7 +163,7 @@ Inside the window, an empty list reads **open seats: 0** with *Seats open up whe
 
 ---
 
-**English** · [Español](ES-Market) · [Italiano](IT-Market) · [Deutsch](DE-Market) · [Français](FR-Market) · [Русский](RU-Market) · [한국어](KO-Market)
+**English** · [Español](ES-Market) · [Português](PT-Market) · [Italiano](IT-Market) · [Deutsch](DE-Market) · [Français](FR-Market) · [Русский](RU-Market) · [한국어](KO-Market)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 

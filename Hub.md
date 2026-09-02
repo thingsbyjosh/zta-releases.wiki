@@ -145,7 +145,7 @@ Move the clock past 31 December and the year changes here. As soon as the Hub re
 
 ---
 
-**English** · [Español](ES-Hub) · [Italiano](IT-Hub) · [Deutsch](DE-Hub) · [Français](FR-Hub) · [Русский](RU-Hub) · [한국어](KO-Hub)
+**English** · [Español](ES-Hub) · [Português](PT-Hub) · [Italiano](IT-Hub) · [Deutsch](DE-Hub) · [Français](FR-Hub) · [Русский](RU-Hub) · [한국어](KO-Hub)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 

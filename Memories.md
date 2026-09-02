@@ -83,7 +83,7 @@ Entering round 5 of a championship you have never raced records rounds 1 to 4 as
 
 ---
 
-**English** · [Español](ES-Memories) · [Italiano](IT-Memories) · [Deutsch](DE-Memories) · [Français](FR-Memories) · [Русский](RU-Memories) · [한국어](KO-Memories)
+**English** · [Español](ES-Memories) · [Português](PT-Memories) · [Italiano](IT-Memories) · [Deutsch](DE-Memories) · [Français](FR-Memories) · [Русский](RU-Memories) · [한국어](KO-Memories)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 

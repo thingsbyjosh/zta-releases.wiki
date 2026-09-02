@@ -122,7 +122,7 @@ Qui non c'è nessun pulsante di disinstallazione. Cancella la cartella di quella
 
 ---
 
-[English](Skins) · [Español](ES-Skins) · **Italiano** · [Deutsch](DE-Skins) · [Français](FR-Skins) · [Русский](RU-Skins) · [한국어](KO-Skins)
+[English](Skins) · [Español](ES-Skins) · [Português](PT-Skins) · **Italiano** · [Deutsch](DE-Skins) · [Français](FR-Skins) · [Русский](RU-Skins) · [한국어](KO-Skins)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

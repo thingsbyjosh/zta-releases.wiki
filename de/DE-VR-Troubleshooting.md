@@ -136,7 +136,7 @@ Das Panel ist eine Kopie des App-Fensters, also kommt die obere Leiste mit – F
 
 ---
 
-[English](VR-Troubleshooting) · [Español](ES-VR-Troubleshooting) · [Italiano](IT-VR-Troubleshooting) · **Deutsch** · [Français](FR-VR-Troubleshooting) · [Русский](RU-VR-Troubleshooting) · [한국어](KO-VR-Troubleshooting)
+[English](VR-Troubleshooting) · [Español](ES-VR-Troubleshooting) · [Português](PT-VR-Troubleshooting) · [Italiano](IT-VR-Troubleshooting) · **Deutsch** · [Français](FR-VR-Troubleshooting) · [Русский](RU-VR-Troubleshooting) · [한국어](KO-VR-Troubleshooting)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

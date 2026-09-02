@@ -151,7 +151,7 @@ Bis dahin lies diese Ecke als dein Rating. Deine Ruf-Punkte sind die zwei- oder 
 
 ---
 
-[English](Known-Limitations) · [Español](ES-Known-Limitations) · [Italiano](IT-Known-Limitations) · **Deutsch** · [Français](FR-Known-Limitations) · [Русский](RU-Known-Limitations) · [한국어](KO-Known-Limitations)
+[English](Known-Limitations) · [Español](ES-Known-Limitations) · [Português](PT-Known-Limitations) · [Italiano](IT-Known-Limitations) · **Deutsch** · [Français](FR-Known-Limitations) · [Русский](RU-Known-Limitations) · [한국어](KO-Known-Limitations)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

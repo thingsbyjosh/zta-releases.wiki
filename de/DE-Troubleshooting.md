@@ -231,7 +231,7 @@ Also: AMS2 schließen, dann die App einmal öffnen und wieder schließen, dann A
 
 ---
 
-[English](Troubleshooting) · [Español](ES-Troubleshooting) · [Italiano](IT-Troubleshooting) · **Deutsch** · [Français](FR-Troubleshooting) · [Русский](RU-Troubleshooting) · [한국어](KO-Troubleshooting)
+[English](Troubleshooting) · [Español](ES-Troubleshooting) · [Português](PT-Troubleshooting) · [Italiano](IT-Troubleshooting) · **Deutsch** · [Français](FR-Troubleshooting) · [Русский](RU-Troubleshooting) · [한국어](KO-Troubleshooting)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

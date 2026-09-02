@@ -1,6 +1,6 @@
 # Zero to Apex
 
-[English](Home) · [Español](ES-Home) · [Italiano](IT-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Русский](RU-Home) · **한국어**
+[English](Home) · [Español](ES-Home) · [Português](PT-Home) · [Italiano](IT-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Русский](RU-Home) · **한국어**
 
 
 Automobilista 2 위에 얹혀 돌아가는 커리어 레이어입니다. 드라이버 한 명, 캘린더, 계약, 청구서, 그리고 저마다 자기 커리어를 살아가는 라이벌이 생깁니다. 그리고 모든 레이스는 AMS2에서 직접 운전합니다. 이 위키가 곧 설명서입니다. 무엇을 설치하고, 각 화면이 무엇을 하며, 화면에 뜬 숫자 뒤에서 커리어가 무엇을 결정하고 있는지를 다룹니다.
@@ -111,7 +111,7 @@ Market 탭은 없습니다. 드라이버 마켓은 **Paddock** 안으로 들어�
 
 ---
 
-[English](Home) · [Español](ES-Home) · [Italiano](IT-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Русский](RU-Home) · **한국어**
+[English](Home) · [Español](ES-Home) · [Português](PT-Home) · [Italiano](IT-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Русский](RU-Home) · **한국어**
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

@@ -140,7 +140,7 @@ DNF 줄은 순위 자리에 **DNF**를, 격차 자리에 대시를 표시합니�
 
 ---
 
-[English](Reading-Your-Results) · [Español](ES-Reading-Your-Results) · [Italiano](IT-Reading-Your-Results) · [Deutsch](DE-Reading-Your-Results) · [Français](FR-Reading-Your-Results) · [Русский](RU-Reading-Your-Results) · **한국어**
+[English](Reading-Your-Results) · [Español](ES-Reading-Your-Results) · [Português](PT-Reading-Your-Results) · [Italiano](IT-Reading-Your-Results) · [Deutsch](DE-Reading-Your-Results) · [Français](FR-Reading-Your-Results) · [Русский](RU-Reading-Your-Results) · **한국어**
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

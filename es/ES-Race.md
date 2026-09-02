@@ -191,7 +191,7 @@ Cuando un campeonato en el que estabas termina su temporada, aparece una tarjeta
 
 ---
 
-[English](Race) · **Español** · [Italiano](IT-Race) · [Deutsch](DE-Race) · [Français](FR-Race) · [Русский](RU-Race) · [한국어](KO-Race)
+[English](Race) · **Español** · [Português](PT-Race) · [Italiano](IT-Race) · [Deutsch](DE-Race) · [Français](FR-Race) · [Русский](RU-Race) · [한국어](KO-Race)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

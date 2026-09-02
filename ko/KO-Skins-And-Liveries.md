@@ -121,7 +121,7 @@ Automobilista 2는 도색의 이름으로 라이벌을 차에 붙입니다. 그�
 
 ---
 
-[English](Skins-And-Liveries) · [Español](ES-Skins-And-Liveries) · [Italiano](IT-Skins-And-Liveries) · [Deutsch](DE-Skins-And-Liveries) · [Français](FR-Skins-And-Liveries) · [Русский](RU-Skins-And-Liveries) · **한국어**
+[English](Skins-And-Liveries) · [Español](ES-Skins-And-Liveries) · [Português](PT-Skins-And-Liveries) · [Italiano](IT-Skins-And-Liveries) · [Deutsch](DE-Skins-And-Liveries) · [Français](FR-Skins-And-Liveries) · [Русский](RU-Skins-And-Liveries) · **한국어**
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

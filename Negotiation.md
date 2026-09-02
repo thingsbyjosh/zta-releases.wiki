@@ -145,7 +145,7 @@ Red, with a reason where the tick would be:
 
 ---
 
-**English** · [Español](ES-Negotiation) · [Italiano](IT-Negotiation) · [Deutsch](DE-Negotiation) · [Français](FR-Negotiation) · [Русский](RU-Negotiation) · [한국어](KO-Negotiation)
+**English** · [Español](ES-Negotiation) · [Português](PT-Negotiation) · [Italiano](IT-Negotiation) · [Deutsch](DE-Negotiation) · [Français](FR-Negotiation) · [Русский](RU-Negotiation) · [한국어](KO-Negotiation)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 

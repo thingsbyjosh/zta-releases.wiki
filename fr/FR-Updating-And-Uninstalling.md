@@ -110,7 +110,7 @@ Vos propres fichiers d'IA, ce qui est tout l'objet de l'étape de restauration. 
 
 ---
 
-[English](Updating-And-Uninstalling) · [Español](ES-Updating-And-Uninstalling) · [Italiano](IT-Updating-And-Uninstalling) · [Deutsch](DE-Updating-And-Uninstalling) · **Français** · [Русский](RU-Updating-And-Uninstalling) · [한국어](KO-Updating-And-Uninstalling)
+[English](Updating-And-Uninstalling) · [Español](ES-Updating-And-Uninstalling) · [Português](PT-Updating-And-Uninstalling) · [Italiano](IT-Updating-And-Uninstalling) · [Deutsch](DE-Updating-And-Uninstalling) · **Français** · [Русский](RU-Updating-And-Uninstalling) · [한국어](KO-Updating-And-Uninstalling)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

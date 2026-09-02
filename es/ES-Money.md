@@ -166,7 +166,7 @@ Maneras de remontar:
 
 ---
 
-[English](Money) · **Español** · [Italiano](IT-Money) · [Deutsch](DE-Money) · [Français](FR-Money) · [Русский](RU-Money) · [한국어](KO-Money)
+[English](Money) · **Español** · [Português](PT-Money) · [Italiano](IT-Money) · [Deutsch](DE-Money) · [Français](FR-Money) · [Русский](RU-Money) · [한국어](KO-Money)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

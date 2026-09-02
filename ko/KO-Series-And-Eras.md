@@ -141,7 +141,7 @@ Historic이면 네 가지가 달라집니다.
 
 ---
 
-[English](Series-And-Eras) · [Español](ES-Series-And-Eras) · [Italiano](IT-Series-And-Eras) · [Deutsch](DE-Series-And-Eras) · [Français](FR-Series-And-Eras) · [Русский](RU-Series-And-Eras) · **한국어**
+[English](Series-And-Eras) · [Español](ES-Series-And-Eras) · [Português](PT-Series-And-Eras) · [Italiano](IT-Series-And-Eras) · [Deutsch](DE-Series-And-Eras) · [Français](FR-Series-And-Eras) · [Русский](RU-Series-And-Eras) · **한국어**
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

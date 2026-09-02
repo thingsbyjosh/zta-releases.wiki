@@ -78,7 +78,7 @@ If the level it left you with is wrong, that is what **Settings** is for: **Adap
 
 ---
 
-**English** · [Español](ES-The-Calibration-Race) · [Italiano](IT-The-Calibration-Race) · [Deutsch](DE-The-Calibration-Race) · [Français](FR-The-Calibration-Race) · [Русский](RU-The-Calibration-Race) · [한국어](KO-The-Calibration-Race)
+**English** · [Español](ES-The-Calibration-Race) · [Português](PT-The-Calibration-Race) · [Italiano](IT-The-Calibration-Race) · [Deutsch](DE-The-Calibration-Race) · [Français](FR-The-Calibration-Race) · [Русский](RU-The-Calibration-Race) · [한국어](KO-The-Calibration-Race)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 

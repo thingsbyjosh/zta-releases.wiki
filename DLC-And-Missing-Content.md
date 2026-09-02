@@ -118,7 +118,7 @@ The car is not sold, not lost and not refunded. Ownership lives in your career s
 
 ---
 
-**English** · [Español](ES-DLC-And-Missing-Content) · [Italiano](IT-DLC-And-Missing-Content) · [Deutsch](DE-DLC-And-Missing-Content) · [Français](FR-DLC-And-Missing-Content) · [Русский](RU-DLC-And-Missing-Content) · [한국어](KO-DLC-And-Missing-Content)
+**English** · [Español](ES-DLC-And-Missing-Content) · [Português](PT-DLC-And-Missing-Content) · [Italiano](IT-DLC-And-Missing-Content) · [Deutsch](DE-DLC-And-Missing-Content) · [Français](FR-DLC-And-Missing-Content) · [Русский](RU-DLC-And-Missing-Content) · [한국어](KO-DLC-And-Missing-Content)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 

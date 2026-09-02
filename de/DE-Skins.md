@@ -122,7 +122,7 @@ Eine Deinstallations-Schaltfläche gibt es hier nicht. Lösch den Ordner des Aut
 
 ---
 
-[English](Skins) · [Español](ES-Skins) · [Italiano](IT-Skins) · **Deutsch** · [Français](FR-Skins) · [Русский](RU-Skins) · [한국어](KO-Skins)
+[English](Skins) · [Español](ES-Skins) · [Português](PT-Skins) · [Italiano](IT-Skins) · **Deutsch** · [Français](FR-Skins) · [Русский](RU-Skins) · [한국어](KO-Skins)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

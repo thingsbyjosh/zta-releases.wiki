@@ -100,7 +100,7 @@ Una vez enlazado y con la app mostrando sus pestañas, mira la esquina superior 
 
 ---
 
-[English](Installing) · **Español** · [Italiano](IT-Installing) · [Deutsch](DE-Installing) · [Français](FR-Installing) · [Русский](RU-Installing) · [한국어](KO-Installing)
+[English](Installing) · **Español** · [Português](PT-Installing) · [Italiano](IT-Installing) · [Deutsch](DE-Installing) · [Français](FR-Installing) · [Русский](RU-Installing) · [한국어](KO-Installing)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

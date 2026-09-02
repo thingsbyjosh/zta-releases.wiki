@@ -130,7 +130,7 @@ When that happens a banner appears: **The grids on track are out of date** — *
 
 ---
 
-**English** · [Español](ES-Season-Rollover) · [Italiano](IT-Season-Rollover) · [Deutsch](DE-Season-Rollover) · [Français](FR-Season-Rollover) · [Русский](RU-Season-Rollover) · [한국어](KO-Season-Rollover)
+**English** · [Español](ES-Season-Rollover) · [Português](PT-Season-Rollover) · [Italiano](IT-Season-Rollover) · [Deutsch](DE-Season-Rollover) · [Français](FR-Season-Rollover) · [Русский](RU-Season-Rollover) · [한국어](KO-Season-Rollover)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 

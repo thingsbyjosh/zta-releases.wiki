@@ -123,7 +123,7 @@ Il mod controlla la cosa a ogni gara e scrive quello che ha trovato — compreso
 
 ---
 
-[English](Skins-And-Liveries) · [Español](ES-Skins-And-Liveries) · **Italiano** · [Deutsch](DE-Skins-And-Liveries) · [Français](FR-Skins-And-Liveries) · [Русский](RU-Skins-And-Liveries) · [한국어](KO-Skins-And-Liveries)
+[English](Skins-And-Liveries) · [Español](ES-Skins-And-Liveries) · [Português](PT-Skins-And-Liveries) · **Italiano** · [Deutsch](DE-Skins-And-Liveries) · [Français](FR-Skins-And-Liveries) · [Русский](RU-Skins-And-Liveries) · [한국어](KO-Skins-And-Liveries)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

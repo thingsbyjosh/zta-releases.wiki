@@ -138,7 +138,7 @@ Tres avisos pueden aparecer encima de todo esto. Los dos primeros son bandas en 
 
 ---
 
-[English](Your-First-Race-Start-To-Finish) · **Español** · [Italiano](IT-Your-First-Race-Start-To-Finish) · [Deutsch](DE-Your-First-Race-Start-To-Finish) · [Français](FR-Your-First-Race-Start-To-Finish) · [Русский](RU-Your-First-Race-Start-To-Finish) · [한국어](KO-Your-First-Race-Start-To-Finish)
+[English](Your-First-Race-Start-To-Finish) · **Español** · [Português](PT-Your-First-Race-Start-To-Finish) · [Italiano](IT-Your-First-Race-Start-To-Finish) · [Deutsch](DE-Your-First-Race-Start-To-Finish) · [Français](FR-Your-First-Race-Start-To-Finish) · [Русский](RU-Your-First-Race-Start-To-Finish) · [한국어](KO-Your-First-Race-Start-To-Finish)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

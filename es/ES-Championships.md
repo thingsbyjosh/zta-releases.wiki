@@ -98,7 +98,7 @@ Al cambiar el año, todas las tablas de esta pantalla se vacían y las series co
 
 ---
 
-[English](Championships) · **Español** · [Italiano](IT-Championships) · [Deutsch](DE-Championships) · [Français](FR-Championships) · [Русский](RU-Championships) · [한국어](KO-Championships)
+[English](Championships) · **Español** · [Português](PT-Championships) · [Italiano](IT-Championships) · [Deutsch](DE-Championships) · [Français](FR-Championships) · [Русский](RU-Championships) · [한국어](KO-Championships)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

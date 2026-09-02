@@ -122,7 +122,7 @@ Aquí no hay botón de desinstalar. Borra la carpeta del coche de `Vehicles\Text
 
 ---
 
-[English](Skins) · **Español** · [Italiano](IT-Skins) · [Deutsch](DE-Skins) · [Français](FR-Skins) · [Русский](RU-Skins) · [한국어](KO-Skins)
+[English](Skins) · **Español** · [Português](PT-Skins) · [Italiano](IT-Skins) · [Deutsch](DE-Skins) · [Français](FR-Skins) · [Русский](RU-Skins) · [한국어](KO-Skins)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

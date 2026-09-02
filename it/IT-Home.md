@@ -1,6 +1,6 @@
 # Zero to Apex
 
-[English](Home) · [Español](ES-Home) · **Italiano** · [Deutsch](DE-Home) · [Français](FR-Home) · [Русский](RU-Home) · [한국어](KO-Home)
+[English](Home) · [Español](ES-Home) · [Português](PT-Home) · **Italiano** · [Deutsch](DE-Home) · [Français](FR-Home) · [Русский](RU-Home) · [한국어](KO-Home)
 
 
 Uno strato di carriera che gira sopra Automobilista 2. Hai un pilota, un calendario, contratti, spese e rivali con una carriera tutta loro, e ogni gara la guidi tu, dentro AMS2. Questa wiki è il manuale: che cosa installare, che cosa fa ogni schermata e che cosa sta decidendo la carriera dietro ogni numero.
@@ -111,7 +111,7 @@ Quando qualcosa non torna, [[Troubleshooting]] è la lista lunga dei sintomi, [[
 
 ---
 
-[English](Home) · [Español](ES-Home) · **Italiano** · [Deutsch](DE-Home) · [Français](FR-Home) · [Русский](RU-Home) · [한국어](KO-Home)
+[English](Home) · [Español](ES-Home) · [Português](PT-Home) · **Italiano** · [Deutsch](DE-Home) · [Français](FR-Home) · [Русский](RU-Home) · [한국어](KO-Home)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

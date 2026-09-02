@@ -138,7 +138,7 @@ VR에서는 게임 쪽 두 화면이 헤드셋에 닿지 않으므로, 앱이 �
 
 ---
 
-[English](Your-First-Race-Start-To-Finish) · [Español](ES-Your-First-Race-Start-To-Finish) · [Italiano](IT-Your-First-Race-Start-To-Finish) · [Deutsch](DE-Your-First-Race-Start-To-Finish) · [Français](FR-Your-First-Race-Start-To-Finish) · [Русский](RU-Your-First-Race-Start-To-Finish) · **한국어**
+[English](Your-First-Race-Start-To-Finish) · [Español](ES-Your-First-Race-Start-To-Finish) · [Português](PT-Your-First-Race-Start-To-Finish) · [Italiano](IT-Your-First-Race-Start-To-Finish) · [Deutsch](DE-Your-First-Race-Start-To-Finish) · [Français](FR-Your-First-Race-Start-To-Finish) · [Русский](RU-Your-First-Race-Start-To-Finish) · **한국어**
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

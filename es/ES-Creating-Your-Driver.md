@@ -111,7 +111,7 @@ No hay letras acentuadas ni Ñ, a propósito. Si tu nombre lleva alguna, escríb
 
 ---
 
-[English](Creating-Your-Driver) · **Español** · [Italiano](IT-Creating-Your-Driver) · [Deutsch](DE-Creating-Your-Driver) · [Français](FR-Creating-Your-Driver) · [Русский](RU-Creating-Your-Driver) · [한국어](KO-Creating-Your-Driver)
+[English](Creating-Your-Driver) · **Español** · [Português](PT-Creating-Your-Driver) · [Italiano](IT-Creating-Your-Driver) · [Deutsch](DE-Creating-Your-Driver) · [Français](FR-Creating-Your-Driver) · [Русский](RU-Creating-Your-Driver) · [한국어](KO-Creating-Your-Driver)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

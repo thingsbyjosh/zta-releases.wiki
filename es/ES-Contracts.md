@@ -155,7 +155,7 @@ Las citas que dejes atrás siguen entrando en la tabla del campeonato como ausen
 
 ---
 
-[English](Contracts) · **Español** · [Italiano](IT-Contracts) · [Deutsch](DE-Contracts) · [Français](FR-Contracts) · [Русский](RU-Contracts) · [한국어](KO-Contracts)
+[English](Contracts) · **Español** · [Português](PT-Contracts) · [Italiano](IT-Contracts) · [Deutsch](DE-Contracts) · [Français](FR-Contracts) · [Русский](RU-Contracts) · [한국어](KO-Contracts)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

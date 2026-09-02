@@ -140,7 +140,7 @@ El desplegable filtra la tabla por serie. **Todas las series** es el valor por d
 
 ---
 
-[English](Profile) · **Español** · [Italiano](IT-Profile) · [Deutsch](DE-Profile) · [Français](FR-Profile) · [Русский](RU-Profile) · [한국어](KO-Profile)
+[English](Profile) · **Español** · [Português](PT-Profile) · [Italiano](IT-Profile) · [Deutsch](DE-Profile) · [Français](FR-Profile) · [Русский](RU-Profile) · [한국어](KO-Profile)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

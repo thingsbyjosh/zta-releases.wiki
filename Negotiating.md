@@ -150,7 +150,7 @@ The reason appears in red where you pressed, and each one means something specif
 
 ---
 
-**English** · [Español](ES-Negotiating) · [Italiano](IT-Negotiating) · [Deutsch](DE-Negotiating) · [Français](FR-Negotiating) · [Русский](RU-Negotiating) · [한국어](KO-Negotiating)
+**English** · [Español](ES-Negotiating) · [Português](PT-Negotiating) · [Italiano](IT-Negotiating) · [Deutsch](DE-Negotiating) · [Français](FR-Negotiating) · [Русский](RU-Negotiating) · [한국어](KO-Negotiating)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 

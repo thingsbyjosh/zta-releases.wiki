@@ -183,7 +183,7 @@ Para qué temporada acabas de firmar depende de cuándo firmaste. Dentro de la v
 
 ---
 
-[English](Offers) · **Español** · [Italiano](IT-Offers) · [Deutsch](DE-Offers) · [Français](FR-Offers) · [Русский](RU-Offers) · [한국어](KO-Offers)
+[English](Offers) · **Español** · [Português](PT-Offers) · [Italiano](IT-Offers) · [Deutsch](DE-Offers) · [Français](FR-Offers) · [Русский](RU-Offers) · [한국어](KO-Offers)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

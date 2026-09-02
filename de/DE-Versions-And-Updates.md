@@ -92,7 +92,7 @@ Die Beschriftung **REP** oben rechts in der Ecke, unter deinem Namen, zeigt eine
 
 ---
 
-[English](Versions-And-Updates) · [Español](ES-Versions-And-Updates) · [Italiano](IT-Versions-And-Updates) · **Deutsch** · [Français](FR-Versions-And-Updates) · [Русский](RU-Versions-And-Updates) · [한국어](KO-Versions-And-Updates)
+[English](Versions-And-Updates) · [Español](ES-Versions-And-Updates) · [Português](PT-Versions-And-Updates) · [Italiano](IT-Versions-And-Updates) · **Deutsch** · [Français](FR-Versions-And-Updates) · [Русский](RU-Versions-And-Updates) · [한국어](KO-Versions-And-Updates)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

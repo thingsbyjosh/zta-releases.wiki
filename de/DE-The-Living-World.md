@@ -166,7 +166,7 @@ Die echten Bewegungen deiner Welt kommen als Post, und sie nennen Namen:
 
 ---
 
-[English](The-Living-World) · [Español](ES-The-Living-World) · [Italiano](IT-The-Living-World) · **Deutsch** · [Français](FR-The-Living-World) · [Русский](RU-The-Living-World) · [한국어](KO-The-Living-World)
+[English](The-Living-World) · [Español](ES-The-Living-World) · [Português](PT-The-Living-World) · [Italiano](IT-The-Living-World) · **Deutsch** · [Français](FR-The-Living-World) · [Русский](RU-The-Living-World) · [한국어](KO-The-Living-World)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

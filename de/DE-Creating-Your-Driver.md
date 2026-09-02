@@ -111,7 +111,7 @@ Akzentbuchstaben und ein Ñ gibt es dort mit Absicht nicht. Trägt dein Name so 
 
 ---
 
-[English](Creating-Your-Driver) · [Español](ES-Creating-Your-Driver) · [Italiano](IT-Creating-Your-Driver) · **Deutsch** · [Français](FR-Creating-Your-Driver) · [Русский](RU-Creating-Your-Driver) · [한국어](KO-Creating-Your-Driver)
+[English](Creating-Your-Driver) · [Español](ES-Creating-Your-Driver) · [Português](PT-Creating-Your-Driver) · [Italiano](IT-Creating-Your-Driver) · **Deutsch** · [Français](FR-Creating-Your-Driver) · [Русский](RU-Creating-Your-Driver) · [한국어](KO-Creating-Your-Driver)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

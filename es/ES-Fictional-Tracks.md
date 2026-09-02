@@ -101,7 +101,7 @@ Los mapas se generan a partir de tu propia copia de AMS2 cuando configuras la ap
 
 ---
 
-[English](Fictional-Tracks) · **Español** · [Italiano](IT-Fictional-Tracks) · [Deutsch](DE-Fictional-Tracks) · [Français](FR-Fictional-Tracks) · [Русский](RU-Fictional-Tracks) · [한국어](KO-Fictional-Tracks)
+[English](Fictional-Tracks) · **Español** · [Português](PT-Fictional-Tracks) · [Italiano](IT-Fictional-Tracks) · [Deutsch](DE-Fictional-Tracks) · [Français](FR-Fictional-Tracks) · [Русский](RU-Fictional-Tracks) · [한국어](KO-Fictional-Tracks)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

@@ -187,7 +187,7 @@ Firmar saca a un piloto real de un coche real, y AMS2 solo lee las parrillas al 
 
 ---
 
-[English](Paddock) · **Español** · [Italiano](IT-Paddock) · [Deutsch](DE-Paddock) · [Français](FR-Paddock) · [Русский](RU-Paddock) · [한국어](KO-Paddock)
+[English](Paddock) · **Español** · [Português](PT-Paddock) · [Italiano](IT-Paddock) · [Deutsch](DE-Paddock) · [Français](FR-Paddock) · [Русский](RU-Paddock) · [한국어](KO-Paddock)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

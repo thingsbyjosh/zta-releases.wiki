@@ -85,7 +85,7 @@ La barre du haut porte l'image inversée de la même erreur. Sous votre nom, l'a
 
 ---
 
-[English](Tree) · [Español](ES-Tree) · [Italiano](IT-Tree) · [Deutsch](DE-Tree) · **Français** · [Русский](RU-Tree) · [한국어](KO-Tree)
+[English](Tree) · [Español](ES-Tree) · [Português](PT-Tree) · [Italiano](IT-Tree) · [Deutsch](DE-Tree) · **Français** · [Русский](RU-Tree) · [한국어](KO-Tree)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

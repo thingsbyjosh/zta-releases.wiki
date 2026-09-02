@@ -141,7 +141,7 @@ Epochen-Erinnerungen ignorieren alle vier Hürden. Eine Meisterschaft von vor 20
 
 ---
 
-[English](Series-And-Eras) · [Español](ES-Series-And-Eras) · [Italiano](IT-Series-And-Eras) · **Deutsch** · [Français](FR-Series-And-Eras) · [Русский](RU-Series-And-Eras) · [한국어](KO-Series-And-Eras)
+[English](Series-And-Eras) · [Español](ES-Series-And-Eras) · [Português](PT-Series-And-Eras) · [Italiano](IT-Series-And-Eras) · **Deutsch** · [Français](FR-Series-And-Eras) · [Русский](RU-Series-And-Eras) · [한국어](KO-Series-And-Eras)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

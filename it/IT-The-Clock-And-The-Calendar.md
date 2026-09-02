@@ -148,7 +148,7 @@ L'orologio della carriera è tuo. Gli **Special events** corrono sul tempo del m
 
 ---
 
-[English](The-Clock-And-The-Calendar) · [Español](ES-The-Clock-And-The-Calendar) · **Italiano** · [Deutsch](DE-The-Clock-And-The-Calendar) · [Français](FR-The-Clock-And-The-Calendar) · [Русский](RU-The-Clock-And-The-Calendar) · [한국어](KO-The-Clock-And-The-Calendar)
+[English](The-Clock-And-The-Calendar) · [Español](ES-The-Clock-And-The-Calendar) · [Português](PT-The-Clock-And-The-Calendar) · **Italiano** · [Deutsch](DE-The-Clock-And-The-Calendar) · [Français](FR-The-Clock-And-The-Calendar) · [Русский](RU-The-Clock-And-The-Calendar) · [한국어](KO-The-Clock-And-The-Calendar)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

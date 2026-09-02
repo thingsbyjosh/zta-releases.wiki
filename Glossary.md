@@ -256,7 +256,7 @@ Cost discounts only apply to bills you actually pay. On a factory seat the team 
 
 ---
 
-**English** · [Español](ES-Glossary) · [Italiano](IT-Glossary) · [Deutsch](DE-Glossary) · [Français](FR-Glossary) · [Русский](RU-Glossary) · [한국어](KO-Glossary)
+**English** · [Español](ES-Glossary) · [Português](PT-Glossary) · [Italiano](IT-Glossary) · [Deutsch](DE-Glossary) · [Français](FR-Glossary) · [Русский](RU-Glossary) · [한국어](KO-Glossary)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 

@@ -100,7 +100,7 @@ El nivel de una serie no es solo una puerta. Ancla el dinero: inscripciones, pre
 
 ---
 
-[English](The-Ladder-And-Series-Access) · **Español** · [Italiano](IT-The-Ladder-And-Series-Access) · [Deutsch](DE-The-Ladder-And-Series-Access) · [Français](FR-The-Ladder-And-Series-Access) · [Русский](RU-The-Ladder-And-Series-Access) · [한국어](KO-The-Ladder-And-Series-Access)
+[English](The-Ladder-And-Series-Access) · **Español** · [Português](PT-The-Ladder-And-Series-Access) · [Italiano](IT-The-Ladder-And-Series-Access) · [Deutsch](DE-The-Ladder-And-Series-Access) · [Français](FR-The-Ladder-And-Series-Access) · [Русский](RU-The-Ladder-And-Series-Access) · [한국어](KO-The-Ladder-And-Series-Access)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

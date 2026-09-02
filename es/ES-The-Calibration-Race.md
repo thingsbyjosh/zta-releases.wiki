@@ -76,7 +76,7 @@ Si el nivel con el que te ha dejado no es el bueno, para eso están los **Ajuste
 
 ---
 
-[English](The-Calibration-Race) · **Español** · [Italiano](IT-The-Calibration-Race) · [Deutsch](DE-The-Calibration-Race) · [Français](FR-The-Calibration-Race) · [Русский](RU-The-Calibration-Race) · [한국어](KO-The-Calibration-Race)
+[English](The-Calibration-Race) · **Español** · [Português](PT-The-Calibration-Race) · [Italiano](IT-The-Calibration-Race) · [Deutsch](DE-The-Calibration-Race) · [Français](FR-The-Calibration-Race) · [Русский](RU-The-Calibration-Race) · [한국어](KO-The-Calibration-Race)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

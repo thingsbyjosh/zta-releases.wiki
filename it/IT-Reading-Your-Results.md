@@ -140,7 +140,7 @@ Una penalità, da sola, non rende neanche sporca la gara. La voce **Clean race**
 
 ---
 
-[English](Reading-Your-Results) · [Español](ES-Reading-Your-Results) · **Italiano** · [Deutsch](DE-Reading-Your-Results) · [Français](FR-Reading-Your-Results) · [Русский](RU-Reading-Your-Results) · [한국어](KO-Reading-Your-Results)
+[English](Reading-Your-Results) · [Español](ES-Reading-Your-Results) · [Português](PT-Reading-Your-Results) · **Italiano** · [Deutsch](DE-Reading-Your-Results) · [Français](FR-Reading-Your-Results) · [Русский](RU-Reading-Your-Results) · [한국어](KO-Reading-Your-Results)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

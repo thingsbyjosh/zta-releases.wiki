@@ -151,7 +151,7 @@ The inbox holds around sixty messages, with a limit on each kind so no single se
 
 ---
 
-**English** · [Español](ES-Inbox) · [Italiano](IT-Inbox) · [Deutsch](DE-Inbox) · [Français](FR-Inbox) · [Русский](RU-Inbox) · [한국어](KO-Inbox)
+**English** · [Español](ES-Inbox) · [Português](PT-Inbox) · [Italiano](IT-Inbox) · [Deutsch](DE-Inbox) · [Français](FR-Inbox) · [Русский](RU-Inbox) · [한국어](KO-Inbox)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 

@@ -121,7 +121,7 @@ El mod comprueba esto en cada carrera y escribe lo que ha encontrado — incluid
 
 ---
 
-[English](Skins-And-Liveries) · **Español** · [Italiano](IT-Skins-And-Liveries) · [Deutsch](DE-Skins-And-Liveries) · [Français](FR-Skins-And-Liveries) · [Русский](RU-Skins-And-Liveries) · [한국어](KO-Skins-And-Liveries)
+[English](Skins-And-Liveries) · **Español** · [Português](PT-Skins-And-Liveries) · [Italiano](IT-Skins-And-Liveries) · [Deutsch](DE-Skins-And-Liveries) · [Français](FR-Skins-And-Liveries) · [Русский](RU-Skins-And-Liveries) · [한국어](KO-Skins-And-Liveries)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

@@ -110,7 +110,7 @@ Manda la schermata in cui si trova, in che lingua eri e una fotografia dello sch
 
 ---
 
-[English](Helping-With-Your-Language) · [Español](ES-Helping-With-Your-Language) · **Italiano** · [Deutsch](DE-Helping-With-Your-Language) · [Français](FR-Helping-With-Your-Language) · [Русский](RU-Helping-With-Your-Language) · [한국어](KO-Helping-With-Your-Language)
+[English](Helping-With-Your-Language) · [Español](ES-Helping-With-Your-Language) · [Português](PT-Helping-With-Your-Language) · **Italiano** · [Deutsch](DE-Helping-With-Your-Language) · [Français](FR-Helping-With-Your-Language) · [Русский](RU-Helping-With-Your-Language) · [한국어](KO-Helping-With-Your-Language)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

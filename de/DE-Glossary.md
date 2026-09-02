@@ -256,7 +256,7 @@ Kostenrabatte greifen nur bei Rechnungen, die du tatsächlich zahlst. Auf einem 
 
 ---
 
-[English](Glossary) · [Español](ES-Glossary) · [Italiano](IT-Glossary) · **Deutsch** · [Français](FR-Glossary) · [Русский](RU-Glossary) · [한국어](KO-Glossary)
+[English](Glossary) · [Español](ES-Glossary) · [Português](PT-Glossary) · [Italiano](IT-Glossary) · **Deutsch** · [Français](FR-Glossary) · [Русский](RU-Glossary) · [한국어](KO-Glossary)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

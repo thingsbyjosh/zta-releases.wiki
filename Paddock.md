@@ -187,7 +187,7 @@ Signing moves a real driver out of a real car, and AMS2 only reads the grids whe
 
 ---
 
-**English** · [Español](ES-Paddock) · [Italiano](IT-Paddock) · [Deutsch](DE-Paddock) · [Français](FR-Paddock) · [Русский](RU-Paddock) · [한국어](KO-Paddock)
+**English** · [Español](ES-Paddock) · [Português](PT-Paddock) · [Italiano](IT-Paddock) · [Deutsch](DE-Paddock) · [Français](FR-Paddock) · [Русский](RU-Paddock) · [한국어](KO-Paddock)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 

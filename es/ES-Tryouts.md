@@ -74,7 +74,7 @@ Si la pantalla de prueba se abre sin veredicto que mostrar, muestra el planteami
 
 ---
 
-[English](Tryouts) · **Español** · [Italiano](IT-Tryouts) · [Deutsch](DE-Tryouts) · [Français](FR-Tryouts) · [Русский](RU-Tryouts) · [한국어](KO-Tryouts)
+[English](Tryouts) · **Español** · [Português](PT-Tryouts) · [Italiano](IT-Tryouts) · [Deutsch](DE-Tryouts) · [Français](FR-Tryouts) · [Русский](RU-Tryouts) · [한국어](KO-Tryouts)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

@@ -130,7 +130,7 @@ Der Mod gleicht das tatsächliche Feld auf der Strecke in jedem Rennen mit dem a
 
 ---
 
-[English](Rivals-And-Grids) · [Español](ES-Rivals-And-Grids) · [Italiano](IT-Rivals-And-Grids) · **Deutsch** · [Français](FR-Rivals-And-Grids) · [Русский](RU-Rivals-And-Grids) · [한국어](KO-Rivals-And-Grids)
+[English](Rivals-And-Grids) · [Español](ES-Rivals-And-Grids) · [Português](PT-Rivals-And-Grids) · [Italiano](IT-Rivals-And-Grids) · **Deutsch** · [Français](FR-Rivals-And-Grids) · [Русский](RU-Rivals-And-Grids) · [한국어](KO-Rivals-And-Grids)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

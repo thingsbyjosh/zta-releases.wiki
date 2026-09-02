@@ -83,7 +83,7 @@ Wenn du in Lauf 5 einer Meisterschaft einsteigst, die du nie gefahren bist, werd
 
 ---
 
-[English](Memories) · [Español](ES-Memories) · [Italiano](IT-Memories) · **Deutsch** · [Français](FR-Memories) · [Русский](RU-Memories) · [한국어](KO-Memories)
+[English](Memories) · [Español](ES-Memories) · [Português](PT-Memories) · [Italiano](IT-Memories) · **Deutsch** · [Français](FR-Memories) · [Русский](RU-Memories) · [한국어](KO-Memories)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

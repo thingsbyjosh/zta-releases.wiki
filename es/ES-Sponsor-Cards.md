@@ -139,7 +139,7 @@ Si el acuerdo se cierra, la carta desaparece de tu cartera. No hay devolución: 
 
 ---
 
-[English](Sponsor-Cards) · **Español** · [Italiano](IT-Sponsor-Cards) · [Deutsch](DE-Sponsor-Cards) · [Français](FR-Sponsor-Cards) · [Русский](RU-Sponsor-Cards) · [한국어](KO-Sponsor-Cards)
+[English](Sponsor-Cards) · **Español** · [Português](PT-Sponsor-Cards) · [Italiano](IT-Sponsor-Cards) · [Deutsch](DE-Sponsor-Cards) · [Français](FR-Sponsor-Cards) · [Русский](RU-Sponsor-Cards) · [한국어](KO-Sponsor-Cards)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

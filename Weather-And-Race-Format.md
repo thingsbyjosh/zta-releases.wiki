@@ -154,7 +154,7 @@ If something could not be applied, the panel turns into **CHECK THE SETUP** — 
 
 ---
 
-**English** · [Español](ES-Weather-And-Race-Format) · [Italiano](IT-Weather-And-Race-Format) · [Deutsch](DE-Weather-And-Race-Format) · [Français](FR-Weather-And-Race-Format) · [Русский](RU-Weather-And-Race-Format) · [한국어](KO-Weather-And-Race-Format)
+**English** · [Español](ES-Weather-And-Race-Format) · [Português](PT-Weather-And-Race-Format) · [Italiano](IT-Weather-And-Race-Format) · [Deutsch](DE-Weather-And-Race-Format) · [Français](FR-Weather-And-Race-Format) · [Русский](RU-Weather-And-Race-Format) · [한국어](KO-Weather-And-Race-Format)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 

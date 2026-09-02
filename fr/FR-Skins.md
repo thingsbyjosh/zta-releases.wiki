@@ -122,7 +122,7 @@ Il n'y a pas de bouton de désinstallation ici. Supprimez le dossier de la voitu
 
 ---
 
-[English](Skins) · [Español](ES-Skins) · [Italiano](IT-Skins) · [Deutsch](DE-Skins) · **Français** · [Русский](RU-Skins) · [한국어](KO-Skins)
+[English](Skins) · [Español](ES-Skins) · [Português](PT-Skins) · [Italiano](IT-Skins) · [Deutsch](DE-Skins) · **Français** · [Русский](RU-Skins) · [한국어](KO-Skins)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

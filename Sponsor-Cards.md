@@ -139,7 +139,7 @@ If the deal closes, the card is gone from your wallet. There is no refund: you g
 
 ---
 
-**English** · [Español](ES-Sponsor-Cards) · [Italiano](IT-Sponsor-Cards) · [Deutsch](DE-Sponsor-Cards) · [Français](FR-Sponsor-Cards) · [Русский](RU-Sponsor-Cards) · [한국어](KO-Sponsor-Cards)
+**English** · [Español](ES-Sponsor-Cards) · [Português](PT-Sponsor-Cards) · [Italiano](IT-Sponsor-Cards) · [Deutsch](DE-Sponsor-Cards) · [Français](FR-Sponsor-Cards) · [Русский](RU-Sponsor-Cards) · [한국어](KO-Sponsor-Cards)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 

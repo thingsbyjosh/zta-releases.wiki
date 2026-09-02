@@ -148,7 +148,7 @@ Aquí importa porque la bolsa de un evento paga puntos de reputación de verdad,
 
 ---
 
-[English](Special-Events) · **Español** · [Italiano](IT-Special-Events) · [Deutsch](DE-Special-Events) · [Français](FR-Special-Events) · [Русский](RU-Special-Events) · [한국어](KO-Special-Events)
+[English](Special-Events) · **Español** · [Português](PT-Special-Events) · [Italiano](IT-Special-Events) · [Deutsch](DE-Special-Events) · [Français](FR-Special-Events) · [Русский](RU-Special-Events) · [한국어](KO-Special-Events)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

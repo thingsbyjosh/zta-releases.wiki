@@ -100,7 +100,7 @@ Die Stufe einer Serie ist nicht nur eine Schranke. Sie verankert das Geld – St
 
 ---
 
-[English](The-Ladder-And-Series-Access) · [Español](ES-The-Ladder-And-Series-Access) · [Italiano](IT-The-Ladder-And-Series-Access) · **Deutsch** · [Français](FR-The-Ladder-And-Series-Access) · [Русский](RU-The-Ladder-And-Series-Access) · [한국어](KO-The-Ladder-And-Series-Access)
+[English](The-Ladder-And-Series-Access) · [Español](ES-The-Ladder-And-Series-Access) · [Português](PT-The-Ladder-And-Series-Access) · [Italiano](IT-The-Ladder-And-Series-Access) · **Deutsch** · [Français](FR-The-Ladder-And-Series-Access) · [Русский](RU-The-Ladder-And-Series-Access) · [한국어](KO-The-Ladder-And-Series-Access)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

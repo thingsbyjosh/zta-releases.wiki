@@ -101,7 +101,7 @@ Les plans sont générés depuis votre propre copie d'AMS2 lors de la première 
 
 ---
 
-[English](Fictional-Tracks) · [Español](ES-Fictional-Tracks) · [Italiano](IT-Fictional-Tracks) · [Deutsch](DE-Fictional-Tracks) · **Français** · [Русский](RU-Fictional-Tracks) · [한국어](KO-Fictional-Tracks)
+[English](Fictional-Tracks) · [Español](ES-Fictional-Tracks) · [Português](PT-Fictional-Tracks) · [Italiano](IT-Fictional-Tracks) · [Deutsch](DE-Fictional-Tracks) · **Français** · [Русский](RU-Fictional-Tracks) · [한국어](KO-Fictional-Tracks)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

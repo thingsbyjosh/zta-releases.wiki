@@ -127,7 +127,7 @@ Offers can also dry up in a category you have outgrown. A closed seat only court
 
 ---
 
-**English** · [Español](ES-The-Driver-Market) · [Italiano](IT-The-Driver-Market) · [Deutsch](DE-The-Driver-Market) · [Français](FR-The-Driver-Market) · [Русский](RU-The-Driver-Market) · [한국어](KO-The-Driver-Market)
+**English** · [Español](ES-The-Driver-Market) · [Português](PT-The-Driver-Market) · [Italiano](IT-The-Driver-Market) · [Deutsch](DE-The-Driver-Market) · [Français](FR-The-Driver-Market) · [Русский](RU-The-Driver-Market) · [한국어](KO-The-Driver-Market)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 

@@ -100,7 +100,7 @@
 
 ---
 
-[English](Times) · [Español](ES-Times) · [Italiano](IT-Times) · [Deutsch](DE-Times) · [Français](FR-Times) · **Русский** · [한국어](KO-Times)
+[English](Times) · [Español](ES-Times) · [Português](PT-Times) · [Italiano](IT-Times) · [Deutsch](DE-Times) · [Français](FR-Times) · **Русский** · [한국어](KO-Times)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

@@ -154,7 +154,7 @@ Konnte etwas nicht angewendet werden, wird aus dem Panel **CHECK THE SETUP** —
 
 ---
 
-[English](Weather-And-Race-Format) · [Español](ES-Weather-And-Race-Format) · [Italiano](IT-Weather-And-Race-Format) · **Deutsch** · [Français](FR-Weather-And-Race-Format) · [Русский](RU-Weather-And-Race-Format) · [한국어](KO-Weather-And-Race-Format)
+[English](Weather-And-Race-Format) · [Español](ES-Weather-And-Race-Format) · [Português](PT-Weather-And-Race-Format) · [Italiano](IT-Weather-And-Race-Format) · **Deutsch** · [Français](FR-Weather-And-Race-Format) · [Русский](RU-Weather-And-Race-Format) · [한국어](KO-Weather-And-Race-Format)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

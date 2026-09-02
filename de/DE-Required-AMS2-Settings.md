@@ -121,7 +121,7 @@ Du musst nicht raten, welches Programm es ist. **Settings** → **Support** → 
 
 ---
 
-[English](Required-AMS2-Settings) · [Español](ES-Required-AMS2-Settings) · [Italiano](IT-Required-AMS2-Settings) · **Deutsch** · [Français](FR-Required-AMS2-Settings) · [Русский](RU-Required-AMS2-Settings) · [한국어](KO-Required-AMS2-Settings)
+[English](Required-AMS2-Settings) · [Español](ES-Required-AMS2-Settings) · [Português](PT-Required-AMS2-Settings) · [Italiano](IT-Required-AMS2-Settings) · **Deutsch** · [Français](FR-Required-AMS2-Settings) · [Русский](RU-Required-AMS2-Settings) · [한국어](KO-Required-AMS2-Settings)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

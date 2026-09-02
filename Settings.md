@@ -235,7 +235,7 @@ The tier is what decides whether a supporter special event is playable or only a
 
 ---
 
-**English** · [Español](ES-Settings) · [Italiano](IT-Settings) · [Deutsch](DE-Settings) · [Français](FR-Settings) · [Русский](RU-Settings) · [한국어](KO-Settings)
+**English** · [Español](ES-Settings) · [Português](PT-Settings) · [Italiano](IT-Settings) · [Deutsch](DE-Settings) · [Français](FR-Settings) · [Русский](RU-Settings) · [한국어](KO-Settings)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 

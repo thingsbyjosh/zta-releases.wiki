@@ -147,7 +147,7 @@ Porta l'orologio oltre il 31 dicembre e qui cambia l'anno. Non appena l'Hub legg
 
 ---
 
-[English](Hub) · [Español](ES-Hub) · **Italiano** · [Deutsch](DE-Hub) · [Français](FR-Hub) · [Русский](RU-Hub) · [한국어](KO-Hub)
+[English](Hub) · [Español](ES-Hub) · [Português](PT-Hub) · **Italiano** · [Deutsch](DE-Hub) · [Français](FR-Hub) · [Русский](RU-Hub) · [한국어](KO-Hub)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

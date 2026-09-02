@@ -199,7 +199,7 @@ Instead of the car list you can also get a single message, which is the screen t
 
 ---
 
-**English** · [Español](ES-Pre-Race) · [Italiano](IT-Pre-Race) · [Deutsch](DE-Pre-Race) · [Français](FR-Pre-Race) · [Русский](RU-Pre-Race) · [한국어](KO-Pre-Race)
+**English** · [Español](ES-Pre-Race) · [Português](PT-Pre-Race) · [Italiano](IT-Pre-Race) · [Deutsch](DE-Pre-Race) · [Français](FR-Pre-Race) · [Русский](RU-Pre-Race) · [한국어](KO-Pre-Race)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 

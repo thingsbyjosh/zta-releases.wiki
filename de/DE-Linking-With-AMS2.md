@@ -94,7 +94,7 @@ Schließt du die App bei geöffnetem Spiel, fragt sie **Close AMS2 too?**, mit *
 
 ---
 
-[English](Linking-With-AMS2) · [Español](ES-Linking-With-AMS2) · [Italiano](IT-Linking-With-AMS2) · **Deutsch** · [Français](FR-Linking-With-AMS2) · [Русский](RU-Linking-With-AMS2) · [한국어](KO-Linking-With-AMS2)
+[English](Linking-With-AMS2) · [Español](ES-Linking-With-AMS2) · [Português](PT-Linking-With-AMS2) · [Italiano](IT-Linking-With-AMS2) · **Deutsch** · [Français](FR-Linking-With-AMS2) · [Русский](RU-Linking-With-AMS2) · [한국어](KO-Linking-With-AMS2)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

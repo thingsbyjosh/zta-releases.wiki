@@ -103,7 +103,7 @@ El mismo filtro se aplica en la pantalla de precarrera, así que un coche que fa
 
 ---
 
-[English](Garage) · **Español** · [Italiano](IT-Garage) · [Deutsch](DE-Garage) · [Français](FR-Garage) · [Русский](RU-Garage) · [한국어](KO-Garage)
+[English](Garage) · **Español** · [Português](PT-Garage) · [Italiano](IT-Garage) · [Deutsch](DE-Garage) · [Français](FR-Garage) · [Русский](RU-Garage) · [한국어](KO-Garage)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

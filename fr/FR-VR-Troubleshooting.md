@@ -136,7 +136,7 @@ Le panneau est une copie de la fenêtre de l'application, la barre du haut vient
 
 ---
 
-[English](VR-Troubleshooting) · [Español](ES-VR-Troubleshooting) · [Italiano](IT-VR-Troubleshooting) · [Deutsch](DE-VR-Troubleshooting) · **Français** · [Русский](RU-VR-Troubleshooting) · [한국어](KO-VR-Troubleshooting)
+[English](VR-Troubleshooting) · [Español](ES-VR-Troubleshooting) · [Português](PT-VR-Troubleshooting) · [Italiano](IT-VR-Troubleshooting) · [Deutsch](DE-VR-Troubleshooting) · **Français** · [Русский](RU-VR-Troubleshooting) · [한국어](KO-VR-Troubleshooting)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

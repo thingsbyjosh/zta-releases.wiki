@@ -130,7 +130,7 @@ AMS2 читает свои пелотоны при запуске и больш�
 
 ---
 
-[English](Season-Rollover) · [Español](ES-Season-Rollover) · [Italiano](IT-Season-Rollover) · [Deutsch](DE-Season-Rollover) · [Français](FR-Season-Rollover) · **Русский** · [한국어](KO-Season-Rollover)
+[English](Season-Rollover) · [Español](ES-Season-Rollover) · [Português](PT-Season-Rollover) · [Italiano](IT-Season-Rollover) · [Deutsch](DE-Season-Rollover) · [Français](FR-Season-Rollover) · **Русский** · [한국어](KO-Season-Rollover)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

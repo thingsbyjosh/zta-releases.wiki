@@ -140,7 +140,7 @@ A penalty on its own also does not make the race dirty. The **Clean race** line 
 
 ---
 
-**English** · [Español](ES-Reading-Your-Results) · [Italiano](IT-Reading-Your-Results) · [Deutsch](DE-Reading-Your-Results) · [Français](FR-Reading-Your-Results) · [Русский](RU-Reading-Your-Results) · [한국어](KO-Reading-Your-Results)
+**English** · [Español](ES-Reading-Your-Results) · [Português](PT-Reading-Your-Results) · [Italiano](IT-Reading-Your-Results) · [Deutsch](DE-Reading-Your-Results) · [Français](FR-Reading-Your-Results) · [Русский](RU-Reading-Your-Results) · [한국어](KO-Reading-Your-Results)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 

@@ -92,7 +92,7 @@ Una volta chiuso, **Sponsors** non mostra più il pulsante di attesa, e il pross
 
 ---
 
-[English](Card-Shop) · [Español](ES-Card-Shop) · **Italiano** · [Deutsch](DE-Card-Shop) · [Français](FR-Card-Shop) · [Русский](RU-Card-Shop) · [한국어](KO-Card-Shop)
+[English](Card-Shop) · [Español](ES-Card-Shop) · [Português](PT-Card-Shop) · **Italiano** · [Deutsch](DE-Card-Shop) · [Français](FR-Card-Shop) · [Русский](RU-Card-Shop) · [한국어](KO-Card-Shop)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

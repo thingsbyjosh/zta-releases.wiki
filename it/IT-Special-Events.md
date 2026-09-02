@@ -148,7 +148,7 @@ Su questa schermata la cosa conta, perché il montepremi di un evento paga punti
 
 ---
 
-[English](Special-Events) · [Español](ES-Special-Events) · **Italiano** · [Deutsch](DE-Special-Events) · [Français](FR-Special-Events) · [Русский](RU-Special-Events) · [한국어](KO-Special-Events)
+[English](Special-Events) · [Español](ES-Special-Events) · [Português](PT-Special-Events) · **Italiano** · [Deutsch](DE-Special-Events) · [Français](FR-Special-Events) · [Русский](RU-Special-Events) · [한국어](KO-Special-Events)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

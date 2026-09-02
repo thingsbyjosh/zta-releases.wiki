@@ -118,7 +118,7 @@ Das Auto ist nicht verkauft, nicht verloren und nicht erstattet. Der Besitz lieg
 
 ---
 
-[English](DLC-And-Missing-Content) · [Español](ES-DLC-And-Missing-Content) · [Italiano](IT-DLC-And-Missing-Content) · **Deutsch** · [Français](FR-DLC-And-Missing-Content) · [Русский](RU-DLC-And-Missing-Content) · [한국어](KO-DLC-And-Missing-Content)
+[English](DLC-And-Missing-Content) · [Español](ES-DLC-And-Missing-Content) · [Português](PT-DLC-And-Missing-Content) · [Italiano](IT-DLC-And-Missing-Content) · **Deutsch** · [Français](FR-DLC-And-Missing-Content) · [Русский](RU-DLC-And-Missing-Content) · [한국어](KO-DLC-And-Missing-Content)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

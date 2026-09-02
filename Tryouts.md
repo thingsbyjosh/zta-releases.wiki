@@ -74,7 +74,7 @@ If the tryout screen opens with no verdict to show, it shows the brief instead. 
 
 ---
 
-**English** · [Español](ES-Tryouts) · [Italiano](IT-Tryouts) · [Deutsch](DE-Tryouts) · [Français](FR-Tryouts) · [Русский](RU-Tryouts) · [한국어](KO-Tryouts)
+**English** · [Español](ES-Tryouts) · [Português](PT-Tryouts) · [Italiano](IT-Tryouts) · [Deutsch](DE-Tryouts) · [Français](FR-Tryouts) · [Русский](RU-Tryouts) · [한국어](KO-Tryouts)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 

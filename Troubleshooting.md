@@ -231,7 +231,7 @@ So: close AMS2, then open and close the app once, then start AMS2 from Steam and
 
 ---
 
-**English** · [Español](ES-Troubleshooting) · [Italiano](IT-Troubleshooting) · [Deutsch](DE-Troubleshooting) · [Français](FR-Troubleshooting) · [Русский](RU-Troubleshooting) · [한국어](KO-Troubleshooting)
+**English** · [Español](ES-Troubleshooting) · [Português](PT-Troubleshooting) · [Italiano](IT-Troubleshooting) · [Deutsch](DE-Troubleshooting) · [Français](FR-Troubleshooting) · [Русский](RU-Troubleshooting) · [한국어](KO-Troubleshooting)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 

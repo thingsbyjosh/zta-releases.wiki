@@ -103,7 +103,7 @@ Le même filtre s'applique sur l'écran de préparation : une voiture absente ic
 
 ---
 
-[English](Garage) · [Español](ES-Garage) · [Italiano](IT-Garage) · [Deutsch](DE-Garage) · **Français** · [Русский](RU-Garage) · [한국어](KO-Garage)
+[English](Garage) · [Español](ES-Garage) · [Português](PT-Garage) · [Italiano](IT-Garage) · [Deutsch](DE-Garage) · **Français** · [Русский](RU-Garage) · [한국어](KO-Garage)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

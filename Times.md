@@ -100,7 +100,7 @@ On this screen, like every other, the top right shows your name with the label *
 
 ---
 
-**English** · [Español](ES-Times) · [Italiano](IT-Times) · [Deutsch](DE-Times) · [Français](FR-Times) · [Русский](RU-Times) · [한국어](KO-Times)
+**English** · [Español](ES-Times) · [Português](PT-Times) · [Italiano](IT-Times) · [Deutsch](DE-Times) · [Français](FR-Times) · [Русский](RU-Times) · [한국어](KO-Times)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 

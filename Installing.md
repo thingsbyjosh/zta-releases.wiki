@@ -100,7 +100,7 @@ Once you are linked and the app shows its tabs, look at the top right corner. It
 
 ---
 
-**English** · [Español](ES-Installing) · [Italiano](IT-Installing) · [Deutsch](DE-Installing) · [Français](FR-Installing) · [Русский](RU-Installing) · [한국어](KO-Installing)
+**English** · [Español](ES-Installing) · [Português](PT-Installing) · [Italiano](IT-Installing) · [Deutsch](DE-Installing) · [Français](FR-Installing) · [Русский](RU-Installing) · [한국어](KO-Installing)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 

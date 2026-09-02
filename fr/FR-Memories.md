@@ -83,7 +83,7 @@ Entrer à la manche 5 d'un championnat que vous n'avez jamais couru enregistre l
 
 ---
 
-[English](Memories) · [Español](ES-Memories) · [Italiano](IT-Memories) · [Deutsch](DE-Memories) · **Français** · [Русский](RU-Memories) · [한국어](KO-Memories)
+[English](Memories) · [Español](ES-Memories) · [Português](PT-Memories) · [Italiano](IT-Memories) · [Deutsch](DE-Memories) · **Français** · [Русский](RU-Memories) · [한국어](KO-Memories)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

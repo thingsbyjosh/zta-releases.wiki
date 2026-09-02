@@ -1,6 +1,6 @@
 # Zero to Apex
 
-**English** · [Español](ES-Home) · [Italiano](IT-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Русский](RU-Home) · [한국어](KO-Home)
+**English** · [Español](ES-Home) · [Português](PT-Home) · [Italiano](IT-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Русский](RU-Home) · [한국어](KO-Home)
 
 
 A career layer that runs on top of Automobilista 2. You get a driver, a calendar, contracts, bills and rivals with careers of their own, and you drive every race yourself, in AMS2. This wiki is the manual: what to install, what each screen does, and what the career is deciding behind each number.
@@ -111,7 +111,7 @@ When something is off, [[Troubleshooting]] is the long list of symptoms, [[FAQ]]
 
 ---
 
-**English** · [Español](ES-Home) · [Italiano](IT-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Русский](RU-Home) · [한국어](KO-Home)
+**English** · [Español](ES-Home) · [Português](PT-Home) · [Italiano](IT-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Русский](RU-Home) · [한국어](KO-Home)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 

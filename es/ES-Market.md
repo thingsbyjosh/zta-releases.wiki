@@ -163,7 +163,7 @@ Dentro de la ventana, una lista vacía dice **asientos libres: 0** con *Los asie
 
 ---
 
-[English](Market) · **Español** · [Italiano](IT-Market) · [Deutsch](DE-Market) · [Français](FR-Market) · [Русский](RU-Market) · [한국어](KO-Market)
+[English](Market) · **Español** · [Português](PT-Market) · [Italiano](IT-Market) · [Deutsch](DE-Market) · [Français](FR-Market) · [Русский](RU-Market) · [한국어](KO-Market)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._

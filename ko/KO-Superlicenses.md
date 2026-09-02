@@ -114,7 +114,7 @@ AI는 여러분이 무엇을 설정했든 척도의 꼭대기에서 돕니다. *
 
 ---
 
-[English](Superlicenses) · [Español](ES-Superlicenses) · [Italiano](IT-Superlicenses) · [Deutsch](DE-Superlicenses) · [Français](FR-Superlicenses) · [Русский](RU-Superlicenses) · **한국어**
+[English](Superlicenses) · [Español](ES-Superlicenses) · [Português](PT-Superlicenses) · [Italiano](IT-Superlicenses) · [Deutsch](DE-Superlicenses) · [Français](FR-Superlicenses) · [Русский](RU-Superlicenses) · **한국어**
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 _Automatic adaptation of the English original. Corrections welcome on Discord._

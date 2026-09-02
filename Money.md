@@ -166,7 +166,7 @@ Ways back up:
 
 ---
 
-**English** · [Español](ES-Money) · [Italiano](IT-Money) · [Deutsch](DE-Money) · [Français](FR-Money) · [Русский](RU-Money) · [한국어](KO-Money)
+**English** · [Español](ES-Money) · [Português](PT-Money) · [Italiano](IT-Money) · [Deutsch](DE-Money) · [Français](FR-Money) · [Русский](RU-Money) · [한국어](KO-Money)
 
 _Zero to Apex 0.6.5 - page reviewed 2026-09-02._
 
