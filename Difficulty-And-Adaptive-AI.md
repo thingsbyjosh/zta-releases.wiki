@@ -43,7 +43,7 @@ Hover the big number and **BY CATEGORY** drops down with one row per category: i
 
 A category you have never raced has no number of its own. It borrows your level. In the **BY CATEGORY** hover its row reads *from the community · not raced yet* where the race count would be; in **Difficulty by category** it is marked **SEEDED** and its figure carries a `≈`. Race it once and it starts keeping its own.
 
-A few categories start off the mark on purpose, because the game's own AI is known to be soft or harsh in them and enough shared races have shown it. Today there is exactly one: the TSI Cup begins two points harder than your level, which you can see as a `+2` on its seeded row before you have ever entered it. The moment you race it once, your own result takes over and the correction stops applying.
+A category you race for the first time starts from your usual number plus most of what other players needed in their first races there, measured from shared race data. TSI Cup and karting start 8 points higher, Copa Uno 1 higher, and the TC60S cars 3 or 4 lower. Your first season aims to have you running in second or third, close enough to win some races, and in your first three races in each category it adjusts faster, up to 16 points per race in either direction. From the fourth race on, and from your second season, it moves by up to 8 points per race, and an unusual race only changes the number if you accept the offer.
 
 ### What a race teaches it
 
@@ -55,8 +55,11 @@ A race teaches nothing at all when any of these is true:
 - You set no valid lap.
 - Fewer than three rivals in your own class set a lap. In a multiclass race only your class counts.
 - It was a tryout, a **Superlicense Test** or the calibration race.
+
 - **AI difficulty** was set to **Inherited** in **Settings** → **Race setup**, so the mod does not know what the race ran at.
 - You are not on **Adaptive**. Presets and **Fixed** freeze every category where it stands.
+
+A wet race moves the number like a dry one, and the number comes down as quickly as it goes up.
 
 The log records which one it was. A locked category is not on that list: the race still counts and your lap is still measured, only the number stays put.
 
@@ -64,7 +67,7 @@ One race on its own does not swing a category either. Each one decides on its re
 
 ### Manual trim
 
-**Manual trim** sits inside the **Adaptive** card once the card is selected: minus and plus buttons around a signed number, from -5 to +5. It applies on top of every category, and it is a deliberate offset rather than a correction — the mod knows you asked for it and does not try to learn it back out.
+**Manual trim** sits inside the **Adaptive** card once the card is selected: minus and plus buttons around a signed number, from -10 to +10. It applies on top of every category, and it is a deliberate offset rather than a correction — the mod knows you asked for it and does not try to learn it back out.
 
 Use it when the mode has the number right and you want to race above or below it anyway.
 
@@ -100,26 +103,26 @@ The reason is worth knowing before you reach for **High**. Every rival on your g
 
 So **Low** does not switch off contact. It lowers how hard the field attacks and defends overall; the rival who was written aggressive is still the most aggressive car out there. And one race ignores the setting completely: a **Superlicense Test** always runs at maximum aggression, at AI 120, with the game's AI mistakes turned off, because it is meant to be hard to win.
 
-Mistakes are not yours to set while **AI difficulty** is on **Auto**. The mod writes AMS2's own AI mistakes setting for every race: the maximum in series up to level 4, one notch down from level 5 up. Rivals lock up, run wide and throw positions away more often in the junior categories than in the elite, which is part of what makes the bottom of the ladder feel like the bottom of the ladder. If you would rather keep your own value, set **AI difficulty** to **Inherited** in **Settings** → **Race setup** — but that hands over the whole block, difficulty included, and the category then learns nothing.
+Mistakes are not yours to set while **AI difficulty** is on **Auto**. The mod writes AMS2's own AI mistakes setting for every race: the maximum in series up to level 4, one notch down from level 5 up. Special events are the exception: each event sets its own, and one that does not say runs the game's **x2** setting. Rivals lock up, run wide and throw positions away more often in the junior categories than in the elite, which is part of what makes the bottom of the ladder feel like the bottom of the ladder. If you would rather keep your own value, set **AI difficulty** to **Inherited** in **Settings** → **Race setup** — but that hands over the whole block, difficulty included, and the category then learns nothing.
 
-Rain is handled apart. If any session of the weekend is wet, the AI's wet-weather setting comes down, further the harder it rains. The dry number is untouched.
+There is one number per category, rain included. In the rain you race at your category's number, and the difference between drivers comes from each one's own wet ability; in heavy rain, TSI Cup and karting allow for how differently the AI drives there.
 
 ## What difficulty is worth
 
 The level you race at is not free points. Every rival counts for more rating when the AI is set high, so the same win pays a bigger climb, and the reputation a points finish pays scales with the AI level too. Prize money and XP do not move with it: those follow the series, the field and where you finish.
 
-That rating is the number in the top right corner of the app, under your name, the one labelled **REP** with four digits. That label is in the wrong place. **That number is your Rating, not your reputation points** — reputation points are the small figure in **Market**, under **REPUTATION**. The label will be corrected; until then, read the corner as your Rating.
+That rating is the number in the top right corner of the app, under your name, labelled **RATING**. Reputation points are a separate figure, on the **REP** card of **Results**.
 
 ## Races that never use your number
 
 | Race | What the AI runs at |
 |---|---|
 | The calibration race | The level you left on the slider on the manager screen |
-| A tryout | Fixed at 80, the same for everyone |
+| A tryout | The number a race in that series would get, from your difficulty mode and the class's own level |
 | **Superlicense Test** | 120, maximum aggression, AI mistakes off |
 | Anything with **AI difficulty** on **Inherited** | Whatever your own Custom Race was last set to |
 
-None of the four teaches your categories anything.
+None of the four teaches your categories anything. In adaptive difficulty tryouts are a little harder since 0.8.3: beating four rivals takes about the pace of fighting at the front of a full grid. With a fixed difficulty your number is respected.
 
 ## If something looks wrong
 
@@ -128,7 +131,7 @@ None of the four teaches your categories anything.
 - **"The rivals in my Custom AI Drivers file are down at 0.3 — is that the difficulty?"** - no. Each rival's figure there is their share of the AI level, not a level of their own: the front of the field sits near the top of the range and the tail below it, and that spread is what makes a rookie field string out and a professional one arrive nose to tail. Raising the AI level moves the whole field up; it does not change those figures.
 - **"The adaptive number in the app is not the one I saw in the game"** - the big figure on the card is your level, the average across your categories, plus the trim. The race runs at the category's own number plus the same trim. Hover it, read **BY CATEGORY**, and compare the row for the category you raced.
 - **"Why will it not go below 80?"** - if you are on **Medium**, 80 is the bottom of its band by design; **Easy** is the preset that runs 70 to 80. On **Adaptive** it can reach 70, but the big number is an average, so one category coming down barely moves it — read the rows instead. And check it is learning at all: a category learns nothing from a race you retired from, from one with fewer than three rivals in your class, while it is locked, or while **AI difficulty** is **Inherited**.
-- **"I picked Easy when I created the profile and the AI is no different"** - that was **Career pace**, not difficulty. It scales the money, REP and XP you earn by a quarter either way, it is fixed for the life of that save, and **Settings** shows it read-only with the note *It does not change the AI on track: that one tunes itself to your pace.* The AI is the **Difficulty** block above it.
+- **"I picked Easy when I created the profile and the AI is no different"** - that was **Career pace**, not difficulty. It scales the money, REP and XP you earn by a quarter either way, and it does not change the AI on track. You can change it in **Settings**; the AI is set by the **Difficulty** block.
 - **"Aggression is on Low and they still divebomb me"** - **Low** lowers the whole field, it does not disarm the aggressive rivals, who keep their own character. Check the race was not a **Superlicense Test**, which always runs at maximum aggression whatever you have set.
 - **"I set AI mistakes low in the game and it comes back changed"** - the mod writes that setting per race while **AI difficulty** is on **Auto**: the maximum up to level 4, one notch down above it. **Inherited** gives it back to you, along with the difficulty.
 - **"A category shows a number I never raced to"** - look for **SEEDED** and *from the community · not raced yet* on the row. It is following your level, plus a correction if that category has one. Your first race in it replaces both.
@@ -154,6 +157,6 @@ None of the four teaches your categories anything.
 
 **English** · [Español](ES-Difficulty-And-Adaptive-AI) · [Português](PT-Difficulty-And-Adaptive-AI) · [Italiano](IT-Difficulty-And-Adaptive-AI) · [Deutsch](DE-Difficulty-And-Adaptive-AI) · [Français](FR-Difficulty-And-Adaptive-AI) · [Русский](RU-Difficulty-And-Adaptive-AI) · [한국어](KO-Difficulty-And-Adaptive-AI)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

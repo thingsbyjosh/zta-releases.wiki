@@ -14,11 +14,11 @@ If you go back to the AMS2 main menu without a result, because you quit the race
 
 ## When the result is taken
 
-Your race is scored the moment two things are true at once: you are out of the car, and the winner has crossed the line.
+Your race is scored the moment two things are true at once: you are out of the car, and the race is over for everyone — the winner has crossed the line and every car still running has crossed it after them, or dropped out.
 
-That means the snapshot is usually taken as you cross the line yourself, with part of the field still running its last lap. The app cannot wait for them, and it does not pretend otherwise — see the section on laps down below.
+That means the result usually arrives up to a lap after you cross the line yourself. The app waits for the rest of the field to finish their last lap, so every car goes into the classification with its real laps, time and position.
 
-If you leave the car while the race is still running, the app holds the result instead of writing it early, and keeps refreshing it until the winner crosses. If you walk out of the session before that happens, it settles from the last picture it had, so retiring and quitting straight to the menu still gives you a race in the books rather than losing the round.
+If you leave the car while the race is still running, the app holds the result instead of writing it early, and keeps refreshing it until the last car crosses. If you walk out of the session before that happens, it settles from the last picture it had, so retiring and quitting straight to the menu still gives you a race in the books rather than losing the round — with the cars that were still out there caught mid-lap (see the section on laps down below).
 
 Three rules decide what ends up in the classification.
 
@@ -49,11 +49,13 @@ Every line that is not zero is listed, and the lines you can see always add up t
 | **Sponsor payout** | A sponsorship objective that paid out this race. |
 | **Coverage** | The share of the race's costs your team picked up. |
 | **Entry fee** | The cost of entering the round. |
+| **Season entry fee** | On its own line, marked **already paid**: it was charged earlier and is not part of the net. |
+| **Penalty for changing team or car mid-season** | On its own line, marked **already paid** and not part of the net, with a reputation note. |
 | **Costs** | Tyres, fuel, fluids and insurance for the race. |
 | **Deductible** | Your share of the damage bill. A clean race barely registers here. |
 | **Travel** | Getting from the last circuit to this one. |
 
-Sponsor cards add their own lines on top, named after the brand or the discount they applied. **Net** is what actually moved in your balance.
+The breakdown also says who covers each cost: you, your **team** or the sponsor. Amounts are written in Cr. Sponsor cards add their own lines on top, named after the brand or the discount they applied. **Net** is what actually moved in your balance.
 
 ## Sponsors
 
@@ -63,11 +65,9 @@ The **Sponsors** panel only draws cards that did something. A card that fired is
 
 Four cards, each with the value before the race, the value after, and the change. **ELO** carries your band letter next to the label. **REP** is tinted with the colour of your reputation tier.
 
-The first two are the numbers everyone mixes up, and this is the one screen that puts them side by side so you can see they are not the same thing. **ELO** is your sporting level: four digits, and it moves according to who you finished ahead of. **REP** is reputation points: it starts at zero and moves with where you finished.
+In a multiclass race your Rating only counts drivers in your own class. The first two are the numbers everyone mixes up, and this is the one screen that puts them side by side so you can see they are not the same thing. **ELO** is your sporting level: four digits, and it moves according to who you finished ahead of. **REP** is reputation points: it starts at zero and moves with where you finished.
 
-**One thing to know about the top right corner.** On every screen the app prints your name with the label **REP** and a four-digit number under it. That number is your **Rating**, not your reputation points. The label is in the wrong place. It will be corrected. Until then, read the corner as your Rating, and read the **REP** card on this screen as your actual reputation.
-
-You can check that for yourself on this screen. The corner and the **after** value on the **ELO** card are the same number: leave **Results** and the corner reads what the **ELO** card just moved to. The **REP** card is a different figure entirely, usually two or three digits.
+**About the top right corner.** On every screen the app shows your name with the label **RATING** and a number. That is your Rating, the same figure as the **after** value on the **ELO** card. The **REP** card is your reputation, a different number.
 
 **EXP** is the experience this race paid toward your next career level, and the **Next tier** panel draws the same thing as a bar, with your current level, the one after it, and how much XP you have against the threshold. **Balance** is your credits.
 
@@ -89,9 +89,11 @@ Both cards are gone once you leave the screen. The standings and the tier bar yo
 
 ## Where the race goes next
 
-The only way off the screen is **← Back**, top left. Despite the name it moves you on: to the **Sponsorship shop** if you finished on the podium, straight to **Race** if you did not. Finishing in the top three of your class is what opens the shop, and a race you did not finish never counts, whatever position it was classified in.
+The only way off the screen is **← Back**, top left. Despite the name it moves you on: to the **Sponsorship shop** if you finished on the podium, straight to **Race** if you did not. Finishing in the top three of your class is what opens the shop, and a race you did not finish never counts, whatever position it was classified in. New licences earned by a result are shown on the screen (**New licence**).
 
 After that the race lives in three places. **Times** keeps the log — date, track, class, your result, best lap and race time — and opening a row shows the whole grid. **Hub** lists the latest ones under **Recent results**. **Championships** carries the standings forward.
+
+Circuit names here match the ones in the calendar.
 
 If the race was a tryout you do not get this screen at all. You get the verdict, **Passed** or **Failed**, with your position against the target instead.
 
@@ -99,7 +101,7 @@ If the race was a tryout you do not get this screen at all. You get the verdict,
 
 Open a race in **Times** and the **GAP** column shows the distance to the winner, with **+N L** for cars that were lapped. The footer spells it out: *Race time = sum of laps · gap to the winner (laps down shown as +N L)*.
 
-Because the result is taken as you finish, cars still running their final lap are recorded one lap short of where they will end up. The app knows which rows were final results and which were not, and it will not call a car lapped on the strength of that unfinished lap: a car that was still out there and one lap behind on paper shows **—**, not **+1 L**. A dash means "no reliable gap", not "lapped".
+If you left the session before the whole field finished, cars still running their final lap are recorded one lap short of where they would have ended up. The app knows which rows were final results and which were not, and it will not call a car lapped on the strength of that unfinished lap: a car that was still out there and one lap behind on paper shows **—**, not **+1 L**. A dash means "no reliable gap", not "lapped".
 
 DNF rows show **DNF** in place of a position, and a dash for the gap. The purple time in **BEST LAP** is the fastest lap of the race.
 
@@ -116,7 +118,7 @@ A penalty on its own also does not make the race dirty. The **Clean race** line 
 - **"I finished and the app is still waiting."** Read the title on the waiting screen. **Race scored** means the result exists and the app is waiting for you to exit the race in AMS2 and get back to its main menu. **Race launched** means the race has not been scored yet: check that the winner has actually crossed the line, and check the top of the app for the orange **Shared Memory disabled in AMS2** banner.
 - **"The race didn't count at all."** Two usual causes. Shared Memory was off or stopped updating, so the mod could not see the race start or finish; or the race that ran was not the one the app set up, because the track or the class changed. **Settings** → **Support** → **Activity log** names which one it was.
 - **"I went back to the pits, skipped to the end, and the result came out wrong."** Retiring to the garage counts as not finishing, so the position on screen is not a finishing position: it scores nothing in the championship and it pays no clean bonus. If you want the finish to count, drive it to the flag. If you are done early, use the game's own **Simulate to end** *instead of* going back to the garage — that is what the loading tip *Finished early? Press 'Simulate to end' to settle the race* is for. What the app writes down is the state the game hands it when the race is scored, and a garage return is a retirement as far as the game is concerned.
-- **"Everyone behind me is marked as lapped."** They should not be. A dash is the app saying it could not measure that gap, not that they were a lap down. If you are seeing **+1 L** on cars that were right behind you, that is the old behaviour: update.
+- **"Everyone behind me is marked as lapped."** They should not be. The result waits for every car to finish, so the cars behind you are recorded with the laps they really did. A dash is the app saying it could not measure that gap, not that they were a lap down, and it only shows up when you left the session before the field finished. If you are seeing **+1 L** on cars that were right behind you, that is the old behaviour: update.
 - **"I got a pit lane speeding penalty and the app ignored it."** The app records the order the game reports at the moment the race is scored. Penalties served on track are already in it; anything applied to the classification afterwards is not.
 - **"The points chip and the championship table disagree."** The table is the record. It scores with the points system of that series and era, printed above the table in **Championships**, and a race you did not finish scores nothing in it.
 - **"I never got out of the AMS2 menus and the app is stuck waiting."** The app only gives up on a race it saw start. Press **Back** on the waiting screen to leave it; nothing is written and the round stays where it was.
@@ -142,6 +144,6 @@ A penalty on its own also does not make the race dirty. The **Clean race** line 
 
 **English** · [Español](ES-Reading-Your-Results) · [Português](PT-Reading-Your-Results) · [Italiano](IT-Reading-Your-Results) · [Deutsch](DE-Reading-Your-Results) · [Français](FR-Reading-Your-Results) · [Русский](RU-Reading-Your-Results) · [한국어](KO-Reading-Your-Results)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

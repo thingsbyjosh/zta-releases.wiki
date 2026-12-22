@@ -14,7 +14,7 @@ Una misma categoría suele llevar varios campeonatos, así que **Campeonatos** l
 
 | Categoría | Campeonatos construidos sobre ella |
 |---|---|
-| GT3 Gen 2 | **GT3 Gen2 - IMSA GTD** · **GT3 Gen2 - GTWC** · **GT3 Gen2 - NLS** |
+| GT3 Gen 2 | **GT3 Gen2 - IMSA GTD** · **GT3 Gen2 - GTWC** · **GT3 Gen2 - NLS** · **GT3 Gen2 - WEC LMGT3** |
 | GT4 | **GT4 - Pirelli GT4 America** · **GT4 - GT4 European Series** |
 | LMDh/GTP | **LMDh - IMSA GTP** · **LMDh - WEC Hypercar** |
 | Copa Truck | **Copa Truck Brasil** · **British Truck Championship** · **FIA European Truck (ETRC)** |
@@ -32,7 +32,7 @@ Cada campeonato pertenece exactamente a una de seis familias, y las mismas seis 
 | **Monoplaza** | azul claro | todos los campeonatos de fórmula, desde **Formula Vee Brasil** hasta **F1 2023-25 (Hybrid Gen3)**, más las temporadas de IndyCar y CART |
 | **Turismos** | ámbar | Stock Car Brasil, las temporadas de NASCAR, **V8 Supercars (Holden/Ford)**, las series Copa Classic y Vintage Touring, las temporadas de Opala, los campeonatos de camiones |
 | **GT** | rojo | de GT1 a GT5, **Porsche Carrera Cup**, **Lamborghini Super Trofeo**, **BMW M1 Procar 1979**, **International GT Open** |
-| **Resistencia** | morado | prototipos: los campeonatos LMP1, LMP2, LMDh y DPi, **Grupo C WSC 1988-90**, **Ligier European Series**, la escalera brasileña de P1 a P4, **WEC LMGTE Pro** |
+| **Resistencia** | morado | prototipos: los campeonatos LMP1, LMP2, LMDh y DPi, **Grupo C WSC 1988-90**, **Ligier European Series**, la escalera brasileña de P1 a P4, **WEC LMGTE Pro 2019** |
 | **Iniciación** | verde | los campeonatos de karting, la escalera Caterham, **Copa Fusca**, **Ginetta G40 Cup** |
 | **Todoterreno** | gris | **World RX**, **Kartcross**, **Formula Dirt**, **Super Trophy Trucks** |
 
@@ -52,40 +52,51 @@ Sobrevive una discrepancia a propósito, y es entre pantallas, no dentro de una.
 
 ## Temporadas actuales y temporadas de época
 
-El filtro **Época** de **Carreras** tiene tres posiciones: **Todas**, **Actual** e **Histórica**. La división no va de lo viejos que parezcan los coches. Un campeonato es **Histórico** cuando recrea una temporada concreta anterior al año 2000: el más antiguo es **F1 1967**, el más reciente **Stock Car Brasil 1999**.
+El filtro **Época** de **Carreras** tiene cuatro posiciones: **Todas**, **Actual**, **Clásica** (series de 2000 a 2014) e **Histórica**. Clásica es solo un filtro y no cambia ninguna regla. La división no va de lo viejos que parezcan los coches. Un campeonato es **Histórico** cuando recrea una temporada concreta anterior al año 2000: el más antiguo es **F1 1967**, el más reciente **Stock Car Brasil 1999**.
 
 Ser histórico cambia cuatro cosas:
 
-- Sus citas llevan la etiqueta morada **Tiempo libre · sin reloj**. Correr una no adelanta el calendario, no marca ninguna otra cosa como ausencia, no termina nada y no gasta tu carrera del día. Puedes correr una cita de época y correr igualmente la cita moderna que tenías prevista.
+- Sus citas llevan la etiqueta morada **Tiempo libre · no gasta reloj**. Correr una no adelanta el calendario, no marca ninguna otra cosa como ausencia, no termina nada y no gasta tu carrera del día. Puedes correr una cita de época y correr igualmente la cita moderna que tenías prevista.
 - Aparece en **Recuerdos**, bajo **Recuerdos de época**, junto al antepasado tuyo que la corrió. La entrada ahí es el coche, no tu nivel de carrera ni un contrato.
-- Nadie del mundo moderno puede ser contratado para ella. Sus asientos no se anuncian nunca en **Mercado** y nunca se disputan.
+- Nadie del mundo moderno puede ser contratado allí. Sus asientos nunca se anuncian en el **Paddock** ni se disputan.
 - Puntúa con la tabla de puntos de su propia época. **Campeonatos** imprime esa escala como una etiqueta encima de la clasificación, así que una cita de F1 de época muestra **9·6·4·3·2·1** donde un campeonato moderno muestra **25·18·15·12·10·8…**.
 
 La trampa es un campeonato hecho con coches antiguos que no recrea ninguna temporada fechada. **Vintage Touring 60s**, **Vintage Touring 70s**, **Copa Classic B**, **Copa Classic FL** y **Old Stock Race** corren todos coches de hace décadas en campeonatos inventados, así que cuentan como **Actual**: gastan tiempo de reloj, anuncian asientos y no llevan nunca la etiqueta de tiempo libre. **Lamborghini Super Trofeo 1996** es el que más despista, porque lleva un año en el nombre y aun así está clasificado como **Actual**.
 
 ### Las temporadas de en medio
 
-Entre las dos hay un tercer grupo que no tiene nombre en pantalla: una temporada real de entre 2000 y 2014. **CART 2000**, **F1 2001**, **FIA GT 2004**, el conjunto de resistencia de 2005, **F1 2005**, **F1 2006**, **F1 2008** y **F1 2011 (Reiza RB7)** están todos clasificados como **Actual**. Sus citas te cuestan tiempo de reloj como cualquier otra, tienen equipos y puedes tener contrato en ellas.
+Entre las dos hay un tercer grupo que no tiene nombre en pantalla: una temporada real del año 2000 en adelante a la que ya ha sustituido un campeonato más nuevo. **CART 2000**, **F1 2001**, **FIA GT 2004**, el conjunto de resistencia de 2005, **F1 2005**, **F1 2006**, **F1 2008**, **F1 2012 (Reiza RB7)**, **F1 2014-16**, **F1 2021**, **IMSA DPi 2017-22**, los campeonatos GT3 Gen1, las temporadas de Stock Car Pro Series anteriores a 2024 y la temporada 2019 del WEC (**WEC LMP2 2019** y **WEC LMGTE Pro 2019**) están todos clasificados como **Actual**. Sus citas te cuestan tiempo de reloj como cualquier otra, tienen equipos y puedes tener contrato en ellas.
 
-Lo que no tienen es una parrilla que se mueva. Nadie de una temporada anterior a 2015 envejece, cambia de equipo ni se retira, así que los mismos nombres siguen en los mismos coches varios años después. Vigila una de esas parrillas en **Paddock** un par de temporadas y no se habrá movido, mientras que una parrilla moderna se habrá barajado a tu alrededor. Es deliberado: esos pilotos son los que corrieron aquel año de verdad.
+Lo que no tienen es una parrilla que se mueva. Nadie de una de esas temporadas envejece, cambia de equipo ni se retira, así que los mismos nombres siguen en los mismos coches varios años después. Vigila una de esas parrillas en **Paddock** un par de temporadas y no se habrá movido, mientras que una parrilla moderna se habrá barajado a tu alrededor. Es deliberado: esos pilotos son los que corrieron aquel año de verdad.
+
+## Tres temporadas de F1: 1989, 1990 y 1991
+
+AMS2 1.7.0 separa sus coches de Fórmula clásicos por año, así que **F1 1989** (F-Classic Gen3), **F1 1990** (Gen4) y **F1 1991** (Gen5) son campeonatos aparte con pilotos reales en las parrillas. Tener un coche de 1990 no abre F1 1989. Las carreras anteriores a la actualización conservan sus coches, estadísticas y dificultad en la misma serie y librea.
+
+Los campeonatos de fórmula anteriores a 2015 solo necesitan dinero: consulta [La escalera y el acceso a las series](ES-The-Ladder-And-Series-Access). **Istanbul Park** está en los calendarios donde de verdad se corrió: F1 2005, 2006, 2008 y 2021, la final de la Le Mans Series 2005 y FIA GT 2005.
 
 ## Fines de semana compartidos con otras clases
 
-Una cita con el distintivo **MULTICLASE** en cian pone tu coche en pista con otras categorías al mismo tiempo. Funcionan así siete citas, y solo estas: dos campeonatos que simplemente coincidan en circuito y fecha corren igualmente por separado.
+Una cita con el distintivo **MULTICLASE** en cian pone tu coche en pista con otras categorías al mismo tiempo. Funcionan así ocho citas, y solo estas: dos campeonatos que simplemente coincidan en circuito y fecha corren igualmente por separado.
 
 | Cita | Campeonatos que comparten parrilla | Coches en pista |
 |---|---|---|
-| WEC | **LMDh - WEC Hypercar** · **LMP2 Gen2 (Oreca 07)** · **WEC LMGTE Pro** | 36 |
-| IMSA | **LMDh - IMSA GTP** · **LMP2 Gen1 (Oreca 07)** · **GT3 Gen2 - IMSA GTD** | 30 |
+| WEC | **LMDh - WEC Hypercar** · **GT3 Gen2 - WEC LMGT3** | 36 |
+| IMSA | **LMDh - IMSA GTP** · **LMP2 Gen2 - IMSA LMP2** · **GT3 Gen2 - IMSA GTD** | 30 |
+| WEC 2019 | **WEC LMP2 2019** · **WEC LMGTE Pro 2019** | 20 |
 | Le Mans 2005 | **Le Mans LMP1 2005** · **LMP2 2005** · **FIA GT1 2005** · **LMES GT2 2005** | 28 |
 | FIA GT | **FIA GT 2004** · **FIA GT2 2005** | 22 |
 | GT3 y GT4 | **GT3 Gen1 - GTWC** · **GT4 - GT4 European Series** | 34 |
 | IMSA DPi | **IMSA DPi 2017-22** · **GT3 Gen1 - IMSA GTD** | 26 |
 | Endurance Brasil On Tour | las cuatro fichas de **Endurance Brasil On Tour**, de P1 a P4 | 32 |
 
-La cifra de parrilla de la ficha es la cita entera, no tu clase: una cita del WEC pone 36 coches y una docena de ellos son de tu clase. La parrilla se reparte a partes iguales entre las clases presentes, que es por lo que el número no coincide con lo que ese mismo campeonato saca a pista un fin de semana en el que corre solo.
+La cifra de parrilla de la ficha es la cita entera, no tu clase: una cita del WEC pone 36 coches y dieciocho de ellos son de tu clase. La parrilla se reparte a partes iguales entre las clases presentes, que es por lo que el número no coincide con lo que ese mismo campeonato saca a pista un fin de semana en el que corre solo.
 
 Entras en una clase, puntúas en la clasificación de esa clase, y cada campeonato mantiene su propia tabla. Si **Ajustes** → **Rendimiento** → **Máximo de coches en pista** te está recortando las parrillas, la nota de ahí te dice qué pasa: *una cita multiclase reparte el límite entre sus clases*.
+
+El WEC corre con el formato que tiene desde 2024: Hypercars y LMGT3, dieciocho de cada, en ocho citas y ninguna en Estados Unidos, porque el calendario americano de resistencia es el del IMSA. El orden y las fechas son los de la temporada real. Cuatro de sus circuitos no están en Automobilista 2, así que esas citas se corren en uno que sí está: **Kyalami** por Qatar, **Silverstone** por Austin, **Kansai GP** por Fuji y **Cascais** por Baréin. La ficha nombra el circuito que conduces de verdad. La parrilla de LMGT3 es la real, pero los coches llevan las libreas GT3 Gen2 del juego, que son de la temporada 2024 del IMSA, y cada coche lleva el nombre de equipo de su librea. Heart of Racing, Iron Lynx, Iron Dames y TF Sport coinciden con su inscripción real; los demás corren con los colores de otro equipo, y los Ferrari, Mustang y Lexus, que el juego no tiene, corren como Lamborghini, Porsche y Mercedes. La parrilla de LMGT3 está abierta como la de cualquier otro campeonato de GT3, así que entras pagando; la de Hypercar es cerrada y pide contrato.
+
+Los LMP2 y los GTE corren donde corrieron de verdad. El LMP2 actual es la clase LMP2 del IMSA, con las libreas y los pilotos del IMSA de 2024, en los mismos fines de semana que los GTP y los GTD. El LMP2 anterior y el GTE forman la temporada 2019 del WEC, **WEC LMP2 2019** y **WEC LMGTE Pro 2019**: un campeonato de época cuyas parrillas son los pilotos de aquel año, diez coches por clase, porque los LMP1 de esa temporada no están en Automobilista 2. Sigue las fechas reales de 2019: Sebring, Spa, Le Mans, Silverstone, y después **Kansai GP** por Fuji y **Cascais** por Baréin. Shanghái no tiene sustituto y se queda fuera.
 
 ## Los números de los prototipos van a la baja
 
@@ -100,12 +111,12 @@ Hay dos maneras de correrlos, y las dos existen a propósito:
 
 Cuatro barreras, y solo una de ellas es tu nivel.
 
-Tu **nivel de carrera**, de **L1** a **L7**, es lo que apaga fichas en el **Árbol** y lo que **Campeonatos** usa para decidir si una serie está disponible para ti. Ese nivel no tiene nada que ver con el número de cuatro cifras de la esquina superior derecha de la app. Esa esquina va etiquetada **REP**, pero el número que hay debajo es tu **Rating**, no tus puntos de reputación. Son dos números distintos en dos escalas distintas; la etiqueta está en el sitio equivocado y se corregirá. Hasta entonces, lee esa esquina como tu Rating y saca tus puntos de reputación de **Mercado**. En [Glosario](ES-Glossary) los separamos como toca.
+Tu **nivel de carrera**, de **L1** a **L7**, es lo que apaga fichas en el **Árbol** y lo que **Campeonatos** usa para decidir si una serie está disponible para ti. Ese nivel no tiene nada que ver con el número de cuatro cifras de la esquina superior derecha de la app. Esa esquina pone **RATING**: tu nivel deportivo, no tus puntos de reputación, que se cuentan en una escala aparte y mucho más pequeña.
 
 Luego vienen tres barreras que tu nivel no abre:
 
-- Una **parrilla cerrada** muestra **Por invitación** y no responde a los clics. Los equipos de esos campeonatos contratan desde **Mercado**; comprar o alquilar el coche tú mismo no te sirve de nada. Más o menos la mitad del catálogo funciona así, y no es solo la mitad cara: toda la escalera de fórmula, desde **Formula Vee Brasil** hacia arriba, está cerrada, y con ella las temporadas de Stock Car y NASCAR y los campeonatos de prototipos oficiales.
-- Una **superlicencia** encierra un puñado de los campeonatos más grandes detrás de una carrera suelta. Hay tres — **Test de superlicencia F1 (Rookie)**, **Test de superlicencia WEC (Prologue)** y **Test de superlicencia IMSA (GTP)** — y todas las fichas de cita que necesitan una llevan una etiqueta dorada **TEST DE SUPERLICENCIA** que te lleva directamente a ella. En [Superlicencias](ES-Superlicenses) están explicadas.
+- Una **parrilla cerrada** muestra **Por invitación** y no responde a los clics. Los equipos de esos campeonatos fichan a través del **Paddock**; comprar o alquilar tú el coche no te sirve de nada. Las cerradas son **F1 2014-16**, **F1 2021**, **F1 2023-25**, **IndyCar 2023**, **LMDh - WEC Hypercar**, **LMDh - IMSA GTP**, **WEC LMGTE Pro 2019** y **FIA GT1 2005**. F1 2012 y anteriores están abiertas a cualquiera que pueda pagar.
+- Una **superlicencia** bloquea cuatro campeonatos: F1 2023-25, WEC Hypercar, IMSA GTP e IndyCar 2023. Tres tienen una carrera de prueba independiente; consulta [Superlicencias](ES-Superlicenses).
 - **Requiere DLC**, con el nombre del pack. Una cita cuyo circuito falta o bien se muda a un suplente del mismo tipo y época, marcada con un pequeño **⇄ sustituido** cuyo tooltip nombra el circuito al que suple, o bien se bloquea del todo. Una categoría que no tengas deja de ofrecerte asientos directamente. En [DLC y contenido que falta](ES-DLC-And-Missing-Content) está todo el asunto.
 
 Los recuerdos de época se saltan las cuatro. Un campeonato anterior al año 2000 te pide tener uno de sus coches y nada más: mira [Recuerdos](ES-Memories).
@@ -117,7 +128,7 @@ Los recuerdos de época se saltan las cuatro. Un campeonato anterior al año 200
 - **«La esquina de la ficha es ámbar y el punto es rojo»** - la esquina se pone ámbar cuando esa cita choca con otra carrera en la que estás inscrito. El punto que hay junto a la clase es siempre el color de la disciplina; la esquina solo lleva ese color mientras no hay conflicto.
 - **«Esta serie corre coches de los años sesenta y no tiene la etiqueta de Tiempo libre»** - la clasificación va por la temporada que recrea el campeonato, no por la edad de los coches. Un campeonato inventado con coches antiguos es un campeonato actual, y gasta tiempo de reloj.
 - **«He encontrado dos campeonatos con exactamente los mismos coches»** - una categoría, varios campeonatos. Fíjate en el código de región que va delante del circuito; son temporadas separadas, con clasificaciones separadas y cuotas de inscripción separadas.
-- **«En esta parrilla nadie ha cambiado de equipo en tres temporadas»** - recrea una temporada real anterior a 2015, así que su parrilla está congelada a propósito. Compárala con una parrilla moderna en **Paddock**.
+- **«En esta parrilla nadie ha cambiado de equipo en tres temporadas»** - recrea una temporada pasada a la que ha sustituido un campeonato más nuevo, así que su parrilla está congelada a propósito. Compárala con una parrilla moderna en **Paddock**.
 - **«El número de parrilla de una ficha MULTICLASE es muchísimo mayor que la parrilla de esa clase»** - cuenta todos los coches de la cita, repartidos entre las clases presentes. Tu clase es una parte de ese total.
 - **«P4 está clasificado por debajo de P3 y eso parece del revés»** - no lo está. Los números de los prototipos van a la baja, así que P4 es la clase de entrada y P1 la de arriba. Si tu versión los tiene al revés, actualízala.
 - **«Entré en dos campeonatos de Endurance Brasil y uno me salió DNF»** - los cuatro de clase única corren en las mismas fechas y los mismos circuitos. Elige uno, o corre **Endurance Brasil On Tour**, cuyas fechas caen en los huecos.
@@ -143,7 +154,7 @@ Los recuerdos de época se saltan las cuatro. Un campeonato anterior al año 200
 
 [English](Series-And-Eras) · **Español** · [Português](PT-Series-And-Eras) · [Italiano](IT-Series-And-Eras) · [Deutsch](DE-Series-And-Eras) · [Français](FR-Series-And-Eras) · [Русский](RU-Series-And-Eras) · [한국어](KO-Series-And-Eras)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

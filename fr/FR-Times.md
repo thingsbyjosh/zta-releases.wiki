@@ -4,7 +4,7 @@ Le journal de toutes les courses que vous avez disputées et, derrière chaque l
 
 ## Le journal
 
-L'onglet **Times** (les temps) s'ouvre sur **Race Times**, une ligne par course, la plus récente en haut. La phrase sous le titre vous dit ce que vous pouvez en faire : **Your best lap and race time per race** quand les lignes ne sont qu'un relevé, **Open a race for the full grid** dès qu'au moins l'une d'elles peut être ouverte.
+L'onglet **Temps** s'ouvre sur **Race Times**, une ligne par course, la plus récente en haut. La phrase sous le titre vous dit ce que vous pouvez en faire : **Your best lap and race time per race** quand les lignes ne sont qu'un relevé, **Open a race for the full grid** dès qu'au moins l'une d'elles peut être ouverte.
 
 | Colonne | Ce qu'elle montre |
 |---|---|
@@ -12,12 +12,12 @@ L'onglet **Times** (les temps) s'ouvre sur **Race Times**, une ligne par course,
 | **TRACK** | Le circuit et son tracé, tels que les nomme Automobilista 2. |
 | **CLASS** | La catégorie que vous pilotiez, avec un point coloré pour sa discipline. |
 | **RESULT** | **P{position} / {field}**, en or pour une victoire et en cyan pour un podium, ou **DNF**. |
-| **BEST LAP** | Votre propre meilleur tour de cette course, au millième. |
+| **MEILLEUR TOUR** | Votre propre meilleur tour de cette course, au millième. |
 | **RACE TIME** | Votre total, c'est-à-dire la somme de vos tours. |
 
-Le violet de **BEST LAP** est la couleur de cette colonne, pas une affirmation que ce tour a été le plus rapide de la course. Le violet ne signifie « meilleur tour » qu'à l'intérieur d'une grille ouverte.
+Le violet de **MEILLEUR TOUR** est la couleur de cette colonne, pas une affirmation que ce tour a été le plus rapide de la course. Le violet ne signifie « meilleur tour » qu'à l'intérieur d'une grille ouverte.
 
-Une course arrive ici quand l'app la comptabilise : ce que vous voyez dans cette liste est donc le même résultat que celui affiché sur **Results**. Quitter une course avant la fin de la vôtre n'écrit strictement rien, et elle n'atteint donc jamais le journal. Rentrer au garage n'est pas la même chose : c'est comptabilisé, et cela arrive ici en **DNF**.
+Une course arrive ici quand l'app la comptabilise : ce que vous voyez dans cette liste est donc le même résultat que celui affiché sur **Résultats**. Quitter une course avant la fin de la vôtre n'écrit strictement rien, et elle n'atteint donc jamais le journal. Rentrer au garage n'est pas la même chose : c'est comptabilisé, et cela arrive ici en **DNF**.
 
 Le journal court d'une saison à l'autre et d'une série à l'autre : c'est l'année de la colonne **DATE** qui sépare 2026 de 2027, et il n'y a pas de filtre. Il conserve les 80 dernières courses et écarte la plus ancienne quand une nouvelle fait déborder la liste : une première saison finit donc par tomber par le bas. Il vit dans votre sauvegarde, et chaque profil de pilote a donc le sien.
 
@@ -35,7 +35,7 @@ Le détail s'ouvre avec la catégorie, le circuit, la date, votre résultat et v
 | **DRIVER** | Le nom du pilote. Votre ligne est celle qui est teintée. |
 | **CLASS** | La catégorie dans laquelle roulait cette voiture, avec le point de sa discipline. La même pour toutes les lignes dans une course à une seule catégorie. |
 | **LAPS** | Les tours bouclés. |
-| **BEST LAP** | Le meilleur tour de ce pilote. Le meilleur tour absolu de la course est imprimé en violet. |
+| **MEILLEUR TOUR** | Le meilleur tour de ce pilote. Le meilleur tour absolu de la course est imprimé en violet. |
 | **RACE TIME** | La somme des tours de ce pilote. |
 | **GAP** | L'écart au vainqueur. |
 
@@ -63,23 +63,23 @@ Chaque ligne de la grille porte sa propre catégorie avec son propre point color
 
 ## Ce que cet écran ne porte pas
 
-Les points de championnat, l'argent, les primes de sponsors et les variations de classement n'y sont pas. Cela se trouve sur **Results** pour la course concernée et dans **Championships** (les championnats) pour la saison. Ici, il n'y a que le relevé sportif : qui a fini où, dans quoi, et à quelle vitesse.
+Les points de championnat, l'argent, les primes de sponsors et les variations de classement n'y sont pas. Cela se trouve sur **Résultats** pour la course concernée et dans **Championnats** (les championnats) pour la saison. Ici, il n'y a que le relevé sportif : qui a fini où, dans quoi, et à quelle vitesse.
 
-Il n'y a aucun détail tour par tour. **BEST LAP** est le meilleur tour signé par chaque pilote, et le journal ne va pas plus loin.
+Il n'y a aucun détail tour par tour. **MEILLEUR TOUR** est le meilleur tour signé par chaque pilote, et le journal ne va pas plus loin.
 
 Si une course ouverte affiche **No per-driver data for this race.**, c'est qu'elle a été consignée sans sa grille et que seule la ligne de synthèse a survécu.
 
 ## Le nombre du coin en haut à droite
 
-Sur cet écran comme sur tous les autres, le coin supérieur droit affiche votre nom, avec l'étiquette **REP** et un nombre à quatre chiffres en dessous. Ce nombre est votre **Rating**, pas vos points de réputation. L'étiquette est mal placée, et elle sera corrigée. En attendant, lisez ce coin comme votre Rating.
+Sur cet écran comme sur tous les autres, le coin supérieur droit affiche **COTE** et un nombre à quatre chiffres sous votre nom : votre niveau sportif, pas vos points de réputation.
 
-**Times** ne montre ni l'un ni l'autre. Votre classement course après course est tracé sur **Profile** (votre fiche), sous **Career arc**, à partir du journal même que liste cet écran.
+**Temps** n'en montre aucun sous forme d'historique. Votre rating course par course est tracé dans **Profil**, sous **Trajectoire**, à partir du même journal que cet écran liste.
 
 ## Si quelque chose cloche
 
 - **« Tout le monde derrière moi est marqué comme doublé. »** Cela ne devrait pas être le cas, et un tiret dans **GAP** ne dit pas cela : il signifie que l'app n'a pas pu mesurer l'écart de façon sûre. Un vrai **+1 L** sur des voitures arrivées juste derrière vous relève de l'ancien comportement ; mettez à jour, et les anciennes lignes de votre journal se liront correctement elles aussi.
 - **« Cette ligne refuse de s'ouvrir. »** L'absence de flèche signifie qu'aucune grille n'a été enregistrée pour cette course, soit parce qu'elle est antérieure à la conservation des lignes pilote par pilote, soit parce que le plateau n'a pas pu être lu au moment de la comptabiliser. Rien ne les ramènera pour cette course-là.
-- **« L'écran dit No races yet alors que j'ai couru. »** Ce message couvre à la fois un journal vide et une sauvegarde que l'app n'a pas réussi à lire. Vérifiez que le bon profil est chargé et que le **Hub** (l'accueil) affiche bien votre carrière ; si c'est le cas et que **Times** reste vide, **Settings** (les réglages) → **Support** → **Activity log** en dit la raison.
+- **« L'écran dit No races yet alors que j'ai couru. »** Ce message couvre à la fois un journal vide et une sauvegarde que l'app n'a pas réussi à lire. Vérifiez que le bon profil est chargé et que l'**Accueil** (l'accueil) affiche bien votre carrière ; si c'est le cas et que **Temps** reste vide, **Réglages** → **Support** → **Journal d'activité** en dit la raison.
 - **« Une voiture classée derrière moi a un RACE TIME inférieur au mien. »** Elle a bouclé moins de tours. Le temps de course est la somme des tours d'un pilote : il ne se compare donc qu'entre voitures ayant couvert la même distance. C'est **GAP** qui compare.
 - **« Mon meilleur tour ici n'est pas celui dont je me souviens. »** L'app ne chronomètre pas vos tours. Elle enregistre le meilleur tour qu'Automobilista 2 attribue à chaque pilote : ce que le jeu considère comme un tour valable est donc ce qui arrive ici. Seuls les tours de la course comptent : un tour plus rapide signé aux essais ou en qualification reste dehors.
 - **« Mes premières courses ont disparu. »** Le journal conserve les 80 dernières. Les plus anciennes tombent à mesure que de nouvelles arrivent.
@@ -92,7 +92,7 @@ Sur cet écran comme sur tous les autres, le coin supérieur droit affiche votre
 - [Lire vos résultats](FR-Reading-Your-Results)
 - [Championships](FR-Championships)
 - [Le Hub](FR-Hub)
-- [**Profile**](FR-Profile)
+- [Profil](FR-Profile)
 - [Glossaire](FR-Glossary)
 - [Où vit votre sauvegarde](FR-Where-Your-Save-Lives)
 - [Dépannage](FR-Troubleshooting)
@@ -102,7 +102,7 @@ Sur cet écran comme sur tous les autres, le coin supérieur droit affiche votre
 
 [English](Times) · [Español](ES-Times) · [Português](PT-Times) · [Italiano](IT-Times) · [Deutsch](DE-Times) · **Français** · [Русский](RU-Times) · [한국어](KO-Times)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

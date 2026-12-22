@@ -6,11 +6,13 @@ Los acuerdos que firmas después de un podio. Cada carta cuelga de una condició
 
 Solo un podio abre una tienda. Pulsa **Atrás** en **Resultados** y, si has terminado entre los tres primeros, la **Tienda de patrocinio** toma la pantalla con tres cartas repartidas boca arriba. Si no, la app va directa a **Carreras** y no dice nada. Un DNF clasificado entre los tres primeros no es un podio.
 
-Una tienda que no has cerrado se queda pendiente. Sobrevive a las carreras en las que no subes al podio, se vuelve a abrir sola la próxima vez que la app conecte con el juego, y hasta entonces la pestaña **Sponsors** lleva un botón que pone **Tienda pendiente de tu última carrera** — **Abrir**. Tu siguiente podio la sustituye por un reparto nuevo, así que una tienda sin reclamar no es una cuenta de ahorro.
+Una tienda que no has cerrado se queda pendiente. Sobrevive a las carreras en las que no subes al podio, se vuelve a abrir sola la próxima vez que la app conecte con el juego, y hasta entonces la pestaña **Sponsors** lleva un botón que pone **Tienda pendiente de la última carrera** — **Abrir**. Tu siguiente podio la sustituye por un reparto nuevo, así que una tienda sin reclamar no es una cuenta de ahorro.
 
-Tienes una firma por tienda. El botón de cada carta pone **Firmar** con su precio, y pasa a **Firmada** en cuanto lo pulsas. La chapa de la esquina pone **1/1 COMPRA** y descuenta cuando la gastas; después de eso, las demás cartas se apagan y sus botones ponen **Máximo de la tienda alcanzado**. Una carta que no puedes permitirte pone **Sin fondos**. **Volver a repartir** reparte un juego nuevo, y el primer reparto de pago cuesta Cr 1.200, con el precio doblándose cada vez que lo pulsas en la misma tienda. Volver a repartir no te devuelve una firma que ya has gastado: solo te enseña lo que no vas a llevarte.
+Tienes una firma por tienda. El botón de cada carta pone **Firmar** con su precio, y pasa a **Firmada** en cuanto lo pulsas. La chapa de la esquina pone **1/1 COMPRA** y descuenta cuando la gastas; después de eso, las demás cartas se apagan y sus botones ponen **Máx. por tienda**. Una carta que no puedes permitirte pone **Sin fondos**. **Volver a repartir** reparte un juego nuevo, y el primer reparto de pago cuesta Cr 1.200, con el precio doblándose cada vez que lo pulsas en la misma tienda. Volver a repartir no te devuelve una firma que ya has gastado: solo te enseña lo que no vas a llevarte.
 
-Dos cosas que la tienda no hace nunca. Nunca te ofrece una carta que ya tengas en la cartera, banquillo incluido. Y nunca te guarda nada: el subtítulo lo dice tal cual, **las cartas sin firmar desaparecen al salir**, y **Volver a las carreras** la cierra para siempre.
+Dos cosas que la tienda no hace nunca. Nunca te ofrece una carta que ya tengas en la cartera, banquillo incluido. Y nunca te guarda nada: el subtítulo lo dice tal cual, **las cartas sin firmar desaparecen al salir**, y **Volver a carreras** la cierra para siempre.
+
+Una carta mejorada muestra su efecto mejorado en **Resultados**.
 
 Lo que la tienda puede repartirte depende de tu nivel de carrera deportiva. Las primeras fases solo tiran de las rarezas más baratas; las cartas Internacional y Élite empiezan a aparecer según subes.
 
@@ -20,27 +22,27 @@ Toda cara de carta lleva un disparador y, debajo, el efecto. El disparador decid
 
 | Disparador | Salta cuando |
 |---|---|
-| **Siempre activa** | todas las carreras, incluida una que abandones |
+| **Constante** | todas las carreras, incluida una que abandones |
 | **Al ganar** | ganas |
-| **En podio** | terminas entre los tres primeros |
-| **En top 8** | terminas entre los ocho primeros |
+| **Al podio** | terminas entre los tres primeros |
+| **Al top-8** | terminas entre los ocho primeros |
 | **Carrera limpia** | la carrera se puntúa como limpia: el mismo veredicto que paga la línea **Carrera limpia** en **Resultados** |
 | **Sin daños** | terminas sin daños relevantes en carrocería, motor, frenos o suspensión |
-| **Cuidado de neumáticos** | terminas con tu peor neumático todavía lejos de estar gastado |
-| **Ahorro de combustible** | cruzas la meta con combustible de sobra |
+| **Cuidando gomas** | terminas con tu peor neumático todavía lejos de estar gastado |
+| **Ahorro de gasolina** | cruzas la meta con combustible de sobra |
 | **En resistencia** | la cita es una prueba de resistencia, o la serie es de resistencia |
 
-**Siempre activa** es la excepción que conviene recordar: todos los demás disparadores necesitan que estés clasificado al final. Si abandonas, tus cartas pasivas siguen aplicándose, no salta nada más, y cualquier cláusula que arrastres muerde igual.
+**Constante** es la excepción que conviene recordar: todos los demás disparadores necesitan que estés clasificado al final. Si abandonas, tus cartas pasivas siguen aplicándose, no salta nada más, y cualquier cláusula que arrastres muerde igual.
 
-El efecto es una de cinco cosas: un multiplicador sobre el premio de carrera (**×1,15 al premio de carrera**), un pago fijo (**+Cr 5.000 de pago directo**), un recorte sobre una de tus facturas (**−20% Neumáticos**), o un multiplicador sobre el **XP** o sobre el **REP**. Los pagos fijos se suman primero al premio y los multiplicadores trabajan luego sobre ese total, y dos multiplicadores en la misma carrera se componen en vez de ir por turnos.
+El efecto es una de cinco cosas: un multiplicador sobre el premio de carrera (**×1,15 al premio de carrera**, aplicado al premio más la prima por resultado, si la hay), un pago fijo (**+Cr 5.000 de pago directo**), un recorte sobre una de tus facturas (**−20% Neumáticos**), o un multiplicador sobre el **XP** o sobre el **REP**. Los pagos fijos se suman primero al premio y los multiplicadores trabajan luego sobre ese total. Varios multiplicadores de premio en la misma carrera no se multiplican entre sí: el que más suma cuenta entero, el siguiente suma la mitad de lo que sumaría solo, el siguiente la cuarta parte, y así. Una carta sola paga exactamente lo que imprime, y un montón de ellas nunca suma más del doble de lo que suma la mejor. Un multiplicador por debajo de uno sigue recortando el premio entero.
 
-Algunas cartas llevan una segunda línea más pequeña bajo el efecto principal, impresa en otro color. Ese es el precio de la parte buena: una **tarifa por carrera**, o un multiplicador por debajo de uno sobre el premio de carrera, sobre el **XP** o sobre el **REP**. Pertenece a la misma carta, así que solo se aplica en las carreras en las que salta el disparador de esa carta. Lee las dos líneas antes de firmar.
+Algunas cartas llevan una segunda línea más pequeña bajo el efecto principal, impresa en otro color. Ese es el precio de la parte buena: una **cuota por carrera**, o un multiplicador por debajo de uno sobre el premio de carrera, sobre el **XP** o sobre el **REP**. Pertenece a la misma carta, así que solo se aplica en las carreras en las que salta el disparador de esa carta. Lee las dos líneas antes de firmar.
 
 Las cartas que recortan facturas tienen dos reglas propias. Los descuentos sobre una misma factura se acumulan entre sí, pero se quedan cortos de dejar esa línea a cero. Y solo muerden dinero que pagas de verdad. Un descuento que sí entra aparece en **Resultados** como su propia línea: **Descuento de neumáticos**, **Descuento de combustible**, **Descuento de viajes**, **Descuento de inscripción** o **Descuento de alquiler**. En un asiento donde el equipo cubre el coche no te cobran nada por neumáticos ni por combustible, así que esas dos cartas no producen ninguna línea. En un coche alquilado, la factura entera del coche es alquiler, y solo la toca un **Descuento de alquiler**.
 
 ### El REP que multiplica una carta
 
-Una carta que pone **×1,10 REP** mueve tus puntos de reputación: la tarjeta **REP** de **Resultados** y el panel **REPUTACIÓN** de **Mercado**. No mueve el número de cuatro cifras que hay junto a **REP** en la esquina superior derecha de la app. Esa esquina es tu **Rating**, no tu reputación, y la etiqueta está mal puesta. Se corregirá. Hasta entonces, si salta una carta de REP y la esquina no se inmuta, no hay nada roto: estás mirando el número equivocado.
+Una carta que diga **×1,10 REP** mueve tus puntos de reputación, la tarjeta **REP** de **Resultados**. No mueve el número con la etiqueta **RATING** de la esquina superior derecha de la app: ese es tu Rating, una escala distinta.
 
 ## Rareza y precio
 
@@ -60,7 +62,7 @@ La rareza no decide lo útil que te resulta una carta. Una carta Local que descu
 
 La pestaña **Sponsors** es tu cartera. La fila de arriba, **Cartas activas**, son hasta seis ranuras numeradas. Debajo está el **Banquillo**. La chapa de la cabecera cuenta las ranuras llenas frente a las desbloqueadas.
 
-Una carta solo hace algo mientras está en una ranura numerada. En el banquillo no paga nada, no descuenta nada y su efecto especial deja de funcionar, pero su vida útil tampoco corre, y nada puede multarla ni quitártela. La pantalla lo dice con menos palabras: **la vida útil solo corre en ranura** encima de la fila, y **el reloj se para** encima del banquillo.
+Una carta solo hace algo mientras está en una ranura numerada. En el banquillo no paga nada, no descuenta nada y su efecto especial deja de funcionar, pero su vida útil tampoco corre, y nada puede multarla ni quitártela. La pantalla lo dice con menos palabras: **la vida solo se consume en slot** encima de la fila, y **el reloj se congela** encima del banquillo.
 
 Empiezas con dos ranuras. Las demás se abren con tu nivel de carrera deportiva, y una bloqueada muestra un candado, **Bloqueada** y la fase que la abre.
 
@@ -72,7 +74,7 @@ Empiezas con dos ranuras. Las demás se abren con tu nivel de carrera deportiva,
 | 5 | Fase 6 |
 | 6 | Fase 7 |
 
-Mover cartas no cuesta nada y puedes hacerlo tantas veces como quieras entre carreras. Arrastra una carta a una ranura libre para colocarla, a una ranura ocupada para reordenar la fila, o al banquillo para aparcarla; con todas las ranuras llenas, arrastrar una carta del banquillo a una ranura intercambia las dos. Seleccionar una carta y usar **Activar** y **Al banquillo** en la barra de la derecha hace lo mismo. El pie de la pantalla lleva las dos reglas a la vez: **Cambios gratis entre carreras · vendes al 40% de lo pagado**.
+Mover cartas no cuesta nada y puedes hacerlo tantas veces como quieras entre carreras. Arrastra una carta a una ranura libre para colocarla, a una ranura ocupada para reordenar la fila, o al banquillo para aparcarla; con todas las ranuras llenas, arrastrar una carta del banquillo a una ranura intercambia las dos. Seleccionar una carta y usar **Activar** y **Al banquillo** en la barra de la derecha hace lo mismo. El pie de la pantalla lleva las dos reglas a la vez: **Cambio libre entre carreras · venta al 40% de lo pagado**.
 
 Una carta que firmas en la tienda cae sola en la primera ranura libre. Con todas las ranuras llenas aterriza en el banquillo, inerte, hasta que le hagas sitio.
 
@@ -104,26 +106,19 @@ Unas pocas cartas no llevan ningún número. Ponen **★** y una frase, repetida
 - el primer reparto nuevo de cada tienda es gratis
 - la tienda muestra una cuarta carta
 - puedes firmar dos cartas por tienda en vez de una
-- las ofertas de **Mercado** llegan un escalón mejor
-- te sientas a negociar un contrato con más margen
+- tus ofertas llegan un escalón mejores
 
-Las cinco funcionan solo mientras la carta está en una ranura numerada. Manda al banquillo la carta del reparto gratis y el botón **Volver a repartir** deja de poner **GRATIS**; esa es la forma más rápida de ver la regla con tus propios ojos.
-
-## Entregar una carta a un equipo
-
-En una negociación, **Ofrecer un sponsor** enumera todas las cartas que tienes, banquillo incluido, y te deja poner una sobre la mesa. Elige una y el porcentaje junto al encabezado te dice lo que te ha comprado. Las cartas baratas muestran un número negativo y el aviso **Sponsor flojo: ofende al equipo**: ofrecer una te cuesta margen en vez de comprarlo. Las categorías Local y Regional son las que ofenden; de Nacional para arriba te ganan sitio.
-
-Si el acuerdo se cierra, la carta desaparece de tu cartera. No hay devolución: la has regalado, y eso es lo que el equipo estaba pagando.
+Funcionan solo mientras la carta está en una ranura numerada. Manda al banquillo la carta del reparto gratis y el botón **Volver a repartir** deja de poner **GRATIS**; esa es la forma más rápida de ver la regla con tus propios ojos.
 
 ## Si algo parece raro
 
 - **He terminado una carrera y no ha aparecido ninguna tienda** — la tienda solo abre después de un podio. La línea de cartera vacía de **Sponsors** dice que las cartas se firman en la tienda que se abre después de cada carrera; esa línea está mal, y la condición real es el podio.
-- **La tienda de mi podio ha desaparecido** — o la cerraste con **Volver a las carreras**, o has vuelto a subir al podio y el reparto nuevo la ha sustituido. Mientras una siga pendiente, **Sponsors** muestra **Tienda pendiente de tu última carrera**.
+- **La tienda de mi podio ha desaparecido** — o la cerraste con **Volver a carreras**, o has vuelto a subir al podio y el reparto nuevo la ha sustituido. Mientras una siga pendiente, **Sponsors** muestra **Tienda pendiente de la última carrera**.
 - **Mi carta está en la cartera y no pasa nada** — mira dónde está colocada. Solo las ranuras numeradas están vivas; el **Banquillo** es almacén.
 - **Una carta con seis carreras por delante no ha bajado** — está en el banquillo. La vida útil solo corre en ranura.
 - **No hay línea de Descuento de neumáticos en Resultados** — ese fin de semana no te cobraron neumáticos, porque tu equipo cubre el coche o porque alquilaste y la factura entera del coche fue como alquiler. El panel de dinero solo lista lo que has pagado de verdad.
-- **La carta prometía más de lo que pagó Resultados** — un pago fijo entra en el premio antes que los multiplicadores, y cualquier segunda línea de la carta sale de esa misma liquidación.
-- **Mi carta de REP saltó y el número de la esquina no se movió** — esa esquina muestra tu Rating bajo una etiqueta equivocada. Lee la reputación en la tarjeta **REP** de **Resultados** o en **Mercado**.
+- **La carta prometía más de lo que pagó Resultados** — un pago fijo entra en el premio antes que los multiplicadores, cualquier segunda línea de la carta sale de esa misma liquidación, y un multiplicador de premio que salta junto a otro mayor solo suma parte de lo suyo. La línea de cada carta en **Resultados** es lo que esa carta aportó de verdad.
+- **Ha saltado mi carta de REP y el número de la esquina no se ha movido** — esa esquina es tu Rating. Lee la reputación en la tarjeta **REP** de **Resultados**.
 - **Firmé una carta, volví a repartir y ahora no puedo firmar nada** — una firma por tienda, y volver a repartir no te la devuelve.
 - **Una carta ha desaparecido y yo no la he vendido** — se le acabó la vida útil o cayó por su cláusula. Salió sellada como **Caducada** o **Perdida** en los **Resultados** de la carrera en la que pasó.
 - **La pestaña Sponsors muestra un aviso y no he comprado nada** — también se enciende cuando una de tus cartas tiene una mejora lista.
@@ -134,14 +129,14 @@ Si el acuerdo se cierra, la carta desaparece de tu cartera. No hay devolución: 
 - [Sponsors](ES-Sponsors)
 - [Leer tus resultados](ES-Reading-Your-Results)
 - [Dinero](ES-Money)
-- [Negociar](ES-Negotiating)
+- [Paddock](ES-Paddock)
 - [Glosario](ES-Glossary)
 
 ---
 
 [English](Sponsor-Cards) · **Español** · [Português](PT-Sponsor-Cards) · [Italiano](IT-Sponsor-Cards) · [Deutsch](DE-Sponsor-Cards) · [Français](FR-Sponsor-Cards) · [Русский](RU-Sponsor-Cards) · [한국어](KO-Sponsor-Cards)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

@@ -71,9 +71,9 @@ Si una carrera abierta llega a decir **No hay datos por piloto de esta carrera.*
 
 ## El número de la esquina superior derecha
 
-En esta pantalla, como en todas, la esquina superior derecha muestra tu nombre con la etiqueta **REP** y un número de cuatro dígitos debajo. Ese número es tu **Rating**, no tus puntos de reputación. La etiqueta está mal puesta y se corregirá. Hasta entonces, lee esa esquina como tu Rating.
+En esta pantalla, como en todas, la esquina superior derecha muestra **RATING** y un número de cuatro cifras bajo tu nombre: tu nivel deportivo, no tus puntos de reputación.
 
-**Tiempos** no muestra ninguno de los dos números. Tu valoración carrera a carrera está dibujada en **Perfil**, bajo **Trayectoria**, a partir del mismo registro que enumera esta pantalla.
+**Tiempos** no muestra ninguno de los dos como historial. Tu rating carrera a carrera se dibuja en **Perfil**, bajo **Trayectoria**, a partir del mismo registro que lista esta pantalla.
 
 ## Si algo parece raro
 
@@ -102,7 +102,7 @@ En esta pantalla, como en todas, la esquina superior derecha muestra tu nombre c
 
 [English](Times) · **Español** · [Português](PT-Times) · [Italiano](IT-Times) · [Deutsch](DE-Times) · [Français](FR-Times) · [Русский](RU-Times) · [한국어](KO-Times)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

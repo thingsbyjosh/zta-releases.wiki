@@ -4,11 +4,11 @@ The screen that opens after a podium: three sponsor cards dealt face up, one sig
 
 ## When it opens
 
-A podium opens it, nothing else. The shop is the step after **Results**: press **← Back** and it takes over the whole screen, with the kicker **Post-race** and the code of the race that dealt it over the title **Sponsorship shop**. Finish fourth or worse and that same **← Back** puts you on the **Race** tab without a word, because the step skips itself when there is no shop waiting.
+A podium opens it, nothing else. The shop is the step after **Results**: press **← Back** and it takes over the whole screen, with the kicker **Post-race** and the code of the race that dealt it over the title **Sponsorship shop**. Finish fourth or worse and that same **← Back** puts you on the **Race** tab without a word, because the step skips itself when there is no shop waiting. Leaving **Results** by a tab instead goes through the shop just the same, and closing it then takes you to the tab you pressed.
 
 You have to be classified in the top three. Retiring from a race you were leading earns nothing, however high you were running when the car stopped.
 
-The shop comes from the result, not from the calendar entry, so a special event that ends on the podium deals one exactly like a championship round. A **Trial** is the odd case: its screen is the verdict, not **Results**, and it hands you back to **Market** — so a podium in a trial leaves a shop pending instead of opening one.
+The shop comes from the result, not from the calendar entry, so a special event that ends on the podium deals one exactly like a championship round. A **tryout** is the odd case: its screen is the verdict, not **Results**, and it hands you back to the **Paddock**.
 
 A shop you do not finish with stays exactly as you left it. Close the app mid-shop and the next time it connects to the game it reopens on its own: the same cards, the same rerolls already paid for, the signing still spent or still yours. Until it reopens, the **Sponsors** tab carries a button reading **Shop pending from your last race** — **Open**.
 
@@ -30,7 +30,7 @@ Some cards in your wallet change this screen, but only while they sit in a numbe
 
 Bench any of them and the shop goes back to normal on the spot. See [[Sponsor-Cards]].
 
-The first time you land here, three bubbles walk you through it: **Card shop**, **The offer** and **Reroll or leave**. They do not come back on their own. **Settings** → **Interface tutorial** → **Show again** replays them.
+The first time you land here, three bubbles walk you through it: **Sponsorship shop**, **The offer** and **Reroll or leave**. They do not come back on their own. **Settings** → **Interface tutorial** → **Show again** replays them.
 
 ## Reading a card before you sign
 
@@ -44,7 +44,7 @@ What the shop is allowed to deal you widens with your career level. Early on the
 
 ### The card that says REP
 
-A card whose effect line ends in **REP** multiplies your reputation points — the **REP** card on **Results**, the **REPUTATION** panel in **Market**. It has nothing to do with the four-digit number next to **REP** in the top right corner of the app. That corner shows your **Rating**, under a label that is simply in the wrong place, and it will be corrected. Two different numbers, one label between them. See [[Glossary]].
+A card whose effect line ends in **REP** multiplies your reputation points, the **REP** card on **Results**. It has nothing to do with the number labelled **RATING** in the top right corner of the app, which is your Rating. See [[Glossary]].
 
 ## Signing a card
 
@@ -60,16 +60,15 @@ Two things a reroll does not do. It does not give back a signing you have alread
 
 ## Leaving
 
-**Back to races →** closes the shop and puts you on the **Race** tab. It costs nothing and it is final: the cards you did not sign are not saved for later, not sent to the bench, not offered again next time. Credits you did not spend stay yours.
+**Back to races →** closes the shop and puts you on the **Race** tab. If you reached the shop by pressing a tab on **Results**, the button reads **Continue →** and takes you to that tab instead. It costs nothing and it is final: the cards you did not sign are not saved for later, not sent to the bench, not offered again next time. Credits you did not spend stay yours.
 
 Once it is closed, **Sponsors** no longer shows the pending button, and the next shop is your next podium.
 
 ## If something looks wrong
 
-- **I finished on the podium and never saw a shop** — it comes after **Results**, behind **← Back**. If you left with the window buttons or jumped to a tab, it is still waiting: **Sponsors** → **Shop pending from your last race** → **Open**.
+- **I finished on the podium and never saw a shop** — it comes after **Results**, whichever way you leave them. If you closed the app before leaving **Results**, it is still waiting: **Sponsors** → **Shop pending from your last race** → **Open**.
 - **I finished fourth and nothing opened** — that is the rule. Only a top-three finish deals a shop.
 - **I was running third and retired** — a retirement is not a podium, whatever position you held.
-- **I passed a trial on the podium and went to Market instead** — a trial ends on its verdict screen. The shop is pending on the **Sponsors** tab.
 - **The shop opened by itself when I started the app** — you had one pending from a podium you never closed. It is the same shop, not a new one.
 - **All the cards say Shop max reached** — the signing for this shop is spent. Rerolling does not return it.
 - **The Sign button says No funds** — the price on the card is above your balance. Rerolling costs money too, so check the reroll price before spending on it.
@@ -79,7 +78,7 @@ Once it is closed, **Sponsors** no longer shows the pending button, and the next
 - **I rerolled past a card I wanted** — there is no way back to a deal you replaced. **↻ Reroll** only moves forwards.
 - **I signed a card and it is not in a slot** — your slots were full, so it went to the bench. Move it in **Sponsors**.
 - **Four cards were dealt last time and three this time** — the card that deals a fourth is on your bench. It only works from a numbered slot.
-- **A REP card fired and the number in the corner did not move** — that corner is your Rating under a wrong label. Reputation is on the **REP** card in **Results** and in **Market**.
+- **A REP card fired and the number in the corner did not move** — that corner is your Rating. Reputation is on the **REP** card in **Results**.
 
 ## See also
 
@@ -94,6 +93,6 @@ Once it is closed, **Sponsors** no longer shows the pending button, and the next
 
 **English** · [Español](ES-Card-Shop) · [Português](PT-Card-Shop) · [Italiano](IT-Card-Shop) · [Deutsch](DE-Card-Shop) · [Français](FR-Card-Shop) · [Русский](RU-Card-Shop) · [한국어](KO-Card-Shop)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

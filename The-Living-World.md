@@ -17,17 +17,17 @@ Four screens show you the same world from different angles.
 
 **Paddock** → **THE PADDOCK** is the whole world laid out, and it is worth reading all year, not only when you are looking for a seat.
 
-The left rail lists every series grouped by discipline — **Single-seater**, **Touring**, **GT**, **Endurance**, **Entry**, **Offroad** — with the one you race in opened first and marked **you race here**. Under each name sits **{{n}} seats**, and to the right up to three counters. Each is a bare number until you hover it, and then it names itself:
+The left rail lists every series grouped by discipline — **Single-seater**, **Touring**, **GT**, **Endurance**, **Entry**, **Offroad** — with the one you race in opened first and marked **you race here**. Under each name sits **N seats**, and to the right up to three counters. Each is a bare number until you hover it, and then it names itself:
 
-- The accent one with a star: **{{n}} seats you are in**. The seats you applied to plus the ones that asked about you.
-- The cyan one: **{{n}} seats in play**. The rest of the seats being decided this window.
-- The gold outlined one: **{{n}} contracts expire this year**.
+- The accent one with a star: **N seats you are in**. The seats you applied to plus the ones that asked about you.
+- The cyan one: **N seats in play**. The rest of the seats being decided this window.
+- The gold outlined one: **N contracts expire this year**.
 
 That gold number is the one people misread. It is not an open door. Those are the contracts running out at the end of this season, which is to say the seats that will become opportunities when the window opens. It stays on screen even while the window is open, on purpose: knowing three more are still to fall is exactly what makes you wait instead of signing the first thing offered.
 
-Pick a series and the right-hand side fills with its teams, one collapsible row each, with the header repeating **TIER {{n}}** · **{{n}} seats** · **{{n}} expire this year** · **{{n}} in play**. The order is not the grid order. Anything you can act on floats to the top: **YOUR TEAM** first, then a seat that is **OFFERED** to you, then one marked **SOUNDED OUT** or **CONTESTED**, then seats already settled this window, then teams with a contract expiring this year, and only then the rest in grid order. Those status chips — **FREE**, **SOUNDED OUT**, **CONTESTED**, **OFFERED**, **TURNED DOWN**, **RENEWED** — only appear while that seat is in this year's window. Outside it the rows are plain, because there is nothing in play to mark.
+Pick a series and the right-hand side fills with its teams, each with its drivers. Your own team is marked.
 
-Open a team and you get its seats, one line each: the driver, his age, and **until {{year}}**. A seat nobody holds reads **open seat**.
+Open a team and you get its seats, one line each: the driver, his age, and **until 2028**. A seat nobody holds reads **open seat**.
 
 That **until** is what turns the paddock from a list into a tool. You can see a seat come free two seasons out and aim at it.
 
@@ -43,9 +43,9 @@ Crossing 31 December runs the rollover, and the world moves in a fixed order. Re
 
 ## Nobody retires just for turning forty
 
-A driver leaves when he can no longer hold a seat anywhere he could drop to. Age is the cause, not the rule — years take pace off him, his level drifts under the standard of his category, and the cascade does the rest. There is a hard ceiling on top of that so nobody is still racing at seventy, but it should almost never be the thing that fires. Real drivers with a documented retirement go on their own date regardless.
+There is no retirement age and no age limit. Each winter every driver weighs his age, his season, his money and his pride, and decides whether to keep going, step down a level or retire. A veteran stuck for years in karting tends to call it a day; a forty-year-old who still wins keeps his seat.
 
-So when **Season end** or the mail tells you a name is done, it is not a clock running out. He stopped making the grade.
+Junior teams look for the driver expected to climb the most, not just the youngest one. AI drivers need racing licences too, the same ones you do.
 
 ## Age belongs to the category, not to the driver
 
@@ -74,19 +74,19 @@ It will not take a seat you are under contract for. No retirement, no promotion,
 
 What can still cost you that seat is you. Miss three contracted rounds and the contract terminates itself, mid-season, charging the same fee and reputation hit as walking out — the jump warning says so before it moves you: *Miss enough and you risk losing your seat before the season ends.* Short of that, the seat changes hands through the renewal decision at the end of your deal, which you read on **Season end** and answer from your renewal mail. See [[Contracts]] and [[Season-Rollover]].
 
-The historic eras do not rotate either. A series set in a past era is a Memory: its grid is a snapshot of its period, so nobody there ages, retires or changes seats. See [[Memories]].
+The historic eras do not rotate either. A series set in a past era is a Memory: its grid is a snapshot of its period, so nobody there ages, retires or changes seats. See [[Memories]]. The same goes for past seasons that a newer championship has replaced, such as **F1 2012 (Reiza RB7)** or **F1 2021 (Hybrid Gen2)**. See [[Series-And-Eras]].
 
 ## Ratings move on weekends you did not race
 
-**Profile** puts your **World rank** next to your rating hexagon, and **View all** opens **Full world ranking** with **{{n}} drivers** and a series filter that starts on **All series**.
+**Profile** puts your **World rank** next to your rating hexagon, and **View all** opens **Full world ranking** with **N drivers** and a series filter that starts on **All series**.
 
 That board moves without you, because rating is settled across a whole finishing order and what one driver gains the rest of the grid loses. Your own races move it. So do the rounds of your own championships that you skipped: those still run, the AI drivers race them, the championship table takes its points, and their ratings settle — you simply enter last with a **DNF**. See [[The-Clock-And-The-Calendar]] for what that costs you.
 
 The board only lists the modern ladder. Drivers who have retired drop off it, historic-era grids never appear on it, and drivers past the racing age window are gone from it too. So a name you raced against last season can be missing from it without anything being broken.
 
-### The corner label is wrong, and this is the number it means
+### The number in the corner
 
-Under your name, on every screen, the app prints **REP** and a four-digit number. **That number is your Rating, not your reputation points.** It is the same scale this whole page is about: the one every driver in the world is measured on, the one that sets your **World rank**, and the one a team reads when it offers you a seat. Your reputation points are a separate, much smaller number: read them in **Market** under the heading **REPUTATION**, and after each race on the **REP** card on **Results**, sitting beside the **ELO** card that carries the number this page is about. The label in the corner is in the wrong place. It will be corrected; until then, read that corner as your Rating. [[Glossary]] takes the two numbers apart in full.
+**RATING** under your name is on the same scale as every driver in the world: it sets your **World rank** and is what a team reads when it offers a seat. Reputation points are a separate, much smaller number. [[Glossary]] takes the two apart.
 
 ## Your generation
 
@@ -100,9 +100,9 @@ Their ability is innate and does not grow with the years. What grows with their 
 
 Teams are not a flat list. They have sister brands, partners, direct competitors and old grudges, and it shows in two places.
 
-On an offer, the **Relations** panel spells out what signing there does to the rest of the paddock: **Opens a path toward: {{list}}**, **Signing here warms {{list}} to you**, and **...and cools {{list}}**. The offer card carries a short version of the first line as a chip. On a seat sheet in **Paddock**, a **RELATION** bar shows how the team feels about you specifically, which is what decides whether they come looking for you at all.
+On an offer, the **Relations** panel spells out what signing there does to the rest of the paddock: **Opens a path toward: …**, **Signing here warms … to you**, and **...and cools …**. The offer card carries a short version of the first line as a chip. On a seat sheet in **Paddock**, a **RELATION** bar shows how the team feels about you specifically, which is what decides whether they come looking for you at all.
 
-Each team also has a character, printed on the seat sheet under **WHAT THEY ASK, OUT LOUD**, in one line: **They pick on merit**, **They build around youth**, **They want a safe pair of hands**, **They follow the money**, **They race under their own flag**, or **They reward loyalty to the brand**. The rows underneath show what that team weighs and how you score on each. Two teams with the same open seat can rank the same candidates in opposite orders. See [[The-Driver-Market]] and [[Negotiating]].
+Each team also looks for something different: pace, youth, money, reliability or nationality, and a listing can tell you why you do not fit. Two teams with the same level of car can want very different drivers.
 
 ## The car belongs to the team, not to the driver
 
@@ -110,21 +110,19 @@ A team fields the same machinery for both of its cars, always. There is no versi
 
 ## Seats do not only come free in December
 
-The paddock keeps moving during the season. In the run-up to a series opening its own year, that series lets go of part of the back of its grid, so **open seat** rows appear in **THE PADDOCK** at different times for different championships. Signing is still gated by the transfer window; what changes in between is the picture you are planning against.
+The paddock keeps moving during the season. Each championship opens its own transfer window when three rounds are left and closes it two weeks after the final round. See [[The-Driver-Market]].
 
-The market's own decision also happens on schedule whether you attend or not. If you jump the clock over the week the teams decide, it is judged on the date it should have been judged, with the results you had by then, and you read the verdict when you arrive. See [[The-Clock-And-The-Calendar]] and [[The-Driver-Market]].
+Teams keep their own deadlines whether you watch or not: jump the clock and you read what was decided on the way. Entering a round weeks away moves time forward day by day, with a confirmation first that lists the date, the rounds you will lose and the offers that expire. See [[The-Clock-And-The-Calendar]] and [[The-Driver-Market]].
 
-## When the world moves, the grids on track go stale
+## When the world moves, the grids on track
 
-AMS2 reads its grids once, when it starts. So when the world changes hands after the game is already open, the app raises a bar: **The grids on track are out of date** — *Drivers have changed seats since AMS2 started. The game only reads the grids when it launches, so restart it to race against the new line-ups.* — with **Restart AMS2 now** beside it.
-
-It appears when the world moved drivers between seats, not when you sign something. Signing only affects your own car, and the worst case is one car fewer on track for a race, which is why the app does not stop you for it.
+When the driver grids change while AMS2 is running, the app reloads them in the game, also after you leave a race early. It only asks for a restart if that fails.
 
 ## What Season end shows, and what it does not
 
-The **Season end** takeover has three columns at the top — **Retirements**, **Promotions** and **Market moves**. Those columns print the same sample names in every career. If a driver appears there that you have never raced and never heard of, that is why: they show the shape of the screen, not the moves your world actually made.
+The **Season end** takeover has three columns at the top, **Retirements**, **Promotions** and **Market moves**, each with the total that moved that winter and a sample of names.
 
-What is live on that screen is the rest of it: **Your contract**, with one of **Better terms offered**, **Same terms**, **Worse terms offered** or **No renewal offered**, and the red **Insurance premium** bill underneath. **Renew** there is not where the deal gets signed, though — sign it from the renewal mail in **Inbox**, or from the offer in **Market**.
+**Your contract** shows the team and series you keep, or **No contract for the new season**, and the **Insurance premium** bill appears underneath when you owe one.
 
 Your world's real movements arrive as mail, and they name names:
 
@@ -139,12 +137,10 @@ Your world's real movements arrive as mail, and they name names:
 
 ## If something looks wrong
 
-- **"The corner says REP but that number looks like my ELO"** - it is your Rating, on the same scale as every driver in the world. The label is wrong and will be corrected. Your reputation points are in **Market**, under **REPUTATION**.
-- **"The same drivers retire in every career I start"** - the three columns on **Season end** are sample rows. Read the real ones in **Inbox** and in **THE PADDOCK**.
 - **"A driver in the paddock has no age next to his name"** - the app only prints an age it actually knows. A driver the world invented after your career started carries none, and neither does a real driver whose birth year is missing from our data.
 - **"My World rank changed and I did not race that week"** - the rounds you skipped in your own championships still ran, and every finishing order moves everybody's numbers, not just yours.
-- **"A driver I know retired is still on the grid in AMS2"** - the game only reads the grids when it launches. Take the **Restart AMS2 now** bar, or restart it yourself.
-- **"THE PADDOCK is empty"** - if it reads *No seats in play — the window opens later in the year*, nothing is broken: outside the window there are no seats in play to show. The team list underneath is still there to read.
+- **"A driver I know retired is still on the grid in AMS2"** - if the app asked for a restart, restart AMS2.
+- **"A series shows no open seats"** - its window may not be open yet.
 - **"A driver dropped two whole categories in one winter"** - two levels is the limit, not a bug. He kept the highest seat he could still hold, and the alternative was leaving the sport.
 - **"Someone I raced last year is missing from the world ranking"** - the board covers the modern ladder only, and drops retired drivers and historic-era grids.
 - **"A rookie appeared in a top series"** - he cleared that category's standard on his own. It is meant to be rare, which is why the press column leads with it.
@@ -168,6 +164,6 @@ Your world's real movements arrive as mail, and they name names:
 
 **English** · [Español](ES-The-Living-World) · [Português](PT-The-Living-World) · [Italiano](IT-The-Living-World) · [Deutsch](DE-The-Living-World) · [Français](FR-The-Living-World) · [Русский](RU-The-Living-World) · [한국어](KO-The-Living-World)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

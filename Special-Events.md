@@ -6,6 +6,8 @@ They are not part of your career calendar. They never appear in **Race**, they s
 
 ## Where they are
 
+An event that opens within the next 72 hours already appears, greyed out and marked **NOT YET AVAILABLE** with its countdown.
+
 **Hub** has a gold-edged panel headed **Special events**. It rotates through everything that has not finished yet, one every few seconds, with an arrow either side and a dot per event underneath. Clicking the panel enters the event on show. The button in its corner, **View all (N)**, opens the full grid instead, where N counts every event of the season, finished ones included.
 
 That grid is headed **SEASON · LIMITED TIME** / **Special events**, and under the title it counts them for you: **{live} live · {total} this season · windows in real time**. The order is fixed — running events first, then the ones that have not opened, then the finished ones, dimmed. **← Hub** or Escape goes back.
@@ -40,7 +42,7 @@ A multiclass event only blocks outright when you own none of its classes. If you
 
 Entering an event opens a screen of its own, not the usual pre-race. The left half is the event; the right half, headed **YOUR ENTRY** with your credit balance beside it, is your entry.
 
-Across the middle of the left half sits a band of four figures: **Track**, **Event date**, **Laps** or **Duration**, and **Prize** in gold. Below it, **CONDITIONS** spells out what you are driving into.
+Across the middle of the left half sits a band of four figures: **Track**, **Event date**, **Laps** or **Duration**, and **Prize** in gold. If you have already been paid in this event, a gold line under the band says how much: **Already earned here: {amount} · a better finish pays the difference**. Below it, **CONDITIONS** spells out what you are driving into.
 
 | Tile | What it tells you |
 |---|---|
@@ -63,7 +65,9 @@ Pressing **RENT** or **RACE THIS CAR** hands over to the launcher: **Hands off f
 
 ## The race itself
 
-The event decides the format and you cannot argue with it: circuit, class or classes, weather across the session, start time, standing or rolling start, pit rules and refuelling all arrive with the event. Qualifying always runs. There is never a formation lap. Only the length and the car are yours to choose. When an event does not fix its own weather, the weather is generated the way a calendar round's is, following your **Weather** setting.
+The event decides the format and you cannot argue with it: circuit, class or classes, weather across the session, date and start time (an event's author can also fix how fast time passes), standing or rolling start, pit rules and refuelling all arrive with the event. A pit rule the event leaves open runs with refuelling allowed, no mandatory stop and no minimum number of tyres, never with whatever your previous race left in the game. How often the AI makes mistakes comes with the event too; an event that does not say runs the game's **x2** setting. Qualifying always runs. There is never a formation lap. Only the length and the car are yours to choose. When an event does not fix its own weather, the weather is generated the way a calendar round's is, following your **Weather** setting.
+
+Events can use three classes that are not in the career (Hypercars, the street Supercars and the Lancer Cup), whose AI drivers are the game's own.
 
 The AI runs at your own adaptive level for that class — the same number a normal round of that category would use — so an event is not secretly harder or easier than the rest of your career.
 
@@ -71,13 +75,13 @@ At the flag it settles like any other race, turns up in **Results** and goes int
 
 ## What it pays
 
-The purse is the number printed in gold on the card and in the **Prize** tile. It is credited once, when the race settles, and it lands on **Results** as **Result bonus** — not as **Prize**, which is the ordinary finishing money and is a token amount in an event, because an event has no series purse behind it.
+The purse is the number printed in gold on the card and in the **Prize** tile. It is credited when the race settles, and it lands on **Results** as **Result bonus** — not as **Prize**, which is the ordinary finishing money and is a token amount in an event, because an event has no series purse behind it.
 
 Three things about it are worth knowing before you enter.
 
 **It scales with the length you picked.** Half the race, half the purse. The line under the buttons says so: **Shorter duration → proportionally smaller reward**, and the readout beside **RACE LENGTH** shows what you are settling for as **reward {pct}%**.
 
-**It is paid once per event.** Run the same event again and there is no purse the second time. The entry costs are still real.
+**A better finish pays the difference.** The purse is what winning pays, and each place behind the winner pays less. Run the same event again and finish higher, and you are paid what the better result is worth minus what you already collected there; finish level or lower and there is nothing more. The reputation points come with your first finish only. The entry costs are real every time.
 
 **The costs do not scale with it.** Renting is a share of the car's value and is the same figure for a five-minute run and a full hour; running a car you own is billed on the event's nominal distance, not on the slice of it you chose. That is the whole answer to the classic complaint of winning an event and still coming out behind: a short version of an expensive car's race pays a fraction of the purse against the full rental. Set **RACE LENGTH** first, then compare **estimated total race cost** against the **Prize** tile, and if it does not add up, take the full distance, pick a cheaper car, or buy instead of renting so the money stays with you as a car. **Results** also carries a small **Entry fee** line for an event, which that estimate does not include.
 
@@ -111,18 +115,16 @@ Events reach you over the internet; nothing about them is generated on your mach
 
 The corner of the **Hub** panel tells you which situation you are in. **View all (N)** means the list arrived and there are N events to go and read. A **COMING SOON** chip means your machine has no events at all. If the middle of the panel shows **Special events** with *Invitationals, showdowns and legend duels — coming soon*, nothing is running or on its way right now — either everything you have has finished, or nothing is published for you, or everything currently live is supporter content and your account is on **Free**. None of those is a broken install.
 
-## The REP in the top right corner
+## Your reputation is not the corner number
 
-Your name in the top right sits above the label **REP** and a four-digit number. That number is your Rating, not your reputation points. The label is in the wrong place and it will be corrected; until then, read that corner as your Rating.
-
-It matters on this screen because an event's purse pays real reputation points, and those are a different number entirely. They show up on **Results** in the **REP** card, and your running total lives in **Market** under **REPUTATION**. Watching the corner after an event will not show you what the event paid.
+The number in the top right corner is labelled **RATING**: it is your Rating. An event's purse pays reputation points, a different number, which shows on **Results** in the **REP** card. Watching the corner after an event will not show you what the event paid.
 
 ## If something looks wrong
 
 - **"How much XP and reputation does an event actually give?"** - the REP purse is on **Results**, in the **REP** card, and it scales with the race length you picked. XP is just the normal XP for your finishing position, cut hard because an event is scored at the bottom of the ladder, so a high-level career gets little. Neither is announced on the card in advance; only the credits are.
 - **"I won the one-hour event and lost money — the rental cost more than the prize."** - the rental is a share of the car's value and does not shrink when the race does, but the purse does. Set **RACE LENGTH** first, then compare **estimated total race cost** against the **Prize** tile before you commit. The full distance, a cheaper car, or buying instead of renting all fix it.
-- **"I ran the event again and got nothing."** - the purse is paid once per event. The costs are not.
-- **"The Prize tile says winner but I finished eighth and still got paid."** - the purse is credited for completing the event, once, whatever position you finished in. Look for it on **Results** as **Result bonus**.
+- **"I ran the event again and got nothing."** - you did not finish higher than before. A repeat only pays the difference between what the new result is worth and what you already collected there. The costs are paid in full every time.
+- **"The Prize tile says winner but I finished eighth and still got paid."** - the tile is what winning pays; any classified finish is paid its share, smaller the further back you are. Look for it on **Results** as **Result bonus**, and if you come back and finish higher, the difference follows.
 - **"I can't get into some events."** - read the card's chip first: only **LIVE · N DAYS** enters. Then look for a hatched veil (supporter content — click it and it opens Patreon) or **NEEDS {PRODUCT}** (a missing pack, which blocks outright). Anything else shows **Couldn't set this event up**.
 - **"The Open event button in my mail does nothing."** - the event is not in your downloaded list: usually its window closed since the letter arrived, occasionally the app has not synced yet. The reason is written to **Settings** → **Support** → **Activity log**. Restart the app to re-check.
 - **"The event card on Hub won't click."** - it is not live. An upcoming card shows **STARTS IN N HOURS** or **STARTS IN N DAYS** and stays inert until its window opens; a finished one is dimmed. Only the arrows and the dots respond.
@@ -150,6 +152,6 @@ It matters on this screen because an event's purse pays real reputation points, 
 
 **English** · [Español](ES-Special-Events) · [Português](PT-Special-Events) · [Italiano](IT-Special-Events) · [Deutsch](DE-Special-Events) · [Français](FR-Special-Events) · [Русский](RU-Special-Events) · [한국어](KO-Special-Events)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

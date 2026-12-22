@@ -4,15 +4,24 @@ What the version number in the corner means, how a newer one reaches your PC, an
 
 ## Two version numbers that are not related
 
-**Zero to Apex** has its own, and it reads like `0.6.5`. The **Play** screen prints it in the bottom left corner with a `v` in front, and **Settings** → **Updates** prints the same thing as **Current version:**. That is the number a bug report needs.
+**Zero to Apex** has its own, and it reads like `0.8.3`. The **Play** screen prints it in the bottom left corner with a `v` in front, and **Settings** → **Updates** prints the same thing as **Current version:**. That is the number a bug report needs.
 
 **Automobilista 2** has one too, and it belongs to the game. Each release of the mod is validated against specific builds of the game, and the app names them when it has to: press **Play** on a build that is not on that list and you get the amber **AMS2 version not supported**, with the version it read from your game and the ones this build supports. That panel is not saying your mod install is broken — usually the game patched and the mod has not caught up. [[Requirements-And-Compatibility]] covers what to do about it.
+
+## Moving to 0.8.3
+
+**This version works with AMS2 V1.7.0 only.** On older game versions the app stops with **AMS2 version not supported**. If you stay on the `previousbuild` branch on Steam, keep Zero to Apex 0.8.2.
+
+1. **Back up your saves before you install**: `%LocalAppData%\ZeroToApex\saves`.
+2. Update Automobilista 2 to 1.7.0 and install Zero to Apex 0.8.3. Your 0.8.2 careers update on their own when you open them. **Do not open them with 0.8.2 again**: it does not know the new AMS2 1.7.0 classes.
+3. Go to **Settings** → **Game assets** → **Regenerate**. Without it the photos of the new cars and tracks do not show. A notice on Home and in **Settings** reminds you.
+4. If you are a Patreon patron, sign out in the app and connect again to refresh your tier.
 
 ## How a new version reaches you
 
 The app asks on its own, once, every time you open it, and there are two places where you see the answer.
 
-The **Play** screen prints it on the bottom left line, right after the version: **You are up to date**, or **Version 0.6.5 available**, or the reason the check failed.
+The **Play** screen prints it on the bottom left line, right after the version: **You are up to date**, or **Version 0.8.3 available**, or the reason the check failed.
 
 If there is something newer, a panel headed **Update available** also appears over whatever you were looking at, with the version number, a summary of what changed, **Install now** and **Later**. **Later** puts it away until the next time you open the app, so it comes back; it is not a permanent no. The panel never appears over a race you have already launched, and never over the **AMS2 version not supported** screen — that one carries its own **Check for a mod update** button, which turns into **Install now** when it finds one.
 
@@ -22,7 +31,7 @@ You can also ask at any moment, from **Settings** → **Updates** → **Check fo
 |---|---|
 | **Checking…** | It is asking. The button is disabled meanwhile. |
 | **You are up to date** | Nothing newer is published. |
-| **Version 0.6.5 available** | There is. The button becomes **Install now**. |
+| **Version 0.8.3 available** | There is. The button becomes **Install now**. |
 | **Downloading… 47%** | **Install now** was pressed. The percentage is the download. |
 | **Restarting to apply the update…** | The download finished and the app is closing itself to come back on the new version. |
 | **Update error:** with a reason | The check or the download failed. |
@@ -45,9 +54,9 @@ When a release's notes are not written in that shape, no list is drawn and the p
 
 ## What an update does to your career
 
-Nothing. Your careers live in `%LOCALAPPDATA%\ZeroToApex\saves`, and installing a version does not touch that folder. A career written by an older build is brought up to date as it loads, keeping its per-category difficulty, its weather mode, its yellow flag setting and its contracts, and it stays in the same slot with the same money, standings and race log. Uninstalling is the only thing that can remove a career, and only if you tick the box that says so. [[Where-Your-Save-Lives]] has the folder in detail, and copying `saves\profiles\` somewhere else is the backup if you want one anyway.
+Your careers live in `%LOCALAPPDATA%\ZeroToApex\saves`, and installing a version does not touch that folder. A career written by an older build is brought up to date as it loads, in the same slot. Some updates change the save for good: a career opened in 0.8.3 should not be opened with 0.8.2 again, so copy `saves` somewhere else before you update. In 0.8.3 the F1 1989, 1990 and 1991 series follow the game's new classes, and your cars, chosen car, stats and difficulty stay with the same series and livery. [[Where-Your-Save-Lives]] has the folder in detail.
 
-What an update does replace is the mod's own data: calendars, series, the ladder, the recommended livery list. That lands on the first app start after installing — which is the restart the updater already does for you, so by the time you are looking at the app again it has happened. Restart Automobilista 2 as well before your next race, because the game reads the grids once, when it starts.
+What an update also replaces is the mod's own data: calendars, series, the ladder, the recommended livery list. That lands on the first app start after installing.
 
 ## After the game updates, rather than the mod
 
@@ -56,14 +65,6 @@ Two things are worth doing.
 New cars and tracks arrive without pictures until you run **Settings** → **Game assets** → **Regenerate**, which spells out what it will do: *Regenerate after an AMS2 update to pick up new cars and tracks. Existing images are kept; only missing ones are created.*
 
 And if the mod does not support the new build yet, the amber **AMS2 version not supported** is what you meet at **Play**. **Check for a mod update** is the first thing to try; **Continue anyway (at your own risk)** is the second, and it means what it says.
-
-## Labels this version gets wrong
-
-Some things on screen are known to be wrong and are waiting on a future version. They are written down so you do not spend an evening deciding whether the mistake is yours.
-
-The **REP** label in the top right corner, under your name, shows a four-digit number. **That number is your Rating, not your reputation points.** The label is in the wrong place and it will be corrected. Until then, read that corner as your Rating: your sporting level, the thing seats and your world rank are measured against. Your reputation points are the two- or three-digit number in **Market**, under the heading **REPUTATION**. After a race, **Results** shows both next to each other, an **ELO** card and a **REP** card, which is the quickest way to see that they are two separate numbers. [[Glossary]] sets out what moves each one.
-
-[[Known-Limitations]] carries the rest of what this version does not do yet.
 
 ## If something looks wrong
 
@@ -77,7 +78,6 @@ The **REP** label in the top right corner, under your name, shows a four-digit n
 - **"I updated and my career is gone"** - no update touches `saves`. Check which slot shows **Active** on the **Play** screen; a different one may be picked.
 - **"The amber panel says my AMS2 version is not supported"** - the game patched ahead of the mod. **Check for a mod update** first, and only then **Continue anyway (at your own risk)**.
 - **"New cars from the last AMS2 update have no photo"** - **Settings** → **Game assets** → **Regenerate**. It keeps the images you have and only makes the missing ones.
-- **"The corner says REP but that number looks like my ELO"** - it is your Rating. The label is wrong and will be corrected. Reputation points are in **Market**, under **REPUTATION**.
 - **"Which version am I on?"** - bottom left of the **Play** screen, or **Settings** → **Updates**. Both print the same number, and that is the one to quote.
 
 ## See also
@@ -94,6 +94,6 @@ The **REP** label in the top right corner, under your name, shows a four-digit n
 
 **English** · [Español](ES-Versions-And-Updates) · [Português](PT-Versions-And-Updates) · [Italiano](IT-Versions-And-Updates) · [Deutsch](DE-Versions-And-Updates) · [Français](FR-Versions-And-Updates) · [Русский](RU-Versions-And-Updates) · [한국어](KO-Versions-And-Updates)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

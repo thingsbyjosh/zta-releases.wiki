@@ -54,17 +54,13 @@ The trigger is the condition the card wants from a race:
 
 Everything except **Always on** needs you to finish. A retirement triggers nothing.
 
-The effect underneath is written the way it will be paid: **×1.15 race prize** multiplies what the race pays, **+Cr 5.000 direct payout** is a flat sum, **−25% Tyres** (or **Fuel**, **Travel**, **Entry**, **Rental**) cuts that bill, and **×1.25 XP** or **×1.15 REP** multiplies what the race gives you of each. A **Special effect** card carries a ★ and a sentence instead of a number; those change the shop, the market or a negotiation rather than the money of a race, and like every other card they only work from a slot.
+The effect underneath is written the way it will be paid: **×1.15 race prize** multiplies what the race pays (the prize plus any result bonus your contract pays), **+Cr 5.000 direct payout** is a flat sum, **−25% Tyres** (or **Fuel**, **Travel**, **Entry**, **Rental**) cuts that bill, and **×1.25 XP** or **×1.15 REP** multiplies what the race gives you of each. A **Special effect** card carries a ★ and a sentence instead of a number; those change the shop or your offers rather than the money of a race, and like every other card they only work from a slot.
 
 Some cards carry an extra line under the first, and a few carry two. Those lines always work against you: a **per-race fee**, or a multiplier below 1 on the race prize, on **XP** or on **REP**. The card fires as a single unit, so whatever triggers the good half triggers the bad half with it. Read every line before you slot a card that looks too generous.
 
-## The REP on a card is not the REP in the corner
+## The REP on a card is not your Rating
 
-A card that says **×1.15 REP** multiplies your reputation points — the ones **Market** shows under **REPUTATION**, the small figure that starts at zero.
-
-The top right corner of the app shows the label **REP** followed by a four-digit number. **That number is your Rating, not your reputation points.** The label is in the wrong place and it will be corrected. No sponsor card touches your Rating. Cards move money, XP and reputation points, and a handful change what the shop, the market or a negotiation puts in front of you. None of them move the corner.
-
-So a REP card doing its job will not change the corner. Look for the movement on **Results**, in the **REP** card of the four progression tiles.
+A card that says **×1.15 REP** multiplies your reputation points, the figure on the **REP** card in **Results**. The number in the top right corner of the app, labelled **RATING**, is a different one: no sponsor card touches it. So a REP card doing its job will not change the corner. Look for the movement on **Results**, in the **REP** card of the four progression tiles.
 
 ## How long a card lasts, and how you lose one
 
@@ -85,13 +81,11 @@ Both halves matter. Active races are races run with the card in a slot — a car
 
 The number on the **Sponsors** tab counts new cards you have not looked at yet plus cards with an upgrade ready. Opening this tab clears the first part. The second part stays until you actually buy the upgrade, which is why the badge can come back on a tab you just visited.
 
-## Selling, and handing a card to a team
+## Selling
 
 **Sell** asks once — the button changes to **Confirm?** — and pays you 40% of everything you have put into that card, the purchase and the upgrade if you bought one. Selling works the same from a slot or from the bench. There is no way to get a sold card back except finding it in a later shop.
 
-A negotiation can also take a card off you. **Offer a sponsor** hands one to the team for extra room in the talks; when you sign, that card leaves your wallet and you get nothing back for it. It is not a sale.
-
-## Where the sponsor shop went
+## Where the sponsorship shop went
 
 The shop is not a tab. It is a step in the post-race flow, straight after **Results**: kicker **Post-race**, title **Sponsorship shop**.
 
@@ -99,13 +93,15 @@ The shop is not a tab. It is a step in the post-race flow, straight after **Resu
 
 A shop you walked away from is not lost either. It waits, it survives closing the app, and it survives however many bad weekends it takes for you to come back — that is what the **Shop pending from your last race — Open** button at the top of this tab is for. What closes it is leaving it with **Back to races**, not buying from it. One thing does replace it: another podium deals a new shop over the top of the old one, so claim a set you like before you go out again.
 
+Your active cards also show on the race entry screen, with a shortcut to change them and come back to the same race.
+
 Inside, three cards are dealt face up, you sign at most one of them, and the rest are gone when you leave — which the screen says out loud: **Max 1 buy per shop · unsigned cards are gone when you leave**. **Reroll** deals a fresh set for credits and doubles in price each time you use it in the same shop. A card you already own never turns up in a draw. Your career level decides which rarities can appear at all, so the expensive cards start showing up as you climb.
 
 Three sponsor cards move those numbers, and only from a slot. One deals a fourth card. One raises the limit to two signings, and the line then reads **Max 2 buys per shop**. One makes the first reroll of every shop free, and the button reads **Reroll · FREE**.
 
 ## What your cards do to the money after a race
 
-**Results** shows the work. The money breakdown gains one line per card that paid, named after the brand: a fixed payout in gold, a prize multiplier in cyan. Cost cards add their own lines — **Entry discount**, **Tyre discount**, **Fuel discount**, **Travel discount**, **Rental discount** — and a clause fine appears in red under the brand's name. Below the breakdown, the **Sponsors** panel shows the actual cards that fired.
+**Results** shows the work. The money breakdown gains one line per card that paid, named after the brand: a fixed payout in gold, a prize multiplier in cyan, and anything that takes money off you, such as a per-race fee or a multiplier below one, in red. Each line is what that card actually added or took, so together they match the change in your balance. Cost cards add their own lines — **Entry discount**, **Tyre discount**, **Fuel discount**, **Travel discount**, **Rental discount** — and a clause fine appears in red under the brand's name. Below the breakdown, the **Sponsors** panel shows the actual cards that fired.
 
 Two things decide whether a discount card is worth its slot:
 
@@ -114,6 +110,8 @@ Two things decide whether a discount card is worth its slot:
 
 A per-race fee comes out of the race prize, and cards can never drive a prize below zero. A clause fine is charged on top of that, so a retirement with a fine on the table can turn the race into a net loss.
 
+Prize multipliers stack with diminishing returns. The one that adds the most counts in full, the next adds half of what it would add alone, the next a quarter. However many you slot, together they never add more than twice what the best one adds.
+
 ## If something looks wrong
 
 - **"I keep finishing races and the shop never opens"** - it opens on a top-three finish in your class, not after every race. Check where you finished on **Results**.
@@ -121,10 +119,9 @@ A per-race fee comes out of the race prize, and cards can never drive a prize be
 - **"My card did nothing this race"** - check it is in a slot and not on the bench, then check its trigger against how the race actually went. In a race you did not finish, only **Always on** cards do anything — and the fees and clauses among them still bite.
 - **"The lifetime on my card is not going down"** - it is benched. Counters only run from a slot.
 - **"The Upgrade button is greyed out"** - it needs both halves: the **active races** count met, and the credits in hand. Races run while the card was benched do not count.
-- **"A card multiplies REP and the number in the corner did not move"** - the corner is your Rating. Reputation points are in **Market** under **REPUTATION**, and the change is on the **REP** tile of **Results**.
+- **"A card multiplies REP and the number in the corner did not move"** - the corner is your Rating. The change is on the **REP** card of **Results**.
 - **"My tyre discount card saves me nothing"** - you are not being billed for tyres. Either the team covers the car, or you rented it and the whole car bill is **Rental discount**. Tyre and fuel cards pay off in a car you own and run yourself.
 - **"A card vanished and I did not sell it"** - it expired or a clause took it. **Results** shows it dimmed and stamped **Expired** or **Lost** on the race it happened.
-- **"I offered a sponsor in a negotiation and it is gone from my wallet"** - it went to the team when you signed. There is no refund and it is not a sale.
 - **"The badge on the tab is back and I have not bought anything"** - a card has an upgrade ready. It clears when you buy the upgrade.
 
 ## See also
@@ -133,7 +130,7 @@ A per-race fee comes out of the race prize, and cards can never drive a prize be
 - [[Sponsor-Cards]]
 - [[Money]]
 - [[Reading-Your-Results]]
-- [[Negotiating]]
+- [[Paddock]]
 - [[Glossary]]
 - [[The-Ladder-And-Series-Access]]
 
@@ -141,6 +138,6 @@ A per-race fee comes out of the race prize, and cards can never drive a prize be
 
 **English** · [Español](ES-Sponsors) · [Português](PT-Sponsors) · [Italiano](IT-Sponsors) · [Deutsch](DE-Sponsors) · [Français](FR-Sponsors) · [Русский](RU-Sponsors) · [한국어](KO-Sponsors)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

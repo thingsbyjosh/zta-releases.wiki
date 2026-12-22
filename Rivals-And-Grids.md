@@ -6,9 +6,9 @@ Who lines up with you, how many of them there are, how fast they go and how they
 
 Every class the career runs has its own field of named drivers. The app writes those fields into `UserData\CustomAIDrivers` in your Automobilista 2 folder each time you press **Play**, a moment before Steam opens the game.
 
-Automobilista 2 reads that folder once, while it loads, and never looks at it again. Almost everything else on this page follows from that one fact. A signing, a retirement, a new car limit or a switch to another career profile reaches the track on the next launch, not on the next race.
+The app writes that folder, and when the driver grids change while AMS2 is running it reloads them in the game, asking for a restart only if that fails. Almost everything else on this page follows from what is in those files.
 
-When the app knows the line-ups on track have fallen behind, it says so on the top bar: **The grids on track are out of date** — *Drivers have changed seats since AMS2 started. The game only reads the grids when it launches, so restart it to race against the new line-ups* — with a **Restart AMS2 now** button. It never offers that during a race you have already launched.
+If that reload cannot bring the line-ups on track up to date, the app says so on the top bar: **The grids on track are out of date** — *Drivers have changed seats since AMS2 started. The game only reads the grids when it launches, so restart it to race against the new line-ups* — with a **Restart AMS2 now** button. It never offers that during a race you have already launched.
 
 ## Who is out there
 
@@ -18,7 +18,7 @@ Three kinds of driver share your grid.
 
 **The cast that grows up with you.** A generation of invented drivers starts in karting the same year you do and climbs as far as their own ceiling allows. Some reach the top with you; others stall in the lower cups and fade out. Four of them follow you from series to series and write to your **Inbox**: Lucia Vega, Kenji Mori, Thiago Rocha and Amara Diallo. Lucia only races modern series, so a period season will not put her in front of you. Their talent is innate and does not grow with the years — what grows is how well known they are. They age and retire alongside you.
 
-**Drivers the world invents.** Seats emptied by retirements and promotions get filled from below by rookies aged seventeen to twenty-two. Their names are recombined from real first names and surnames of the same nationality as the people already racing that series, so a Brazilian series produces Brazilian rookies rather than a random name out of a bag.
+**Drivers the world invents.** Seats emptied by retirements and promotions get filled from below by rookies aged eighteen to twenty-six. Their names are recombined from real first names and surnames of the same nationality as the people already racing that series, so a Brazilian series produces Brazilian rookies rather than a random name out of a bag.
 
 You can read the whole cast without launching anything. **Paddock** shows who drives where and until when, and which seats are open. **Times** keeps the full grid and lap times of every race you have run. **Championships** has the table. **Profile** shows your closest rivals with the head to head, and the world ranking.
 
@@ -26,7 +26,7 @@ You can read the whole cast without launching anything. **Paddock** shows who dr
 
 Each driver goes into the game with a name and a country code. Automobilista 2 throws away a code it does not recognise without a word, and the driver then races under the wrong flag. So every country is checked before a grid is written, and the common alternate spellings of a country are translated into the code the game does understand.
 
-The rating beside a rival's name in **Profile** and in the world ranking is on the same scale as yours. One label to keep straight while you read it: the top right corner shows **REP** followed by a four-digit number, and that number is your Rating, not your reputation points. The label is in the wrong place, and it will be corrected. Your reputation points are the small number in **Market**, under **REPUTATION** — see [[Glossary]].
+The rating beside a rival's name in **Profile** and in the world ranking is on the same scale as yours, the **RATING** in the top right corner. AI drivers also need the same racing licences you do, so a team cannot fill a seat with just anyone: see [[Superlicenses]].
 
 If the app ever shows you a code where a name should be, that is a driver the world invented to fill an empty seat, and their name failed to build. They only exist from your second season on, once retirements start, which is why nobody sees this in season one. It is worth reporting: see [[Reporting-A-Bug]].
 
@@ -132,6 +132,6 @@ The mod checks the real grid against what it wrote, on track, every race. It nee
 
 **English** · [Español](ES-Rivals-And-Grids) · [Português](PT-Rivals-And-Grids) · [Italiano](IT-Rivals-And-Grids) · [Deutsch](DE-Rivals-And-Grids) · [Français](FR-Rivals-And-Grids) · [Русский](RU-Rivals-And-Grids) · [한국어](KO-Rivals-And-Grids)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

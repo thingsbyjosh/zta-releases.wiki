@@ -20,13 +20,11 @@ Under the number, a bar names where you are and where you are going — **Region
 
 Two numbers in one panel, on purpose: the big one is your rating, the bar is your level. Racing well moves both, but they answer to different things.
 
-## REP in the top right corner is your Rating, not your reputation
+## The number in the top right corner
 
-Above the Hub, under your name, the app prints **REP** and a four-digit number.
+Above the Hub, under your name, the app prints **RATING** and a number. That is your Rating, the same number this screen shows in the **Rating** panel with **ELO** beside it, and it is *not* your reputation points.
 
-That number is your Rating. It is the same number this screen shows in the **Rating** panel with **ELO** beside it, and it is *not* your reputation points. The label is in the wrong place. It will be corrected. Until then, read that corner as your Rating.
-
-Reputation points are a separate score. They start at 0, stay two or three digits for a long time, and you read them in **Paddock** → **OPPORTUNITIES**, under the heading **REPUTATION**. After a race, **Results** puts the two side by side as an **ELO** card and a **REP** card, each with its own before, after and change — the quickest way to see for yourself that they are two numbers.
+Reputation points are a separate score. They start at 0 and you read them on the **REP** card in **Results**, which puts the two side by side as an **ELO** card and a **REP** card, each with its own before, after and change.
 
 ## At a glance
 
@@ -35,7 +33,7 @@ Four small tiles under the **Rating** panel. Anything worth acting on turns the 
 | Tile | What it counts |
 |---|---|
 | **Contracts** | Your active contracts. With none, it reads **Privateer** — the only place the app calls you that. |
-| **Seeking you** | Offers teams brought to you that you can act on right now: the ones filed under **They want you at** in **Paddock** → **OPPORTUNITIES**. Open adverts you would have to apply to are not counted, and neither are direct offers still held back. |
+| **Seeking you** | Offers teams brought to you that you can act on right now: the formal offers in **Paddock** → **Offers**. Seats you would have to apply to (**Drivers wanted**) are not counted. |
 | **Unread** | Unread mail in **Inbox**. The same number as the badge on that tab, and it clears as you read. |
 | **Active seasons** | How many championships you are enrolled in. It also decides whether the **NEXT AVAILABLE** button appears on this screen at all. |
 
@@ -82,24 +80,22 @@ Link your Patreon while the app is open and the veil drops on the spot, with no 
 
 ## Moving the clock from here
 
-At the bottom of the left column, **NEXT AVAILABLE** jumps you to the next race you could enter.
+At the bottom of the left column, **ADVANCE TIME** runs the clock forward. It is always there — with nothing on your calendar, time still moves — and it never moves anything on a single click.
 
-It is only on the Hub while **Active seasons** is at least 1, and it is greyed out when there is no race ahead to jump to. It never moves the clock on a single click.
+It opens the same panel the calendar uses, **Advance time**: the stretch from today to the day you would end on, a strip of the days in between, and a feed of everything you cross, each row badged **STOP** where the clock halts or **passes** where it does not. **Stop here** on any row re-aims the whole thing at that day.
 
-It opens the same confirmation the calendar uses. First it tells you where you land — *You'll land on {weekday}, {date} {year}.* — and adds **That crosses into a new season.** when it does. If the jump would step over the decision week, it names the date and tells you the seats up for grabs are settled then: it gets decided without you.
+If a race would go by without you, the red block **Races you'll miss** lists it: *These races will count as a no-show: a DNF in the standings, a hit to your reputation and a contract penalty.*
 
-Then either *Between now and then you're not enrolled in anything. Nothing lost by jumping there.*, or a red block, **Races you'll miss**, listing every race by class with its series, track and date. Missing them is not free: each one is a DNF in the standings, a hit to your reputation and a contract penalty.
-
-**Continue** takes you to a second screen that asks again, and only **Confirm jump** moves the clock. **Cancel** and **Back** leave it where it was. If it fails you get *The jump didn't go through. Try again.* and nothing has moved. [[The-Clock-And-The-Calendar]] covers what a jump costs you.
+⚙ **Settings** inside the panel decides what is worth stopping for — offers and replies, your own races, other races, new mail and relationship changes are the rules you can tick. **▶▶ Advance** is the only button that moves the clock, and there is no second confirmation: the panel is the review. If it fails you get *The advance didn't go through. Try again.*, the panel re-reads the date, and nothing is lost. [[The-Clock-And-The-Calendar]] covers what an advance costs you.
 
 ## The bar above, and the row below
 
-Along the top of every screen: your credits in **₡**, updated the moment you earn or spend; the **EN**/**ES** button; minimize, windowed and close; and your name with the **REP** number discussed above. The tabs sit to the left, and they hide while a race is launched. [[Home]] lists what is on each one.
+Along the top of every screen: your credits in **₡**, updated the moment you earn or spend; the language selector (thirteen languages); minimize, windowed and close; the **Settings** gear beside your credits; and your name with the **RATING** number discussed above. The tabs (Hub, Race, Paddock, Inbox, Profile and the rest) sit to the left, and they hide while a race is launched. [[Home]] lists what is on each one.
 
-Two warning strips can drop in under that bar, and the Hub is usually where you meet them.
+Warning strips can drop in under that bar, and the Hub is usually where you meet them. After an AMS2 update a notice with a **Regenerate** button also appears when the photos and game data come from an older version; see [[Settings]]. If AMS2 is not sending data, the app says so and does not launch a race with the wrong car or track.
 
 - **Shared Memory disabled in AMS2** — without it the mod cannot read results or settle your races. The strip carries the fix: in AMS2, **Options → System → Shared Memory = "Project CARS 2"**, then restart the game. See [[Required-AMS2-Settings]].
-- **The grids on track are out of date** — drivers have changed seats since AMS2 started, and the game only reads the grids when it launches. **Restart AMS2 now** does the whole thing for you.
+- **The grids on track are out of date** — drivers have changed seats since AMS2 started, and **Restart AMS2 now** does the whole thing for you. When the driver grids change, the app first tries to reload them in the running game, including after you leave a race early, and only asks for a restart if that fails.
 
 **Dismiss** hides either strip until you next open the app.
 
@@ -107,9 +103,7 @@ The row at the very bottom of the right column is **Join the Patreon**, **Alread
 
 ## The first time you open it
 
-On your first visit the interface tutorial runs the top bar and the Hub as one pass: **Welcome to Zero to Apex**, **The tabs**, **Credits**, **Reputation**, **Language**, **Window controls**, then **The Hub**, **Driver card**, **At a glance**, **Special events** and **Coming up**. **Next**, **Back** and **Done** drive it, and leaving halfway counts as seen. **Show again** in **Settings** replays the bubbles on every screen.
-
-The bubble titled **Reputation** points at the **REP** corner and calls that number *your REP rating*. It is the same mislabel: the number it points at is your Rating.
+On your first visit the interface tutorial runs the top bar and the Hub as one pass: **Welcome to Zero to Apex**, **The tabs**, **Credits**, **Rating**, **Language**, **Window controls**, then **The Hub**, **Driver card**, **At a glance**, **Special events** and **Coming up**. **Next**, **Back** and **Done** drive it, and leaving halfway counts as seen. **Show again** in **Settings** replays the bubbles on every screen.
 
 ## When the year turns
 
@@ -117,13 +111,13 @@ Move the clock past 31 December and the year changes here. As soon as the Hub re
 
 ## If something looks wrong
 
-- **"The corner says REP but the number looks like my ELO"** - it is your Rating. The label is wrong and will be corrected. Your reputation points are in **Paddock** → **OPPORTUNITIES**, under **REPUTATION**.
+- **"The corner number is not my reputation"** - it is your **RATING**. Reputation points are on the **REP** card of **Results**.
 - **"My star chip and my Profile band both say Established"** - the star chip on the Hub is your reputation tier. The grey chip beside your name is your career level. The band on **Profile** is a third scale, for your Rating, and it happens to reuse some of the same words.
 - **"There is no NEXT AVAILABLE button"** - that panel only appears while **Active seasons** is at least 1. Enrol in a championship and it comes back.
 - **"NEXT AVAILABLE is greyed out"** - there is no race ahead that you can enter. Open **Race** and check what is locking the rounds you can see.
 - **"A race on my calendar is not in Next races"** - the panel holds three, and only rounds you are enrolled in or could enter today. Locked rounds and era memory rounds are never in it.
 - **"Contracts says Privateer"** - you hold no contract. That is a status, not an error: you can still enter open series, and you pay for everything yourself.
-- **"Seeking you says 0 and I can see offers in Paddock"** - the tile counts only the offers teams brought to you and that you can act on now. Adverts you would have to apply to are not in it.
+- **"Seeking you says 0 and I can see seats in Paddock"** - the tile counts only offers teams brought to you. Seats you would have to apply to are not in it.
 - **"The event card does nothing when I click it"** - read the line under the blurb. Either it has not started, or it is supporter content, or you are missing the content it runs on.
 - **"I linked Patreon and the event is still locked"** - check **Settings** → **Account**. **Connected** with a tier means it went through; **Session expired — reconnect** means it lapsed and the event locked again.
 - **"Special events just says coming soon"** - no event has been loaded yet. If **View all** is missing from the corner too, there is nothing at all to list, not even a finished one.
@@ -147,6 +141,6 @@ Move the clock past 31 December and the year changes here. As soon as the Hub re
 
 **English** · [Español](ES-Hub) · [Português](PT-Hub) · [Italiano](IT-Hub) · [Deutsch](DE-Hub) · [Français](FR-Hub) · [Русский](RU-Hub) · [한국어](KO-Hub)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

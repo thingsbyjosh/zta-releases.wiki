@@ -4,7 +4,7 @@ Das Protokoll jedes Rennens, das du gefahren bist, und hinter jeder Zeile das ko
 
 ## Das Protokoll
 
-Der Reiter **Times** öffnet auf **Race Times**, eine Zeile pro Rennen, das neueste oben. Die Zeile unter dem Titel sagt dir, was du damit anfangen kannst: **Your best lap and race time per race**, solange die Zeilen nur ein Nachweis sind, und **Open a race for the full grid**, sobald sich wenigstens eine davon öffnen lässt.
+Der Reiter **Zeiten** öffnet auf **Race Times**, eine Zeile pro Rennen, das neueste oben. Die Zeile unter dem Titel sagt dir, was du damit anfangen kannst: **Your best lap and race time per race**, solange die Zeilen nur ein Nachweis sind, und **Open a race for the full grid**, sobald sich wenigstens eine davon öffnen lässt.
 
 | Spalte | Was sie zeigt |
 |---|---|
@@ -12,12 +12,12 @@ Der Reiter **Times** öffnet auf **Race Times**, eine Zeile pro Rennen, das neue
 | **TRACK** | Die Strecke und ihre Variante, so wie Automobilista 2 sie benennt. |
 | **CLASS** | Die Klasse, die du gefahren bist, mit einem farbigen Punkt für ihre Disziplin. |
 | **RESULT** | **P{position} / {field}**, golden für einen Sieg und cyan für ein Podium, oder **DNF**. |
-| **BEST LAP** | Deine eigene schnellste Runde dieses Rennens, auf die Tausendstel genau. |
+| **Schnellste Runde** | Deine eigene schnellste Runde dieses Rennens, auf die Tausendstel genau. |
 | **RACE TIME** | Deine Gesamtzeit, also die Summe deiner Runden. |
 
-Das Violett in **BEST LAP** ist die Farbe dieser Spalte und keine Behauptung, dass die Runde die schnellste des Rennens war. Violett heißt nur innerhalb eines geöffneten Feldes „schnellste Runde".
+Das Violett in **Schnellste Runde** ist die Farbe dieser Spalte und keine Behauptung, dass die Runde die schnellste des Rennens war. Violett heißt nur innerhalb eines geöffneten Feldes „schnellste Runde".
 
-Ein Rennen landet hier, wenn die App es abrechnet — was du in dieser Liste siehst, ist also dasselbe Ergebnis, das du auf **Results** gesehen hast. Ein Rennen zu verlassen, bevor dein eigenes Rennen endet, schreibt überhaupt nichts, es erreicht das Protokoll also nie. In die Box zu fahren und aufzugeben ist etwas anderes: Das wird gewertet und landet hier als **DNF**.
+Ein Rennen landet hier, wenn die App es abrechnet — was du in dieser Liste siehst, ist also dasselbe Ergebnis, das du auf **Ergebnisse** gesehen hast. Ein Rennen zu verlassen, bevor dein eigenes Rennen endet, schreibt überhaupt nichts, es erreicht das Protokoll also nie. In die Box zu fahren und aufzugeben ist etwas anderes: Das wird gewertet und landet hier als **DNF**.
 
 Das Protokoll läuft über Saisons und über Serien hinweg: Das Jahr in **DATE** ist es, was 2026 von 2027 trennt, und einen Filter gibt es nicht. Es behält die letzten 80 Rennen und wirft das älteste heraus, wenn ein neues es darüber hinausschiebt — eine erste Saison fällt also irgendwann unten heraus. Es lebt in deinem Spielstand, jedes Fahrerprofil hat also sein eigenes.
 
@@ -35,7 +35,7 @@ Die Detailansicht öffnet oben mit Klasse, Strecke, Datum, deinem Ergebnis und d
 | **DRIVER** | Der Name des Fahrers. Deine eigene Zeile ist die eingefärbte. |
 | **CLASS** | Die Klasse, in der dieses Auto gefahren ist, mit ihrem Disziplinpunkt. In einem Rennen mit einer Klasse für jede Zeile dieselbe. |
 | **LAPS** | Absolvierte Runden. |
-| **BEST LAP** | Die schnellste Runde dieses Fahrers. Die schnellste des ganzen Rennens steht in Violett. |
+| **Schnellste Runde** | Die schnellste Runde dieses Fahrers. Die schnellste des ganzen Rennens steht in Violett. |
 | **RACE TIME** | Die Summe der Runden dieses Fahrers. |
 | **GAP** | Der Abstand zum Sieger. |
 
@@ -63,23 +63,23 @@ Jede Zeile im Feld trägt ihre eigene Klasse mit ihrem eigenen Farbpunkt, die Kl
 
 ## Was dieser Bildschirm nicht enthält
 
-Meisterschaftspunkte, Geld, Sponsorenzahlungen und Ratingänderungen stehen nicht hier. Die stehen für das jeweilige Rennen in **Results** und für die Saison in **Championships**. Dies ist nur die sportliche Bilanz: wer wo ins Ziel kam, worin, und wie schnell.
+Meisterschaftspunkte, Geld, Sponsorenzahlungen und Ratingänderungen stehen nicht hier. Die stehen für das jeweilige Rennen in **Ergebnisse** und für die Saison in **Meisterschaften**. Dies ist nur die sportliche Bilanz: wer wo ins Ziel kam, worin, und wie schnell.
 
-Eine Aufschlüsselung Runde für Runde gibt es nicht. **BEST LAP** ist die schnellste Runde, die jeder Fahrer gesetzt hat, und tiefer geht das Protokoll nicht.
+Eine Aufschlüsselung Runde für Runde gibt es nicht. **Schnellste Runde** ist die schnellste Runde, die jeder Fahrer gesetzt hat, und tiefer geht das Protokoll nicht.
 
 Sagt ein geöffnetes Rennen einmal **No per-driver data for this race.**, dann wurde dieses Rennen ohne sein Feld protokolliert und nur die Zusammenfassungszeile hat überlebt.
 
 ## Die Zahl oben rechts
 
-Auf diesem Bildschirm steht wie auf jedem anderen oben rechts dein Name mit der Bezeichnung **REP** und einer vierstelligen Zahl darunter. Diese Zahl ist dein **Rating**, nicht deine Reputationspunkte. Die Bezeichnung sitzt an der falschen Stelle und wird korrigiert. Bis dahin lies diese Ecke als dein Rating.
+Auf diesem Bildschirm steht wie überall oben rechts **RATING** und eine vierstellige Zahl unter deinem Namen: dein sportliches Niveau, nicht deine Reputationspunkte.
 
-**Times** zeigt keine der beiden Zahlen. Dein Rating Rennen für Rennen wird in **Profile** unter **Career arc** gezeichnet, aus demselben Protokoll, das dieser Bildschirm auflistet.
+**Zeiten** zeigt beides nicht als Verlauf. Dein Rating Rennen für Rennen ist im **Profil** unter **Karriereverlauf** gezeichnet, aus demselben Protokoll, das dieser Bildschirm auflistet.
 
 ## Wenn etwas nicht stimmt
 
 - **„Alle hinter mir sind als überrundet markiert."** Das sollten sie nicht sein, und ein Strich in **GAP** behauptet das auch nicht: Er heißt, die App konnte den Abstand nicht sicher messen. Echte **+1 L** bei Autos, die direkt hinter dir ins Ziel kamen, sind altes Verhalten; aktualisiere, dann lesen sich auch die alten Zeilen in deinem Protokoll richtig.
 - **„Diese Zeile lässt sich nicht öffnen."** Kein Pfeil heißt, für dieses Rennen wurde kein Feld gespeichert — entweder lief es, bevor die App Zeilen pro Fahrer geführt hat, oder das Feld war bei der Abrechnung nicht lesbar. Für dieses eine Rennen bringt sie nichts zurück.
-- **„Es sagt No races yet, dabei bin ich gefahren."** Diese Meldung deckt sowohl ein leeres Protokoll als auch einen Spielstand ab, den die App nicht lesen konnte. Prüfe, ob das richtige Profil geladen ist und ob der **Hub** deine Karriere zeigt; tut er das und **Times** bleibt leer, sagt **Settings** → **Support** → **Activity log**, warum.
+- **„Es sagt No races yet, dabei bin ich gefahren."** Diese Meldung deckt sowohl ein leeres Protokoll als auch einen Spielstand ab, den die App nicht lesen konnte. Prüfe, ob das richtige Profil geladen ist und ob der **Zentrale** deine Karriere zeigt; tut er das und **Zeiten** bleibt leer, sagt **Einstellungen** → **Support** → **Aktivitätsprotokoll**, warum.
 - **„Ein Auto hinter mir hat eine kleinere RACE TIME als ich."** Es ist weniger Runden gefahren. Die Rennzeit ist die Summe der Runden eines Fahrers, sie vergleicht also nur zwischen Autos, die dieselbe Distanz zurückgelegt haben. **GAP** ist die Spalte, die vergleicht.
 - **„Meine beste Runde hier ist nicht die, an die ich mich erinnere."** Die App stoppt deine Runden nicht. Sie erfasst die schnellste Runde, die Automobilista 2 jedem Fahrer zuschreibt — was das Spiel als gültige Runde zählt, ist also das, was hier landet. Es zählen nur Runden aus dem Rennen: Eine schnellere Runde aus Training oder Qualifying bleibt draußen.
 - **„Meine ersten Rennen sind weg."** Das Protokoll behält die letzten 80. Ältere Rennen fallen heraus, wenn neue dazukommen.
@@ -102,7 +102,7 @@ Auf diesem Bildschirm steht wie auf jedem anderen oben rechts dein Name mit der 
 
 [English](Times) · [Español](ES-Times) · [Português](PT-Times) · [Italiano](IT-Times) · **Deutsch** · [Français](FR-Times) · [Русский](RU-Times) · [한국어](KO-Times)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

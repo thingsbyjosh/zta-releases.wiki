@@ -1,6 +1,6 @@
 # Your First Race, Start to Finish
 
-Everything that happens between picking a round in **Race** and walking out of the sponsor shop, in the order it happens.
+Everything that happens between picking a round in **Race** and walking out of the sponsorship shop, in the order it happens.
 
 ## Pick a round in Race
 
@@ -18,11 +18,11 @@ This is the last screen the app owns before the game takes over. The header name
 
 On the left, the cars: **YOUR GARAGE** first, then **AVAILABLE FOR THIS EVENT**. Units you own are tagged **OWNED**, a car your team provides says **BY CONTRACT**, and anything else shows its price. Pick one and the right side fills with a photo of that exact car in that exact livery, its **SPEC SHEET** (year, power, torque, weight, balance, layout) and its costs.
 
-**PER-RACE COSTS** is the bill for this one race, line by line: **Tyres**, **Fuel**, **Fluids** and **Insurance** if you are running your own car, or **Car rental (all-in)** if you are renting, plus **Race entry**, **Season entry** and **Travel**. A team contribution shows as **Covered (team/spon.)** in green with a minus sign. The bottom line, **YOU PAY**, is what actually leaves your balance, and the same figure is repeated in large type under the buttons beside *estimated total race cost*. Two cases replace the whole list: an audition reads **Free audition**, and the calibration race reads **Free (calibration)**. A contracted factory seat gives you the opposite — a green **Factory salary / race** and *seat costs covered by the team*.
+**PER-RACE COSTS** is the bill for this one race, line by line: **Tyres**, **Fuel**, **Fluids** and **Insurance** if you are running your own car, or **Car rental (all-in)** if you are renting, plus **Race entry**, **Season entry** and **Travel**. A team contribution shows as **Covered (team/spon.)** in green with a minus sign. The bottom line, **YOU PAY**, is what actually leaves your balance, and the same figure is repeated in large type under the buttons beside *estimated total race cost*. Two cases replace the whole list: an audition reads **Free audition**, and the calibration race shows free entry. A contracted factory seat gives you the opposite — a green **Factory salary / race** and *seat costs covered by the team*.
 
 **LIVERY** is a strip of real thumbnails. Each car-and-livery pairing is its own unit, so clicking a livery you do not own swaps the action buttons to **BUY** and **RENT** for that unit, even on a car you already own in other colours. If a contract or a championship fixes your colours, the strip is dimmed with only the fixed one lit and a gold lock in the header.
 
-**RACE LENGTH** sets how much of the real event you run: 5, 10, 25, 50, 75 or 100%. The resulting number of laps or minutes is printed underneath in large type, and the header of this screen shows the same figure — that is what you are going to drive. The round card back on **Race** is the one that describes the full event, so the two differ on purpose at anything under 100%. Percentages that would fall below three laps or eight minutes are greyed out. Under it sit **Tyre wear** and **Fuel usage** with the exact multiplier that will be written at that length — **x1** at full distance, higher as you shorten it, because shorter races wear tyres and burn fuel faster on purpose so strategy still means something. An axis reads **Inherited** instead when you set it that way under **Auto race multipliers** in **Settings**: the mod writes nothing and your own Custom Race setting applies. Your last choice of length is remembered for the next race. A special event has its own pre-race screen, and there the duration panel adds *Shorter duration → proportionally smaller reward*.
+**RACE LENGTH** sets how much of the real event you run: 5, 10, 25, 50, 75 or 100%. The resulting number of laps or minutes is printed underneath in large type, and the header of this screen shows the same figure — that is what you are going to drive. The round card back on **Race** is the one that describes the full event, so the two differ on purpose at anything under 100%. Percentages that would fall below three laps or eight minutes are greyed out. Beside it, three buttons change **Tyres**, **Fuel** and **Weather** without leaving the race. Under it sit **Tyre wear** and **Fuel usage** with the exact multiplier that will be written at that length — **x1** at full distance, higher as you shorten it, because shorter races wear tyres and burn fuel faster on purpose so strategy still means something. An axis reads **Inherited** instead when you set it that way under **Auto race multipliers** in **Settings**: the mod writes nothing and your own Custom Race setting applies. Your last choice of length is remembered for the next race. A special event has its own pre-race screen, and there the duration panel adds *Shorter duration → proportionally smaller reward*.
 
 The action buttons depend on what you are sitting in. **RACE THIS CAR →** for a unit you own or a car your team provides. **RENT · Cr n** to arrive and drive. **BUY · Cr n** to keep the car, which opens a **Buy this car?** confirmation first — buying is never a single click. If you cannot afford it, the button turns into **Need · Cr n** and does nothing. A gold chip beside the round name tells you when something above has been fixed for you: **SET BY CONTRACT**, **CHAMPIONSHIP LIVERY**, **TRYOUT — TEAM CAR** or **ASSESSMENT: ALL FIXED**.
 
@@ -74,11 +74,11 @@ When the app comes back to the front it returns in the window mode you left it i
 
 Two panels ask you for something, and they exist only on this screen. **How was the AI pace in this race?** is five buttons from **Way too easy** to **Way too hard**, with optional reasons underneath; marking one is already the answer, and **Send** is a confirmation, not the thing that submits it. **Unusual gap** appears only when the measured difference was too large to take at face value: it tells you how much faster or slower you lapped than the AI fighting for the podium, and offers **Set it to** the level it suggests, or **It was a one off**. When it warns you that not answering means the race will not count toward the adaptive difficulty, take it literally. See [[Difficulty-And-Adaptive-AI]].
 
-One thing to get straight here. The top right corner of the app shows the label **REP** followed by a four-digit number. **That number is your Rating, not your reputation points.** The label is in the wrong place and it will be corrected. Your reputation points are a much smaller number, and this screen puts both in front of you at once: the **ELO** card is the corner number, the **REP** card is your reputation. You can also read the reputation on its own in **Market**, under **REPUTATION**. See [[Glossary]].
+The top right corner of the app shows the label **RATING**: that is your Rating, the same figure as the **ELO** card. The **REP** card is your reputation. See [[Glossary]].
 
-The **Back** button at the top left of **Results** goes forward, not back: it is what takes you on to the sponsor shop.
+The **Back** button at the top left of **Results** goes forward, not back: it is what takes you on to the sponsorship shop.
 
-## The sponsor shop
+## The sponsorship shop
 
 The shop opens only when you finish in the top three of your class. A retirement never opens one, and neither does fourth. When there is no shop, **Back** drops you straight onto **Race**.
 
@@ -117,7 +117,7 @@ Three warnings can appear on top of any of this. The first two are banners acros
 - **"I entered a fifteen-minute race and it lasted an hour"** - the round card on **Race** describes the full event. What you will drive is the large number under the **RACE LENGTH** buttons, and the header of the pre-race screen repeats it.
 - **"I pressed ENTER and nothing happened"** - a card with an **ENTER →** pill should always open the pre-race screen, and nothing has been charged if it does not. A card without that pill is not enterable today, and the chip on it says which: **Locked**, **Elsewhere**, **By invitation**, **Clash**, **Requires superlicense** or **Requires DLC**.
 - **"The app never comes back after the race"** - **Settings** → **Auto-switch focus** is what brings it forward. With it off you manage the windows yourself.
-- **"The corner says REP but the number has four digits"** - that is your Rating. The label is wrong and will be corrected; your reputation points are the small number in **Market**, under **REPUTATION**.
+- **"The corner number is not my reputation"** - it is your Rating. Your reputation points are on the **REP** card of **Results**.
 - **"I finished on the podium and the shop never opened"** - it opens on a top-three finish in your class, not overall, and not after every race. If one is pending, **Sponsors** shows **Shop pending from your last race**.
 - **"The drivers on track are not the ones the app lists"** - the game read the grids when it launched. Use **Restart AMS2 now** on the banner.
 
@@ -140,6 +140,6 @@ Three warnings can appear on top of any of this. The first two are banners acros
 
 **English** · [Español](ES-Your-First-Race-Start-To-Finish) · [Português](PT-Your-First-Race-Start-To-Finish) · [Italiano](IT-Your-First-Race-Start-To-Finish) · [Deutsch](DE-Your-First-Race-Start-To-Finish) · [Français](FR-Your-First-Race-Start-To-Finish) · [Русский](RU-Your-First-Race-Start-To-Finish) · [한국어](KO-Your-First-Race-Start-To-Finish)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

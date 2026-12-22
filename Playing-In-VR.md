@@ -22,6 +22,8 @@ With **VR** selected, **VR runtime** offers three, each with its own line:
 | **Oculus VR** | **Native Meta/Oculus (Link) — lower latency**, tagged **Experimental** |
 | **Choose in Steam** | **Opens Steam's launch picker — OpenXR, motion rigs, OpenComposite** |
 
+If you play through OpenComposite (with Virtual Desktop's VDXR, PimaxXR, WMR or Meta's OpenXR), the mod detects it by itself: pick **SteamVR** or **Oculus VR** as usual, the game starts straight into OpenComposite, and the panel is in your headset.
+
 This choice tells Steam how to start the game. It does not fully decide which path the game then renders through: on a Quest, a cable session and a wireless session can end up on different paths from the same option. That is fine. There are two versions of the headset panel, one for each path, and the app hands over to whichever your session is actually using. From inside the headset you cannot tell them apart, and you are not supposed to have to.
 
 **Choose in Steam** is the exception worth knowing about. It hands the decision to Steam's own launch window, which is the only route to AMS2's OpenXR entry — the one motion-rig compensation tools need. Because the app cannot know what you clicked in that window, it arms nothing in the headset for that mode: no panel, no on-screen keyboard, no race-launch screen. It also means **Play** can sit on **AMS2 didn't start in time.** while Steam's picker waits for an answer nobody gave it. Answer the picker and the app links up anyway.
@@ -38,7 +40,7 @@ If it still never appears, **Settings** → **Support** → **View log** names t
 
 Under the panel switch, **Panel size** and **Distance** are shown in metres with a **−** and a **+**. They start at **2.8 m** wide and **1.50 m** away, and the buttons grey out at the ends: from 1.2 m to 5.0 m wide, from 0.75 m to 4.00 m away. With the headset on you can watch the panel change as you press them, because these two apply immediately rather than on the next launch. They move the SteamVR version of the panel; on the one the mod draws inside the game they are not wired up yet.
 
-**VR confirm key** is the key that acts as the click, whether you are aiming with your gaze or with a controller. It starts as **M**. Press **Change**, the button becomes **Press a key…**, and the next key you press becomes it. Pick one Automobilista 2 also uses — Enter, Space, Esc, Backspace — and a warning appears beside it: **{key} also confirms in AMS2. Pressing it will probably do something besides the click.** Nothing is blocked, but one press then does two things at once, and people end up in the game's Options wondering why. This one takes effect the next time you launch the game.
+**VR confirm key** is the key that acts as the click, whether you are aiming with your gaze or with a controller. It starts as **M**. You can also confirm with a button on your wheel, button box or pad, which works next to the key. Press **Change**, the button becomes **Press a key…**, and the next key you press becomes it. Pick one Automobilista 2 also uses — Enter, Space, Esc, Backspace — and a warning appears beside it: **{key} also confirms in AMS2. Pressing it will probably do something besides the click.** Nothing is blocked, but one press then does two things at once, and people end up in the game's Options wondering why. This one takes effect the next time you launch the game.
 
 ## When the panel appears, and when it will not
 
@@ -52,7 +54,7 @@ After the race the panel returns by itself with your result. You do not have to 
 
 It also goes away for good if you close the app, because what you are looking at is a live copy of the app's own window. There is nothing to copy once the app is gone, so it is withdrawn rather than left hanging over your game as a frozen photograph.
 
-Being a copy of that window means the top bar comes with it, and one label there should be read carefully. Under your name the corner shows **REP** followed by a four-digit number. **That number is your Rating, not your reputation points.** The label is in the wrong place and it will be corrected; until then, read the corner as your Rating. Your reputation points are the two- or three-digit number in **Market**, under **REPUTATION**.
+Being a copy of that window means the top bar comes with it. Under your name the corner shows **RATING** with a four-digit number, which is your Rating. Reputation points are a separate number, shown as **REP** on **Results**.
 
 ## Pointing, clicking, typing
 
@@ -60,7 +62,7 @@ Two ways to aim, and you do not choose between them. Move a controller and its l
 
 Either way, the confirm key is what clicks. The trigger alone is not enough on the SteamVR panel, because the game holds the input focus there; the key works on both, which is why there is only one gesture to learn.
 
-Long screens scroll two ways. The stick on a controller scrolls whatever list you are pointing at, and two arrows sit against the right edge of the app, appearing only when there is something to scroll and going dim at each end. Dropdowns — the date fields when you create a driver, for instance — open inside the window with large rows, so they can be hit with a laser.
+Long screens scroll three ways. The stick on a controller scrolls whatever list you are pointing at; the scrollbar itself can be grabbed — point at it, hold the click and move; and two arrows sit against the right edge of the app, appearing only when there is something to scroll and going dim at each end. In gaze mode you can scroll by looking at one of them. Dropdowns — the date fields when you create a driver, for instance — open inside the window with large rows, so they can be hit with a laser.
 
 Click a text field and an **On-screen keyboard** opens along the bottom: letters, digits, **⇧** for one capital, **⌫**, and **space**, **clear** and **done**. The field being typed into is outlined in colour, because with the app in the background there is no blinking cursor to tell you where the letters are going. There is no Ñ and there are no accents, on purpose — fewer keys is fewer places to miss with your eyes. Use it for your driver name, your team name, a profile name or the livery search box.
 
@@ -112,13 +114,11 @@ What you can choose is how it starts. **Choose in Steam** hands you Steam's own 
 - **"The panel is showing a still image and clicks land one behind"** - that is the picture going stale rather than the pointer misbehaving. Check the app is still open and not minimised, then relaunch from **Play**; if it repeats, report it with the log attached.
 - **"I click a text field and no keyboard appears"** - the on-screen keyboard is armed for **SteamVR** and **Oculus VR** launches only, not for **Choose in Steam**. Check which one is selected on the **Play** screen.
 - **"Pressing my confirm key opens something in AMS2"** - you picked a key the game also uses, and the warning under it says so by name. Press **Change**, pick a letter, then relaunch.
-- **"I keep clicking things by accident just by looking at them"** - that is Automobilista 2's own gaze pointer, not ours: hold your eyes still on one of its buttons long enough and it fires. It is why the hands-off reminder tells you to keep your eyes moving while the race is being written.
+- **"I keep clicking things by accident just by looking at them"** - that is Automobilista 2's own gaze pointer. **AMS2 gaze click**, next to the VR settings, decides whether it does: it is off by default and applied when the game launches.
 - **"I'm stuck on the hands-off screen"** - it is a countdown, not a gate. It releases by itself after a few seconds and **Continue** skips it. If what you are stuck on says **Setting up your race…** instead, that is the next screen along and it clears with a verdict; if the setup never confirms, the panel steps aside anyway after about forty seconds and leaves you at the game.
 - **"The panel warns me that Shared Memory is off"** - the race will not be scored at all. Fix it before you press Start: **AMS2 > Options > System > Shared Memory = "Project CARS 2"**, then restart the game.
 - **"The app never comes to the front in VR and I keep Alt+Tabbing"** - that is on purpose while the headset panel is on. Use the panel, or set **VR overlay panel** to **Off** to get the flat behaviour back.
 - **"I launched from Steam in VR and the app never connected"** - the app has to start the game. Use **Play**, and **Choose in Steam** if you need to pick the entry point yourself.
-- **"The corner of the panel says REP and that number looks like my rating"** - it is your Rating. The label is wrong and will be corrected. Your reputation points are in **Market**, under **REPUTATION**.
-
 ## See also
 
 - [[VR-Troubleshooting]]
@@ -134,6 +134,6 @@ What you can choose is how it starts. **Choose in Steam** hands you Steam's own 
 
 **English** · [Español](ES-Playing-In-VR) · [Português](PT-Playing-In-VR) · [Italiano](IT-Playing-In-VR) · [Deutsch](DE-Playing-In-VR) · [Français](FR-Playing-In-VR) · [Русский](RU-Playing-In-VR) · [한국어](KO-Playing-In-VR)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

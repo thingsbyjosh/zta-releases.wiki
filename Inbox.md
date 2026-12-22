@@ -1,84 +1,54 @@
 # Inbox
 
-Your mail: contract offers you sign or turn down here, notes from your manager, press questions, invitations, and the running threads with teams you are negotiating with.
+Your mail: letters from your manager, your team, the press and your rivals, invitations, and the threads where a team or a rival writes back. Offers and seats are signed in the [[Paddock]].
 
 ## The two panes
 
-Messages on the left, the one you are reading on the right. The heading is **Inbox**, with a chip beside it — **3 unread** — whenever something is waiting.
+**Inbox** is a two-pane mail client: the list on the left, the letter you are reading on the right. Filters at the top narrow it to **All**, **Unread**, **Pending decisions** or **Threads**, and **From** filters by sender (**Atenea**, **Team**, **Rivals**, **Press**, **Market**, **Invitations**). **Mark all as read** sits next to the unread count.
 
-Each row carries the sender's initials, their name, the date as **2026 · S14** (the year and the week of the season), the subject, and one word in small capitals underneath: **OFFER**, **MANAGER**, **INFO** or **NEGO**. A coloured dot on the right means you have not read it. A number in brackets after the subject — **(3)** — marks a negotiation thread and counts the messages inside it; the subject you see is the newest of them.
-
-The list runs newest first, in the order things actually arrived, so a message holds its place even when your career crosses into a new year.
-
-Opening a message marks it read: the dot goes out and the number on the **Inbox** tab drops by one. Open any message of a negotiation thread and the whole thread is marked read at once.
-
-The reading pane repeats the kind and the date as **2026 · Season S14**, then the subject in large type, then who wrote it and what they are: **Your manager**, **Team Principal**, **Motorsport press**, **Event organiser**, **Your sponsor** or **Rival driver**.
+Letters that need an answer are tagged **Decision** and show their deadline. An invitation warns you when it clashes with your rounds, and offers can take you to the **Paddock**. Opening a message marks it read. In a conversation, your reply stays in the thread and the other side writes back the next day. Dates inside letters show the month name, and credit amounts use the thousands separator of your language.
 
 ## Mail arrives when the clock moves
 
-Nothing lands while you sit on a screen. New mail is written at two moments: when a race settles, and when you advance the clock from **Hub** or **Race**. If you are waiting on a team's reply, move the clock and look again.
+Nothing lands while you sit on a screen. New mail is written when a race settles and as the clock moves, day by day, from **Hub** or **Race**. If you are waiting on a reply, move the clock and look again.
 
-Contract offers and courting notes carry two extra conditions: they are only written once you have run your calibration race, and only while the transfer window is open. Advance through the closed months and no new offer mail appears, however many teams are watching you. [[The-Clock-And-The-Calendar]] covers the year; [[The-Driver-Market]] covers the window; [[The-Calibration-Race]] covers the first one.
-
-Your first message is already there when the career starts — your manager, Atenea Montero, introducing herself under the subject **So this is real**. After that she writes on your birthday once a year, the first time you own a car from an era series and **Memories** opens to you, at each milestone, and at the close and the start of every season.
+Each championship has its own transfer window: it opens when three rounds are left to run and closes two weeks after the final round (championships of three rounds or fewer open after their first). See [[The-Clock-And-The-Calendar]] and [[The-Calibration-Race]].
 
 ## Who writes to you
 
-| Sender | What they send |
-|---|---|
-| Atenea Montero, **Your manager** | The opening letters and your first target. Milestones: first podium, first win, three in a row, a bad run, a new reputation band, **Contract year**. **Money check before {track}** when you cannot cover the next entry fee. The season close, the new season, your birthday, and the bad news when a team decides not to renew you. |
-| A **Team Principal** | Contract offers, renewals and rival bids. Courting notes. The repair bill after a costly weekend, while you drive for them — as a privateer that one comes from Atenea. The verdict when a team was watching you for a seat. Stand-in invitations. |
-| Dario Quesada, **Motorsport press** | The interviews that ask you a question, the preseason power rankings, and the year-turn round-up of who retired and who arrived. |
-| **Zero to Apex Events**, **Event organiser** | Invitations to special events. |
-| Your sponsor | The letter when a card is signed, a word about its clause, and the goodbye when the deal ends. |
-| A **Rival driver** | A line after a duel — respectful, prickly, or worse if the two of you have history. |
+Atenea (your manager), your team principal, the press, your rivals, event organisers and your sponsors. After a race they write about what actually happened: where you started, how many places you gained, laps led, how close the finish was, the rain, the rival you fought with, your standing and the next round. The same letter does not come twice until all its versions have been used, and smaller things are written about only sometimes.
 
-Two of these carry a button that only takes you somewhere. A courting note carries **View in Market**. **Money check before {track}** carries **View garage**, because selling a car is the fastest way to cover the entry.
+You also get letters for licences you earn or lose, plus a last reminder from 1 October before one expires (see [[Superlicenses]]), and from your team boss when a contract ends (**Contract ended**). If you lose a seat, the letter says so plainly.
 
-## Offers you can answer here
+A courting note or a finance warning carries a button that only takes you somewhere, such as **View in the Paddock** or **View garage**.
 
-An offer mail carries its terms and its buttons: **Accept the offer** and **Decline**, with **Negotiate** in front of them when the seat has room to argue. **Accept the offer** signs the contract from the mail, exactly as signing from **Paddock** → **OPPORTUNITIES** would.
+## Offers
 
-Four shapes turn up, and the subject tells them apart.
+Formal offers live in **Paddock** → **Offers**, with the car in its livery, the team principal's letter and the terms side by side; you sign or decline them there. Seats that teams open to applications are under **Drivers wanted**, and your current and future deals and renewals are under **My contracts**. Negotiation no longer exists: an offer is taken or declined. An unsigned offer does not stop you applying to other teams in the same series; when you sign one, the others are withdrawn with no hard feelings.
 
-- **Contract offer: {series}** — a team bringing you a seat. Buttons as above.
-- **Renewal: {series}** and **Early renewal: {series}** — your own team extending you. These never pass through the market: the mail says so, and it is the only place you can sign them. A renewal never shows **Negotiate** and there is no version of it to open elsewhere — you take the terms or you turn them down. While one is waiting, **Garage** marks your **ACTIVE CONTRACT** with the chip **Renewal on the table**, which is pointing you back here.
-- **{team} wants to sign you** — a rival bid, which lands alongside your renewal at the year turn. Same buttons, and signing either one closes the other.
-- **We are watching you: {series}** — a courting note, with no buttons at all. Nothing is on the table yet. The only control is **View in Market**, which takes you to **Paddock** → **OPPORTUNITIES**.
-
-An offer that carries **Requires tryout** shows only **Decline**. There is nothing to accept until you have run the audition; start it from the offer itself. See [[Tryouts]].
-
-A chip under the message, **4 weeks to reply**, counts down what is left. It appears on offers with room to negotiate and on invitations. An offer runs out four weeks after it first appeared, whether or not the chip is on it.
-
-Once you answer, the buttons go and a line at the foot of the message says what you did: *You accepted this offer. The seat is yours. The contract is now in your career.*, or *You declined this offer. The team has been informed.*
+Offers show how long you have left, and on the last day the message goes back to unread at the top of the inbox. Offers you declined are folded away. If a team cannot sign you, the app says which licence you are missing.
 
 ## When an offer is no longer on the table
 
-The buttons are replaced by a chip, **Offer expired** or **Offer withdrawn**, and a line telling you which of five things happened. The distinction matters, because two of them are worth waiting out and three are not.
+The letter shows **Offer expired** or **Offer withdrawn** and says which of these happened:
 
 | What the message says | What happened |
 |---|---|
-| *The time to reply ran out, so this seat is no longer yours to take.* | You had four weeks and they passed. |
-| *That season has already started. This one got away.* | You advanced the clock past the start of the season the seat was for. |
-| *The team pulled it off the table before you answered.* | The team withdrew it. Nothing you did. |
-| *This offer belongs to a transfer window that has already closed.* | The mail is from an earlier year. The market opens again on 1 September. |
-| *The seat was filled while this sat here. Nothing was decided on your side.* | Someone else took the seat before you decided. |
+| *The time to reply ran out, so this seat is no longer yours to take.* | The deadline passed. |
+| *That season has already started. This one got away.* | The clock moved past the start of that season. |
+| *The team pulled it off the table before you answered.* | The team withdrew it. |
+| *This offer belongs to a transfer window that has already closed.* | The window is over. |
+| *The seat was filled while this sat here. Nothing was decided on your side.* | Someone else took the seat. |
 
-Declining is not expiring: a seat you turned down keeps its closing line instead. And a renewal never expires this way — it sits on top of the contract you already hold, and the final version arrives in January with the market shut.
+## Threads with rivals and your team
 
-## Negotiation threads
-
-A thread is one item in the list, marked **NEGO** and carrying the message count in brackets. Open it and you get the whole conversation as bubbles in date order, the team's on one side and yours labelled **You** on the other, with **Open negotiation** at the bottom to go back to the table.
-
-Your own bubbles are rebuilt from the live negotiation rather than stored as mail, so when a thread ends they go with it. The team's messages stay: **Counter-offer**, **We moved for you**, **We need an answer**, **Final offer**, **Agreement reached**, **Offer withdrawn**, **Seat filled**, **Reservation lapsed**. At the year turn every open thread closes and you get **Season turnover: {series}**.
-
-If the negotiation behind a thread no longer exists, the thread stays readable but **Open negotiation** is gone. That is the correct end state, not a broken button. [[Negotiating]] covers the table itself.
+After a contact, or a long fight swapping places, the other driver may write to you. You can apologise, play it down or hit back, and each answer changes how he and his team see you. If your team sees you in two incidents in four races, it asks you to commit to clean driving; keeping that promise helps you with the team and breaking it hurts.
 
 ## Press interviews
 
 An interview asks you one question and gives you three answers: **Answer with humility**, **Take the bait**, **Give the PR answer**.
 
-They arrive after your first win, when you are in a title fight, when you win a title, and when a team lets you go. Only one interview waits at a time — if you have not answered the last one, the next is not written.
+They arrive after your wins (not only the first), when you are in a title fight, when you win a title, and when a team lets you go. Each one comes from a named journalist, with questions about your season. Only one interview waits at a time — if you have not answered the last one, the next is not written.
 
 Each tone does something different, and none of them is free of consequence.
 
@@ -90,9 +60,9 @@ Each tone does something different, and none of them is free of consequence.
 
 After you answer, the journalist writes back with the piece he filed, and that line replaces the buttons.
 
-**Where to watch the effect.** Answering moves your reputation points — the figure in **Paddock** → **OPPORTUNITIES**, under **REPUTATION**, and the **REP** card on **Results**. It does *not* move the four-digit number in the top right corner of the app. That corner is labelled **REP**, but the number under it is your Rating, not your reputation points. The label is in the wrong place and it will be corrected; until then, read that corner as your Rating and expect it to sit still after an interview. [[Glossary]] takes the two numbers apart.
+**Where to watch the effect.** Answering moves your reputation points — the **REP** card on **Results**. It does *not* move the four-digit number in the top right corner of the app. That corner is labelled **RATING** and is your Rating, so expect it to sit still after an interview. [[Glossary]] takes the two numbers apart.
 
-The warmth or coldness shows up later: as **RELATIONSHIP** on that team's offer card, and, when you have needled the same rival often enough, as your nemesis in red on **Profile**.
+The warmth or coldness shows up later: in how that team treats you and its offers, and, when you have needled the same rival often enough, as your nemesis in red on **Profile**.
 
 ## Invitations
 
@@ -104,13 +74,9 @@ There is deliberately no accept button. Entering an event means choosing a class
 
 The countdown chip on this one is the event's own window, not a mail deadline. When the window shuts the invitation closes on its own. See [[Special-Events]].
 
-### One round in someone else's car
+### Standing in for an injured driver
 
-Subject **A seat for one round: {track}**, written by a team principal whose regular driver has had to step down. It names the series, the track and the fee, and it offers **Accept the offer** and **Decline**.
-
-These are rare, and they never arrive for a round only days away or for a date your own calendar already claims. Only one is live at a time.
-
-**Decline** ends it and frees the slot for another week. **Accept the offer** replies *The car is yours for the round*, and from that moment the same message carries **Take the drive**, which builds the race. You can press it on any day from accepting up to the day of the round; you do not have to land the clock on the date. The fee is paid when you finish that race, whatever the result, and finishing in the front half leaves a good impression with the team you covered for. [[Money]] covers where it shows up.
+A team can call you to replace its injured driver for a few rounds. You race his car in his livery, your points count in that championship, and he comes back when it is over. Stand-in rounds are free to enter. A substitution enrols you only in the rounds you stand in for; the other rounds of that series can be raced as a privateer with the **Enter as privateer** button, which explains the costs, including the season entry fee, before you confirm. If a substitution ends half done, it pays reputation in proportion to the rounds you raced, and rounds you skip as a substitute do not count against you as a retirement.
 
 ## The badge, and what the inbox keeps
 
@@ -123,23 +89,18 @@ The inbox holds around sixty messages, with a limit on each kind so no single se
 ## If something looks wrong
 
 - **"A message names a track like Silverstone_Intl_2019 instead of the real name"** - post-race mail now uses the same readable track name you see in **Times** and on **Results**. A message is written once and stored exactly as it was written, so one that arrived before this was fixed keeps the old wording for good. New mail reads correctly.
-- **"The corner says REP but the number never moves when I answer the press"** - that corner is your Rating, despite the label. Interviews pay reputation points, which you read in **Paddock** → **OPPORTUNITIES** under **REPUTATION**, and on the **REP** card on **Results**. The label will be corrected.
-- **"I am waiting for a team to reply and nothing arrives"** - replies are written when the clock moves, not in real time. Advance the days from **Race** and open the inbox again.
-- **"No new offers arrive however far I advance"** - offer mail is only written while the transfer window is open. Outside it, teams watch and do not write.
-- **"The offer mail has Decline but no way to accept"** - it needs a tryout. Open the offer in **Paddock** → **OPPORTUNITIES** and run the audition; the accept button appears after you pass.
-- **"The buttons vanished and the message just says the offer expired"** - read the line under the chip. It names which of the five endings applied, and one of them — a closed transfer window — is the only one worth waiting out.
-- **"An offer mail has no buttons at all and never did"** - check the subject. **We are watching you** is a courting note: nothing is on the table yet.
-- **"Open negotiation is missing from a thread"** - the negotiation behind it has ended, usually at the year turn. The thread stays as a record.
 - **"The Inbox badge says 2 but I can see four things to decide"** - the badge counts unread mail only. Decisions you have already read are not in it.
 - **"Open event does nothing"** - the event has closed or is no longer loaded. The attempt is recorded in the support log in **Settings**.
-- **"Take the drive is not on the stand-in message"** - it only appears after you accept, and only up to the day of that round. Past the date, the drive is gone.
 - **"An old message disappeared"** - the inbox trims the oldest read mail that needs nothing from you. Nothing unread or unanswered is ever removed.
+- **"The corner number never moves when I answer the press"** - that is your Rating. Interviews pay reputation points, on the **REP** card of **Results**.
+- **"I am waiting for a reply and nothing arrives"** - replies are written when the clock moves. Advance a day from **Hub** or **Race**.
+- **"I want to sign an offer and there is no button here"** - open it in **Paddock** → **Offers**.
 - **"The inbox is empty and says No active career yet."** - the app is not reading a career. Open or create one first.
 
 ## See also
 
+- [[Paddock]]
 - [[The-Driver-Market]]
-- [[Negotiating]]
 - [[Contracts]]
 - [[Tryouts]]
 - [[Special-Events]]
@@ -153,6 +114,6 @@ The inbox holds around sixty messages, with a limit on each kind so no single se
 
 **English** · [Español](ES-Inbox) · [Português](PT-Inbox) · [Italiano](IT-Inbox) · [Deutsch](DE-Inbox) · [Français](FR-Inbox) · [Русский](RU-Inbox) · [한국어](KO-Inbox)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

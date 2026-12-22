@@ -1,6 +1,6 @@
 # Perfil
 
-Tu historial como piloto: tu rating y la letra que lo acompaña, tu sitio en el mundo, contra quién te miden y qué superlicencias te siguen faltando.
+Tu historial como piloto: tu rating y la letra que lo acompaña, tu sitio en el mundo, contra quién te miden y qué licencias de piloto tienes.
 
 La pestaña es **Perfil** y la línea bajo el título dice **Rating, rivales y trayectoria**. Aquí no se cambia nada de tu carrera profesional. Todo es de solo lectura salvo el filtro de la clasificación y **Ver todo**.
 
@@ -8,7 +8,7 @@ La pestaña es **Perfil** y la línea bajo el título dice **Rating, rivales y t
 
 El hexágono de la izquierda lleva la letra de tu banda en el color de esa banda. Al lado, el panel dice lo mismo de tres maneras.
 
-El número grande es tu rating. Debajo, un distintivo nombra la banda: **Sin clasificar**, **Novato**, **Promesa**, **Competente**, **Consolidado**, **Élite** o **Leyenda**. Y debajo, la distancia hasta la siguiente, escrita como **58 pts para Promesa (D)**. En la banda más alta no hay nada por encima y esa línea sencillamente no está.
+El número grande es tu rating. Debajo, un distintivo nombra la banda: **Sin ranking**, **Novato**, **Promesa**, **Competente**, **Consolidado**, **Élite** o **Leyenda**. Y debajo, la distancia hasta la siguiente, escrita como **58 pts para Promesa (D)**. En la banda más alta no hay nada por encima y esa línea sencillamente no está.
 
 Junto al número, una cifra verde con una flecha hacia arriba o una roja con una flecha hacia abajo es lo que tu última carrera le hizo a tu rating. Solo está cuando se ha movido. Esa cifra no se guarda con la partida: reinicia, o cambia de perfil de piloto en **Ajustes**, y el número se queda solo hasta tu siguiente carrera. **Inicio** muestra la misma flecha en su panel **Rating** y la pierde en el mismo momento.
 
@@ -16,15 +16,11 @@ El panel imprime debajo su propia definición: **Tu nivel deportivo (ELO): sube 
 
 En el extremo derecho del panel, un **#12** grande sobre **PUESTO MUNDIAL**. Es tu posición en todo el mundo activo, y sigue siendo global pongas lo que pongas en el filtro del panel de clasificación.
 
-## La esquina dice REP. Este panel dice ELO. Son el mismo número
+## La esquina pone RATING. Este panel pone ELO. Son el mismo número
 
-Arriba a la derecha de cada pantalla, bajo tu nombre, la app imprime **REP** y cuatro cifras. Ese número es tu **Rating**: el del hexágono de esta pantalla, el que la línea de arriba llama **ELO**.
+Arriba a la derecha de cada pantalla, bajo tu nombre, la app imprime **RATING** y cuatro cifras. Ese es el número del hexágono de esta pantalla, el que la línea de arriba llama **ELO**.
 
-No son tus puntos de reputación. La etiqueta está en el sitio equivocado y se corregirá. Hasta entonces, lee esa esquina como tu Rating.
-
-El tutorial de la interfaz repite el error en este mismo panel: la burbuja sobre el hexágono dice *REP es tu reputación en forma de número*. Misma palabra equivocada, mismo número debajo.
-
-Tus puntos de reputación son una puntuación aparte. Empiezan en 0 y se quedan en dos o tres cifras durante mucho tiempo, y se leen en **Mercado**, en el panel titulado **REPUTACIÓN**, impresos bajo el nombre de tu rango. La prueba más rápida de que son dos cosas: después de una carrera, **Resultados** muestra una tarjeta **ELO** y una tarjeta **REP** una al lado de la otra, cada una con su antes, su después y su cambio.
+No son tus puntos de reputación. Esos son una puntuación aparte que empieza en 0 y se queda en dos o tres cifras durante mucho tiempo: después de una carrera, **Resultados** muestra una tarjeta **ELO** y una tarjeta **REP** una al lado de otra.
 
 ## TRAYECTORIA
 
@@ -42,7 +38,7 @@ Una carrera solo se convierte en punto si se registró un rating al liquidarla. 
 
 Tres tarjetas, cada una con un nombre, una barra de color y un balance directo.
 
-La línea pequeña bajo cada nombre termina con el papel de la tarjeta. **Vecino de ELO más cercano** y **2.º vecino de ELO** son los pilotos más próximos a ti en la escala de rating, elegidos entre las series en las que tienes contrato. **Rival de mercado (asiento)** es el piloto al que desplazarías: el titular más débil de un asiento en la serie de mayor nivel en la que corres. Sin contrato, o sin nadie desplazable en ella, ese hueco lo ocupa un tercer vecino, que es por lo que dos tarjetas pueden acabar diciendo **2.º vecino de ELO**.
+La línea pequeña bajo cada nombre termina con el papel de la tarjeta. **Vecino de ELO más cercano** y **2º vecino de ELO** son los pilotos más próximos a ti en la escala de rating, elegidos entre las series en las que tienes contrato. **Rival de mercado (asiento)** es el piloto al que desplazarías: el titular más débil de un asiento en la serie de mayor nivel en la que corres. Sin contrato, o sin nadie desplazable en ella, ese hueco lo ocupa un tercer vecino, que es por lo que dos tarjetas pueden acabar diciendo **2º vecino de ELO**.
 
 La cifra a la derecha de cada tarjeta es tu balance directo contra ese piloto, victorias primero: verde mientras vas igualado o por delante, roja en cuanto vas por detrás. Un guion con una barra plana significa que nunca os han clasificado en la misma carrera.
 
@@ -73,25 +69,13 @@ Seis contadores en la columna derecha. No todos cubren el mismo periodo, y convi
 
 Así que una segunda temporada puede mostrar una docena de victorias junto a tres carreras y no hay nada roto: las victorias son de toda tu carrera profesional y las carreras son de este año. Tu número de carreras de por vida es la cifra **CARRERAS** de tu ficha de piloto en **Inicio**, junto a **VICTORIAS** y **PODIOS**.
 
-Para tu progreso real en el escalafón, lee la barra del panel **Rating** de **Inicio**, o el panel **Siguiente nivel** de **Resultados**.
+Para tu progreso real en el escalafón, lee la barra del panel **Rating** de **Inicio**, o el panel **Siguiente tier** de **Resultados**.
 
 **EDAD** funciona solo con el año, así que cambia en el cierre de temporada y no el día de tu cumpleaños.
 
-## SUPERLICENCIAS
+## Licencias de piloto
 
-Una fila por cada campeonato que abre una superlicencia, la tengas o no. Las obtenidas llevan un **OBTENIDA** verde; el resto llevan un **PENDIENTE** dorado con un candado y luego enumeran qué hacer al respecto.
-
-Una fila pendiente puede mostrar dos vías.
-
-**GANA EL TEST** nombra la carrera de test única y la fecha en la que se corre esta temporada, y cierra con **GANA la carrera · IA al máximo**. El segundo puesto no basta, y el test se corre con la IA al máximo esté como esté tu propia dificultad. La línea lleva además el nivel en el que se abre el propio test, como **se abre en el Nivel 6**: esa ronda sigue bloqueada hasta que tu nivel profesional llega a ese nivel, aunque ya puedas conducir los coches.
-
-**POR RESULTADO DE TEMPORADA** se lee como **Termina en el top-10 de una temporada de la clase GT3_Gen2**: un campeonato completo en la clase inferior, terminado dentro de los puestos que nombra. Si estás inscrito en una temporada que sirve, la línea añade **ahora mismo P4 en** y el nombre de ese campeonato, para que veas lo lejos que estás sin salir de la pantalla.
-
-Cualquiera de las dos vías basta por sí sola. Una fila que solo muestra **POR RESULTADO DE TEMPORADA** es un campeonato cuyo test no tiene ronda en el calendario de este año.
-
-Toda fila pendiente termina con **Hasta que la consigas: sus rondas del calendario siguen bloqueadas y sus ofertas de mercado siguen retenidas.** Es la misma regla que te encuentras en **Carreras**, donde las rondas bloqueadas dicen **Requiere superlicencia**, y en **Paddock**, donde la firma se rechaza con **Necesitas antes la superlicencia de este campeonato**.
-
-El panel falta por completo cuando la app no consigue la lista del mod, que es lo que pasa cuando los dos no están en la misma versión. [Superlicencias](ES-Superlicenses) cubre el resto.
+El panel **Licencias de piloto** muestra la escalera NAT, C, B y A como chapas, una línea **Siguiente:** con una barra de progreso y los requisitos aún pendientes, y un aviso por cualquier licencia a punto de caducar. En **Superlicencias**, una fila para F1, otra para WEC, IMSA e IndyCar lleva el sello **EN MANO** o **PENDIENTE**; haz clic para ver todas las vías y lo que abre. [Superlicencias](ES-Superlicenses) tiene las reglas.
 
 ## PUESTO MUNDIAL
 
@@ -103,15 +87,15 @@ La tabla recoge a los pilotos que tienen asiento esta temporada en una serie del
 
 El desplegable filtra la tabla por serie. **Todas las series** es el valor por defecto, y la lista de debajo recoge todas las series modernas que ahora mismo tienen pilotos activos. Filtrar cambia las filas y los puestos que llevan al lado; no cambia el **#** del panel de rating de arriba, que siempre es tu posición global.
 
-**Ver todo** aparece cuando la tabla completa es más larga que el corte, y abre **CLASIFICACIÓN MUNDIAL COMPLETA**: la tabla entera para el filtro que tengas puesto, con el nombre del filtro y un recuento de pilotos bajo el encabezado. Se desplaza dentro de su propio panel, y se cierra con el botón de cerrar, con Escape o pulsando fuera. Si la versión del mod no puede servir la tabla completa, la ventana se conforma con las filas que el panel ya mostraba, y **Aún no hay clasificación disponible.** significa que no tenía ninguna.
+**Ver todo** aparece cuando la tabla completa es más larga que el corte, y abre **Ranking mundial completo**: la tabla entera para el filtro que tengas puesto, con el nombre del filtro y un recuento de pilotos bajo el encabezado. Se desplaza dentro de su propio panel, y se cierra con el botón de cerrar, con Escape o pulsando fuera. Si la versión del mod no puede servir la tabla completa, la ventana se conforma con las filas que el panel ya mostraba, y **Aún no hay clasificación disponible.** significa que no tenía ninguna.
 
-## Si algo parece que no cuadra
+## Si algo parece raro
 
-- **«La esquina dice REP pero eso es claramente mi ELO»** - lo es. La etiqueta está mal y se corregirá. Esta pantalla muestra el mismo número en el hexágono y lo llama **ELO** en la línea de debajo. Tus puntos de reputación están en **Mercado**, en el panel **REPUTACIÓN**.
+- **«La esquina y el hexágono muestran el mismo número»** - ambos son tu Rating. Los puntos de reputación son la tarjeta **REP** de **Resultados**.
 - **«No hay flecha junto a mi rating»** - la flecha es lo que hizo tu última carrera. No se guarda, así que desaparece tras un reinicio o un cambio de perfil hasta que vuelvas a correr. También se oculta cuando la carrera no movió tu rating.
 - **«Mi hexágono dice Consolidado y mi distintivo de Inicio también dice Consolidado»** - son dos escalafones distintos que reutilizan la misma palabra. El hexágono es tu banda de rating; el distintivo con estrella de **Inicio** es tu rango de reputación. [Glosario](ES-Glossary) los separa.
 - **«CARRERAS dice 3 y he ganado doce veces»** - **CARRERAS** cuenta solo esta temporada y se reinicia al cambiar de año. **VICTORIAS**, **PODIOS** y **TÍTULOS** son de toda la carrera profesional. Tu número de carreras de por vida es la cifra **CARRERAS** de tu ficha de piloto en **Inicio**.
-- **«La XP de aquí no es la XP de Inicio»** - es otro número y no es tu progreso en el escalafón. Lee la barra del panel **Rating** de **Inicio**, o el panel **Siguiente nivel** de **Resultados**.
+- **«La XP de aquí no es la XP de Inicio»** - es otro número y no es tu progreso en el escalafón. Lee la barra del panel **Rating** de **Inicio**, o el panel **Siguiente tier** de **Resultados**.
 - **«Mi trayectoria tiene menos puntos que mi lista de Tiempos»** - una carrera solo se convierte en punto si se registró un rating al liquidarla. Las carreras antiguas, y aquellas en las que la app no pudo situarte, se quedan fuera en vez de dibujarse a cero.
 - **«La forma de la trayectoria no cuadra con cómo fue la temporada»** - el gráfico no tiene números en el eje vertical y se ajusta a tu rango. La cifra **desde** de la esquina del panel es la medida.
 - **«Una línea de rival empieza con un punto separador»** - el nombre del equipo de esas tarjetas todavía no está relleno, así que la línea abre con su separador. El rating y el papel que van después son correctos.
@@ -125,7 +109,7 @@ El desplegable filtra la tabla por serie. **Todas las series** es el valor por d
 - **«Falta el panel de Superlicencias»** - la app no ha podido conseguir la lista del mod. Comprueba que la app y el mod están en la misma versión; véase [Actualizar y desinstalar](ES-Updating-And-Uninstalling).
 - **«La pantalla dice Aún no hay carrera activa.»** - no hay ninguna partida cargada. Abre **Ajustes** y mira qué perfil de piloto está activo. **Cargando…** en su lugar significa que sigue esperando la respuesta del mod.
 
-## Véase también
+## Ver también
 
 - [Glosario](ES-Glossary)
 - [Inicio](ES-Hub)
@@ -142,7 +126,7 @@ El desplegable filtra la tabla por serie. **Todas las series** es el valor por d
 
 [English](Profile) · **Español** · [Português](PT-Profile) · [Italiano](IT-Profile) · [Deutsch](DE-Profile) · [Français](FR-Profile) · [Русский](RU-Profile) · [한국어](KO-Profile)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

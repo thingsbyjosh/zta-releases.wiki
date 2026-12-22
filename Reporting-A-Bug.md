@@ -17,7 +17,7 @@ The most useful thing you can do before sending anything is to reproduce the fau
 
 ## The two files
 
-**Settings** → **Support** holds one card, **Activity log**: *A single file with everything that happened: races, purchases, difficulty changes, app actions. If something goes wrong, share this file with your report.* The **View log** button beside it opens `%LOCALAPPDATA%\ZeroToApex\logs` in Explorer.
+The **View log** button is also on the **Play** screen, for when AMS2 does not link. **Settings** → **Support** holds one card, **Activity log**: *A single file with everything that happened: races, purchases, difficulty changes, app actions. If something goes wrong, share this file with your report.* The **View log** button beside it opens `%LOCALAPPDATA%\ZeroToApex\logs` in Explorer.
 
 Two files sit in there, and you want both.
 
@@ -34,7 +34,7 @@ Neither grows forever. When one gets very large the mod starts it fresh on the n
 
 - The app version and the interface language, on the first line of the session.
 - Every folder the app went looking for at startup, each marked found or missing.
-- Every screen you opened, in order, and for offers, negotiations and events the id of the one you were looking at.
+- Every screen you opened, in order, and for offers and events the id of the one you were looking at.
 - Every action the app sent to the game and what came back, refusals included, with the reason written out. An order that never reached the game at all is recorded as exactly that.
 - Each race: your finishing position, the size of the field, the series, class and track, and your best lap.
 - Whether every value of the race setup landed in the game, or which ones did not.
@@ -64,7 +64,7 @@ A file named `zta_crash_<date>_<time>.dmp` may also appear beside the logs. It i
 
 Reporting these again costs you time and tells us nothing new.
 
-**The REP number in the top right corner.** Under your name the app shows the label **REP** followed by a four-digit number. That number is your Rating, not your reputation points. They are two different things: Rating is your sporting level and is always four digits, while reputation points start at zero and stay small for a long time. The label is in the wrong place and it will be corrected. Until then, read that corner as your Rating, and read your reputation points on **Market**, under **REPUTATION**. [[Glossary]] sets out which number is which and where each one is shown.
+**The known issues of 0.8.3**, listed on [[Known-Limitations]]. For races that are not recorded or a crash, still send your log.
 
 **Safe mode: this AMS2 build is not supported; game actions are disabled.** and the **AMS2 version not supported** notice are the mod refusing to run against an AMS2 version it has not been checked against. That is a guard, not a failure. What is worth telling us is which AMS2 version you are on.
 
@@ -104,6 +104,6 @@ Sharing race data is a different thing. **Settings** → **Send race data** send
 
 **English** · [Español](ES-Reporting-A-Bug) · [Português](PT-Reporting-A-Bug) · [Italiano](IT-Reporting-A-Bug) · [Deutsch](DE-Reporting-A-Bug) · [Français](FR-Reporting-A-Bug) · [Русский](RU-Reporting-A-Bug) · [한국어](KO-Reporting-A-Bug)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

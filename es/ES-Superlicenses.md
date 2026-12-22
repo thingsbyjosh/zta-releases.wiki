@@ -1,43 +1,59 @@
 # Superlicencias
 
-Un permiso permanente que tres campeonatos exigen antes de plantearse siquiera contar contigo, y las dos formas de conseguirlo.
+Zero to Apex tiene una escalera de licencias de piloto, **NAT**, **C**, **B** y **A**, y por encima cuatro superlicencias: **F1**, **WEC**, **IMSA** e **IndyCar**. Las consigues corriendo, los pilotos de la IA también las necesitan y pueden caducar.
 
 ## Dónde se lee
 
-**Perfil** tiene un panel de **Superlicencias** con una fila por campeonato restringido. Cada fila lleva el sello **OBTENIDA** en verde o **PENDIENTE** en dorado. Una fila pendiente lista debajo las dos vías —**GANA EL TEST** y **POR RESULTADO DE TEMPORADA**— y cierra siempre con la misma línea: **Hasta obtenerla: sus rondas del calendario siguen bloqueadas y sus ofertas de mercado, retenidas.**
+**Perfil** tiene un panel **Licencias de piloto**. Muestra la escalera como chapas (NAT, C, B, A), una línea **Siguiente:** con una barra de progreso y los requisitos aún pendientes, una línea de aviso por cualquier licencia a punto de caducar y una sección **Superlicencias** con una fila para cada una, con el sello **EN MANO** o **PENDIENTE**. Haz clic en una fila para ver todas las vías hacia ella y lo que **Abre**.
 
-Hay otros cuatro sitios donde se repite.
+Otros sitios lo repiten.
 
-- **Carreras**: una ronda en la que no puedes entrar lleva un candado dorado que dice **Requiere superlicencia**. Pulsa esa chapa y el calendario limpia sus filtros y se desplaza hasta la tarjeta del propio test, haciéndola parpadear en dorado. La tarjeta del test lleva el distintivo **TEST DE SUPERLICENCIA**, y al pasar el ratón por él se lee *Gana este test único para conseguir la superlicencia que protege*.
-- **Campeonatos**: el campeonato aparece bajo **BLOQUEADOS** con un candado donde otras series bloqueadas muestran un número de fase. Ábrelo y el panel derecho es **ACCESO · 2 VÍAS DE ENTRADA**, con las mismas dos vías y el calendario de la serie debajo.
-- **Mercado**: sus asientos llegan con la chapa dorada **PRETENDIDO** y un candado que dice **requiere superlicencia**. Un ascenso desde una cantera a uno de estos campeonatos llega igual: la escalera no se salta la licencia.
-- Intentar firmar de todas formas se rechaza en rojo junto al botón que pulsaste: **Necesitas antes la superlicencia de este campeonato**.
+- **Carreras**: una ronda bloqueada por una superlicencia lleva un candado dorado con **Requiere superlicencia**. Donde esa licencia tiene un test, al pulsar la chapa se salta a la tarjeta del test, que lleva la etiqueta **TEST DE SUPERLICENCIA**.
+- **Campeonatos**: el bloque de acceso de una serie que necesita superlicencia dice que la exige (antes necesitas la licencia A), con las vías debajo.
+- **Paddock**: cuando un equipo no puede ficharte, la app dice qué licencia te falta.
+- **Correo**: recibes una carta cuando consigues o pierdes una licencia, y avisos antes de que caduque una.
 
-## Las tres licencias
+## La escalera de licencias
 
-Los tres campeonatos son **L7 · Oficial**. Sus tests están un peldaño más abajo, en **Tier 6**, y las dos clases nodriza también.
-
-| Campeonato | El test | Qué conduces, dónde y cuánto | O bien, por resultado de temporada |
+| Licencia | Nivel de series que cubre | Cómo se consigue | Caduca tras |
 |---|---|---|---|
-| **LMDh - WEC Hypercar** | **WEC Superlicense Test (Prologue)** | un LMP2 Gen1, Circuit de la Sarthe, 24 h a distancia completa | top 10 en una temporada de GT3 Gen2 |
-| **LMDh - IMSA GTP** | **IMSA Superlicense Test (GTP)** | un DPi, Daytona Sports Car Course, 6 h a distancia completa | top 10 en una temporada de GT3 Gen2 |
-| **F1 2023-25 (Hybrid Gen3)** | **F1 Superlicense Test (Rookie)** | un Formula Hybrid Gen1, Spielberg, 45 minutos | top 5 en una temporada de **F1 2019 (Hybrid Gen2)** |
+| NAT | 1-2 | empiezas con ella | nunca |
+| C | 3-4 | terminar 5 carreras en las últimas 2 temporadas | 3 temporadas sin correr a su nivel |
+| B | 5 | tener la C y terminar 6 carreras de nivel C o superior en las últimas 2 temporadas | 3 temporadas |
+| A | 6-7 | tener la B, terminar 4 carreras de nivel B o superior y quedar entre los 15 primeros de un campeonato de nivel B o superior, en las últimas 2 temporadas | 4 temporadas |
 
-Fíjate en que ninguno de los tres tests usa el coche del campeonato que abre. No conduces un LMDh para conseguir la licencia de LMDh.
+«Las últimas 2 temporadas» significa la actual y la anterior. Correr a un nivel superior mantiene vivas las licencias inferiores.
 
-Tres campeonatos de GT3 Gen2 alimentan las dos licencias de prototipos: **GT3 Gen2 - IMSA GTD**, **GT3 Gen2 - GTWC** y **GT3 Gen2 - NLS**. Vale cualquiera de ellos, y los tres son parrillas abiertas en las que puedes entrar por tu cuenta. La nodriza de F1 no lo es: **F1 2019 (Hybrid Gen2)** es una parrilla cerrada, así que esa vía empieza por un contrato.
+Las licencias C, B y A se piden cuando un equipo te **ficha**. No cierran el calendario: puedes entrar igualmente en una serie abierta como privado sin ellas.
 
-## Vía uno: gana el test
+**Los campeonatos de fórmula anteriores a 2015**, desde los coches de 1967 hasta el de 2012, no piden ninguna licencia, ni como privado ni para fichar con un equipo. Solo piden dinero. Consulta [La escalera y el acceso a las series](ES-The-Ladder-And-Series-Access).
 
-Cada test es una carrera única que aparece una vez al año en **Carreras**, en su propia fecha y con su propio pelotón de pilotos con nombre. No es un campeonato al que te apuntes ni es una parrilla cerrada: ningún equipo tiene que invitarte. Conseguir coche es harina de otro costal, y ahí es donde el test de F1 se diferencia de los otros dos.
+## Las cuatro superlicencias
 
-La palabra es **ganar**. La fila **GANA EL TEST** detalla las condiciones después de la fecha: **se abre en Tier 6 — GANA la carrera · IA máxima**. El segundo puesto no da nada.
+Hace falta una superlicencia para entrar en su campeonato, como privado o con equipo. Las cuatro necesitan antes la licencia **A** y después **cualquiera** de las vías.
 
-**Se abre en Tier 6, no cuando lo hacen sus coches.** Esta es la parte que pilla a la gente. El coche que usa el test puede estar disponible para ti un peldaño antes que el test mismo, así que la tarjeta puede quedarse en tu calendario con pinta de estar lista mientras la chapa de estado sigue diciendo **Bloqueada**. El **se abre en Tier 6** de la fila de **Perfil** es el número que decide.
+| Superlicencia | Abre | Puntos de licencia | Ganar el test | Puesto en campeonato, últimas 2 temporadas |
+|---|---|---|---|---|
+| **Superlicencia de F1** | F1 2023-25 (Hybrid Gen3) | 30 puntos de monoplazas en 4 temporadas | **F1 Superlicense Test (Rookie)** | top 5 en **F1 2021 (Hybrid Gen2)** |
+| **Superlicencia WEC** | LMDh - WEC Hypercar | 30 puntos de resistencia en 4 temporadas | **WEC Superlicense Test (Prologue)** | top 10 en un campeonato GT3 Gen2 |
+| **Superlicencia IMSA** | LMDh - IMSA GTP | 30 puntos de resistencia en 4 temporadas | **IMSA Superlicense Test (GTP)** | top 10 en un campeonato GT3 Gen2 |
+| **Superlicencia Indy** | IndyCar 2023 | 25 puntos de monoplazas en 4 temporadas | no tiene test | sin vía por puesto |
+
+Los puntos de licencia se conceden según tu **posición final** en un campeonato. Cuanto más fuerte la serie, más paga. Entre los monoplazas, los campeonatos recientes de F1 y V8/V10 y la Formula E pagan 40 al campeón, los monoplazas americanos 40, las temporadas de F1 de 1983 y 1989-1991 30, y los demás monoplazas, entre ellos las temporadas de F1 de 1986 y 1988, 25 o 12. En resistencia, los prototipos de cabeza pagan 30 al campeón, GT1 y GTE 25, LMP2 18 y GT3 12.
+
+## Ganar un test
+
+Tres de las cuatro superlicencias tienen test (IndyCar no). Cada test es una carrera única que aparece una vez al año en **Carreras**, en su propia fecha y con su propio pelotón de pilotos con nombre. No es un campeonato al que te apuntes ni es una parrilla cerrada: ningún equipo tiene que invitarte. Conseguir coche es harina de otro costal, y ahí es donde el test de F1 se diferencia de los otros dos.
+
+La palabra es **ganar**. El segundo puesto no da nada. Una victoria vale tres temporadas: la superlicencia se emite cuando además tienes la licencia A.
+
+**Se abre en Tier 6, no cuando lo hacen sus coches.** Esta es la parte que pilla a la gente. El coche que usa el test puede estar disponible para ti un peldaño antes que el test mismo, así que la tarjeta puede quedarse en tu calendario con pinta de estar lista mientras la chapa de estado sigue diciendo **Bloqueada**. Lo que decide es tu nivel de carrera.
 
 La IA corre en lo más alto de la escala pongas lo que pongas. **Ajustes** → **Auto o Heredado** → **Dificultad IA** lo dice en su propia descripción: *Los tests de acceso siguen forzando la IA máxima.* Todo lo demás de ese panel sigue obedeciendo a tus elecciones: tipo de salida, reglas de boxes, clima, duración de las sesiones. Solo la dificultad se te escapa de las manos. La contrapartida es que la dificultad adaptativa no aprende nada de un test: pase lo que pase ahí fuera, el número de tu categoría no se mueve.
 
 Dos de los tres tests son carreras de resistencia a distancia completa. En la pantalla previa a la carrera, bajo **DURACIÓN DE CARRERA**, elige cualquier valor entre **5 %** y **100 %** y lee el número grande de debajo para ver a qué te estás apuntando de verdad. Ganar un test acortado cuenta exactamente igual que ganar uno completo.
+
+El test del WEC es el Prologue de pretemporada: se corre el 24 de febrero, cuatro días antes de la primera cita del WEC y en el mismo circuito. El Prologue real es en Qatar, que no está en Automobilista 2, así que se corre en Kyalami, el mismo sustituto que usa esa primera cita.
 
 Perdértelo no cuesta nada. No estás inscrito hasta que corres la carrera, así que un test sin correr no es un DNF y no toca tu valoración. Deja pasar la fecha y la tarjeta se vuelve **Pasada**; el test vuelve al año siguiente.
 
@@ -47,20 +63,20 @@ No hay **Inscripción de temporada** que pagar: el test es un examen puntual, no
 
 Sí hay una **Inscripción de carrera**, y es la misma cifra que el **PREMIO** impreso en la tarjeta. Gana y la recuperas; pierde y la habrás pagado para nada.
 
-El coche es la parte cara, y no es igual en los tres. Ningún test te presta un coche gratis.
+El coche es la parte cara, y no es la misma en los tres.
 
 - Los tests de **WEC** e **IMSA** se comportan como cualquier otra carrera: dos botones, **COMPRAR** y **ALQUILAR**, con el precio en cada uno. La fila **Alquiler de coche (todo incluido)** para una carrera cuesta varias veces lo que paga el test, así que incluso una victoria te deja en números rojos ese día. La línea bajo los botones, *coste total estimado de la carrera*, es la cifra fiable: suma la inscripción, el coche y los desplazamientos.
-- El test de **F1** usa un coche de fábrica: nada que comprar, nada que alquilar, un solo botón. Pero hasta que tus puntos de reputación no lleguen al nivel Título, ese botón está muerto y dice **Requiere reputación de Título (REP 400)**. Ese umbral va en puntos de reputación, no en el número de cuatro dígitos de la esquina; sigue leyendo. En un coche de fábrica no hay línea de *coste total estimado de la carrera*, porque el coche no te cuesta nada.
+- El test de **F1** usa un coche de fábrica, que no se puede comprar.
 
-Aprobar cobra una tasa única de licencia, y el momento importa: **se cobra en el instante en que se abre la licencia, no cuando te inscribes.** Si ganas el test pero tu saldo no cubre la tasa, la licencia no se abre y no se te cobra nada; la fila de **Perfil** simplemente sigue en **PENDIENTE**. Vuelve con el dinero y gánalo otra vez.
+Ganar cobra además una tasa única si tu saldo la cubre.
 
-## Vía dos: termina una temporada
+## Las vías de la temporada y de los puntos
 
-La segunda fila, **POR RESULTADO DE TEMPORADA**, dice **Termina entre los 5 primeros en una temporada de clase F-Ultimate** o **Termina entre los 10 primeros en una temporada de clase GT3_Gen2**, con la clase escrita exactamente como la escribe la app, guion bajo incluido. Cuando estás corriendo una temporada de esa clase, la fila añade tu posición en vivo: **actualmente P3 en GT3 Gen2 - GTWC**.
+Un puesto cuenta cuando el campeonato cierra, en su última ronda, usando tu posición en la tabla final. Ser tercero a falta de tres rondas todavía no da nada, así que termina la temporada.
 
-Se resuelve cuando el campeonato cierra, en su última ronda, usando tu posición en la tabla final. Ser tercero a falta de tres rondas todavía no da nada. Y marcharse en ese momento tampoco: termina la temporada.
+La vía GT3 admite cualquiera de los cuatro campeonatos **GT3 Gen2** (IMSA GTD, GTWC, NLS, WEC LMGT3), todos parrillas abiertas en las que puedes entrar por tu cuenta. **F1 2021 (Hybrid Gen2)** es una parrilla cerrada, así que esa vía empieza con un contrato. Los puntos de licencia se suman durante las últimas cuatro temporadas, así que varios años buenos pueden hacer lo que un año grande no hizo.
 
-## Lo que una superlicencia no es
+## Lo que no es una licencia
 
 Hay cuatro cosas distintas que deciden si un campeonato te quiere, y se confunden constantemente.
 
@@ -69,36 +85,33 @@ Hay cuatro cosas distintas que deciden si un campeonato te quiere, y se confunde
 | Nivel de carrera | tu peldaño, de 1 a 7, que sube con XP | a qué series puedes entrar siquiera |
 | Rating | tu nivel deportivo, cuatro dígitos | si un equipo te considera suficientemente bueno para el asiento |
 | Puntos de reputación | lo conocido que eres | tu nivel de fama y unas pocas puertas de fábrica |
-| Superlicencia | un permiso, la tienes o no | estos tres campeonatos, y nada más |
+| Licencia | un permiso, se tiene o no | quién puede ficharte, y los cuatro campeonatos con superlicencia |
 
-Hay una etiqueta mal puesta que conviene conocer antes de que te cueste una tarde. **La esquina superior derecha de la app muestra REP seguido de un número de cuatro dígitos, y ese número es tu Rating, no tus puntos de reputación.** Son dos números distintos en dos escalas distintas: el Rating arranca en 1250 y se queda en cuatro dígitos; los puntos de reputación arrancan en 0 y tardan mucho en dejar de ser pequeños. La etiqueta se corregirá. Hasta entonces, lee esa esquina como tu Rating, y lee tus puntos de reputación en **Mercado**, bajo **REPUTACIÓN**.
-
-Esto muerde justo en esta página. El **Requiere reputación de Título (REP 400)** del botón del test de F1 cuenta puntos de reputación. Cuatro mil en la esquina no lo cumplen; cuatrocientos en **Mercado**, sí.
+La esquina superior derecha de la app muestra **RATING** seguido de un número de cuatro cifras. Tus puntos de reputación son un número aparte, mucho más pequeño.
 
 Ninguna de las cuatro sustituye a otra. Una licencia no te compra Rating, y el Rating no hace de licencia.
 
-## Qué hace la licencia, y dónde se detiene
+## Caducidad
 
-Es permanente. Sobrevive al fin de temporada y dura el resto de la carrera, y no hay nada que te la quite: ni una mala temporada, ni un contrato roto.
+Una licencia caduca si dejas de correr a su nivel: las licencias C y B tras tres temporadas, la A tras cuatro y una superlicencia tras cuatro temporadas sin correr en su campeonato. La NAT no caduca nunca. Una licencia superior que sigas usando mantiene vivas las inferiores, y perder una se lleva las superiores.
 
-Lo que cambia es exactamente la línea que promete el panel: las rondas del campeonato dejan de estar bloqueadas en **Carreras**, y sus ofertas dejan de estar retenidas en **Mercado**.
+Lo ves venir: el panel de **Perfil** muestra una línea ámbar, recibes un correo y un último recordatorio desde el 1 de octubre. Con una salida a ese nivel la conservas. Una vez perdida, tienes que volver a cumplir los requisitos. Sin licencia C, B o A puedes seguir corriendo ese nivel como privado; sin superlicencia su campeonato está cerrado del todo para ti.
 
-Lo que no hace es meterte en un coche. Los tres campeonatos son **L7 · Oficial** y los tres son parrillas cerradas. Así que la licencia es la segunda de tres puertas: llegar a **Tier 7**, tener la licencia y luego ser contratado. La tarjeta de la ronda te dice cuál está cerrada: la chapa dorada **Requiere superlicencia** está ahí mientras la licencia siga pendiente, la chapa de estado dice **Bloqueada** mientras te falte eso o el nivel de carrera, y pasa a **Por invitación** cuando ya cumples ambos y lo único que falta es el contrato.
+A las carreras empezadas antes de la 0.8.3 se les dan las licencias que sus resultados ya han ganado.
+
+## Lo que una superlicencia no hace
+
+No te sienta en un coche. Los cuatro campeonatos son de nivel 7 y parrillas cerradas, así que sigues necesitando ese nivel de carrera y un equipo que te fiche, a través del [Paddock](ES-Paddock). Un contrato que ya firmaste se respeta aunque las reglas de licencias hayan cambiado a su alrededor.
 
 ## Si algo parece raro
 
-- **«Gané el test y Perfil sigue diciendo PENDIENTE»** - mira tu saldo en el momento en que cruzaste la meta. La tasa de licencia se cobra al aprobar, y si no puedes cubrirla, la licencia no se abre y no se te factura. Vuelve a ganarlo con el dinero en el banco.
-- **«Pulsé el candado dorado y no se movió nada»** - el salto limpia tus filtros y se desplaza a la tarjeta del test dentro de esa misma lista. Si la fecha del test no está entre los días en pantalla, saca la fecha de la fila de **Superlicencias** en **Perfil** y usa el salto a fecha del calendario.
-- **«Quedé segundo y no me dieron nada»** - el test pide la victoria, y solo la victoria. No se guarda nada parcial.
-- **«El test está en mi calendario pero no puedo entrar»** - la chapa de estado dice **Bloqueada** y el motivo es tu nivel de carrera. La fila de **Perfil** dice **se abre en Tier 6**; que el coche ya esté disponible no cambia eso.
-- **«La IA es imposible en este»** - es lo que se busca. El test corre siempre con la IA al máximo, digan lo que digan tus ajustes de dificultad, y la carrera no enseña nada a tu dificultad adaptativa.
-- **«El test dura veinticuatro horas»** - la pantalla previa a la carrera tiene **DURACIÓN DE CARRERA**. Al **5 %** es una tarde, y una victoria es una victoria.
-- **«Alquilar el coche cuesta más de lo que paga el test»** - así es, en los dos tests de resistencia. El **PREMIO** solo cubre la **Inscripción de carrera**; el **Alquiler de coche (todo incluido)** corre de tu cuenta. Lee el *coste total estimado de la carrera* antes de comprometerte.
-- **«El botón del test de F1 dice Requiere reputación de Título (REP 400)»** - esa barrera cuenta puntos de reputación, no el número de cuatro dígitos de la esquina. Mira en **Mercado**, bajo **REPUTACIÓN**, el número que está leyendo de verdad.
-- **«Me ha salido en Carreras una tarjeta de resultado de temporada del test»** - el test es una serie de una sola ronda, así que correrlo termina esa serie en el acto y recibe una tarjeta de resultado como cualquier otra temporada cerrada.
-- **«Tengo la licencia y las rondas siguen bloqueadas»** - quedan dos puertas. Es una serie **L7 · Oficial** y una parrilla cerrada, así que necesitas **Tier 7** y luego un contrato firmado en **Mercado**. En **Campeonatos** la serie sigue bajo **BLOQUEADOS** hasta que estén las dos cosas.
-- **«Un equipo me ofreció un asiento ahí y la firma se rechazó»** - el mensaje junto al botón dice **Necesitas antes la superlicencia de este campeonato**. La tarjeta ya te lo estaba diciendo: **PRETENDIDO**, más un candado que dice **requiere superlicencia**.
-- **«El panel de ACCESO dice pendiente en vez de nombrar un test»** - el test de esa licencia no tiene ronda con fecha en el año en el que estás. Usa la vía de temporada, o vuelve a mirar la fecha después del cambio de año.
+- **«He ganado el test y la licencia sigue poniendo PENDIENTE»** - también necesitas la licencia A. La victoria se guarda tres temporadas.
+- **«He quedado segundo y no me han dado nada»** - el test pide la victoria, y solo la victoria.
+- **«El test está en mi calendario pero no puedo entrar»** - mira tu nivel de carrera: el test se abre en Tier 6, aunque su coche ya esté disponible.
+- **«La IA es imposible en este»** - está pensado así. El test se corre siempre con la IA al máximo, y no enseña nada a tu dificultad adaptativa.
+- **«El test dura seis horas»** - la pantalla previa a la carrera tiene **DURACIÓN DE CARRERA**. Al **5 %** es un rato, y una victoria es una victoria.
+- **«Alquilar el coche cuesta más de lo que paga el test»** - así es, en los dos tests de resistencia. Lee el *coste total estimado de la carrera* antes de comprometerte.
+- **«Un equipo no puede ficharme»** - la app nombra la licencia que te falta. Abre **Perfil** y mira lo que aún pide.
 
 ## Ver también
 
@@ -116,7 +129,7 @@ Lo que no hace es meterte en un coche. Los tres campeonatos son **L7 · Oficial*
 
 [English](Superlicenses) · **Español** · [Português](PT-Superlicenses) · [Italiano](IT-Superlicenses) · [Deutsch](DE-Superlicenses) · [Français](FR-Superlicenses) · [Русский](RU-Superlicenses) · [한국어](KO-Superlicenses)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

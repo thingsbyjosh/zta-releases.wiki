@@ -4,9 +4,9 @@ The problems people actually report, what each one is, and what to do about it. 
 
 ## Start with the log
 
-**Settings** → **Support** → **View log** opens `%LOCALAPPDATA%\ZeroToApex\logs`. Two files live in there, `zta_support.log` and `zta_engine.log`, and a report wants both.
+**View log**, on the **Play** screen or in **Settings** → **Support**, opens `%LOCALAPPDATA%\ZeroToApex\logs`. Two files live in there, `zta_support.log` and `zta_engine.log`, and a report wants both.
 
-Everything is in them: every launch attempt, every folder found or missing at startup, every race settled, every purchase, every difficulty change, and every command the app sent that the game refused, with the reason written out. A line goes in when you open the calibration race, the card shop, an event pre-race, driver creation, a negotiation, your results or the season rollover, so a failure can be placed in the flow. Errors inside the app go in too, up to thirty a session, and past that the log says it has stopped recording them. A photo that will not load leaves the exact path that failed.
+Everything is in them: every launch attempt, every folder found or missing at startup, every race settled, every purchase, every difficulty change, and every command the app sent that the game refused, with the reason written out. A line goes in when you open the calibration race, the sponsorship shop, an event pre-race, driver creation, an offer, your results or the season rollover, so a failure can be placed in the flow. Errors inside the app go in too, up to thirty a session, and past that the log says it has stopped recording them. A photo that will not load leaves the exact path that failed.
 
 Read it before you write anything. Several failures name their own fix in it, in plain English: which livery pack threw your grid away, which program is sitting on the game's renderer, which race settings did not land. Half of this page ends in "read the log" because the log knows causes the screen cannot show. [[Reporting-A-Bug]] covers what else to send.
 
@@ -26,13 +26,13 @@ The link is made by **Play** and nothing else. [[Linking-With-AMS2]] has the ful
 
 **AMS2 didn't start in time.** The app waits about two minutes for the game to appear. Antivirus is not the cause of this one — antivirus gives you a different panel, below. Steam updating, a shader rebuild after an AMS2 patch, a cold slow disk, or Steam's own launch picker sitting open waiting for an answer are the causes. The message is not the end of the attempt either: the app keeps listening, so if the game is still loading, leave it alone and the app opens by itself when the game answers.
 
-**It sits on Connecting…, or says it is not connected.** The link is a conversation, and it can be slow, refused, or already taken. Slow is the common one. **AMS2 is running but not linked to the app. Press Link to attach.** appears after a handful of seconds without an answer, and Automobilista 2 takes far longer than that to reach its main menu, so seeing that message over the game's loading screens means nothing is wrong. In VR the engine can take around fifteen seconds longer still. Leave it: the app comes to the front the moment the game answers, and it reconnects on its own if the link drops later. Only treat it as real when AMS2 has been sitting at its own main menu for a while.
+**It sits on Connecting…, or says it is not connected.** The link is a conversation, and it can be slow, refused, or already taken. Slow is the common one. **AMS2 is running but not linked to the app. Press Restart AMS2 to link it.** appears after a handful of seconds without an answer, and Automobilista 2 takes far longer than that to reach its main menu, so seeing that message over the game's loading screens means nothing is wrong. In VR the engine can take around fifteen seconds longer still. Leave it: the app comes to the front the moment the game answers, and it reconnects on its own if the link drops later. Only treat it as real when AMS2 has been sitting at its own main menu for a while.
 
 Refused has one cause worth knowing: only one copy of the game can hold the link. A second Automobilista 2 already running with the mod occupies it, and the new one has nothing to talk to. Close every copy and press **Play** once. Reopening or reloading the app is safe by contrast — the fresh connection replaces the old one instead of queueing behind it — and each connection is written to the support log as it is made.
 
 **AMS2 bridge could not start.** Security software took the mod's files. The panel lists three steps in order: **Open Windows Security > Virus & threat protection > Protection history and check whether Zero to Apex was quarantined.**, **Reinstall only from the official GitHub release, then verify the release SHA-256.**, and **If it was blocked, submit the file to your security provider as a false positive.** The line above them names what was missing — **The required Zero to Apex DLL is missing.**, **The Zero to Apex DLL is invalid or damaged.**, **Windows denied access while the AMS2 bridge was starting.**, and a dozen more. Copy that line into your report; it is the difference between a deleted file and a permissions problem. The next section covers the exclusions.
 
-**AMS2 version not supported.** Your game patched and the mod has not caught up. **Check for a mod update** is normally the answer. **Continue anyway (at your own risk)** plays regardless, and if the mod cannot attach to that build you land in the app with **Safe mode: this AMS2 build is not supported; game actions are disabled.**
+**AMS2 version not supported.** This version needs AMS2 V1.7.0 (builds 1.7.0.24 and 1.7.0.25); on the `previousbuild` branch keep Zero to Apex 0.8.2. Otherwise your game patched and the mod has not caught up. **Check for a mod update** is normally the answer. **Continue anyway (at your own risk)** plays regardless, and if the mod cannot attach to that build you land in the app with **Safe mode: this AMS2 build is not supported; game actions are disabled.**
 
 **Nothing links with three screens.** Triple screens are supported. When the mod walks the game's menus it measures the band the game actually draws its menu in, so black sides and unusual aspect ratios are handled, and it remembers what it measured for next time. What catches triple-screen rigs is the setting behind it: they are usually left in a full-screen mode, and the wizard's **Display requirement** step will not go green until it reads borderless. **Fix it for me** sets it with the game closed, keeping a copy of your display configuration first. See [[Required-AMS2-Settings]].
 
@@ -51,6 +51,10 @@ Only then is an exception worth making, and three folders cover everything the a
 | Your Automobilista 2 folder | The one extra file that sits there while you play, and the AI grids |
 
 Exclude those folders, not a whole drive. Restore anything already sitting in quarantine before you launch, because a file that was quarantined and then partly put back is the usual cause of the damaged-extraction-tool error below. [[Installing]] has the rest.
+
+## After updating to 0.8.3
+
+New cars and tracks without photos, or a notice saying the game assets are out of date: go to **Settings** → **Game assets** → **Regenerate**. A career that will not behave in 0.8.2 after being opened in 0.8.3 is expected: restore the copy of `saves` you made before updating.
 
 ## The first run image step
 
@@ -94,7 +98,7 @@ One warning is not a warning at all: on a multiclass weekend the game takes over
 
 A locked-up AMS2 window while the app works behind it is the memory search above. That is the big one, and it is fixed.
 
-Cyclic micro-stutter *while the app is running*, gone the moment it is not, has had three separate causes and all three are closed. The market board was being rebuilt from scratch every time the app refreshed its state — roughly once a second and a half, on the game's own thread, for a whole race — purely to count a badge. The automatic menu navigation kept trying to reach the Custom Race screen after the race was already live. And a hook that failed to install was retried inside the game's render loop, which could halve your frame rate outright.
+Cyclic micro-stutter *while the app is running*, gone the moment it is not, has had three separate causes and all three are closed. The list of offers was being rebuilt from scratch every time the app refreshed its state — roughly once a second and a half, on the game's own thread, for a whole race — purely to count a badge. The automatic menu navigation kept trying to reach the Custom Race screen after the race was already live. And a hook that failed to install was retried inside the game's render loop, which could halve your frame rate outright.
 
 In VR the cause is usually the headset panel. With the panel put away, the app was still being captured and copied frame after frame for nobody; on Oculus, a capture that could not start was retried every second on the headset's render thread; and a stale copy of the game's shared data left the panel deployed for a whole race, submitting a window no one could see. All three are fixed, and the panel now follows the truth: away when the session starts, back when you return to the menu.
 
@@ -106,7 +110,7 @@ If your machine simply cannot move a full grid, that is not a bug and there is a
 
 Two rules explain most of these.
 
-**A race is scored through Shared Memory.** With it off the mod never sees the session start and never sees you cross the line, so there is no result, no prize money, no XP and no championship points. You still drove it; it just does not exist. The app says so in an orange banner, **Shared Memory disabled in AMS2** — *Without it the mod can't read results or settle your races. Enable it in AMS2: Options → System → Shared Memory = "Project CARS 2", then restart the game.* — and the game says so in the pill before you press Start. See [[Required-AMS2-Settings]].
+**A race is scored through Shared Memory.** It must be set to **Project CARS 2**; the app warns you otherwise, even when another program has created the channel. With it off the mod never sees the session start and never sees you cross the line, so there is no result, no prize money, no XP and no championship points. You still drove it; it just does not exist. The app says so in an orange banner, **Shared Memory disabled in AMS2** — *Without it the mod can't read results or settle your races. Enable it in AMS2: Options → System → Shared Memory = "Project CARS 2", then restart the game.* — and the game says so in the pill before you press Start. See [[Required-AMS2-Settings]].
 
 **Results wait for you to leave the race.** Crossing the line does not open **Results**; leaving the session does. While you drive, the app shows **Race launched** with **Waiting for the race to finish…**. Quit to the AMS2 main menu and the app comes to the front with your result. Two things skip that wait: a simulated race, which has no session to leave, and a game that has stopped answering, where the app gives it a few seconds and opens the result anyway rather than ask you to exit a race that no longer exists.
 
@@ -120,19 +124,23 @@ There is also a rarer failure worth naming, because it produced the "it happens 
 
 **You win everything without driving.** That is **Race simulation (debug)**, doing exactly what it says: *races don't launch in the game; the mod generates the result (mostly podiums, can fail) to test career progression*. Look for **Race simulation: ON** on the **Play** screen or the **SIM** chip; the same switch is in **Settings**. Turn it off and the next race launches for real.
 
+## Known issues of 0.8.3
+
+Races that are not recorded, a crash on launch and invitations that do not arrive are known and still open. So are a few others: see [[Known-Limitations]]. If one happens to you, send your log.
+
 ## Numbers that read wrong
 
-**REP in the top right corner is not your reputation.** Under your name the app prints **REP** followed by a four-digit number, and that number is your **Rating**. The label is in the wrong place. It will be corrected; until then, read that corner as your Rating. Your reputation points are the two- or three-digit number in **Market**, under **REPUTATION**. The same mislabel is on every offer, where **REPUTATION REQUIRED** is a figure on the Rating scale — compare it against the corner, not against the **REPUTATION** panel. [[Glossary]] lays the two numbers side by side.
+**Rating and reputation are two numbers.** The corner shows **RATING**, your sporting level. Reputation points are the **REP** you see on **Results**. [[Glossary]] lays them side by side.
 
 **P0 and 0 points on a championship you are enrolled in.** Not a wiped season. **MY CHAMPIONSHIPS** prints your place in the series table, and you are not in that table until a round of it settles, so a series you have joined but not yet raced reads as a zero. It fills in with your first settled round; if you have raced one and it still reads zero, that round did not settle and the section above is where to look. Every table is cleared at the year change by design — last season's finish is filed, not lost.
 
-**Charged damage on a car you never raced.** Two different things do that, and [[Money]] separates them. The **Insurance premium** at **Season end** is billed for every contract you hold when the year turns, including one signed in the transfer window for a season that has not started, so it can arrive before that seat's first round. Damage from an attempt you restarted is a different matter and is not charged any more: the repair bill is measured from a fresh baseline taken on each start line, so only the race that counts gets billed and a clean final run counts as clean.
+**Charged damage on a car you never raced.** Two different things do that, and [[Money]] separates them. The **Insurance premium** at **Season end** is billed for every contract you hold when the year turns, including one signed for a season that has not started, so it can arrive before that seat's first round. Damage from an attempt you restarted is a different matter and is not charged any more: the repair bill is measured from a fresh baseline taken on each start line, so only the race that counts gets billed and a clean final run counts as clean.
 
 **Every race is longer than the fuel tank.** That was a real fault: the multiplier measured against a fixed yardstick instead of against the race you were actually running, so a fourteen-lap race asked for twenty-one laps of fuel. It now follows your distance choice alone and can never ask for more than one tank.
 
-**The calibration race has fuel for one lap.** Same fault, same fix. The calibration is a fixed short race that always runs its full distance, so nothing is scaled for it. If you still see it, set **Fuel usage** to **Off** under **Settings** → **Race setup** → **Auto race multipliers**.
+**The calibration race has fuel for one lap.** Same fault, same fix. The calibration is a fixed short race that always runs its full distance, so nothing is scaled for it. If you still see it, set **Fuel usage** to **Inherited** under **Settings** → **Race setup** → **Auto race multipliers**.
 
-**Tyres never wear.** With **Tyre wear** on **On**, *full distance stays at x1, shorter ones scale up to x5*, so a full-length race runs authentic wear and a short one is raised to match. Tyres staying green all race means the switch is **Off** and your own Automobilista 2 setting is what is running. Either way your global setting is put back after each race. [[Weather-And-Race-Format]] has the preview line that tells you both axes before you launch.
+**Tyres never wear.** With **Tyre wear** on **On**, *full distance stays at x1, shorter ones scale up to x5*, so a full-length race runs authentic wear and a short one is raised to match. Tyres staying green all race means the switch is **Inherited** and your own Automobilista 2 setting is what is running. Either way your global setting is put back after each race. [[Weather-And-Race-Format]] has the preview line that tells you both axes before you launch.
 
 ## The grid on track
 
@@ -140,7 +148,7 @@ Automobilista 2 attaches each AI driver to a car by the name of the livery. If t
 
 | Symptom | What it is |
 |---|---|
-| The names in the race are not the ones the app shows | The game is racing the grid it read when it started. AMS2 only reads grids at launch. The banner **The grids on track are out of date** offers **Restart AMS2 now** and does it for you. |
+| The names in the race are not the ones the app shows | The app reloads changed grids in the running game. If that failed, **The grids on track are out of date** offers **Restart AMS2 now** and does it for you. |
 | The whole field is the game's own anonymous drivers | The grid was discarded. Usually a livery pack that renamed the paints our grid points at. Remove or disable it, or regenerate the grids from **Settings**, then restart the game. The log lists the drivers it did not recognise. |
 | Only certain circuits do it — Monza, Le Mans, the ovals | Those tracks run a different aero kit and the game looks the grid up under another class name. This is a different finding from the one above and the log says so outright, because sending you off to uninstall skins that had nothing to do with it was the old mistake. The grid is written for every variant we know; if one slips through, the log prints the class name to report. |
 | The same driver appears twice, with a number after the name | A class the career never runs has no championship field behind it, so its grid repeats a short cast across the liveries and numbers them to keep the names unique. On a career class each person appears once, and standings score a driver once per round, their best result, however many times a grid lists them. |
@@ -150,11 +158,11 @@ Automobilista 2 attaches each AI driver to a car by the name of the livery. If t
 
 ## Buttons that do nothing
 
-**The accept button on an offer.** Signing runs through a set of checks and a refused one is named on screen: **You already have a contract with this series for that season**, **Your exclusive contract blocks signing for that season**, **You can't cover this seat's buy-in**, **You need this championship's superlicense first**, **The signing window is closed**, **This offer is no longer available**, **The deal fell through — refresh the market and try again**, **Could not complete the action — refresh and try again**. The last two are the ones with no single named cause: go back to **Market** and open the offer again. See [[Offers]] and [[Market]].
+**Signing an offer.** A refused signature is named on screen, for example when you lack the licence: **You need the {licence} first**, or **You need this championship's superlicense first**. Open **Profile** → **Racing licences** to see what is missing. See [[Offers]] and [[Contracts]].
 
-**Cancelling one contract out of several.** There is no single button that ends them all, on purpose. Every contract card carries its own **Terminate contract**, in **Paddock** → **MY CONTRACTS**. If the whole tab is missing, the header reads **DECISION WEEK** and it comes back when that week ends. See [[Contracts]].
+**Cancelling one contract out of several.** There is no single button that ends them all, on purpose. Every contract card carries its own **Terminate contract**, in **Paddock** → **My contracts**. See [[Contracts]].
 
-**Calendar rounds that refuse the click.** Fourteen championships — Formula One, WEC, IMSA GTP, Indycar and the works-era GT and prototype grids — are closed grids you cannot enter on your own, and the calendar used to paint them as available and then refuse in silence. They now say **By invitation**, with the way in: *Closed grid — teams hire from the Market. Sign a contract to race here.* Era-memory rounds of those same classes were caught in that net by mistake and are open again, because a memory's ticket is the car, not a contract. Rounds can also carry **Requires superlicense**, **Requires DLC** or **One race per day**.
+**Calendar rounds that refuse the click.** Some championships — Formula One, WEC, IMSA GTP, Indycar and the works-era GT and prototype grids among them — are closed grids you cannot enter on your own, and the calendar used to paint them as available and then refuse in silence. They now say **By invitation**, with the way in: the text on the card. Teams hire into these seats from **Paddock**. Era-memory rounds of those same classes were caught in that net by mistake and are open again, because a memory's ticket is the car, not a contract. Rounds can also carry **Requires superlicense**, a missing racing licence, **Requires DLC** or **One race per day**.
 
 **Special events you cannot enter.** An event card is only clickable while it is live, playable and its content installed. Upcoming and finished cards are deliberately not clickable and the chip on them says which. **NEEDS {product}** or **MISSING CONTENT** means the event runs on a track or class you do not own, and once you own it the event opens on its own. A supporter-only event is clickable and takes you to Patreon. One that cannot be built gives you **Couldn't set this event up**. See [[Special-Events]].
 
@@ -180,7 +188,7 @@ Three facts make the fix obvious:
 - Pressing **Play** writes a fresh copy every time. An AMS2 update that deletes it puts nothing at risk — the next **Play** puts it back.
 - Launching AMS2 straight from Steam, with the app closed and that file gone, is your plain unmodded game. That is the test for whether the mod is involved at all.
 
-So: close AMS2, then open and close the app once, then start AMS2 from Steam and check the wheel. If it works, launch through **Play** again. If the file is still sitting in the game folder with the app closed, delete it by hand. And if you already had a `dinput8.dll` of your own from another mod, ours never overwrites it: yours is moved aside under the same name with `.ztobak` on the end and put back when ours goes — but while ours is in place, that other mod is the one not loading. [[Updating-And-Uninstalling]] lists everything the mod writes into your game folder and who takes each one back.
+So: close AMS2, then open and close the app once, then start AMS2 from Steam and check the wheel. If it works, launch through **Play** again. If the file is still sitting in the game folder with the app closed, delete it by hand. And if you already had a `dinput8.dll` of your own from another mod, ours never overwrites it: yours is moved aside under the same name with `.ztobak` on the end and put back when ours goes, and while ours is in place the mod passes everything through yours, so it keeps working. [[Updating-And-Uninstalling]] lists everything the mod writes into your game folder and who takes each one back.
 
 **Your wheel is not listed in the app.** That is a different thing entirely, and it is not a fault. **Settings** → **Controller / wheel** shows what the app can see, and a device reads as absent until you touch it: **No device detected yet. Press a button on your controller or wheel with this window in front: the browser does not reveal a device until you do.** Press something with the app focused and it appears, with the button or axis you are pressing shown live as **Button** or **Axis** and a number. Mappings are kept per device, so a rig with a wheel, a pad and a button box holds three separate ones and **Reset to defaults** undoes only the one you are looking at. A wheel's D-pad arrives as an axis and is accepted as one. See [[Navigating-Without-A-Mouse]].
 
@@ -199,9 +207,9 @@ So: close AMS2, then open and close the app once, then start AMS2 from Steam and
 - **"The app is still waiting and I finished ages ago"** - crossing the line is not leaving the session. Quit out to the AMS2 main menu and the app comes to the front with your result.
 - **"I went back to the pits and it wrote a DNF"** - retiring to the garage is a retirement. Use **Simulate to end** instead when you want to finish early.
 - **"My championship shows P0"** - you have not settled a round in that series yet. It is not a lost season.
-- **"REP in the corner is four digits and my reputation is not"** - that corner is your Rating. The label is wrong and will be corrected.
+- **"The app says it needs a licence"** - see **Profile** → **Racing licences**.
 - **"I keep winning without driving"** - **Race simulation (debug)** is on. Turn it off on the **Play** screen or in **Settings**.
-- **"The AI is behaving oddly and I don't recognise the names"** - restart AMS2 from the app first, since grids are read only at launch. If it persists, the grid was thrown away and the support log names why.
+- **"The AI is behaving oddly and I don't recognise the names"** - restart AMS2 from the app first. If it persists, the grid was thrown away and the support log names why.
 - **"A championship round will not open"** - look for **By invitation**, **Requires superlicense**, **Requires DLC** or **One race per day** on it.
 - **"The app closes itself with no error"** - run the current build once, let it close, and send `app_panic.log` from the logs folder with your report.
 - **"My wheel died in the game after an update"** - close AMS2, open and close the app once so it clears the file it puts in the game folder, then try the game straight from Steam.
@@ -233,6 +241,6 @@ So: close AMS2, then open and close the app once, then start AMS2 from Steam and
 
 **English** · [Español](ES-Troubleshooting) · [Português](PT-Troubleshooting) · [Italiano](IT-Troubleshooting) · [Deutsch](DE-Troubleshooting) · [Français](FR-Troubleshooting) · [Русский](RU-Troubleshooting) · [한국어](KO-Troubleshooting)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

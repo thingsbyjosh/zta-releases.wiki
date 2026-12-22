@@ -21,7 +21,7 @@ Only `saves\` is irreplaceable. Everything else the app rebuilds: delete `config
 
 ## Three careers, three folders
 
-The Play window, before it links to AMS2, shows **Driver profile** with three slots. A filled slot is a career, the one you are playing is marked **Active**, and **Play** stays disabled until one is picked — *Pick a career, or create one, to start*. An empty slot is a **New career** button with a large **+**; pressing it turns the slot into a **Career pace** choice, **Easy**, **Normal** or **Hard**, and picking one creates the career and names it **Save 1**, **Save 2** or **Save 3**. That pace is fixed for the life of that career. **Easy** and **Hard** stay visible as a small chip on the slot afterwards; **Normal** is the default and shows nothing.
+The Play window, before it links to AMS2, shows **Driver profile** with three slots. A filled slot is a career, the one you are playing is marked **Active**, and **Play** stays disabled until one is picked — *Pick a career, or create one, to start*. An empty slot is a **New career** button with a large **+**; pressing it turns the slot into a **Career pace** choice, **Easy**, **Normal** or **Hard**, and picking one creates the career and names it **Save 1**, **Save 2** or **Save 3**. You can change the pace later in **Settings**. **Easy** and **Hard** stay visible as a small chip on the slot afterwards; **Normal** is the default and shows nothing.
 
 The ✕ in a slot's corner asks **Delete this profile?**. Confirm with **Delete** and the career's folder goes with it: money, contracts, championships, race log, all of it. There is no undo and no recycling step.
 
@@ -31,9 +31,9 @@ Switching career rewrites the AI grids, so **Settings** tells you to restart AMS
 
 ## What belongs to a career, and what does not
 
-A career folder holds your money and your cars with the liveries you bought them in, your contract with its objectives and years left, your inbox, live negotiations, seat disputes and rivalries, the standings of every season you have closed, and the race log behind **Times**. It also holds your Rating and your reputation points, which are two different numbers.
+A career folder holds your money and your cars with the liveries you bought them in, your contract with its objectives and years left, your inbox, offers, applications and rivalries, your racing licences, the standings of every season you have closed, and the race log behind **Times**. It also holds your Rating and your reputation points, which are two different numbers.
 
-Worth knowing before you go looking for either of them in there: the top right corner of the app shows the label **REP** followed by a four-digit number, and **that number is your Rating, not your reputation points**. The label is in the wrong place and it will be corrected. Your reputation points are the smaller number in **Market**, under **REPUTATION**. [[Glossary]] sets out which is which.
+The Rating is the four-digit number next to **RATING** in the top right corner; reputation points are shown as **REP** on **Results**. [[Glossary]] sets out which is which.
 
 Some settings live inside the career too, so they can differ between your three: the adaptive difficulty of each category, your **Weather source** choice and the **Safety car / Full Course Yellow** rule. The rest — language, the paths to AMS2, the headset panel, **Most cars on track**, your **Send race data** answer, your Patreon link — is app-wide and shared by all three careers.
 
@@ -49,6 +49,8 @@ Each write goes to a temporary file and then replaces the old one in a single st
 
 Close AMS2, then copy the career's folder out of `saves\profiles\`. That folder is the whole career. To restore it, or to carry it to another machine, drop it back into `saves\profiles\` and it turns up as a slot in the Play window on the next start. The window only ever draws three slots, so a fourth folder is simply not shown: make room first.
 
+**Before updating to 0.8.3, back up `saves\`.** A career opened in 0.8.3 should not be opened with 0.8.2 again. The app also keeps its own copy of your careers before some big migrations (0.7.0 and 0.8.0); **Settings** → **Support** tells you where.
+
 Copy only the career folders when the destination is a different PC. The whole `ZeroToApex` folder carries `config.json`, and that file holds the path to AMS2 on the machine you copied it from; there is no path field in **Settings** to correct it afterwards. If you copied everything and the app never links to the game, delete `config.json` and run the welcome wizard again — your careers are not touched by that.
 
 ## Bringing in a career from an older build
@@ -61,7 +63,7 @@ An imported save is copied into the `saves\` folder and shows up in the Play win
 
 Your AMS2 installation, and your AMS2 user folder.
 
-It writes its AI grids into `UserData\CustomAIDrivers` there, backing up any file of yours it has to move aside. **Settings** → **Game files** → **Restore originals** hands those back and removes the mod's own; close AMS2 first, and expect the mod to write its grids again the next time you play. Skin packs you drop onto the window go into the game's custom livery overrides, and never into the AI folder, even when the pack ships one of its own.
+It writes its AI grids into `UserData\CustomAIDrivers` there, backing up any file of yours it has to move aside. **Restore originals**, on the **Play** screen, hands those back and removes the mod's own; close AMS2 first, and expect the mod to write its grids again the next time you play. Skin packs you drop onto the window go into the game's custom livery overrides, and never into the AI folder, even when the pack ships one of its own.
 
 The mod also loads through a `dinput8.dll` placed in the game folder. It is taken back out when you close the app, Alt+F4 included, and the uninstaller removes it too — which is why the uninstaller insists on closing AMS2 first, since the game holds that file open while it runs.
 
@@ -82,7 +84,6 @@ If you have been here since before the rename, `AMS2Career` in the same place is
 - **"There is a career.sav.tmp in my career folder"** - the last save could not replace the previous file. The previous one is intact, and the usual culprit is an antivirus or a cloud sync holding the folder open. Exclude `%LOCALAPPDATA%\ZeroToApex` from both.
 - **"I deleted the wrong slot"** - it is gone. Only a copy you made yourself brings it back.
 - **"There are two folders and one has a mangled name"** - Windows user names with accents used to produce a second folder with the accent broken. The mod merges it back into the right one when it starts, and the merge never overwrites a file that already exists on the correct side.
-- **"The corner says REP but that four-digit number is not my reputation"** - it is your Rating. The label is wrong and will be corrected. Your reputation points are in **Market**, under **REPUTATION**.
 - **"A setting I changed shows up in my other career"** - language, paths, the headset panel, **Most cars on track** and your **Send race data** answer are shared by all three. Only difficulty, weather and the yellow flag setting belong to one career.
 - **"There is still an AMS2Career folder next to ZeroToApex"** - the rename from the old name never ran, because the new folder already existed. Nothing was merged and nothing was lost. The mod is reading `ZeroToApex`; move anything you still want across by hand, with the app closed.
 - **"The app is open but nothing is being saved"** - the career is only written while AMS2 is linked. Check the connection state on the Play screen: **Not connected to the game** means nothing is being recorded.
@@ -101,6 +102,6 @@ If you have been here since before the rename, `AMS2Career` in the same place is
 
 **English** · [Español](ES-Where-Your-Save-Lives) · [Português](PT-Where-Your-Save-Lives) · [Italiano](IT-Where-Your-Save-Lives) · [Deutsch](DE-Where-Your-Save-Lives) · [Français](FR-Where-Your-Save-Lives) · [Русский](RU-Where-Your-Save-Lives) · [한국어](KO-Where-Your-Save-Lives)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

@@ -12,6 +12,8 @@ You get one signing per shop. Each card's button reads **Sign** with its price, 
 
 Two things the shop never does. It never offers a card that is already in your wallet, bench included. And it never keeps anything for you — the subtitle says it outright, **unsigned cards are gone when you leave**, and **Back to races** closes it for good.
 
+An upgraded card shows its upgraded effect on **Results**.
+
 What the shop can deal you depends on your career level. The earliest phases draw only from the cheaper rarities; International and Elite cards start appearing as you climb.
 
 ## What a card does
@@ -32,7 +34,7 @@ Every card face carries a trigger and, under it, the effect. The trigger decides
 
 **Always on** is the exception worth remembering: every other trigger needs you classified at the finish. Retire, and your passive cards still apply, nothing else fires, and any clause you are carrying still bites.
 
-The effect is one of five things: a multiplier on the race prize (**×1.15 race prize**), a flat payment (**+Cr 5.000 direct payout**), a cut off one of your bills (**−20% Tyres**), or a multiplier on **XP** or on **REP**. Fixed payments are added to the prize first and the multipliers then work on that total, and two multipliers in the same race compound instead of taking turns.
+The effect is one of five things: a multiplier on the race prize (**×1.15 race prize**, applied to the prize plus any result bonus), a flat payment (**+Cr 5.000 direct payout**), a cut off one of your bills (**−20% Tyres**), or a multiplier on **XP** or on **REP**. Fixed payments are added to the prize first and the multipliers then work on that total. Several prize multipliers in the same race do not multiply each other: the one that adds the most counts in full, the next adds half of what it would add on its own, the next a quarter, and so on. A single card pays exactly what it prints, and a stack never adds more than twice what its best card adds. A multiplier below one still cuts the whole prize.
 
 Some cards carry a smaller second line under the main effect, printed in a different colour. That is the price of the good half: a **per-race fee**, or a multiplier below one on the race prize, on **XP** or on **REP**. It belongs to the same card, so it only applies on races where that card's trigger fires. Read both lines before you sign.
 
@@ -40,7 +42,7 @@ Bill-cutting cards have two rules of their own. Discounts on the same bill stack
 
 ### The REP a card multiplies
 
-A card reading **×1.10 REP** moves your reputation points: the **REP** card on **Results**, the **REPUTATION** panel in **Market**. It does not move the four-digit number beside **REP** in the top right corner of the app. That corner is your **Rating**, not your reputation, and the label is in the wrong place. It will be corrected. Until then, if a REP card fires and the corner does not budge, nothing is broken — you are watching the wrong number.
+A card reading **×1.10 REP** moves your reputation points, the **REP** card on **Results**. It does not move the number labelled **RATING** in the top right corner of the app: that is your Rating, a different scale.
 
 ## Rarity and price
 
@@ -104,16 +106,9 @@ A few cards carry no number at all. They read **★** and a sentence, repeated u
 - the first reroll of every shop is free
 - the shop shows a fourth card
 - you can sign two cards per shop instead of one
-- offers in **Market** arrive one step better
-- you sit down in contract talks with more margin
+- your offers arrive one step better
 
-All five work only while the card is in a numbered slot. Bench the free-reroll card and the **Reroll** button stops reading **FREE**; that is the fastest way to see the rule for yourself.
-
-## Handing a card to a team
-
-In a negotiation, **Offer a sponsor** lists every card you own, bench included, and lets you put one on the table. Pick one and the percentage next to the heading tells you what it bought you. Cheap cards show a negative number and the warning **Weak sponsor: offends the team** — offering one costs you margin instead of buying it. The Local and Regional tiers are the ones that offend; National and above earn you room.
-
-If the deal closes, the card is gone from your wallet. There is no refund: you gave it away, and that is what the team was paying for.
+They work only while the card is in a numbered slot. Bench the free-reroll card and the **Reroll** button stops reading **FREE**; that is the fastest way to see the rule for yourself.
 
 ## If something looks wrong
 
@@ -122,8 +117,8 @@ If the deal closes, the card is gone from your wallet. There is no refund: you g
 - **My card is in the wallet and nothing happens** — look at where it is sitting. Only the numbered slots are live; the **Bench** is storage.
 - **A card with six races left has not gone down** — it has been benched. Lifetime only ticks while slotted.
 - **No Tyre discount line on Results** — you were not charged for tyres that weekend, because your team covers the car, or because you rented and the whole car bill went through as rental. The money panel only lists what you actually paid.
-- **The card promised more than Results paid** — a fixed payment goes into the prize before the multipliers, and any second line on the card comes off the same settlement.
-- **My REP card fired and the corner number did not move** — that corner shows your Rating under a wrong label. Read reputation on the **REP** card in **Results** or in **Market**.
+- **The card promised more than Results paid** — a fixed payment goes into the prize before the multipliers, any second line on the card comes off the same settlement, and a prize multiplier that fires next to a bigger one only adds part of its extra. Each card's line on **Results** is what that card actually added.
+- **My REP card fired and the corner number did not move** — that corner is your Rating. Read reputation on the **REP** card in **Results**.
 - **I signed a card, rerolled, and now I cannot sign anything** — one signing per shop, and a reroll does not give it back.
 - **A card vanished and I never sold it** — it ran out of lifetime or fell to its clause. It was stamped **Expired** or **Lost** on the **Results** of the race it happened.
 - **The Sponsors tab shows a badge and I bought nothing** — it also lights up when one of your cards has an upgrade ready.
@@ -134,13 +129,13 @@ If the deal closes, the card is gone from your wallet. There is no refund: you g
 - [[Sponsors]]
 - [[Reading-Your-Results]]
 - [[Money]]
-- [[Negotiating]]
+- [[Paddock]]
 - [[Glossary]]
 
 ---
 
 **English** · [Español](ES-Sponsor-Cards) · [Português](PT-Sponsor-Cards) · [Italiano](IT-Sponsor-Cards) · [Deutsch](DE-Sponsor-Cards) · [Français](FR-Sponsor-Cards) · [Русский](RU-Sponsor-Cards) · [한국어](KO-Sponsor-Cards)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

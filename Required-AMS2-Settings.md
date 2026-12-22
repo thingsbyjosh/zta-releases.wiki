@@ -4,7 +4,7 @@ Two settings inside Automobilista 2 have to be right before a career works: Shar
 
 ## Shared Memory
 
-In AMS2, open **Options** → **System** and set **Shared Memory** to **Project CARS 2**. Then restart the game: it only opens that channel when it starts, so the restart is part of the setting.
+In AMS2, open **Options** → **System** and set **Shared Memory** to **Project CARS 2** (not another value). The app also warns you when another program has created that channel but nothing fills it. Then restart the game: it only opens that channel when it starts, so the restart is part of the setting.
 
 That channel is how the mod watches your race. Without it, it never sees the session start and never sees you cross the line, so the race is not scored: no result, no prize money, no XP, no championship points. You still drive it. It just does not count.
 
@@ -14,7 +14,7 @@ You get told in three places, and all three say the same thing:
 - In the game, before you press Start, the pill at the top of the screen turns amber: **SHARED MEMORY OFF** — *This race will NOT be scored: the mod cannot see it start or finish.* This one beats every other message that pill can show, because it is the only one that makes the whole race pointless.
 - In VR, the same warning in amber on the panel inside the headset, with the path underneath: *AMS2 > Options > System > Shared Memory = "Project CARS 2", then restart the game*.
 
-If races still go unscored after you have set it, open **Settings** → **Support** → **View log**. The line to look for says the engine has not been able to read Automobilista 2's shared memory for so many seconds while your career race was running, so that race cannot be scored. It ends by asking you to send the log, and that is the right thing to do with it: the setting is already on, and this one is a failure still being chased. [[Reporting-A-Bug]] covers where to send it.
+If races still go unscored after you have set it, open **View log**, on the **Play** screen or in **Settings** → **Support**. The line to look for says the engine has not been able to read Automobilista 2's shared memory for so many seconds while your career race was running, so that race cannot be scored. It ends by asking you to send the log, and that is the right thing to do with it: the setting is already on, and this one is a failure still being chased. [[Reporting-A-Bug]] covers where to send it.
 
 ## Borderless, not fullscreen
 
@@ -70,6 +70,10 @@ Weather is not in that block. It has its own control in the **Weather** section 
 
 So if you want the safety car available in every race, **On** is the whole answer, and you do not need to touch anything inside the game. If you never see one, read that row first: on **Inherited** the mod is not asking for it at all.
 
+## AI aggression on AMS2 1.7.0
+
+AMS2 1.7.0 splits AI aggression into "vs AI" and "vs player". The app writes the same value to both and checks both before the race.
+
 ## VR launches read a different display setup
 
 Borderless is a flat-screen setting. The wizard reads and writes the display config the game uses for its desktop window, and that is the only one it touches. When you launch through **SteamVR**, through **Oculus VR**, or into AMS2's OpenXR mode via **Choose in Steam**, the game builds its window from its own VR display settings, which the app neither reads nor fixes. A green tick in the wizard is not a promise about that window.
@@ -92,7 +96,7 @@ You do not have to guess which program it is. **Settings** → **Support** → *
 - The borderless fix, which is written with the game closed.
 - Turning Smooth Motion off.
 - Changing **Most cars on track**, in **Settings** → **Performance**: *New limit saved. AMS2 reads it when it starts — if the game is open right now, restart it to race with this limit.*
-- The banner **The grids on track are out of date**: drivers changed seats while the game was running, and AMS2 only reads the grids when it launches. The banner carries a **Restart AMS2 now** button that does it for you.
+- **The grids on track are out of date**, only if it appears: the app normally reloads the grids without a restart, and asks you only when that fails. **Restart AMS2 now** does it for you.
 
 ## If something looks wrong
 
@@ -123,6 +127,6 @@ You do not have to guess which program it is. **Settings** → **Support** → *
 
 **English** · [Español](ES-Required-AMS2-Settings) · [Português](PT-Required-AMS2-Settings) · [Italiano](IT-Required-AMS2-Settings) · [Deutsch](DE-Required-AMS2-Settings) · [Français](FR-Required-AMS2-Settings) · [Русский](RU-Required-AMS2-Settings) · [한국어](KO-Required-AMS2-Settings)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

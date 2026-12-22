@@ -4,7 +4,7 @@ The tab that lists livery packs for Automobilista 2, tells you which of them you
 
 ## What the screen is
 
-**Skins** sits between **Garage** and **Settings** in the left column. The caption above the title still reads **SETTINGS · CONTENT**, left over from when this lived inside **Settings**; it is a tab of its own now.
+**Skins** sits in the tab bar, after **Garage**. The caption above the title still reads **SETTINGS · CONTENT**, left over from when this lived inside **Settings**; it is a tab of its own now.
 
 The title is **Recommended liveries**, and the line under it — **install opens the entry on overtake.gg — auto-download coming later** — is the honest summary of the screen. It does two things: it points you at packs worth having, and it unpacks one you have already downloaded into your game. The grid is a shortlist we keep, not a search of everything ever published.
 
@@ -63,7 +63,7 @@ Unpacking needs 7-Zip. The app ships with a copy and falls back to one already o
 
 Automobilista 2 reads liveries when it starts, and so does the mod. Install a pack mid-session and the game you are in has not seen it. That is the whole of what **Installed · restart AMS2 to see it** means.
 
-Launch the game again and three things arrive together: the cars wear the new paint on track, the card here turns **INSTALLED** with its count, and the real photos start replacing the factory ones. Those photos are built in the background from the pack's own preview images once the app reconnects to the game, and the screens swap over on their own — the card here, **Garage**, the pre-race **LIVERY** picker, **Memories**. Offers in **Market** and seat cards in **Paddock** still draw the factory paint; only the picture is out of date there, the car and the seat behind it are the right ones.
+Launch the game again and three things arrive together: the cars wear the new paint on track, the card here turns **INSTALLED** with its count, and the real photos start replacing the factory ones. Those photos are built in the background from the pack's own preview images once the app reconnects to the game, and the screens swap over on their own — the card here, **Garage**, the pre-race **LIVERY** picker, **Memories**. Seat cards in **Paddock** still draw the factory paint; only the picture is out of date there, the car and the seat behind it are the right ones.
 
 A paint whose override declares no preview image has nothing for the app to draw, so it keeps the factory photo while the car on track wears yours.
 
@@ -71,9 +71,9 @@ A paint whose override declares no preview image has nothing for the app to draw
 
 It changes how cars look. That is the whole of it.
 
-On track, the grid takes the real names those paints carry, and each driver ends up in the car that carries their name — no more finding a driver in a rival team's colours because the factory slot happened to sit there. Drivers your career has already moved are the exception: once the market puts someone in a seat, they keep that seat's car, because that transfer is the thing you are meant to see.
+On track, the grid takes the real names those paints carry, and each driver ends up in the car that carries their name — no more finding a driver in a rival team's colours because the factory slot happened to sit there. Drivers your career has already moved are the exception: once a move puts someone in a seat, they keep that seat's car, because that transfer is the thing you are meant to see.
 
-It does not rename teams, does not change who lines up beside you, does not add or remove cars or paints, and does not touch your credits, your Rating or your reputation points. Those last two are the pair the app makes easy to confuse: the four-digit number behind the **REP** label in the top right corner is your **Rating**, not your reputation points. The label is in the wrong place and it will be corrected — [[Glossary]] puts the two numbers side by side.
+It does not rename teams, does not change who lines up beside you, does not add or remove cars or paints, and does not touch your credits, your Rating or your reputation points. Those last two are the pair the app makes easy to confuse: the four-digit number next to **RATING** in the top right corner is your **Rating**, and reputation points are shown as **REP** — [[Glossary]] puts the two numbers side by side.
 
 Packs you installed by hand, outside this screen, count exactly the same. The mod reads the game's livery folder, not this catalog, so anything sitting in there shows up in the photos and in the grid names. What it will not do is light up a card here, because there may not be a card for it. [[Skins-And-Liveries]] covers your own paints, and what a livery is inside your career.
 
@@ -87,13 +87,13 @@ Read the count, not the badge. **19/28** tells you exactly how far the pack got.
 
 ## Removing a pack
 
-There is no uninstall button here. Delete the car's folder from `Vehicles\Textures\CustomLiveries\Overrides` in your AMS2 install and restart the game; the car goes back to its factory paints.
+Packs you installed by hand appear in **Skins** under **Installed packs**, with a button to remove them. Removing one does not bring back the files the pack replaced. You can also delete the car's folder from `Vehicles\Textures\CustomLiveries\Overrides` in your AMS2 install and restart the game.
 
 **Restore originals**, in the bottom left of the screen with the **Play** button, is a different thing. It hands back your own AI grid files and removes the ones the mod writes. It does not touch installed liveries.
 
 ## If something looks wrong
 
-- **"I installed a pack and the cars look the same"** - Automobilista 2 reads liveries at startup. Close the game and start it again with **Play**, in the **Session** panel on **Hub**.
+- **"I installed a pack and the cars look the same"** - Automobilista 2 reads liveries at startup. Close the game and start it again with **Play**.
 - **"I restarted and the card still doesn't say INSTALLED"** - the paints in your game do not carry the names that pack ships. Check you dropped the right archive, and that a second pack for the same car has not gone in over it.
 - **"It says 12/31 instead of 31/31"** - only some of that pack's liveries are in place. The usual cause is another pack for the same car installed afterwards.
 - **"I have two packs for one car and only one says INSTALLED"** - the badge goes to the one matching more of your paints. That is the one your game is using.
@@ -124,6 +124,6 @@ There is no uninstall button here. Delete the car's folder from `Vehicles\Textur
 
 **English** · [Español](ES-Skins) · [Português](PT-Skins) · [Italiano](IT-Skins) · [Deutsch](DE-Skins) · [Français](FR-Skins) · [Русский](RU-Skins) · [한국어](KO-Skins)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

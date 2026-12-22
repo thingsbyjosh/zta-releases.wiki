@@ -33,15 +33,13 @@ That chip is the one exception to the table above. It carries a padlock like the
 
 > Switching colours mid-season costs −{cr}, settled after the race, and your image with sponsors takes the hit. The new car & livery become your ride.
 
-The credits come out when the race settles, not when you press the button, and the car and paint you switched to become the ones you are held to for the rest of the season. The hit to your image is reputation points — the small number in **Market**, under **REPUTATION**. It is never itemised on screen; you simply read a lower number there afterwards.
-
-It is not the four-digit number in the top right corner of the app. That number sits behind the label **REP**, but it is your Rating. The label is in the wrong place and it will be corrected. [[Glossary]] puts the two numbers side by side.
+The credits come out when the race settles, not when you press the button, and the car and paint you switched to become the ones you are held to for the rest of the season. The hit to your image is reputation points (the **REP** on **Results**), not the four-digit **RATING** in the top right corner. [[Glossary]] puts the two numbers side by side.
 
 Between seasons this is free. Your last pairing stays pre-selected out of convenience, and moving off it costs nothing until you have finished a race with it in the new season. Under contract there is nothing to switch at all: the team decides.
 
 ## A paint is also a team
 
-A paint is not only how a car looks. Every paint slot belongs to a team, and that team name is what you read on a seat in **Paddock** and on an offer in **Market**. The car pictured on that offer is the car that paint belongs to, so it is the car you will actually drive if you sign.
+A paint is not only how a car looks. Every paint slot belongs to a team, and that team name is what you read on a seat or an offer in **Paddock**. The car pictured on that offer is the car that paint belongs to, so it is the car you will actually drive if you sign.
 
 Sign for a real team and you take one of its cars in its colours, which means the driver who was in it stops racing it. In the championships that ship with a fixed line-up, every rival keeps their own paint and their own number for the whole year, so the car beside you does not change colour between rounds. [[Rivals-And-Grids]] covers what that does to the field.
 
@@ -49,11 +47,11 @@ Sign for a real team and you take one of its cars in its colours, which means th
 
 A pack repaints slots that already exist. It does not add cars and it does not add paints: the counter in the **LIVERY** panel reads the same number before and after.
 
-What you get for it is everything drawn from those slots. On track the cars wear the new paint, and the grid takes the names those paints carry, which is why drivers stop turning up in a rival team's colours. In the app the real photos replace the factory ones on the **Skins** card, in **Garage**, in the **LIVERY** picker and in **Memories**. Offers in **Market** and seat cards in **Paddock** keep drawing the factory paint; only the picture is out of date there, the car and the seat behind it are the right ones.
+What you get for it is everything drawn from those slots. On track the cars wear the new paint, and the grid takes the names those paints carry, which is why drivers stop turning up in a rival team's colours. In the app the real photos replace the factory ones on the **Skins** card, in **Garage**, in the **LIVERY** picker and in **Memories**. Offers and seat cards in **Paddock** keep drawing the factory paint; only the picture is out of date there, the car and the seat behind it are the right ones.
 
 Those photos are built in the background from the pack's own preview images, once the app is connected to a running game, and the screens swap over on their own.
 
-What a pack does not do: it does not rename the teams you read in **Market** and **Paddock**, does not change who lines up beside you, and does not touch your credits, your Rating or your reputation points. Drivers your career has already moved keep the seat the market gave them, paint or no paint, because that transfer is the thing you are supposed to see.
+What a pack does not do: it does not rename the teams you read in **Paddock**, does not change who lines up beside you, and does not touch your credits, your Rating or your reputation points. Drivers your career has already moved keep the seat they were given, paint or no paint, because that transfer is the thing you are supposed to see.
 
 ## Running a paint of your own
 
@@ -95,7 +93,7 @@ The mod checks this every race and writes what it found — including whether a 
 
 ## If something looks wrong
 
-- **"I installed a pack and the card still says INSTALL ↗"** - nothing has read it yet. Launch Automobilista 2 once from **Hub**, then come back.
+- **"I installed a pack and the card still says INSTALL ↗"** - nothing has read it yet. Launch Automobilista 2 once with **Play**, then come back.
 - **"The count says 6/28"** - six of that pack's paints are in place. Usually another pack for the same car went in afterwards.
 - **"I have two packs for one car and only one is badged"** - the badge follows the paints your game is really using. The unbadged one is not installed, or not installed any more.
 - **"The chip says Championship livery and has a padlock, but I can still click the thumbnails"** - correct. That chip names the car and paint you settled on this season; it does not lock anything. Moving off it is allowed and costs what the warning under the buttons says.
@@ -123,6 +121,6 @@ The mod checks this every race and writes what it found — including whether a 
 
 **English** · [Español](ES-Skins-And-Liveries) · [Português](PT-Skins-And-Liveries) · [Italiano](IT-Skins-And-Liveries) · [Deutsch](DE-Skins-And-Liveries) · [Français](FR-Skins-And-Liveries) · [Русский](RU-Skins-And-Liveries) · [한국어](KO-Skins-And-Liveries)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

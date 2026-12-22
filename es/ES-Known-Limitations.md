@@ -2,23 +2,36 @@
 
 Lo que Zero to Apex no puede hacer, y lo que hace de una manera que prefieres saber ahora antes que descubrir a mitad de temporada.
 
+## Problemas conocidos en la 0.8.3
+
+- **Los coches comprados antes de la 0.8.3** se pueden seguir revendiendo a la antigua, igual que un coche comprado con un 100% de descuento.
+- **Las pruebas** pueden seguir cambiando tu rating, XP y REP. No se ha confirmado que una prueba nunca puntúe en un campeonato.
+- **Resultados sin registrar.** Algunos jugadores cuentan carreras que no se registran. La app te avisa cuando AMS2 tiene un bloque de Shared Memory que nunca se rellena; otras causas siguen abiertas. Envía tu log si te pasa.
+- **Invitaciones que no llegan.** Algunos jugadores de nivel alto cuentan que no les llega ninguna. En esta versión no cambió ninguna regla.
+- **El ritmo de la IA en clasificación** puede parecer mucho más rápido que en carrera.
+- **Cierre al lanzar** comunicado por un jugador. Aún sin solución.
+- **Inscribirte en una ronda futura** puede mostrar dos fechas distintas en el aviso, la de llegada y la de la carrera.
+- **Algunos pilotos de F-Classic** (Erik Comas, Mauricio Gugelmin) siguen sin estar en la lista de pilotos.
+- **Las fotos de los coches nuevos** no aparecen hasta que regeneras los assets del juego (**Ajustes** → **Assets del juego** → **Regenerar**).
+- **La VR a través de Virtual Desktop y SteamVR puede ir a tirones**, con o sin el mod.
+
 ## El juego lo tiene que arrancar la app. No hay forma de esquivarlo.
 
 El mod entra en Automobilista 2 mediante un archivo que la app deja en tu carpeta del juego antes de que este se lance, y Windows lee ese archivo una vez, al arrancar. El archivo solo está ahí mientras la app está abierta, y se retira cuando la cierras.
 
 Así que un AMS2 arrancado desde Steam, desde un acceso directo del escritorio o desde la carpeta del juego es AMS2 a secas. Sin carrera profesional, sin tus parrillas, sin resultado registrado y sin forma de engancharse después. Pasa siempre por **Jugar**.
 
-La VR no cambia nada de esto. **Modo de lanzamiento del juego** con **VR** elegido, y la fila **Runtime VR** de debajo —**SteamVR**, **Oculus VR**, **Elegir en Steam**— solo deciden *cómo* arranca la app el juego. No te dan ninguna manera de arrancarlo tú y quedar vinculado. Si AMS2 ya está abierto cuando pulsas **Jugar**, el botón pasa a **Reiniciar AMS2** y te explica por qué antes de cerrar nada: **AMS2 ya está abierto. Windows solo lee el archivo del mod cuando el juego arranca, así que hay que reiniciarlo. Se perderá cualquier carrera en curso.**
+La VR no cambia nada de esto. **Modo de lanzamiento del juego** con **VR** elegido, y la fila **Runtime de VR** de debajo —**SteamVR**, **Oculus VR**, **Elegir en Steam**— solo deciden *cómo* arranca la app el juego. No te dan ninguna manera de arrancarlo tú y quedar vinculado. Si AMS2 ya está abierto cuando pulsas **Jugar**, el botón pasa a **Reiniciar AMS2** y te explica por qué antes de cerrar nada: **AMS2 ya está abierto. Windows solo lee el archivo del mod cuando el juego arranca, así que hay que reiniciarlo. Se perderá cualquier carrera en curso.**
 
 No hay ningún ajuste para desactivar esto, y no lo va a haber.
 
 ## AMS2 lee lo que escribimos una vez, al arrancar
 
-El juego carga parrillas, libreas y datos de carrera profesional cuando arranca y no vuelve a mirar. Todo lo que cambie con AMS2 en marcha llega a la pista en el siguiente lanzamiento, no antes. Es el mismo reinicio con cinco disfraces distintos:
+El juego carga libreas y ajustes al arrancar, así que la mayoría de los cambios hechos con AMS2 en marcha llegan a pista en el siguiente lanzamiento. Las parrillas de pilotos son la excepción: la app las recarga sin reiniciar.
 
 | Qué ha cambiado | Dónde lo ves | Qué hace falta |
 |---|---|---|
-| Los pilotos han cambiado de asiento tras un fichaje o un fin de temporada | Aviso **Las parrillas en pista están desactualizadas** — *Ha habido cambios de asiento desde que AMS2 arrancó. El juego solo lee las parrillas al lanzarse, así que reinícialo para correr contra las nuevas alineaciones.* | **Reiniciar AMS2 ahora**, en el propio aviso |
+| Los pilotos cambiaron de asiento tras un fichaje o un cambio de temporada | Nada: la app recarga las parrillas en el juego en marcha. Solo si eso falla, una ventana, **Las parrillas en pista están desactualizadas** | **Reiniciar AMS2 ahora** en esa ventana, o **Ignorar** para seguir corriendo con las alineaciones viejas. |
 | Has instalado una librea | **Instalado — reinicia AMS2 para verlo** | Reiniciar |
 | Has cambiado el **Máximo de coches en pista** | **Nuevo límite guardado. AMS2 lo lee al arrancar: si el juego está abierto ahora mismo, reinícialo para correr con este límite.** | Reiniciar |
 | Has cambiado de perfil de carrera profesional y se han reconstruido las parrillas | **Las parrillas se han regenerado para este perfil. Reinicia AMS2 para aplicarlas.** | Reiniciar |
@@ -36,10 +49,10 @@ Lo que sacas a cambio es que la app no dibuja encima de tu carrera. Desde el mom
 
 El mod corre dentro de Automobilista 2, en el mismo hilo que dibuja tus frames, así que no sale gratis. Dos cosas de la app cambian lo que cuesta, y merece la pena probar las dos antes que nada:
 
-- **Ajustes** → **Rendimiento** → **Máximo de coches en pista** recorta las parrillas grandes hasta el número que elijas. **Sin límite** las deja como están. Se aplica la próxima vez que lances el juego.
-- **Poca RAM (experimental)**, abajo a la izquierda de la pantalla **Jugar**: *Actívalo si AMS2 se congela mucho rato (y su consumo de RAM se dispara) al dar a Carrera. Impide que el mod haga un barrido pesado de toda la memoria mientras carga la carrera.* Ese es para una congelación larga al lanzar, no para un tirón mientras conduces.
+- **Ajustes** → **Rendimiento** → **Máximo de coches en pista** recorta las parrillas grandes hasta el número que elijas. **Sin tope** las deja como están. Se aplica la próxima vez que lances el juego.
+- **Low RAM (experimental)**, abajo a la izquierda de la pantalla **Jugar**: *Actívalo si AMS2 se congela mucho rato (y su consumo de RAM se dispara) al dar a Carrera. Impide que el mod haga un barrido pesado de toda la memoria mientras carga la carrera.* Ese es para una congelación larga al lanzar, no para un tirón mientras conduces.
 
-Un tirón que se repite no es algo que tengas que adivinar. Cuando un frame tarda mucho más de lo que debería, el mod lo anota en el registro junto con un desglose de qué parte de su propio trabajo se comió el tiempo. **Ajustes** → **Soporte** → **Ver registro** abre la carpeta. Mete eso en tu reporte y la causa viene con él.
+Un tirón que se repite no es algo que tengas que adivinar. Cuando un frame tarda mucho más de lo que debería, el mod lo anota en el registro junto con un desglose de qué parte de su propio trabajo se comió el tiempo. **Ajustes** → **Soporte** → **Ver log** abre la carpeta. Mete eso en tu reporte y la causa viene con él.
 
 En VR hay un caso más. El panel del casco tiene que desplegarse en los menús y retirarse mientras conduces. Si está convencido de que sigues en los menús, se pasa toda la carrera reflejando la ventana, y eso se nota como un tirón constante. La razón habitual es tener Shared Memory desactivada en AMS2, lo que deja al mod sin poder distinguir una carrera de un menú: [Ajustes necesarios en AMS2](ES-Required-AMS2-Settings) tiene el ajuste.
 
@@ -47,13 +60,13 @@ En VR hay un caso más. El panel del casco tiene que desplegarse en los menús y
 
 Las herramientas de compensación para una plataforma de movimiento necesitan AMS2 arrancado en su modo OpenXR, y Steam solo ofrece ese modo a través de su propio selector de arranque. Los lanzamientos de VR directos de la app —**SteamVR** y **Oculus VR**— pasan de largo del selector, así que nunca llegan a él.
 
-El camino es **Elegir en Steam**, descrito en **Modo de lanzamiento del juego** exactamente así: *«Elegir en Steam» abre el propio selector de arranque de Steam: úsalo para elegir el modo OpenXR de AMS2 (el que necesitan las herramientas de compensación de plataformas de movimiento).* La fila **Runtime VR** lo etiqueta como **Abre el selector de arranque de Steam — OpenXR, plataformas de movimiento, OpenComposite**.
+El camino es **Elegir en Steam**, descrito en **Modo de lanzamiento del juego** exactamente así: *«Elegir en Steam» abre el propio selector de arranque de Steam: úsalo para elegir el modo OpenXR de AMS2 (el que necesitan las herramientas de compensación de plataformas de movimiento).* La fila **Runtime de VR** lo etiqueta como **Abre el selector de arranque de Steam — OpenXR, plataformas de movimiento, OpenComposite**.
 
 Te cuesta dos cosas. El panel flotante de dentro del casco no se arma por esa vía, porque la app no puede saber qué opción elegiste en el selector, así que gestionas tu carrera profesional en el monitor. Y la app no puede contestar el selector por ti: si lo dejas ahí parado, el lanzamiento agota su tiempo y te sale **AMS2 no ha arrancado a tiempo.** mientras Steam espera un clic.
 
 ## El teclado del casco no tiene letras acentuadas
 
-El **Teclado en pantalla** con el que escribes nombres de piloto y de equipo dentro del casco lleva el alfabeto latino simple, cifras, guion, punto y apóstrofo, además de **espacio**, **borrar** y **listo**. Ni Ñ ni acentos, deliberadamente: cada fila de más es otra fila de teclas que fallar con la mirada.
+El **Teclado en pantalla** con el que escribes nombres de piloto y de equipo dentro del casco lleva el alfabeto latino simple, cifras, guion, punto y apóstrofo, además de **espacio**, **borrar** y **hecho**. Ni Ñ ni acentos, deliberadamente: cada fila de más es otra fila de teclas que fallar con la mirada.
 
 Si tu nombre necesita un carácter que no está ahí, escríbelo en el escritorio, antes de ponerte el casco o con el juego cerrado.
 
@@ -79,23 +92,17 @@ Una ronda no ocupa solo su día de carrera. Se queda con un bloque de días alre
 
 El mismo día y el mismo circuito es la excepción. Esas dos solo chocan si sus horarios reales se solapan, que es lo que permite que un doblete de verdad se sostenga. Y una carrera de Recuerdos nunca choca con nada: es tiempo libre.
 
-Te avisan antes de que te cueste nada. **Carreras** pone un **⚠** en un día con choque y la cabecera los cuenta, **{n} inscritas · {n} choques**. Lanzar una levanta **Conflicto de calendario** —*Ya tienes {serie} ese día. Correr esta marcará aquella como DNF. ¿Continuar?*— con **Correr igualmente** como botón que tienes que pulsar tú. **Campeonatos** marca la ronda a la que renunciaste como **Choque**, y cualquier otra carrera de ese día en otro circuito pasa a **En otra parte** en cuanto hayas corrido, porque el día está gastado.
+Te avisan antes de que te cueste nada. **Carreras** pone un **⚠** en un día con choque y la cabecera los cuenta, **{n} inscritas · {n} choques**. Lanzar una levanta **Conflicto de calendario** —*Ya tienes {serie} ese día. Correr esta marcará aquella como DNF. ¿Continuar?*— con **Correr igualmente** como botón que tienes que pulsar tú. **Campeonatos** marca la ronda a la que renunciaste como **Conflicto**, y cualquier otra carrera de ese día en otro circuito pasa a **Otra sede** en cuanto hayas corrido, porque el día está gastado.
 
 Ese DNF no es una línea en blanco. En una serie con la que tienes contrato, cuenta como una ronda a la que no te presentaste: tu Rating se lleva el golpe por ausencia, la falta queda en el expediente de tu contrato, y suficientes ausencias rompen el contrato antes de que acabe la temporada.
 
-## Los choques se comprueban contra la temporada en la que estás, y nada más
+## Avisos de coincidencias
 
-En una oferta del **Mercado**, el distintivo **⚠ Conflicto de calendario** —pasa el ratón para ver **Choca con: …**— compara esa serie con las temporadas en las que *ya estás inscrito*, usando el calendario de este año y solo las rondas que quedan por delante de hoy.
-
-Los acuerdos firmados durante una ventana de fichajes empiezan la temporada siguiente, y un asiento que firmas en esa ventana no queda inscrito hasta que cambia el año. Así que dos ofertas firmadas en la misma ventana pueden chocar entre sí toda la temporada sin que ninguna lleve el distintivo. Ya avanzado el año, con la mayoría de las rondas por detrás, a la comprobación le queda muy poco que comparar y el distintivo se calla por la misma razón.
-
-El distintivo tampoco se dibuja más que en las ofertas que podrías firmar ahora mismo. Una oferta retenida para un nivel de carrera profesional posterior, una que ya rechazaste y una cuyo requisito de rating no cumples no muestran nada.
-
-Hasta que cambie el año, lee las marcas ⚠ de **Carreras** y **Campeonatos** como la respuesta de verdad, y da por no comprobada una segunda firma dentro de la misma ventana.
+Antes de firmar, la app te avisa de las coincidencias con lo que ya has firmado y con las ofertas aún abiertas, ronda por ronda, incluido el calendario de la temporada siguiente durante una ventana de fichajes. Avisa, pero no te bloquea.
 
 ## Tus propios archivos de Custom AI Drivers
 
-El mod escribe sus parrillas en la carpeta de pilotos de IA del propio juego, y no sobrescribe los tuyos. Por cada clase que escribe, tu archivo se aparta con una copia de seguridad al lado primero, y **Ajustes** → **Archivos del juego** → **Restaurar originales** los devuelve todos y borra los nuestros: *El mod de carrera escribe sus propias parrillas de IA en UserData\CustomAIDrivers, haciendo copia de seguridad de cualquier archivo que ya tuvieras… Cierra AMS2 primero; el mod volverá a escribir sus parrillas la próxima vez que juegues.* Cierra el juego o el botón se niega —**Cierra antes Automobilista 2: sus archivos están en uso mientras el juego corre.**— y cuando se ejecuta informa de lo que hizo: **Hecho: {n} archivos tuyos restaurados, {n} archivos del mod eliminados.**
+El mod escribe sus parrillas en la carpeta de pilotos de IA del propio juego mientras la app está abierta, y te devuelve la carpeta al cerrarla. Por cada clase que escribe, tu archivo se aparta primero con una copia de seguridad al lado; al cerrar la app se quitan los archivos del mod y vuelven los tuyos, así que AMS2 arrancado por su cuenta corre con tus archivos. Las parrillas se vuelven a escribir la próxima vez que abres la app. **Restaurar originales**, abajo a la izquierda de la pantalla **Jugar**, hace lo mismo a mano, en cualquier momento: *El mod de carrera escribe sus propias parrillas de IA en UserData\CustomAIDrivers, haciendo copia de seguridad de cualquier archivo que ya tuvieras… Cierra AMS2 primero; el mod volverá a escribir sus parrillas la próxima vez que juegues.* Cierra el juego o el botón se niega —**Cierra antes Automobilista 2: sus archivos están en uso mientras el juego corre.**— y cuando se ejecuta informa de lo que hizo: **Hecho: {n} archivos tuyos restaurados, {n} archivos del mod eliminados.**
 
 Las clases que el mod nunca corre no se tocan nunca. En una clase que sí corre, en cambio, tu archivo no es el que está en marcha mientras esté puesta la parrilla del mod: los dos no pueden ser el pelotón a la vez. Restaurar te lo devuelve, y el mod vuelve a escribir el suyo la próxima vez que juegues, así que esto es un intercambio, no una fusión.
 
@@ -109,19 +116,13 @@ Todo lo que hace el mod es de un jugador. Escribe tu carrera en el propio Custom
 
 Irse a jugar en línea después de una sesión de carrera profesional es un corte limpio y no un cambio de modo, y el juego lo dice en la pantalla previa a la carrera: *¿Vas a correr en línea ahora? Cierra la app y reinicia el juego antes.* Eso saca el archivo del mod de tu carpeta del juego, que es lo que una sesión en línea debería tener.
 
-## El REP de la esquina es tu Rating
-
-La esquina superior derecha de la app, debajo de tu nombre, muestra **REP** seguido de un número de cuatro cifras. Ese número es tu **Rating**, no tus puntos de reputación. La etiqueta está en el sitio equivocado. Se corregirá.
-
-Hasta entonces, lee esa esquina como tu Rating. Tus puntos de reputación son el número de dos o tres cifras que hay en **Mercado**, bajo **REPUTACIÓN**. Son dos números distintos que se mueven por razones distintas, y [Glosario](ES-Glossary) los separa como es debido.
-
-## Si algo parece mal
+## Si algo parece raro
 
 - **«Lancé AMS2 yo y la app no se vinculó nunca»** - el juego lee el archivo del mod solo al arrancar, y el archivo solo está en tu carpeta mientras la app está abierta. Pulsa **Jugar** y deja que lo haga la app.
 - **«Quiero lanzar en VR sin abrir antes la app»** - no se puede. El enlace se hace antes de que arranque el juego, tanto en plano como en VR.
 - **«La ventana sin bordes me cuesta frames y quiero pantalla completa»** - no hay modo de pantalla completa. Prueba con **Ajustes** → **Rendimiento** → **Máximo de coches en pista**.
-- **«El juego da tironcitos cada pocos segundos con la app enganchada»** - **Ver registro**, en **Ajustes** → **Soporte**, nombra qué parte del mod está tardando demasiado en esos frames. En VR, comprueba que Shared Memory esté realmente activada: con ella apagada, el panel del casco sigue reflejando toda la carrera en vez de retirarse.
-- **«AMS2 se congela un minuto cuando doy a Carrera»** - **Poca RAM (experimental)**, abajo a la izquierda de la pantalla **Jugar**. Se aplica la próxima vez que lances el juego.
+- **«El juego da tironcitos cada pocos segundos con la app enganchada»** - **Ver log**, en **Ajustes** → **Soporte**, nombra qué parte del mod está tardando demasiado en esos frames. En VR, comprueba que Shared Memory esté realmente activada: con ella apagada, el panel del casco sigue reflejando toda la carrera en vez de retirarse.
+- **«AMS2 se congela un minuto cuando doy a Carrera»** - **Low RAM (experimental)**, abajo a la izquierda de la pantalla **Jugar**. Se aplica la próxima vez que lances el juego.
 - **«Mi compensación de movimiento deja de funcionar cuando el juego lo lanza la app»** - necesita el modo OpenXR de AMS2, que solo ofrece el selector de Steam. Pon el runtime en **Elegir en Steam**, y cuenta con que el panel del casco se quede apagado por esa vía.
 - **«Me cayó una sanción en el pit lane y la app hizo como si nada»** - no lee penalizaciones. Tu carrera limpia se juzga por toques, vueltas invalidadas, banderas negras y daños; la sanción le llega al mod solo a través del puesto en el que acabas.
 - **«Terminé por delante de alguien y la app nos pone al revés»** - el mod registra la clasificación en vivo al final de la carrera, así que una penalización de tiempo añadida tras la bandera no está en ella.
@@ -129,12 +130,9 @@ Hasta entonces, lee esa esquina como tu Rating. Tus puntos de reputación son el
 - **«Corrí y otra serie se fue a DNF»** - sus días ocupados se solapaban. El diálogo **Conflicto de calendario** lo dice antes de que lances, y **Correr igualmente** es el botón que lo acepta.
 - **«Las dos carreras eran en días distintos y una se fue a DNF igual»** - un fin de semana grande se queda con los días de alrededor, no solo con el suyo. Las marcas ⚠ de **Carreras** enseñan los días que una ronda ocupa de verdad.
 - **«La otra carrera de ese día ahora dice En otra parte»** - ya corriste en otro sitio ese día. Una carrera al día, salvo que sea el mismo circuito a una hora que no se solape.
-- **«Firmé dos acuerdos y chocan toda la temporada, y nada me avisó»** - el distintivo de choque de una oferta solo mira las temporadas en las que ya estás inscrito. Una segunda firma en la misma ventana queda sin comprobar hasta que cambia el año.
-- **«¿La app va a borrar mis archivos de pilotos de IA?»** - no. Se hace copia por clase, y **Ajustes** → **Archivos del juego** → **Restaurar originales** te los devuelve.
+- **«¿La app borrará mis propios archivos de pilotos de IA?»** - no. Se guarda una copia por clase y **Restaurar originales**, en la pantalla **Jugar**, te los devuelve.
 - **«Restauré mis archivos y las parrillas del mod han vuelto»** - se vuelven a escribir la próxima vez que juegas. Restaurar no es un interruptor de apagado.
 - **«¿Hay cooperativo o multijugador?»** - no, y no está planeado.
-- **«En la esquina pone REP pero el número parece mi rating»** - es tu Rating. La etiqueta está mal y se corregirá.
-
 ## Ver también
 
 - [Enlazar con AMS2](ES-Linking-With-AMS2)
@@ -153,7 +151,7 @@ Hasta entonces, lee esa esquina como tu Rating. Tus puntos de reputación son el
 
 [English](Known-Limitations) · **Español** · [Português](PT-Known-Limitations) · [Italiano](IT-Known-Limitations) · [Deutsch](DE-Known-Limitations) · [Français](FR-Known-Limitations) · [Русский](RU-Known-Limitations) · [한국어](KO-Known-Limitations)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

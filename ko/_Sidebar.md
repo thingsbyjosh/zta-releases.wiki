@@ -26,7 +26,7 @@
 - [사다리와 시리즈 출전 조건](KO-The-Ladder-And-Series-Access)
 - [시계와 달력](KO-The-Clock-And-The-Calendar)
 - [계약](KO-Contracts)
-- [드라이버 시장](KO-The-Driver-Market)
+- [The Driver Market](KO-The-Driver-Market)
 - [협상](KO-Negotiating)
 - [돈](KO-Money)
 - [스폰서 카드](KO-Sponsor-Cards)
@@ -38,12 +38,12 @@
 
 **화면별 앱 둘러보기**
 
-- [Hub](KO-Hub)
+- [허브](KO-Hub)
 - [Tree](KO-Tree)
 - [Race](KO-Race)
 - [Championships](KO-Championships)
 - [Race Times](KO-Times)
-- [Market 화면](KO-Market)
+- [마켓](KO-Market)
 - [Paddock](KO-Paddock)
 - [Sponsors](KO-Sponsors)
 - [Memories](KO-Memories)
@@ -53,7 +53,7 @@
 - [Skins](KO-Skins)
 - [Settings](KO-Settings)
 - [레이스 전 화면](KO-Pre-Race)
-- [협상 화면](KO-Negotiation)
+- [협상](KO-Negotiation)
 - [오퍼](KO-Offers)
 - [트라이아웃](KO-Tryouts)
 - [스폰서십 상점](KO-Card-Shop)

@@ -1,10 +1,10 @@
 # Settings
 
-The last tab: how hard the AI is, what gets written into each race, which careers exist, and everything the app remembers about your PC.
+The screen behind the gear: how hard the AI is, what gets written into each race, which careers exist, and everything the app remembers about your PC.
 
 ## Getting there
 
-**Settings** is the last tab, and the tabs only exist while the app is linked to Automobilista 2. Before that there is only the Play screen, so a control you cannot find may simply be one screen back — see [[Linking-With-AMS2]].
+**Settings** is the gear icon next to your credits, not a tab in the row, and it only exists while the app is linked to Automobilista 2. Before that there is only the Play screen, so a control you cannot find may simply be one screen back — see [[Linking-With-AMS2]].
 
 The screen is one long scrolling column, headed **SETTINGS** with the kicker **Difficulty** and the line *Sets the overall challenge*. There is no save button anywhere on it: every button writes the moment you press it.
 
@@ -16,7 +16,7 @@ The screen is one long scrolling column, headed **SETTINGS** with the kicker **D
 | **AI aggression** | How hard rivals attack and defend | the career |
 | **Race setup** | What the mod writes into Custom Race for each race | the career |
 | **Share race data** | Whether your race results leave your PC | the career |
-| **App preferences** | Focus, launch mode, interface size, simulation, tutorial | the install |
+| **App preferences** | Focus, launch mode, launch arguments, interface size, simulation, tutorial | the install |
 | **Driver profile** | Your name, sex, nationality, date of birth | the career |
 | **Profiles** | Your three careers | — |
 | **Content & DLC** | Which packs the mod plays as if you owned | the install |
@@ -53,17 +53,13 @@ A single row with an **Open** button that takes over the screen. Inside are four
 
 Everything in there is [[Weather-And-Race-Format]]. The line worth carrying away is the note under the first block: *Applies to calendar races. The calibration race, contract trials and special events always use their own setup. Inherited means the game keeps whatever that field was last set to in Custom Race.*
 
-### Career pace is read-only
+### Career pace
 
-Under the **Race setup** row sits **Career pace**, showing **Easy**, **Normal** or **Hard** with a percentage under it. It has no buttons. You chose it when you created the career and it is fixed for that career's life; the only way to run a different one is a new profile.
+Under the **Race setup** row sits **Career pace**: **Easy**, **Normal** or **Hard**, with a percentage. You pick it when you create the career and can change it here whenever you want; it applies from your next result.
 
-What it does is written beside it: *Scales the money, REP and XP you earn, and it is fixed for this career. It does not change the AI on track: that one tunes itself to your pace.*
+What it does is written beside it: *Scales the money, REP and XP you earn. You can change it in Settings whenever you want; what you already earned stays as it is. It does not change the AI on track: that one tunes itself to your pace.*
 
-### The REP in that sentence
-
-The REP that line means is your reputation points — the small figure in **Market**, under **REPUTATION**.
-
-It is **not** the four-digit number in the top right corner of the app, the one labelled **REP** under your name. That number is your **Rating**. The label is in the wrong place, and it will be corrected. Until then, read the corner as your Rating and read **Market** for your reputation points. [[Glossary]] sets out both numbers side by side, and why an offer asking for "REP 1400" and a seat asking for "REP 400" are asking for different things.
+The REP in that sentence is your reputation points, shown on **Results**. The four-digit number under your name, labelled **RATING**, is a different thing. [[Glossary]] sets out both.
 
 ## Share race data
 
@@ -73,7 +69,7 @@ This is the same question the app asked once, before your first **Play**. Changi
 
 ## App preferences
 
-Six rows, all remembered between sessions and shared by every career.
+These rows are remembered between sessions and shared by every career. **Launch arguments** lets you pass your own arguments to AMS2 when the app launches it, for example `-vrnomirror`; they apply to flat screen launches, and VR and the Steam dialog ignore them.
 
 | Row | Options | What changes |
 |---|---|---|
@@ -161,13 +157,15 @@ It does not apply in mid-air. The small print reads **Applies the next time you 
 
 The car photos and track maps the app shows you are generated from your own AMS2 installation on first run. **Regenerate** runs that again: *Regenerate after an AMS2 update to pick up new cars and tracks. Existing images are kept; only missing ones are created.*
 
+**Do this after updating to AMS2 1.7.0.** Without it the photos of the new cars and tracks do not show. When your photos and game data come from an older AMS2 version, a fixed notice with a **Regenerate** button appears on Home and in **Settings**.
+
 It reports **Generating… 12/340** while it works and finishes with a count of new images, failures and ones that already existed. Two failures explain themselves instead of printing an error code: the extraction step needs the 64-bit .NET Runtime and says where to get it if it is missing, and it tells you to reinstall if the extraction tool that ships with the app has been damaged or quarantined by an antivirus.
 
 ## Support
 
 **Activity log**, and a **View log** button that opens `%LOCALAPPDATA%\ZeroToApex\logs` in Explorer. That folder holds the files to attach when you report a problem: races, purchases, difficulty changes, app actions, and the exact path of any image that failed to load.
 
-The button opens the folder even when nothing has been written to it yet. [[Reporting-A-Bug]] says which file is which and what to send.
+The button opens the folder even when nothing has been written to it yet. The same **View log** button is on the **Play** screen, for when AMS2 does not link and **Settings** cannot be opened. [[Reporting-A-Bug]] says which file is which and what to send.
 
 ## Updates
 
@@ -177,7 +175,7 @@ The button opens the folder even when nothing has been written to it yet. [[Repo
 |---|---|
 | **Checking…** | **Check for updates**, disabled |
 | **You are up to date** | **Check for updates** |
-| **Version 0.6.5 available** | **Install now** |
+| **Version 0.8.3 available** | **Install now** |
 | **Downloading… 47%** | **Check for updates**, disabled |
 | **Restarting to apply the update…** | **Check for updates**, disabled |
 | **Update error:** with the reason | **Check for updates** |
@@ -190,11 +188,11 @@ Whether your Patreon is linked, and the button to change that. The line reads on
 
 **Connect Patreon** opens Patreon in your browser and the row switches to waiting, with **Cancel** beside it. Once connected the button becomes **Disconnect**. The link is kept between launches, so this is asked once, not every time you open the app.
 
-The tier is what decides whether a supporter special event is playable or only a locked teaser, and connecting or disconnecting unlocks or relocks it on the spot, without restarting the app. A session that expires drops you back to **Free** on its own, and the event locks again with it. See [[Special-Events]].
+If you are a patron on a higher tier, 0.8.3 recognises it: **Disconnect** and connect again to refresh your tier. The tier is what decides whether a supporter special event is playable or only a locked teaser, and connecting or disconnecting unlocks or relocks it on the spot, without restarting the app. A session that expires drops you back to **Free** on its own, and the event locks again with it. See [[Special-Events]].
 
 ## What is not in Settings
 
-- **The interface language.** It is the **EN** / **ES** button in the top bar, next to your credits.
+- **The interface language.** It is the flag button in the top bar, with thirteen languages. See [[Helping-With-Your-Language]].
 - **The headset panel** — whether it appears, how big, how far, and which key clicks it. Those sit beside the **Play** button, because that is the moment they take effect.
 - **Race length.** That is picked per race, on the pre-race screen.
 - **Assists, damage and penalties.** The mod never writes them, in any difficulty mode. They stay wherever you set them in AMS2's own options.
@@ -212,12 +210,10 @@ The tier is what decides whether a supporter special event is playable or only a
 - **"I set Most cars on track and the grid is the same size"** - it applies at the next launch. If AMS2 was already open when you changed it, close and reopen the game.
 - **"A DLC I own shows Not detected"** - check whether it is on **Auto**, **On** or **Off**. On **Auto** the line under the pack tells you what detection concluded; set it to **On** to overrule it, and that choice survives game updates.
 - **"The On button of a pack does nothing"** - the row says **Not in your Steam account**. The mod will not enable content the account does not own; **Off** and **Auto** still work.
-- **"Career pace has no buttons"** - it cannot be changed. It is fixed when the career is created; a different pace needs a new profile.
+- **"I want to change Career pace"** - do it here. It applies from your next result.
 - **"I switched profile and the rivals on track are the wrong ones"** - restart AMS2. The amber **Restart AMS2** banner in **Profiles** is telling you exactly that: the game read the grids when it started.
 - **"I deleted a career by accident"** - two presses are needed and there is no undo. Only a copy you made yourself of its folder brings it back.
 - **"Regenerating the images fails immediately"** - read the message. A missing 64-bit .NET Runtime and a damaged extraction tool both say so and say what to do; anything else goes in the log.
-- **"The corner says REP and the number looks like my Rating"** - it is your Rating. The label is misplaced and will be corrected; your reputation points are in **Market**, under **REPUTATION**.
-
 ## See also
 
 - [[Difficulty-And-Adaptive-AI]]
@@ -237,6 +233,6 @@ The tier is what decides whether a supporter special event is playable or only a
 
 **English** · [Español](ES-Settings) · [Português](PT-Settings) · [Italiano](IT-Settings) · [Deutsch](DE-Settings) · [Français](FR-Settings) · [Русский](RU-Settings) · [한국어](KO-Settings)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

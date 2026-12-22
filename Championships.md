@@ -10,9 +10,9 @@ The rail down the left side sorts every championship in the game under three hea
 
 **AVAILABLE** is every other series at or below your career level with nothing blocking it. Those cards are name and class only, because you have no points there yet.
 
-**LOCKED** is the rest, drawn dimmed. A padlock on the card means the series wants a superlicense. **PHASE 6** instead of a padlock means the series sits above your career level, and only XP opens it.
+**LOCKED** is the rest, drawn dimmed. A padlock on the card means the series wants a super licence. **PHASE 6** instead of a padlock means the series sits above your career level, and only XP opens it.
 
-One thing is missing from all three lists on purpose: superlicense tests are not championships. They are one-off races, and they live in **Race** badged **SUPERLICENSE TEST**. Before your first result lands anywhere, **MY CHAMPIONSHIPS** reads **Not enrolled in any series yet · go to the calendar**.
+One thing is missing from all three lists on purpose: super licence tests are not championships. They are one-off races, and they live in **Race** badged **SUPERLICENSE TEST**. Before your first result lands anywhere, **MY CHAMPIONSHIPS** reads **Not enrolled in any series yet · go to the calendar**.
 
 Clicking a card swaps the panel on the right. The rail itself does not move or reload.
 
@@ -56,12 +56,7 @@ Pick a series from **AVAILABLE** or **LOCKED** and there is no table to show, be
 
 **THE SEASON** lists every round with its circuit, date, start time and length — **13 races** in the corner, and a closing line like **Practice 30 min · Qualifying 15 min every round** when the sessions are the same all year. That list is what you would actually drive: the length is a running time for a timed race and a lap count otherwise, the start time tells you whether you are driving at night, and the circuit named is the one that will be raced, already swapped for a substitute if you do not own the DLC for the original.
 
-A superlicense series adds a panel above it, **ACCESS · 2 WAYS IN**:
-
-- **WIN THE TEST**, followed by the name of the test race and the date it first appears on your calendar. If it has no dates yet the line reads **pending**.
-- **BY SEASON RESULT**, with the requirement on the line under it, such as **Finish top-3 in a F3-class season**. If you are already racing that class it adds where you stand, picked out in colour: **currently P2 in Formula Trainer**.
-
-Winning the test charges a fee and grants the licence permanently. Nothing takes it back. [[Superlicenses]] has the rest.
+A super licence series adds an access block above it. It reads that the series requires that licence, and that you need the A licence first, then lists the routes with your progress: licence points, winning the test, or a finish in the feeder championship. Any one of them is enough. [[Superlicenses]] has the rest.
 
 ## When a season closes
 
@@ -69,7 +64,7 @@ The moment the last round of a series is settled, the season is closed and paid,
 
 All three fall away sharply with your finishing position. The money and the XP are also bigger the higher the series sits; the REP is not, and stays a couple of dozen points at most whatever the category. Finishing first also adds one to **Titles** on **Profile**.
 
-The **+REP** on that line is reputation points — the two or three digit number that moves your fanbase tier. It is not the four-digit **REP** in the top right corner of the app. That corner is your Rating: the label is in the wrong place, and it will be corrected. Until then, read the corner as your Rating and take your reputation points from **Market**.
+The **+REP** on that line is reputation points — the two or three digit number that moves your fanbase tier. It is not the four-digit **RATING** in the top right corner of the app.
 
 At the year change every table on this screen is cleared and the series you hold contracts for are entered fresh. Last season's finishing position is not lost — it is filed, and it turns up as a season result card in **Race** and in your record on **Profile**.
 
@@ -78,7 +73,6 @@ At the year change every table on this screen is cleared and the series you hold
 - **"My card says P0 and 0 PTS, but the table shows my points"** - the card finds you in the table by your driver name, and the name on those rows is not the one it is matching. The app matches on the name Automobilista 2 reports for you; race one round and it re-anchors on that name, moving your existing rows across with it. Renaming your driver in the app does the same.
 - **"A series is under AVAILABLE but I cannot enter it"** - it is a closed grid. Look at its rounds in **Race**: **By invitation** means the seat comes from a contract, not from the calendar.
 - **"A round is a DNF and I never entered it"** - once you are enrolled, every round of that series is yours to miss. A date that went past on the clock, a weekend you spent in another series, or a round you jumped over all land as **DNF**.
-- **"The second way in says WIN the race · max AI, but it is headed BY SEASON RESULT"** - that note describes the test above it, not the season route. The season route is the line under it, the one that names a class and a finishing position.
 - **"The year says 1 and I am in my fourth season"** - the table covers one season only, so the counter never leaves 1. The year on the clock is in **Race**.
 - **"Last season's table is gone"** - tables are cleared at the year change. The result is kept: look for the season result card in **Race**, or your record in **Profile**.
 - **"The screen just says Loading…"** - it has no career to read yet. Check that a driver profile is loaded and that the app is connected to the game.
@@ -93,13 +87,13 @@ At the year change every table on this screen is cleared and the series you hold
 - [[The-Ladder-And-Series-Access]]
 - [[Series-And-Eras]]
 - [[Contracts]]
-- [[Market]]
+- [[Paddock]]
 - [[Glossary]]
 
 ---
 
 **English** · [Español](ES-Championships) · [Português](PT-Championships) · [Italiano](IT-Championships) · [Deutsch](DE-Championships) · [Français](FR-Championships) · [Русский](RU-Championships) · [한국어](KO-Championships)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

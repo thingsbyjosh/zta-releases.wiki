@@ -4,17 +4,17 @@ El mapa de las categorías de coches sobre las que corre tu carrera profesional,
 
 ## Cómo se lee la cuadrícula
 
-Las filas son disciplinas, siempre en el mismo orden: **Monoplaza**, **Turismos**, **GT**, **Endurance**, **Iniciación**, **Offroad**. Los mismos nombres y los mismos colores que el filtro **Disciplina** de **Carreras**. **Iniciación** —karts, Caterham, las monomarcas con las que empiezas— es la quinta fila, no la primera, así que búscala cerca del final.
+Las filas son disciplinas, siempre en el mismo orden: **Monoplaza**, **Turismos**, **GT**, **Resistencia**, **Iniciación**, **Offroad**. Los mismos nombres y los mismos colores que el filtro **Disciplina** de **Carreras**. **Iniciación** —karts, Caterham, las monomarcas con las que empiezas— es la quinta fila, no la primera, así que búscala cerca del final.
 
 Las columnas son los siete niveles de una carrera, de **L1** a **L7**: **Karting y club**, **Base**, **Regional**, **Nacional**, **Internacional**, **Profesional**, **Oficial**. Tu propio nivel va destacado en el color de acento en la cabecera de columna, y todas las columnas posteriores salen atenuadas.
 
-Las celdas pueden estar vacías. **Endurance** empieza en **L3** y no tiene nada antes. **Iniciación** se detiene en **L6** y **Offroad** en **L5**, así que el extremo derecho de esas dos filas queda desnudo.
+Las celdas pueden estar vacías. **Resistencia** empieza en **L3** y no tiene nada antes. **Iniciación** se detiene en **L6** y **Offroad** en **L5**, así que el extremo derecho de esas dos filas queda desnudo.
 
 Cada tarjeta es una categoría. Lleva el nombre de la categoría y una etiqueta morada **DLC** cuando esa categoría es contenido de pago. Algunas tarjetas llevan además un número pequeño a la derecha, el recuento de coches de esa categoría. Ese recuento sale del catálogo del juego que la app construye cuando AMS2 se ejecuta, así que en una instalación recién hecha ninguna tarjeta muestra número. En cualquier caso es puramente informativo.
 
 ## Tu nivel, y la barra sobre la cuadrícula
 
-La barra dice **Progreso en la escalera** a la izquierda y, a la derecha, **Desbloqueado hasta L3 · Regional · Siguiente L4**: tu nivel con su nombre, y el que viene después. En **L7** la mitad del **Siguiente** desaparece, porque no hay nada por encima. Debajo, siete segmentos se rellenan hasta donde estás.
+La barra dice **Progreso del ladder** a la izquierda y, a la derecha, **Desbloqueado hasta L3 · Regional · Siguiente L4**: tu nivel con su nombre, y el que viene después. En **L7** la mitad del **Siguiente** desaparece, porque no hay nada por encima. Debajo, siete segmentos se rellenan hasta donde estás.
 
 Tu nivel sube con XP y no hay nada que lo baje. Correr en tu nivel o por encima paga la XP que lo mueve; explotar una categoría muy por debajo de ti apenas la mueve. El Árbol solo dibuja el resultado: en esta pantalla no hay ningún control que cambie nada.
 
@@ -24,7 +24,7 @@ Las tarjetas atenuadas son todo lo que significa «bloqueado» aquí: su nivel e
 
 Una tarjeta encendida y desbloqueada no es la promesa de que puedas ir a correrla. Las barreras de verdad aparecen en **Carreras**. Tres de ellas pueden frenar una categoría que tu nivel ya ha abierto:
 
-- **Por invitación**, en gris y sin poder pulsarse. Al pasar el ratón dice *Parrilla cerrada — los equipos contratan desde el Mercado. Firma un contrato para correr aquí.* Alquilar o comprar el coche por tu cuenta no te mete, y **SIGUIENTE DISPONIBLE** nunca te dejará en una de esas rondas mientras no tengas contrato en ese campeonato.
+- **Por invitación**, en gris y sin poder pulsarse. Al pasar el ratón dice que te tiene que contratar un equipo. Alquilar o comprar el coche por tu cuenta no te mete, y **SIGUIENTE DISPONIBLE** nunca te dejará en una de esas rondas mientras no tengas contrato en ese campeonato.
 - **Requiere superlicencia**. El campeonato pide un permiso que no has conseguido. Ese distintivo sí se pulsa y te lleva al **TEST DE SUPERLICENCIA** que lo abre.
 - **Requiere DLC**, con el nombre del pack detrás. No tienes el contenido sobre el que se corre la ronda.
 
@@ -43,22 +43,22 @@ La mayoría coinciden. Estas son las que no:
 | Tarjeta en el Árbol | Su fila aquí | Los campeonatos que corre | Su disciplina en **Carreras** |
 |---|---|---|---|
 | **Copa Truck** | GT | **Copa Truck Brasil**, **British Truck Championship**, **FIA European Truck (ETRC)** | Turismos |
-| **GTE** | GT | **WEC LMGTE Pro** | Endurance |
+| **GTE** | GT | **WEC LMGTE Pro 2019** | Endurance |
 | **Sprint Race** | Offroad | **Sprint Race Brasil** | Turismos |
 | **Garage 56 Le Mans 2023** | Endurance | **Garage 56 Le Mans 2023** | Turismos |
 | **Copa Uno** | Iniciación | **Copa Uno**, **Copa Uno LATAM**, **Copa Uno Europa** | Turismos |
 
 La consecuencia práctica está en el filtro **Disciplina** de **Carreras**: marca **GT** y las rondas de camiones no aparecen, porque **Carreras** las archiva en **Turismos**. Cuando los dos discrepan, **Carreras** es el que decide en qué puedes entrar y cómo se filtra. La fila del Árbol es una decisión de archivo sobre el coche, y no cambia nada más.
 
-Los nombres difieren por el mismo motivo. Una tarjeta dice **Stock USA Gen 3**; **Carreras** y **Campeonatos** llaman a esos mismos coches **NASCAR NextGen**. Una tarjeta dice **Formula Hybrid Gen 2**; el campeonato es **F1 2019 (Hybrid Gen2)**. Si un campeonato que corres no aparece por ningún lado en el Árbol, busca el coche en vez del título.
+Los nombres difieren por el mismo motivo. Una tarjeta dice **Stock USA Gen 3**; **Carreras** y **Campeonatos** llaman a esos mismos coches **NASCAR NextGen**. Una tarjeta dice **Formula Hybrid Gen 2**; el campeonato es **F1 2021 (Hybrid Gen2)**. Si un campeonato que corres no aparece por ningún lado en el Árbol, busca el coche en vez del título.
 
 ## Los dos distintivos de la esquina
 
 **LEGADO**, con la línea *Revive tu linaje*, es un marcador de posición. No hay nada detrás y no responde a los clics.
 
-A su lado hay un distintivo etiquetado **NIVEL DE RATING**, con un punto de color y uno de seis nombres: **Desconocido**, **Promesa**, **Conocido**, **Consolidado**, **Estrella**, **Leyenda**. Esos seis nombres son los niveles de reputación: los mismos que la chapa ★ de **Inicio** y el nombre de nivel grande de **Mercado**. Así que el distintivo sigue a tus puntos de reputación, diga lo que diga la etiqueta.
+A su lado hay un distintivo etiquetado **NIVEL DE RATING**, con un punto de color y uno de seis nombres: **Desconocido**, **Promesa**, **Conocido**, **Consolidado**, **Estrella**, **Leyenda**. Esos seis nombres son los niveles de reputación: los mismos que la chapa ★ de **Inicio**. Así que el distintivo sigue a tus puntos de reputación, diga lo que diga la etiqueta.
 
-La barra superior lleva el mismo error en espejo. Bajo tu nombre la app escribe **REP** y un número de cuatro dígitos, y **ese número es tu Rating, no tus puntos de reputación**. El Rating es tu nivel deportivo y arranca en 1250; la reputación es prestigio público, se cuenta en puntos y arranca en 0. Se mueven por motivos distintos y no son intercambiables. Las dos etiquetas están sobre el número equivocado, y la de **REP** se corregirá. Hasta entonces, lee la esquina como tu Rating y este distintivo como tu nivel de reputación. [Glosario](ES-Glossary) separa los dos números en detalle.
+La barra superior muestra un número distinto: **RATING** seguido de cuatro cifras es tu nivel deportivo, que empieza en 1250. La reputación es la posición pública, contada en puntos desde 0, y es lo que sigue este distintivo. [Glosario](ES-Glossary) separa los dos.
 
 ## Si algo parece raro
 
@@ -87,7 +87,7 @@ La barra superior lleva el mismo error en espejo. Bajo tu nombre la app escribe 
 
 [English](Tree) · **Español** · [Português](PT-Tree) · [Italiano](IT-Tree) · [Deutsch](DE-Tree) · [Français](FR-Tree) · [Русский](RU-Tree) · [한국어](KO-Tree)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

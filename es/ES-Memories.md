@@ -20,7 +20,7 @@ Pulsa una carta y el lado derecho se rellena: un disco de color con las dos últ
 
 Una época no depende de tu nivel profesional, de tu rating ni de un contrato. Depende del coche. Ten cualquier coche de la clase de esa época y se abre el campeonato entero: todas las rondas, todas las fechas.
 
-Mientras no tengas ninguno, el panel de detalle dice **Requiere su coche**, imprime el precio más barato de esa clase y ofrece **Conseguir coche**. Ese botón te deja en la pantalla de precarrera de la próxima ronda de la época, que es donde se compra de verdad.
+Mientras no tengas ninguno, el panel de detalle dice **Requiere su coche**, imprime el precio más barato de esa clase y ofrece **Adquirir coche**. Ese botón te deja en la pantalla de precarrera de la próxima ronda de la época, que es donde se compra de verdad.
 
 Esa precarrera se comporta distinto de una normal. Hay un botón **COMPRAR** y no hay **ALQUILAR**: los coches de época se compran para quedárselos, nunca se alquilan por un fin de semana. Y cada pareja de coche y librea es una compra propia. Si la librea en pantalla es una que tienes, el botón dice **CORRER CON ESTE COCHE**; mueve la tira de libreas a una que no tengas y ese mismo botón se convierte en **COMPRAR** con el precio de esa unidad. Comprar una sola unidad basta para abrir la época, así que solo necesitas una segunda si quieres correr con esos colores.
 
@@ -29,6 +29,8 @@ Cuando un evento especial pone esa clase de oferta, el panel tacha el precio com
 Los asientos de época no aparecen nunca en **Paddock**. Ningún equipo te va a ofrecer un F1 de 1988 y no hay contrato que firmar. Comprar el coche es la única vía.
 
 El coche es el único filtro que aplica esta pantalla. **Carreras** añade el que tienen todas las rondas: una ronda cuyos coches o circuito vengan de un DLC que no tienes dice **Requiere DLC** allí, con el pack nombrado.
+
+**F1 1989**, **F1 1990** y **F1 1991** son recuerdos independientes con sus propios coches: tener un coche de 1990 no abre 1989. F1 1989 tiene su texto de historia en inglés, español e italiano.
 
 ## El coche que te regalan
 
@@ -50,15 +52,15 @@ El panel de debajo de la línea familiar es la próxima ronda: el plano del circ
 
 Más abajo, **Rondas** lista la temporada entera con un estado en cada línea: **Abierta** una vez llegada su fecha, incluidas las fechas que ya han pasado; **Próxima** antes de eso; **Bloqueada** mientras no tengas el coche.
 
-Desde esta pantalla no puedes empezar una carrera. Se entra en **Carreras**, en la carta de la propia ronda, exactamente igual que en una ronda moderna. Esas cartas llevan un distintivo morado **Tiempo libre · sin reloj**, y es literal: correr una ronda de época no adelanta la fecha. Puedes pasarte un domingo en un F1 de 1974 y volver al mismo día de tu temporada real.
+Desde esta pantalla no puedes empezar una carrera. Se entra en **Carreras**, en la carta de la propia ronda, exactamente igual que en una ronda moderna. Esas cartas llevan un distintivo morado **Tiempo libre · no gasta reloj**, y es literal: correr una ronda de época no adelanta la fecha. Puedes pasarte un domingo en un F1 de 1974 y volver al mismo día de tu temporada real.
 
 Lo demás es lo de siempre. Pagas **Inscripción de carrera**, **Inscripción de temporada** una vez por ese campeonato, y neumáticos, combustible, fluidos, seguro y viajes como en cualquier otro sitio. El premio, la XP y tu rating se liquidan igual. Lo que no es normal es la parrilla: estos campos son los pilotos reales de la época, Jim Clark y Jackie Stewart en 1967, Senna y Mansell en 1991, con las libreas del año.
 
 ## Antes de saltarte el reloj
 
-Entrar en la ronda 5 de un campeonato que no has corrido nunca registra las rondas 1 a 4 como ausencias, y lo mismo hace avanzar el reloj más allá de una ronda de una temporada que ya has empezado. Esas rondas pasan a leerse como **DNF** en **Carreras**. El distintivo **Tiempo libre · sin reloj** significa que la carrera no te cuesta días; no significa que el calendario te espere. Si quieres una temporada histórica completa, corre sus rondas según llegan sus fechas.
+Entrar en la ronda 5 de un campeonato que no has corrido nunca registra las rondas 1 a 4 como ausencias, y lo mismo hace avanzar el reloj más allá de una ronda de una temporada que ya has empezado. Esas rondas pasan a leerse como **DNF** en **Carreras**. El distintivo **Tiempo libre · no gasta reloj** significa que la carrera no te cuesta días; no significa que el calendario te espere. Si quieres una temporada histórica completa, corre sus rondas según llegan sus fechas.
 
-## Si algo parece que no cuadra
+## Si algo parece raro
 
 - **«Dice que mi padre corrió en dos décadas distintas, o parece que tengo varios padres»** - se genera un pariente por década y el árbol entero se ancla al año de nacimiento de tu ficha de piloto. Dos décadas que caen en la misma generación salen como un antepasado directo y su hermano, así que lee el parentesco impreso en cada época en vez de dar por hecho que todos son la línea directa.
 - **«Conseguir coche no hace nada»** - ese botón arma la próxima ronda de esa época y abre la precarrera. Si llegas ahí y ves **CORRER CON ESTE COCHE** en vez de un precio, ya tienes una unidad de esa clase y la época está abierta; la carta del carril lleva el distintivo verde **En tu colección**.
@@ -68,10 +70,10 @@ Entrar en la ronda 5 de un campeonato que no has corrido nunca registra las rond
 - **«Salen como ausencias rondas en las que nunca entré»** - empezar a mitad de temporada marca las rondas anteriores de ese campeonato como ausencias, y mover el reloj más allá de ellas una vez dentro de la temporada, también.
 - **«Nunca me llegó el coche de regalo»** - se concede después de tu tercera carrera terminada, y se salta si ya tienes un coche de 1967. Mira en **Garaje** antes de darlo por perdido.
 - **«La época está desbloqueada aquí pero la ronda dice Requiere DLC en Carreras»** - ese filtro va del contenido instalado, no del coche que compraste. El distintivo nombra el pack que pide.
-- **«La carta no tiene plano del circuito, o el coche no tiene foto»** - esas imágenes se generan desde tu propia copia de AMS2. **Ajustes** tiene una sección **Recursos del juego**; pulsa **Regenerar**.
+- **«La carta no tiene plano del circuito, o el coche no tiene foto»** - esas imágenes se generan desde tu propia copia de AMS2. **Ajustes** tiene una sección **Assets del juego**; pulsa **Regenerar**.
 - **«Aún no hay recuerdos de época.»** - la app no ha encontrado ningún campeonato histórico, lo que apunta a que no se están cargando los datos de carrera profesional más que a algo de tu partida.
 
-## Véase también
+## Ver también
 
 - [Series y épocas](ES-Series-And-Eras)
 - [Garaje](ES-Garage)
@@ -85,7 +87,7 @@ Entrar en la ronda 5 de un campeonato que no has corrido nunca registra las rond
 
 [English](Memories) · **Español** · [Português](PT-Memories) · [Italiano](IT-Memories) · [Deutsch](DE-Memories) · [Français](FR-Memories) · [Русский](RU-Memories) · [한국어](KO-Memories)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

@@ -56,12 +56,7 @@ Elige una serie de **DISPONIBLES** o de **BLOQUEADOS** y no hay tabla que mostra
 
 **LA TEMPORADA** enumera todas las rondas con su circuito, fecha, hora de inicio y duración —**13 carreras** en la esquina, y una línea de cierre como **Libres 30 min · Clasificación 15 min en todas las rondas** cuando las sesiones son iguales todo el año—. Esa lista es lo que conducirías de verdad: la duración es un tiempo de carrera si la carrera va a tiempo y un número de vueltas si no, la hora de inicio te dice si vas a conducir de noche, y el circuito nombrado es el que se va a correr, ya sustituido por un suplente si no tienes el DLC del original.
 
-Una serie con superlicencia añade un panel encima, **ACCESO · 2 VÍAS DE ENTRADA**:
-
-- **GANA EL TEST**, seguido del nombre de la carrera de test y la fecha en la que aparece por primera vez en tu calendario. Si aún no tiene fechas, la línea dice **pendiente**.
-- **POR RESULTADO DE TEMPORADA**, con el requisito en la línea de debajo, del estilo de **Termina entre los 3 primeros en una temporada de clase F3**. Si ya estás corriendo esa clase, añade tu posición actual, destacada en color: **actualmente P2 en Formula Trainer**.
-
-Ganar el test cobra una tasa y concede la licencia de forma permanente. Nada te la quita. [Superlicencias](ES-Superlicenses) tiene el resto.
+Una serie de superlicencia añade encima un bloque de acceso. Dice que la serie exige esa licencia, y que antes necesitas la licencia A, y luego enumera las vías con tu progreso: puntos de licencia, ganar el test o un puesto final en el campeonato de cantera. Basta con cualquiera de ellas. [Superlicencias](ES-Superlicenses) tiene el resto.
 
 ## Cuando se cierra una temporada
 
@@ -69,7 +64,7 @@ En cuanto se resuelve la última ronda de una serie, la temporada se cierra y se
 
 Los tres caen en picado según baja tu puesto final. El dinero y la XP son además mayores cuanto más alta está la serie; la REP no, y se queda como mucho en un par de decenas de puntos sea cual sea la categoría. Terminar primero suma además uno a **Títulos** en **Perfil**.
 
-Los **+REP** de esa línea son puntos de reputación: el número de dos o tres cifras que mueve tu nivel de afición. No es el **REP** de cuatro dígitos de la esquina superior derecha de la app. Esa esquina es tu Rating: la etiqueta está mal puesta y se corregirá. Hasta entonces, lee la esquina como tu Rating y saca tus puntos de reputación de **Mercado**.
+Los **+REP** de esa línea son puntos de reputación: el número de dos o tres cifras que mueve tu nivel de afición. No es el **RATING** de cuatro cifras de la esquina superior derecha de la app.
 
 Al cambiar el año, todas las tablas de esta pantalla se vacían y las series con las que tengas contrato se inscriben de nuevo. La posición final de la temporada pasada no se pierde: queda archivada y reaparece como tarjeta de resultado de temporada en **Carreras** y en tu historial en **Perfil**.
 
@@ -78,7 +73,6 @@ Al cambiar el año, todas las tablas de esta pantalla se vacían y las series co
 - **«Mi tarjeta dice P0 y 0 PTS, pero la tabla muestra mis puntos»** - la tarjeta te busca en la tabla por el nombre de tu piloto, y el nombre de esas filas no es el que está comparando. La app compara con el nombre que Automobilista 2 reporta para ti; corre una ronda y se reancla a ese nombre, arrastrando consigo tus filas existentes. Renombrar a tu piloto en la app hace lo mismo.
 - **«Una serie está en DISPONIBLES y no puedo entrar»** - es una parrilla cerrada. Mira sus rondas en **Carreras**: **Por invitación** significa que el asiento sale de un contrato, no del calendario.
 - **«Una ronda es un DNF y yo nunca entré»** - una vez inscrito, todas las rondas de esa serie son tuyas para perderlas. Una fecha que se pasó en el reloj, un fin de semana que pasaste en otra serie o una ronda que saltaste caen todas como **DNF**.
-- **«La segunda vía dice GANA la carrera · IA máxima, pero está bajo POR RESULTADO DE TEMPORADA»** - esa nota describe el test de arriba, no la vía de temporada. La vía de temporada es la línea de debajo, la que nombra una clase y un puesto.
 - **«El año dice 1 y voy por mi cuarta temporada»** - la tabla cubre una sola temporada, así que el contador nunca sale de 1. El año del reloj está en **Carreras**.
 - **«La tabla de la temporada pasada ha desaparecido»** - las tablas se vacían al cambiar el año. El resultado se conserva: busca la tarjeta de resultado de temporada en **Carreras**, o tu historial en **Perfil**.
 - **«La pantalla solo dice Cargando…»** - todavía no tiene ninguna carrera que leer. Comprueba que haya un perfil de piloto cargado y que la app esté conectada al juego.
@@ -93,14 +87,14 @@ Al cambiar el año, todas las tablas de esta pantalla se vacían y las series co
 - [La escalera y el acceso a las series](ES-The-Ladder-And-Series-Access)
 - [Series y épocas](ES-Series-And-Eras)
 - [Contratos](ES-Contracts)
-- [La pantalla de Mercado](ES-Market)
+- [Paddock](ES-Paddock)
 - [Glosario](ES-Glossary)
 
 ---
 
 [English](Championships) · **Español** · [Português](PT-Championships) · [Italiano](IT-Championships) · [Deutsch](DE-Championships) · [Français](FR-Championships) · [Русский](RU-Championships) · [한국어](KO-Championships)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

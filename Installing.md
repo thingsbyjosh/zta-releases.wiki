@@ -4,6 +4,8 @@ Zero to Apex installs like any other Windows program, and the first time you ope
 
 ## Before you download
 
+Zero to Apex 0.8.3 needs **Automobilista 2 V1.7.0** (builds 1.7.0.24 and 1.7.0.25). On the Steam `previousbuild` branch, keep 0.8.2. If you are updating, back up `%LocalAppData%\ZeroToApex\saves` first, do not open an updated career with 0.8.2 again, and after installing go to **Settings** → **Game assets** → **Regenerate**. See [[Versions-And-Updates]].
+
 Launch Automobilista 2 once and let it reach the menus. Step 2 of the wizard looks for the game's user folder by the display configuration file the game writes on its first run, so on a machine where the game has never started there is nothing there to find.
 
 Check your free space as well. Step 4 generates the car photos and track maps from your own copy of the game: it needs about 10 GB of temporary space while it works and keeps about 450 MB when it finishes. The temporary space has to be free on the drive Windows uses for temporary files, which is usually your Windows drive even when the game itself sits somewhere else.
@@ -37,7 +39,7 @@ If after all that you decide to make an exception, three folders cover the files
 
 The header counts them, **Step 1 of 5** through **Step 5 of 5**, with dots beside it. **Continue** at the bottom right is greyed out until the step you are on is satisfied, and **Back** takes you to the previous one.
 
-**1. Language.** English or Español. The whole app changes the moment you press it, wizard included. Later on you switch it with the **EN** / **ES** button in the top bar, not from **Settings**.
+**1. Language.** Pick one; the app starts in your system language. The whole app changes the moment you press it, wizard included. Later on you switch it with the flag button in the top bar.
 
 **2. Finding Automobilista 2.** Two rows, **Game installation** and **Game user folder**. Each shows the path it found on the left and a status chip on the right; a green **Found** on both means you are done here. Detection only looks for Steam itself in its two standard locations under Program Files on your C: drive; the game can then live on any drive, because the app follows your Steam library list from there. A Steam client installed somewhere unusual is what makes the search come back empty. When a row says **Not found**, press **Choose folder…** and point at it yourself. The wizard checks what you picked and tells you if it is the wrong folder: **Couldn't find AMS2AVX.exe there.** for the installation, and **Couldn't find graphicsconfigdx11.xml there. Run the game once, then retry.** for the user folder, which is the message you get when the game has never been launched. **Continue** stays off until both rows are green.
 
@@ -67,11 +69,11 @@ Anything else appears as **Generation failed:** followed by the underlying reaso
 
 Finishing the wizard does not drop you into a career. It leaves you on the launch screen, which says **Not connected to the game** and shows no tabs, because nothing in the career works until the app and Automobilista 2 are joined up.
 
-Your careers live here, under **Driver profile**, in three slots. An empty slot reads **+ NEW CAREER**; press it and the slot turns into **Career pace**, and picking **Easy**, **Normal** or **Hard** creates the career. That choice is fixed for that save: it scales the money, REP and XP you earn, and it does not touch the AI on track. Until a slot is selected, **Play** is greyed out and the line under it reads **Pick a career, or create one, to start**.
+Your careers live here, under **Driver profile**, in three slots. An empty slot reads **+ NEW CAREER**; press it and the slot turns into **Career pace**, and picking **Easy**, **Normal** or **Hard** creates the career. It can be changed later in **Settings**: it scales the money, REP and XP you earn, and it does not touch the AI on track. Until a slot is selected, **Play** is greyed out and the line under it reads **Pick a career, or create one, to start**.
 
 **Play** is the only way in. It puts the mod's file into your game folder and then starts AMS2 through Steam. A game you started yourself from Steam is plain Automobilista 2, and the app will offer to restart it.
 
-Once you are linked and the app shows its tabs, look at the top right corner. It shows your name, and under it the label **REP** followed by a four-digit number. **That number is your Rating, not your reputation points.** The label is in the wrong place and it will be corrected; until then, read that corner as your Rating. Your reputation points are the much smaller number in **Market**, under **REPUTATION**.
+Once you are linked and the app shows its tabs, look at the top right corner. It shows your name and, under it, **RATING** with a four-digit number. Reputation points are a separate number, shown as **REP** on **Results**.
 
 ## If something looks wrong
 
@@ -102,6 +104,6 @@ Once you are linked and the app shows its tabs, look at the top right corner. It
 
 **English** · [Español](ES-Installing) · [Português](PT-Installing) · [Italiano](IT-Installing) · [Deutsch](DE-Installing) · [Français](FR-Installing) · [Русский](RU-Installing) · [한국어](KO-Installing)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

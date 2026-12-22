@@ -33,15 +33,13 @@ Esa etiqueta es la única excepción a la tabla de arriba. Lleva candado como la
 
 > Cambiar de colores a mitad de temporada cuesta −{cr}, se liquida después de la carrera, y tu imagen ante los sponsors lo acusa. El coche y la librea nuevos pasan a ser los tuyos.
 
-Los créditos salen cuando la carrera se liquida, no cuando pulsas el botón, y el coche y la pintura a los que te has cambiado pasan a ser los que te obligan durante el resto de la temporada. El golpe a tu imagen son puntos de reputación: el número pequeño de **Mercado**, bajo **REPUTACIÓN**. No se detalla nunca en pantalla; simplemente lees un número más bajo ahí después.
-
-No es el número de cuatro cifras de la esquina superior derecha de la app. Ese número está detrás de la etiqueta **REP**, pero es tu Rating. La etiqueta está en el sitio equivocado y se corregirá. En [Glosario](ES-Glossary) tienes los dos números uno al lado del otro.
+Los créditos salen cuando la carrera se liquida, no cuando pulsas el botón, y el coche y la pintura a los que te has cambiado pasan a ser los que te obligan durante el resto de la temporada. El golpe a tu imagen son puntos de reputación (la **REP** de **Resultados**), no el **RATING** de cuatro cifras de la esquina superior derecha. [Glosario](ES-Glossary) pone los dos números uno al lado del otro.
 
 Entre temporadas esto es gratis. Tu última pareja se queda preseleccionada por comodidad, y moverte de ella no cuesta nada hasta que hayas terminado una carrera con ella en la temporada nueva. Bajo contrato no hay nada que cambiar: decide el equipo.
 
 ## Una pintura es también un equipo
 
-Una pintura no es solo el aspecto de un coche. Cada ranura de pintura pertenece a un equipo, y ese nombre de equipo es el que lees en un asiento en **Paddock** y en una oferta en **Mercado**. El coche que sale en esa oferta es el coche al que pertenece esa pintura, así que es el coche que vas a conducir de verdad si firmas.
+Una pintura no es solo el aspecto de un coche. Cada ranura de pintura pertenece a un equipo, y ese nombre de equipo es el que lees en un asiento o en una oferta del **Paddock**. El coche que sale en esa oferta es el coche al que pertenece esa pintura, así que es el coche que vas a conducir de verdad si firmas.
 
 Firma por un equipo real y coges uno de sus coches con sus colores, lo que significa que el piloto que iba en él deja de correrlo. En los campeonatos que vienen con una alineación fija, todos los rivales conservan su pintura y su número durante todo el año, así que el coche que tienes al lado no cambia de color entre citas. En [Rivales y parrillas](ES-Rivals-And-Grids) está lo que eso le hace a la parrilla.
 
@@ -49,11 +47,11 @@ Firma por un equipo real y coges uno de sus coches con sus colores, lo que signi
 
 Un pack repinta ranuras que ya existen. No añade coches ni añade pinturas: el contador del panel **LIBREA** dice el mismo número antes y después.
 
-Lo que sí te llevas es todo lo que se dibuja a partir de esas ranuras. En pista los coches llevan la pintura nueva, y la parrilla toma los nombres que traen esas pinturas, que es por lo que los pilotos dejan de aparecer con los colores de un equipo rival. En la app, las fotos reales sustituyen a las de fábrica en la ficha de **Skins**, en el **Garaje**, en el selector de **LIBREA** y en **Recuerdos**. Las ofertas de **Mercado** y las fichas de asiento de **Paddock** siguen dibujando la pintura de fábrica; ahí lo único desactualizado es la imagen, el coche y el asiento de detrás son los correctos.
+Lo que sí te llevas es todo lo que se dibuja a partir de esas ranuras. En pista los coches llevan la pintura nueva, y la parrilla toma los nombres que traen esas pinturas, que es por lo que los pilotos dejan de aparecer con los colores de un equipo rival. En la app, las fotos reales sustituyen a las de fábrica en la ficha de **Skins**, en el **Garaje**, en el selector de **LIBREA** y en **Recuerdos**. Las ofertas y las fichas de asiento de **Paddock** siguen dibujando la pintura de fábrica; ahí lo único desactualizado es la imagen, el coche y el asiento de detrás son los correctos.
 
 Esas fotos se construyen en segundo plano a partir de las propias imágenes de vista previa del pack, una vez que la app está conectada a un juego en marcha, y las pantallas cambian solas.
 
-Lo que un pack no hace: no cambia el nombre de los equipos que lees en **Mercado** y en **Paddock**, no cambia quién se pone a tu lado, y no toca tus créditos, tu Rating ni tus puntos de reputación. Los pilotos que tu carrera ya ha movido conservan el asiento que les dio el mercado, con pintura o sin ella, porque ese traspaso es justo lo que se supone que tienes que ver.
+Lo que un pack no hace: no cambia el nombre de los equipos que lees en **Paddock**, no cambia quién se pone a tu lado, y no toca tus créditos, tu Rating ni tus puntos de reputación. Los pilotos que tu carrera ya ha movido conservan el asiento que se les dio, con pintura o sin ella, porque ese traspaso es justo lo que se supone que tienes que ver.
 
 ## Correr con una pintura tuya
 
@@ -73,7 +71,7 @@ Tres cosas que conviene saber si te pintas las tuyas:
 
 ## Por qué un pack que instalaste no pone INSTALADO
 
-7-Zip no es el motivo. Solo desempaqueta el archivo: si la instalación llegó hasta **Instalado · reinicia AMS2 para verlo**, el desempaquetado funcionó y los ficheros están en la carpeta de tu juego. El distintivo hace una pregunta aparte, mucho más estricta, y le da igual cómo llegó ahí el pack: lee la carpeta de libreas de tu juego, no lo que soltaste sobre la ventana.
+7-Zip no es el motivo. Solo desempaqueta el archivo: si la instalación llegó hasta **Instalado · reinicia AMS2 para verla**, el desempaquetado funcionó y los ficheros están en la carpeta de tu juego. El distintivo hace una pregunta aparte, mucho más estricta, y le da igual cómo llegó ahí el pack: lee la carpeta de libreas de tu juego, no lo que soltaste sobre la ventana.
 
 Empieza por las dos causas normales. El juego y el mod leen las libreas al arrancar, así que una ficha se queda como estaba hasta que Automobilista 2 se haya abierto una vez con el pack puesto. Y solo hay ficha para los packs de nuestra lista: instala algo que no esté en ella y las pinturas funcionan perfectamente en pista, pero aquí no hay ficha que encender.
 
@@ -95,7 +93,7 @@ El mod comprueba esto en cada carrera y escribe lo que ha encontrado — incluid
 
 ## Si algo parece raro
 
-- **«Instalé un pack y la ficha sigue poniendo INSTALAR ↗»** - todavía no lo ha leído nadie. Abre Automobilista 2 una vez desde **Inicio** y vuelve.
+- **«He instalado un pack y la ficha sigue diciendo INSTALAR ↗»** - todavía no lo ha leído nada. Lanza Automobilista 2 una vez con **Jugar** y vuelve.
 - **«El recuento pone 6/28»** - seis de las pinturas de ese pack están puestas. Normalmente es que después entró otro pack para el mismo coche.
 - **«Tengo dos packs para un coche y solo hay uno marcado»** - el distintivo sigue a las pinturas que tu juego está usando de verdad. El que no está marcado no está instalado, o ya no lo está.
 - **«La etiqueta pone Librea del campeonato y tiene candado, pero puedo pulsar las miniaturas igualmente»** - correcto. Esa etiqueta nombra el coche y la pintura con los que te asentaste esta temporada; no bloquea nada. Moverte está permitido y cuesta lo que diga el aviso bajo los botones.
@@ -123,7 +121,7 @@ El mod comprueba esto en cada carrera y escribe lo que ha encontrado — incluid
 
 [English](Skins-And-Liveries) · **Español** · [Português](PT-Skins-And-Liveries) · [Italiano](IT-Skins-And-Liveries) · [Deutsch](DE-Skins-And-Liveries) · [Français](FR-Skins-And-Liveries) · [Русский](RU-Skins-And-Liveries) · [한국어](KO-Skins-And-Liveries)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

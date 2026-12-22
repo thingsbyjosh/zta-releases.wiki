@@ -9,25 +9,25 @@ Quatre écrans vous montrent le même monde sous des angles différents.
 | Où | Ce qu'il montre |
 |---|---|
 | **Paddock** (le paddock) → **THE PADDOCK** | Qui pilote où, à quel âge, et jusqu'à quelle année |
-| **Profile** (votre fiche) → **World rank**, puis **View all** | Tous les pilotes classés, dans l'ordre, filtrables par série |
-| **Inbox** (votre messagerie) | Le courrier qui nomme les mouvements, de votre manager et de la presse |
+| **Profil** (votre fiche) → **Classement mondial**, puis **Tout voir** | Tous les pilotes classés, dans l'ordre, filtrables par série |
+| **Messages** (votre messagerie) | Le courrier qui nomme les mouvements, de votre manager et de la presse |
 | **Season end** (la fin de saison) | La prise de contrôle qui se déclenche au changement d'année |
 
 ## La carte du paddock
 
 **Paddock** → **THE PADDOCK**, c'est le monde entier étalé, et cela vaut la peine de le lire toute l'année, pas seulement quand vous cherchez un baquet.
 
-La colonne de gauche liste toutes les séries, groupées par discipline — **Single-seater**, **Touring**, **GT**, **Endurance**, **Entry**, **Offroad** —, celle où vous courez étant ouverte en premier et marquée **you race here**. Sous chaque nom figure **{{n}} seats**, et à droite jusqu'à trois compteurs. Chacun n'est qu'un nombre nu tant que vous ne le survolez pas ; alors il se nomme :
+La colonne de gauche liste toutes les séries, groupées par discipline — **Single-seater**, **Touring**, **GT**, **Endurance**, **Inscription**, **Offroad** —, celle où vous courez étant ouverte en premier et marquée **tu cours ici**. Sous chaque nom figure **N seats**, et à droite jusqu'à trois compteurs. Chacun n'est qu'un nombre nu tant que vous ne le survolez pas ; alors il se nomme :
 
-- Celui de la couleur d'accent, avec une étoile : **{{n}} seats you are in**. Les baquets auxquels vous avez postulé, plus ceux qui se sont renseignés sur vous.
-- Le cyan : **{{n}} seats in play**. Les autres baquets en cours d'attribution pendant cette fenêtre.
-- Celui cerclé d'or : **{{n}} contracts expire this year**.
+- Celui de la couleur d'accent, avec une étoile : **N volants où tu es en lice**. Les baquets auxquels vous avez postulé, plus ceux qui se sont renseignés sur vous.
+- Le cyan : **N seats in play**. Les autres baquets en cours d'attribution pendant cette fenêtre.
+- Celui cerclé d'or : **N contrats expirent cette année**.
 
 Ce nombre doré est celui que l'on interprète mal. Ce n'est pas une porte ouverte. Ce sont les contrats qui arrivent à échéance à la fin de cette saison, autrement dit les baquets qui deviendront des occasions à l'ouverture de la fenêtre. Il reste affiché même pendant que la fenêtre est ouverte, et c'est voulu : savoir qu'il en reste trois à tomber est exactement ce qui vous fait attendre au lieu de signer la première proposition venue.
 
-Choisissez une série et la partie droite se remplit de ses équipes, une ligne dépliable chacune, l'en-tête répétant **TIER {{n}}** · **{{n}} seats** · **{{n}} expire this year** · **{{n}} in play**. L'ordre n'est pas celui de la grille. Tout ce sur quoi vous pouvez agir remonte en haut : **YOUR TEAM** d'abord, puis un baquet qui vous est **OFFERED**, puis un baquet marqué **SOUNDED OUT** ou **CONTESTED**, puis les baquets déjà réglés pendant cette fenêtre, puis les équipes dont un contrat expire cette année, et seulement ensuite le reste dans l'ordre de la grille. Ces pastilles d'état — **FREE**, **SOUNDED OUT**, **CONTESTED**, **OFFERED**, **TURNED DOWN**, **RENEWED** — n'apparaissent que tant que le baquet concerné est dans la fenêtre de l'année. En dehors, les lignes sont nues, parce qu'il n'y a rien à signaler.
+Choisissez une série et la partie droite se remplit avec ses équipes, chacune avec ses pilotes. La vôtre est signalée.
 
-Ouvrez une équipe et vous obtenez ses baquets, une ligne chacun : le pilote, son âge, et **until {{year}}**. Un baquet que personne ne tient affiche **open seat**.
+Ouvrez une équipe et vous obtenez ses baquets, une ligne chacun : le pilote, son âge, et **until 2028**. Un baquet que personne ne tient affiche **volant libre**.
 
 Ce **until** est ce qui transforme le paddock d'une liste en un outil. Vous pouvez voir un baquet se libérer deux saisons à l'avance et le viser.
 
@@ -43,9 +43,9 @@ Le passage du 31 décembre déclenche la bascule, et le monde bouge dans un ordr
 
 ## Personne ne prend sa retraite parce qu'il a quarante ans
 
-Un pilote s'en va quand il ne peut plus tenir de baquet nulle part où il pourrait descendre. L'âge est la cause, pas la règle : les années lui prennent du rythme, son niveau glisse sous celui de sa catégorie, et la cascade fait le reste. Il existe par-dessus cela un plafond dur pour que personne ne coure encore à soixante-dix ans, mais il ne devrait presque jamais se déclencher. Les pilotes réels dont la retraite est documentée s'arrêtent à leur propre date, quoi qu'il arrive.
+Il n'y a ni âge de la retraite ni limite d'âge. Chaque hiver, chaque pilote pèse son âge, sa saison, son argent et son orgueil, et décide de continuer, de descendre d'un niveau ou de se retirer. Un vétéran coincé des années en karting a tendance à raccrocher ; un quadragénaire qui gagne encore garde son volant.
 
-Alors quand **Season end** ou le courrier vous annonce qu'un nom en a terminé, ce n'est pas un compte à rebours qui s'achève. C'est qu'il n'était plus au niveau.
+Les équipes juniors cherchent le pilote dont on attend la plus forte progression, pas simplement le plus jeune. Les pilotes IA ont aussi besoin de licences, les mêmes que vous.
 
 ## L'âge appartient à la catégorie, pas au pilote
 
@@ -74,19 +74,19 @@ Il ne vous prendra pas un baquet sous contrat. Aucune retraite, aucune promotion
 
 Ce qui peut encore vous coûter ce baquet, c'est vous. Manquez trois manches contractuelles et le contrat se rompt de lui-même, en pleine saison, avec les mêmes frais et la même perte de réputation qu'un départ volontaire — l'avertissement affiché avant un saut dans le temps le dit : *Miss enough and you risk losing your seat before the season ends.* En deçà de cela, le baquet change de mains lors de la décision de renouvellement à la fin de votre contrat, que vous lisez sur **Season end** et à laquelle vous répondez depuis votre courrier de renouvellement. Voir [Contrats](FR-Contracts) et [Le changement de saison](FR-Season-Rollover).
 
-Les époques historiques ne tournent pas non plus. Une série située dans une époque passée est un Souvenir : sa grille est un instantané de sa période, si bien que personne n'y vieillit, n'y prend sa retraite ni n'y change de baquet. Voir [**Memories**](FR-Memories).
+Les époques historiques ne tournent pas non plus. Une série située dans une époque passée est un Souvenir : sa grille est un instantané de sa période, personne n'y vieillit, ne prend sa retraite ni ne change de volant. Voir [Souvenirs](FR-Memories). Il en va de même pour les saisons passées qu'un championnat plus récent a remplacées, comme **F1 2012 (Reiza RB7)** ou **F1 2021 (Hybrid Gen2)**. Voir [Séries et époques](FR-Series-And-Eras).
 
 ## Les classements bougent même les week-ends où vous n'avez pas couru
 
-**Profile** place votre **World rank** à côté de l'hexagone de votre classement, et **View all** ouvre **Full world ranking** avec **{{n}} drivers** et un filtre par série qui démarre sur **All series**.
+**Profil** place votre **Classement mondial** à côté de l'hexagone de votre classement, et **Tout voir** ouvre **Classement mondial complet** avec **N drivers** et un filtre par série qui démarre sur **Toutes les séries**.
 
 Ce tableau bouge sans vous, parce qu'un classement se règle sur un ordre d'arrivée complet et que ce qu'un pilote gagne, le reste de la grille le perd. Vos propres courses le font bouger. Les manches de vos propres championnats que vous avez sautées aussi : elles se déroulent quand même, les pilotes IA les disputent, le tableau du championnat encaisse leurs points et leurs classements se règlent — vous entrez simplement en dernier avec un **DNF**. Voir [L'horloge et le calendrier](FR-The-Clock-And-The-Calendar) pour ce que cela vous coûte.
 
 Le tableau ne liste que l'échelle moderne. Les pilotes retraités en disparaissent, les grilles d'époque n'y figurent jamais, et les pilotes sortis de la fenêtre d'âge de la compétition en sortent aussi. Un nom que vous affrontiez la saison dernière peut donc en être absent sans que rien ne soit cassé.
 
-### L'étiquette du coin est fausse, et voici le nombre qu'elle désigne
+### Le nombre du coin
 
-Sous votre nom, sur tous les écrans, l'app affiche **REP** et un nombre à quatre chiffres. **Ce nombre est votre Rating, pas vos points de réputation.** C'est l'échelle dont parle toute cette page : celle sur laquelle est mesuré chaque pilote du monde, celle qui fixe votre **World rank**, et celle que lit une équipe quand elle vous propose un baquet. Vos points de réputation sont un nombre distinct, bien plus petit : lisez-les dans **Market** (le marché) sous l'intitulé **REPUTATION**, et après chaque course sur la carte **REP** de **Results**, juste à côté de la carte **ELO** qui porte, elle, le nombre dont parle cette page. L'étiquette du coin est mal placée. Elle sera corrigée ; en attendant, lisez ce coin comme votre Rating. [Glossaire](FR-Glossary) démêle les deux nombres en détail.
+La **COTE** sous votre nom est sur la même échelle que tous les pilotes du monde : elle fixe votre **Classement mondial** et c'est ce qu'une équipe lit quand elle propose un volant. Les points de réputation sont un nombre à part, bien plus petit. [Glossaire](FR-Glossary) sépare les deux.
 
 ## Votre génération
 
@@ -94,15 +94,15 @@ Vingt-huit pilotes inventés commencent leur carrière à vos côtés en karting
 
 Leurs aptitudes sont innées et ne grandissent pas avec les années. Ce qui grandit avec leurs résultats, c'est leur cote, sur la même échelle que la vôtre. Ils vieillissent avec vous et prennent leur retraite avec vous.
 
-**Profile** choisit trois pilotes du monde comme vos **Rivals** et explique pourquoi chacun est là : **Nearest ELO neighbor**, **2nd ELO neighbor**, **Market rival (seat)**, et, une fois que vous avez assez d'histoire avec l'un d'eux, **Your nemesis** en rouge. Chaque carte porte le face-à-face. C'est ce même face-à-face que le courrier de fin de saison vous ressort.
+**Profil** choisit trois pilotes du monde comme vos **Rivaux** et explique pourquoi chacun est là : **Voisin ELO le plus proche**, **2e voisin ELO**, **Rival de marché (volant)**, et, une fois que vous avez assez d'histoire avec l'un d'eux, **Ta némésis** en rouge. Chaque carte porte le face-à-face. C'est ce même face-à-face que le courrier de fin de saison vous ressort.
 
 ## Les équipes ont un passé les unes avec les autres
 
 Les équipes ne forment pas une liste plate. Elles ont des marques sœurs, des partenaires, des concurrents directs et de vieilles rancunes, et cela se voit à deux endroits.
 
-Sur une offre, le panneau **Relations** détaille ce que signer là fait au reste du paddock : **Opens a path toward: {{list}}**, **Signing here warms {{list}} to you**, et **...and cools {{list}}**. La carte d'offre porte une version courte de la première ligne, sous forme de pastille. Sur la fiche d'un baquet dans **Paddock**, une barre **RELATION** montre ce que l'équipe pense de vous en particulier, et c'est ce qui décide si elle viendra vous chercher.
+Sur une offre, le panneau **Relations** détaille ce que signer là fait au reste du paddock : **Opens a path toward: …**, **Signing here warms … to you**, et **...and cools …**. La carte d'offre porte une version courte de la première ligne, sous forme de pastille. Sur la fiche d'un baquet dans **Paddock**, une barre **RELATION** montre ce que l'équipe pense de vous en particulier, et c'est ce qui décide si elle viendra vous chercher.
 
-Chaque équipe a aussi un caractère, imprimé sur la fiche du baquet sous **WHAT THEY ASK, OUT LOUD**, en une ligne : **They pick on merit**, **They build around youth**, **They want a safe pair of hands**, **They follow the money**, **They race under their own flag**, ou **They reward loyalty to the brand**. Les lignes du dessous montrent ce que cette équipe pèse et la note que vous obtenez sur chaque critère. Deux équipes avec le même baquet libre peuvent classer les mêmes candidats dans des ordres opposés. Voir [Le marché des pilotes](FR-The-Driver-Market) et [Négocier](FR-Negotiating).
+Chaque équipe cherche aussi autre chose : le rythme, la jeunesse, l'argent, la fiabilité ou la nationalité, et une annonce peut vous dire pourquoi vous ne correspondez pas. Deux équipes avec le même niveau de voiture peuvent vouloir des pilotes très différents.
 
 ## La voiture appartient à l'équipe, pas au pilote
 
@@ -110,21 +110,19 @@ Une équipe engage toujours le même matériel pour ses deux voitures. Il n'exis
 
 ## Les baquets ne se libèrent pas qu'en décembre
 
-Le paddock continue de bouger pendant la saison. À l'approche de l'ouverture de sa propre année, une série lâche une partie du fond de sa grille : des lignes **open seat** apparaissent donc dans **THE PADDOCK** à des moments différents selon les championnats. La signature reste conditionnée à la fenêtre de transferts ; ce qui change entre-temps, c'est le tableau sur lequel vous bâtissez vos plans.
+Le paddock continue de bouger pendant la saison. Chaque championnat ouvre sa propre fenêtre de transferts à trois manches de la fin et la ferme deux semaines après la dernière manche. Voir [The Driver Market](FR-The-Driver-Market).
 
-La décision du marché elle-même a lieu à sa date, que vous soyez présent ou non. Si vous sautez par-dessus la semaine où les équipes décident, l'affaire est jugée à la date où elle aurait dû l'être, avec les résultats que vous aviez alors, et vous lisez le verdict à votre arrivée. Voir [L'horloge et le calendrier](FR-The-Clock-And-The-Calendar) et [Le marché des pilotes](FR-The-Driver-Market).
+Les équipes gardent leurs échéances, que vous regardiez ou non : sautez l'horloge et vous lisez ce qui a été décidé en chemin. S'inscrire à une manche à des semaines de là fait avancer le temps jour par jour, avec d'abord une confirmation qui liste la date, les manches que vous perdrez et les offres qui expirent. Voir [L'horloge et le calendrier](FR-The-Clock-And-The-Calendar) et [The Driver Market](FR-The-Driver-Market).
 
-## Quand le monde bouge, les grilles en piste se périment
+## Quand le monde bouge, les grilles en piste
 
-AMS2 ne lit ses grilles qu'une fois, à son démarrage. Quand le monde change de mains alors que le jeu est déjà ouvert, l'app affiche donc une barre : **The grids on track are out of date** — *Drivers have changed seats since AMS2 started. The game only reads the grids when it launches, so restart it to race against the new line-ups.* — avec **Restart AMS2 now** à côté.
-
-Elle apparaît quand le monde a déplacé des pilotes entre des baquets, pas quand vous signez quelque chose. Une signature n'affecte que votre propre voiture, et le pire des cas est une voiture de moins en piste pour une course : c'est pourquoi l'app ne vous arrête pas pour cela.
+Quand les grilles de pilotes changent pendant qu'AMS2 tourne, l'app les recharge dans le jeu, y compris après avoir quitté une course prématurément. Elle ne demande un redémarrage que si cela échoue.
 
 ## Ce que montre Season end, et ce qu'il ne montre pas
 
-La prise de contrôle **Season end** comporte trois colonnes en haut — **Retirements**, **Promotions** et **Market moves**. Ces colonnes affichent les mêmes noms d'exemple dans toutes les carrières. Si un pilote y apparaît que vous n'avez jamais affronté ni même entendu nommer, c'est la raison : ils montrent la forme de l'écran, pas les mouvements réels de votre monde.
+L'écran **Season end** a trois colonnes en haut, **Retirements**, **Promotions** et **Market moves**, chacune avec le total des mouvements de cet hiver et un échantillon de noms.
 
-Ce qui est vivant sur cet écran, c'est le reste : **Your contract**, avec l'une des mentions **Better terms offered**, **Same terms**, **Worse terms offered** ou **No renewal offered**, et la facture rouge **Insurance premium** en dessous. **Renew** n'est cependant pas l'endroit où le contrat se signe : signez-le depuis le courrier de renouvellement dans **Inbox**, ou depuis l'offre dans **Market**.
+**Ton contrat** montre l'équipe et la série que vous gardez, ou **No contract for the new season**, et la facture **Insurance premium** apparaît en dessous quand vous en devez une.
 
 Les vrais mouvements de votre monde arrivent par courrier, et ils citent des noms :
 
@@ -139,12 +137,10 @@ Les vrais mouvements de votre monde arrivent par courrier, et ils citent des nom
 
 ## Si quelque chose cloche
 
-- **« Le coin affiche REP mais ce nombre ressemble à mon ELO »** - c'est votre Rating, sur la même échelle que tous les pilotes du monde. L'étiquette est fausse et sera corrigée. Vos points de réputation sont dans **Market**, sous **REPUTATION**.
-- **« Les mêmes pilotes prennent leur retraite dans toutes les carrières que je commence »** - les trois colonnes de **Season end** sont des lignes d'exemple. Lisez les vraies dans **Inbox** et dans **THE PADDOCK**.
 - **« Un pilote du paddock n'a pas d'âge à côté de son nom »** - l'app n'affiche un âge que lorsqu'elle le connaît vraiment. Un pilote inventé par le monde après le début de votre carrière n'en porte pas, et un pilote réel dont l'année de naissance manque dans nos données non plus.
 - **« Mon World rank a changé alors que je n'ai pas couru cette semaine-là »** - les manches que vous avez sautées dans vos propres championnats se sont quand même déroulées, et chaque ordre d'arrivée déplace les nombres de tout le monde, pas seulement les vôtres.
-- **« Un pilote dont je sais qu'il a pris sa retraite est encore sur la grille dans AMS2 »** - le jeu ne lit les grilles qu'à son lancement. Cliquez sur la barre **Restart AMS2 now**, ou redémarrez-le vous-même.
-- **« THE PADDOCK est vide »** - s'il affiche *No seats in play — the window opens later in the year*, rien n'est cassé : en dehors de la fenêtre, il n'y a aucun baquet en jeu à montrer. La liste des équipes en dessous reste consultable.
+- **« Un pilote que je sais à la retraite est toujours sur la grille dans AMS2 »** - si l'app a demandé un redémarrage, redémarrez AMS2.
+- **« Une série ne montre aucun volant libre »** - sa fenêtre n'est peut-être pas encore ouverte.
 - **« Un pilote a perdu deux catégories entières en un hiver »** - deux niveaux, c'est la limite, pas un bug. Il a gardé le baquet le plus haut qu'il pouvait encore tenir, et l'autre solution était de quitter le sport.
 - **« Quelqu'un que j'ai affronté l'an dernier a disparu du classement mondial »** - le tableau ne couvre que l'échelle moderne, et il écarte les pilotes retraités ainsi que les grilles d'époque.
 - **« Un débutant est apparu dans une série de pointe »** - il a atteint le niveau de cette catégorie par lui-même. C'est censé être rare, et c'est bien pour cela que la chronique de presse en fait son ouverture.
@@ -152,15 +148,15 @@ Les vrais mouvements de votre monde arrivent par courrier, et ils citent des nom
 
 ## Voir aussi
 
-- [**Paddock**](FR-Paddock)
-- [Le marché des pilotes](FR-The-Driver-Market)
+- [Paddock](FR-Paddock)
+- [The Driver Market](FR-The-Driver-Market)
 - [Le changement de saison](FR-Season-Rollover)
 - [Contrats](FR-Contracts)
-- [**Profile**](FR-Profile)
+- [Profil](FR-Profile)
 - [Rivaux et grilles](FR-Rivals-And-Grids)
 - [L'horloge et le calendrier](FR-The-Clock-And-The-Calendar)
-- [**Inbox**](FR-Inbox)
-- [**Memories**](FR-Memories)
+- [Messages](FR-Inbox)
+- [Souvenirs](FR-Memories)
 - [L'échelle et l'accès aux séries](FR-The-Ladder-And-Series-Access)
 - [Glossaire](FR-Glossary)
 
@@ -168,7 +164,7 @@ Les vrais mouvements de votre monde arrivent par courrier, et ils citent des nom
 
 [English](The-Living-World) · [Español](ES-The-Living-World) · [Português](PT-The-Living-World) · [Italiano](IT-The-Living-World) · [Deutsch](DE-The-Living-World) · **Français** · [Русский](RU-The-Living-World) · [한국어](KO-The-Living-World)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

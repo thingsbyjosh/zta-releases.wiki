@@ -10,7 +10,7 @@ The arrow keys move the focus to the nearest thing in the direction you press, k
 
 Moving the focus scrolls for you. When the next entry in a list is below the fold, the app brings it into view, so a long calendar is walked with the down arrow rather than with the scrollbar.
 
-**Q** and **E** step through the tabs in the top bar, wrapping round at the ends. The arrows never jump between tabs, and that is deliberate: arrows stay inside the content of the screen you are on, so there is never a doubt about whether you are pointing at a tab or at what the tab is showing. One label up there is worth reading carefully while you are passing through it: **REP** followed by a four-digit number, under your name, is your Rating, not your reputation points. The label is in the wrong place and it will be corrected. Your reputation points are the shorter number in **Market**, under **REPUTATION**.
+**Q** and **E** step through the tabs in the top bar, wrapping round at the ends. The arrows never jump between tabs, and that is deliberate: arrows stay inside the content of the screen you are on, so there is never a doubt about whether you are pointing at a tab or at what the tab is showing.
 
 Inside a text field the arrows move the text cursor, as they should. The focus stops travelling until you leave the field.
 
@@ -34,7 +34,7 @@ An empty list does not mean the device is broken, and the app says so: *No devic
 
 ## Long screens and dropdowns
 
-Two arrows sit against the right edge of the app. They appear only when there is something to scroll, they go dim at each end, and each press moves a bit less than a screenful so you keep your bearings. They are there for a pointer — a headset laser, or a mouse — and they are not stops for the focus: with a keyboard or a pad you scroll by moving the focus, which is quicker.
+Two arrows sit against the right edge of the app. In VR gaze mode you can also scroll by looking at them: look at one and the list scrolls, keep looking and it keeps going. They appear only when there is something to scroll, they go dim at each end, and each press moves a bit less than a screenful so you keep your bearings. They are there for a pointer — a headset laser, or a mouse — and they are not stops for the focus: with a keyboard or a pad you scroll by moving the focus, which is quicker.
 
 Dropdowns are drawn inside the window as a list of ordinary buttons with big rows, so the focus walks them like anything else and a laser can hit them. One opens already scrolled to the value you have, which matters on the long ones, such as the year of birth when you create your driver.
 
@@ -42,7 +42,7 @@ Dropdowns are drawn inside the window as a list of ordinary buttons with big row
 
 The panel is aimed two ways and you do not pick between them. Move a controller and its laser takes over. Leave the controllers alone for a second or two — which is what happens with both hands on a wheel — and aiming passes to where you are looking, marked by a ring on the panel.
 
-**The click is a key. It is never the trigger alone, and it is never staring at something long enough.** The key is **VR confirm key**, in the block under **Play**, and it starts as **M**. That one key clicks in both aiming modes, which is why there is only one gesture to learn.
+**The click is a key. It is never the trigger alone, and it is never staring at something long enough.** The key is **VR confirm key**, in the block under **Play**, and it starts as **M**. You can also pick a button on your wheel, button box or pad, which works next to the key. That one key clicks in both aiming modes, which is why there is only one gesture to learn.
 
 So when the marker follows you around the panel and confirming does nothing, work down this list:
 
@@ -110,6 +110,6 @@ There is one moment when you should not swap by hand at all. While the hands-off
 
 **English** · [Español](ES-Navigating-Without-A-Mouse) · [Português](PT-Navigating-Without-A-Mouse) · [Italiano](IT-Navigating-Without-A-Mouse) · [Deutsch](DE-Navigating-Without-A-Mouse) · [Français](FR-Navigating-Without-A-Mouse) · [Русский](RU-Navigating-Without-A-Mouse) · [한국어](KO-Navigating-Without-A-Mouse)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

@@ -17,7 +17,7 @@ Lo más útil que puedes hacer antes de mandar nada es reproducir el fallo una v
 
 ## Los dos archivos
 
-**Ajustes** → **Soporte** contiene una tarjeta, **Registro de actividad**: *Un solo archivo con todo lo que ha pasado: carreras, compras, cambios de dificultad, acciones de la app. Si algo va mal, comparte este archivo con tu reporte.* El botón **Ver registro** que hay al lado abre `%LOCALAPPDATA%\ZeroToApex\logs` en el Explorador.
+**Ajustes** → **Soporte** contiene una tarjeta, **Registro de actividad**: *Un solo archivo con todo lo que ha pasado: carreras, compras, cambios de dificultad, acciones de la app. Si algo va mal, comparte este archivo con tu reporte.* El botón **Ver log** que hay al lado abre `%LOCALAPPDATA%\ZeroToApex\logs` en el Explorador. El botón **Ver log** está también en la pantalla **Jugar**, para cuando AMS2 no enlaza.
 
 Ahí dentro hay dos archivos, y quieres los dos.
 
@@ -34,7 +34,7 @@ Ninguno crece para siempre. Cuando uno se hace muy grande, el mod lo empieza de 
 
 - La versión de la app y el idioma de la interfaz, en la primera línea de la sesión.
 - Todas las carpetas que la app fue a buscar al arrancar, cada una marcada como encontrada o ausente.
-- Todas las pantallas que abriste, por orden y, para ofertas, negociaciones y eventos, el identificador de la que estabas mirando.
+- Cada pantalla que abriste, en orden, y para ofertas y eventos el id del que estabas mirando.
 - Todas las órdenes que la app le mandó al juego y lo que volvió, rechazos incluidos, con el motivo escrito. Una orden que no llegó siquiera al juego se anota exactamente así.
 - Cada carrera: tu puesto final, el tamaño del pelotón, la serie, la clase y el circuito, y tu mejor vuelta.
 - Si cada valor de la configuración de carrera entró en el juego, o cuáles no.
@@ -64,7 +64,7 @@ También puede aparecer un archivo llamado `zta_crash_<fecha>_<hora>.dmp` junto 
 
 Reportar estas otra vez te cuesta tiempo y no nos dice nada nuevo.
 
-**El número REP de la esquina superior derecha.** Debajo de tu nombre la app muestra la etiqueta **REP** seguida de un número de cuatro cifras. Ese número es tu Rating, no tus puntos de reputación. Son dos cosas distintas: el Rating es tu nivel deportivo y siempre tiene cuatro cifras, mientras que los puntos de reputación empiezan en cero y se quedan pequeños durante mucho tiempo. La etiqueta está en el sitio equivocado y se corregirá. Hasta entonces, lee esa esquina como tu Rating y lee tus puntos de reputación en **Mercado**, bajo **REPUTACIÓN**. [Glosario](ES-Glossary) deja claro cuál es cuál y dónde se ve cada uno.
+**Los problemas conocidos de la 0.8.3**, listados en [Limitaciones conocidas](ES-Known-Limitations). Para carreras que no se registran o un cierre, envía tu log igualmente.
 
 **Modo seguro: esta versión de AMS2 no es compatible; las acciones del juego están desactivadas.** y el aviso **Versión de AMS2 no compatible** son el mod negándose a correr contra una versión de AMS2 con la que no se ha comprobado. Eso es una protección, no un fallo. Lo que sí merece la pena contarnos es en qué versión de AMS2 estás.
 
@@ -78,7 +78,7 @@ Reportar estas otra vez te cuesta tiempo y no nos dice nada nuevo.
 
 Compartir datos de carrera es otra cosa. **Ajustes** → **Enviar datos de carrera** envía la clase, el circuito, los ajustes de lanzamiento, el resultado y los tiempos por vuelta de cada carrera para poder afinar la dificultad de la IA, y nunca lleva un registro ni un mensaje. Activarlo no reporta nada, y desactivarlo no te impide reportar.
 
-## Si algo parece mal
+## Si algo parece raro
 
 - **«Ver registro me abrió una carpeta vacía»** - la app crea la carpeta se haya escrito algo dentro o no. Si `zta_support.log` está y `zta_engine.log` no, el mod nunca llegó a cargarse dentro de AMS2. Eso es lo que hay que reportar, y el primer archivo lo explica.
 - **«La app no abre en absoluto, así que no hay registro»** - la carpeta sigue conteniendo la última sesión que sí corrió. Sus líneas finales son la mejor prueba que hay. Mándalas, y di que es la ejecución anterior a la que falló.
@@ -104,7 +104,7 @@ Compartir datos de carrera es otra cosa. **Ajustes** → **Enviar datos de carre
 
 [English](Reporting-A-Bug) · **Español** · [Português](PT-Reporting-A-Bug) · [Italiano](IT-Reporting-A-Bug) · [Deutsch](DE-Reporting-A-Bug) · [Français](FR-Reporting-A-Bug) · [Русский](RU-Reporting-A-Bug) · [한국어](KO-Reporting-A-Bug)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

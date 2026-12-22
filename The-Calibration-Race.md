@@ -6,7 +6,7 @@ A four-lap race at Brands Hatch Indy that reads your pace and sets the AI diffic
 
 Finish creating your driver and the app does not go to the Hub. It goes to one screen with no tabs and no top bar, kicked off by **MESSAGE FROM YOUR MANAGER** and titled **Your first real shot**: a **Caterham Academy** series is touring the UK this week and they have opened the grid to unproven drivers.
 
-There is no calendar, no market and no inbox behind that screen. It clears when the measurement race settles, or when you use the small link under the button, **Skip the measurement (default difficulty)**.
+There is no calendar, no Paddock and no inbox behind that screen. It clears when the measurement race settles, or when you use the small link under the button, **Skip the measurement (default difficulty)**.
 
 You only get this far with the game linked. Until then the app is the **Play** screen and nothing else.
 
@@ -22,7 +22,7 @@ That slider only exists before the measurement. After it, the number lives in **
 
 ## The race itself
 
-**Take the shot** drops you on the ordinary pre-race screen with most of it greyed out behind a gold padlock chip, **ASSESSMENT: ALL FIXED**. Car, livery and race length are all fixed. The cost panel reads **Free (calibration)**: no entry fee, nothing to buy, nothing to rent, and no way to be short of credits for it.
+**Take the shot** drops you on the ordinary pre-race screen with most of it greyed out behind a gold padlock chip, **ASSESSMENT: ALL FIXED**. Car, livery and race length are all fixed. The cost panel reads **Free entry**: no entry fee, nothing to buy, nothing to rent, and no way to be short of credits for it.
 
 The race is four laps of Brands Hatch Indy in the Caterham, dry, standing start, 14:00, with qualifying and no practice. Every part of that is pinned on purpose, because a lap only means something against everyone else's laps in the same conditions.
 
@@ -36,11 +36,13 @@ One oddity: the header on this one pre-race screen reads **Carrera de medicion**
 
 Cross the line, wait for the leader to finish, and the app settles the race and opens up: the tabs work, **Race** has a calendar in it, and the measurement joins your log in **Times** like any other race.
 
+After it, your first season starts with seven real offers drawn for your career from the entry series you have installed, always with at least a kart, a touring car and a single seater; a strong calibration adds offers from higher up. Turn them all down and you can still rent a car in an open series.
+
 Finish with a valid lap and the measurement sets your starting AI level, somewhere in the same 70 to 120 range as the slider. Your difficulty mode is **Adaptive** from then on, and you read the number in **Settings** under **Difficulty**, on the **Adaptive** card.
 
 That number is all you have for now. **See more** on the same card opens **Difficulty by category**, and straight after the measurement it tells you that you have not raced any category on adaptive yet — the measurement does not give the Caterham a number of its own. Every category you try starts from your level and then learns from its own races, and once some of them have, the big figure is the average of the ones you have raced, with your **Manual trim** on top.
 
-The top bar arrives with the pre-race screen and stays. The corner under your name shows **REP** followed by a four-digit number. That number is your Rating, not your reputation points. The label is in the wrong place and it will be corrected; until then, read that corner as your Rating.
+The top bar arrives with the pre-race screen and stays. The corner under your name shows **RATING** followed by a number: that is your Rating, not your reputation points.
 
 ## Skipping it
 
@@ -52,7 +54,7 @@ Nothing else about the profile changes, so this is also the honest fix if the me
 
 There is no way back to it. The measurement is a one-off, and it does not enrol you in the Caterham Academy championship either.
 
-If the level it left you with is wrong, that is what **Settings** is for: **Adaptive** keeps correcting itself race by race, **Manual trim** nudges it by up to five points either way, and **Fixed** takes it out of the mod's hands entirely. If you want the whole opening back, make a new profile in **Settings** under **Profiles** with **Mode** set to **Career**; each profile keeps its own save. A **Sandbox** profile does not run it at all.
+If the level it left you with is wrong, that is what **Settings** is for: **Adaptive** keeps correcting itself race by race, **Manual trim** nudges it by up to ten points either way, and **Fixed** takes it out of the mod's hands entirely. If you want the whole opening back, make a new profile in **Settings** under **Profiles** with **Mode** set to **Career**; each profile keeps its own save. A **Sandbox** profile does not run it at all.
 
 ## If something looks wrong
 
@@ -60,9 +62,8 @@ If the level it left you with is wrong, that is what **Settings** is for: **Adap
 - **"I was done and the AI were still circulating"** - use the game's own **Simulate to end**. It ends the race there and then, and the result comes back.
 - **"I retired and it let me through anyway"** - a retirement still ends the gate. It just leaves no lap to read, so your level stays on the number you set on the slider.
 - **"I set a good lap and the difficulty did not move"** - the reading needs a finish and a valid lap together. Retiring on the last lap counts as no reading.
-- **"The pre-race screen is asking me to buy a car"** - then you are not on the calibration race. That one has no purchase at all and says **Free (calibration)**.
+- **"The pre-race screen is asking me to buy a car"** - then you are not on the calibration race. That one has no purchase at all and says **Free entry**.
 - **"It asked me how the AI pace felt straight after the measurement"** - **How was the AI pace in this race?** comes up after every settled race. Answering it here does not move your difficulty, because that category has no number of its own yet.
-- **"The corner says REP but that looks like a rating"** - it is your Rating. Reputation points live in **Market**, under **REPUTATION**.
 
 ## See also
 
@@ -80,6 +81,6 @@ If the level it left you with is wrong, that is what **Settings** is for: **Adap
 
 **English** · [Español](ES-The-Calibration-Race) · [Português](PT-The-Calibration-Race) · [Italiano](IT-The-Calibration-Race) · [Deutsch](DE-The-Calibration-Race) · [Français](FR-The-Calibration-Race) · [Русский](RU-The-Calibration-Race) · [한국어](KO-The-Calibration-Race)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

@@ -4,13 +4,13 @@ Der Bildschirm, der sich nach einem Podium öffnet: drei Sponsorenkarten offen a
 
 ## Wann er sich öffnet
 
-Nur ein Podium öffnet ihn, sonst nichts. Der Shop ist der Schritt nach **Results**: Drück dort **← Back**, und er übernimmt den ganzen Bildschirm, mit der Zeile **Post-race** und dem Kürzel des Rennens, das ihn ausgeteilt hat, über dem Titel **Sponsorship shop**. Wirst du Vierter oder schlechter, bringt dich dasselbe **← Back** kommentarlos auf den Reiter **Race**, weil der Schritt sich überspringt, wenn kein Shop wartet.
+Ein Podium öffnet ihn, sonst nichts. Der Shop ist der Schritt nach **Ergebnisse**: Drück **← Zurück**, und er übernimmt den ganzen Bildschirm, mit dem Vorspann **Nach dem Rennen** und dem Code des Rennens, das ihn ausgeteilt hat, über dem Titel **Sponsoren-Shop**. Wirst du Vierter oder schlechter, bringt dich dasselbe **← Zurück** wortlos auf den Reiter **Rennen**, denn der Schritt überspringt sich selbst, wenn kein Shop wartet. Verlässt du **Ergebnisse** stattdessen über einen Reiter, geht es genauso durch den Shop, und beim Schließen landest du auf dem Reiter, den du gedrückt hast.
 
 Du musst unter den ersten drei gewertet sein. Ein Ausfall aus der Führung bringt nichts ein, so weit vorne du auch lagst, als das Auto stehen blieb.
 
-Der Shop hängt am Ergebnis, nicht am Kalendereintrag. Ein Special Event, das auf dem Podium endet, teilt also genauso eines aus wie ein Meisterschaftslauf. Der Sonderfall ist ein **Trial**: Sein Bildschirm ist das Urteil und nicht **Results**, und er gibt dich an **Market** zurück – ein Podium in einem Trial hinterlässt also einen wartenden Shop, statt ihn zu öffnen.
+Der Shop kommt aus dem Ergebnis, nicht aus dem Kalendereintrag, ein Sonderevent, das auf dem Podium endet, teilt also genauso einen aus wie ein Meisterschaftslauf. Ein **Tryout** ist der Sonderfall: Sein Bildschirm ist das Urteil, nicht **Ergebnisse**, und er bringt dich zurück ins **Paddock**.
 
-Ein Shop, den du nicht zu Ende bringst, bleibt genau so liegen, wie du ihn verlassen hast. Schließt du die App mittendrin, öffnet er sich beim nächsten Verbinden mit dem Spiel von selbst wieder: dieselben Karten, dieselben bereits bezahlten Neuverteilungen, die Unterschrift weiterhin verbraucht oder weiterhin deine. Bis dahin trägt der Reiter **Sponsors** einen Knopf mit der Zeile **Shop pending from your last race** – **Open**.
+Ein Shop, den du nicht zu Ende bringst, bleibt genau so liegen, wie du ihn verlassen hast. Schließt du die App mittendrin, öffnet er sich beim nächsten Verbinden mit dem Spiel von selbst wieder: dieselben Karten, dieselben bereits bezahlten Neuverteilungen, die Unterschrift weiterhin verbraucht oder weiterhin deine. Bis dahin trägt der Reiter **Sponsoren** einen Knopf mit der Zeile **Shop ausstehend von deinem letzten Rennen** – **Öffnen**.
 
 Rennen ohne Podium lassen ihn in Ruhe: Er wartet, so lange es sein muss. Dein nächstes Podium wartet nicht – es legt einen frischen Satz darüber, ein nicht abgeholter Shop ist also kein Sparbuch.
 
@@ -30,7 +30,7 @@ Manche Karten in deinem Bestand verändern diesen Bildschirm, aber nur, solange 
 
 Legst du eine davon auf die Bank, ist der Shop sofort wieder normal. Siehe [Sponsorenkarten](DE-Sponsor-Cards).
 
-Wenn du zum ersten Mal hier landest, führen dich drei Sprechblasen hindurch: **Card shop**, **The offer** und **Reroll or leave**. Von allein kommen sie nicht wieder. **Settings** → **Interface tutorial** → **Show again** spielt sie erneut ab.
+Wenn du zum ersten Mal hier landest, führen dich drei Sprechblasen durch: **Sponsoren-Shop**, **Das Angebot** und **Reroll oder gehen**. Von selbst kommen sie nicht wieder. **Einstellungen** → **Oberflächen-Tutorial** → **Erneut anzeigen** spielt sie noch einmal ab.
 
 ## Eine Karte lesen, bevor du unterschreibst
 
@@ -44,42 +44,41 @@ Was der Shop dir austeilen darf, wird mit deiner Karrierestufe breiter. Am Anfan
 
 ### Die Karte, auf der REP steht
 
-Eine Karte, deren Wirkungszeile auf **REP** endet, vervielfacht deine Reputationspunkte – die **REP**-Kachel in **Results**, die Anzeige **REPUTATION** in **Market**. Mit der vierstelligen Zahl neben **REP** oben rechts in der Ecke der App hat sie nichts zu tun. Diese Ecke zeigt dein **Rating**, unter einem Kürzel, das schlicht an der falschen Stelle steht und korrigiert wird. Zwei verschiedene Zahlen, ein Kürzel dazwischen. Siehe [Glossar](DE-Glossary).
+Eine Karte, deren Wirkungszeile auf **REP** endet, multipliziert deine Reputationspunkte, die **REP**-Karte in den **Ergebnissen**. Mit der Zahl unter **RATING** oben rechts in der App hat sie nichts zu tun, das ist dein Rating. Siehe [Glossar](DE-Glossary).
 
 ## Eine Karte unterschreiben
 
-Der Knopf unter einer Karte heißt **Sign** und nennt den Preis. Drückst du ihn, ist das Geld sofort weg, die Karte bekommt den Stempel **SIGNED**, ihr Knopf wird zu **✓ Signed**, der Chip fällt auf **0/1 BUY**, und die anderen Karten dunkeln ab, ihre Knöpfe zeigen **Shop max reached**. Eine Karte, die du nicht bezahlen kannst, sagt **No funds**, noch bevor du etwas anfasst.
+Der Knopf unter einer Karte heißt **Unterschreiben** und nennt den Preis. Drückst du ihn, ist das Geld sofort weg, die Karte bekommt den Stempel **Unterschrieben**, ihr Knopf wird zu **✓ Signed**, der Chip fällt auf **0/1 BUY**, und die anderen Karten dunkeln ab, ihre Knöpfe zeigen **Max. pro Shop erreicht**. Eine Karte, die du nicht bezahlen kannst, sagt **Kein Guthaben**, noch bevor du etwas anfasst.
 
-Die Karte landet sofort in deinem Bestand, im ersten freien nummerierten Slot. Sind alle Slots belegt, geht sie auf die Bank, wo sie nichts einbringt, bis du sie umsetzt – nach einem Kauf lohnt sich also ein Blick in **Sponsors**. Siehe [Sponsors](DE-Sponsors).
+Die Karte landet sofort in deinem Bestand, im ersten freien nummerierten Slot. Sind alle Slots belegt, geht sie auf die Bank, wo sie nichts einbringt, bis du sie umsetzt – nach einem Kauf lohnt sich also ein Blick in **Sponsoren**. Siehe [Sponsors](DE-Sponsors).
 
 ## Neu verteilen
 
 **↻ Reroll** wirft die ganze Auslage weg und legt eine neue aus. Die erste bezahlte Neuverteilung eines Shops kostet Cr 1.200, und der Preis verdoppelt sich mit jedem weiteren Druck im selben Shop; der nächste Shop fängt wieder von vorn an. Der Knopf trägt den aktuellen Preis und wird grau, wenn dein Kontostand ihn nicht deckt.
 
-Zwei Dinge tut eine Neuverteilung nicht. Sie gibt eine bereits verbrauchte Unterschrift nicht zurück – der Zähler bleibt, wo er ist, und die neuen Karten zeigen von vornherein **Shop max reached**. Und sie lässt sich nicht rückgängig machen: Zu der Auslage, die du ersetzt hast, führt kein Weg zurück, lies also alle drei Karten, bevor du drückst.
+Zwei Dinge tut eine Neuverteilung nicht. Sie gibt eine bereits verbrauchte Unterschrift nicht zurück – der Zähler bleibt, wo er ist, und die neuen Karten zeigen von vornherein **Max. pro Shop erreicht**. Und sie lässt sich nicht rückgängig machen: Zu der Auslage, die du ersetzt hast, führt kein Weg zurück, lies also alle drei Karten, bevor du drückst.
 
 ## Gehen
 
-**Back to races →** schließt den Shop und setzt dich auf den Reiter **Race**. Das kostet nichts und ist endgültig: Karten, die du nicht unterschrieben hast, werden nicht aufbewahrt, nicht auf die Bank gelegt und beim nächsten Mal nicht erneut angeboten. Credits, die du nicht ausgegeben hast, bleiben deine.
+**Zurück zu den Rennen →** schließt den Shop und setzt dich auf den Reiter **Rennen**. Hast du den Shop erreicht, indem du auf **Ergebnisse** einen Reiter gedrückt hast, steht auf dem Knopf **Weiter →**, und er bringt dich stattdessen auf diesen Reiter. Das kostet nichts und ist endgültig: Karten, die du nicht unterschrieben hast, werden nicht für später aufgehoben, nicht auf die Bank geschickt und nicht noch einmal angeboten. Credits, die du nicht ausgegeben hast, bleiben deine.
 
-Ist er einmal geschlossen, zeigt **Sponsors** den Wartehinweis nicht mehr, und der nächste Shop ist dein nächstes Podium.
+Ist er einmal geschlossen, zeigt **Sponsoren** den Wartehinweis nicht mehr, und der nächste Shop ist dein nächstes Podium.
 
 ## Wenn etwas nicht stimmt
 
-- **Ich stand auf dem Podium und habe nie einen Shop gesehen** – er kommt nach **Results**, hinter **← Back**. Bist du über die Fensterknöpfe raus oder auf einen Reiter gesprungen, wartet er noch: **Sponsors** → **Shop pending from your last race** → **Open**.
+- **Ich war auf dem Podium und habe keinen Shop gesehen** - er kommt nach den **Ergebnissen**, egal wie du sie verlässt. Hast du die App geschlossen, bevor du die **Ergebnisse** verlassen hast, wartet er noch: **Sponsoren** → **Shop ausstehend von deinem letzten Rennen** → **Öffnen**.
 - **Ich wurde Vierter und es öffnete sich nichts** – so ist die Regel. Nur ein Platz unter den ersten drei teilt einen Shop aus.
 - **Ich lag auf Platz drei und bin ausgefallen** – ein Ausfall ist kein Podium, egal auf welcher Position.
-- **Ich habe ein Trial auf dem Podium bestanden und landete stattdessen in Market** – ein Trial endet auf seinem Urteilsbildschirm. Der Shop wartet auf dem Reiter **Sponsors**.
 - **Der Shop ging beim Start der App von selbst auf** – du hattest einen offenen Shop von einem Podium, das du nie abgeschlossen hast. Es ist derselbe Shop, keine neue Auslage.
 - **Auf allen Karten steht Shop max reached** – die Unterschrift dieses Shops ist verbraucht. Eine Neuverteilung holt sie nicht zurück.
 - **Der Sign-Knopf sagt No funds** – der Preis auf der Karte liegt über deinem Kontostand. Neu verteilen kostet ebenfalls Geld, prüf also den Reroll-Preis, bevor du ihn ausgibst.
 - **Der Reroll-Knopf ist grau** – derselbe Grund: Der Preis auf dem Knopf ist höher als das, was du hast.
 - **Ich habe die App geschlossen und dieselben Karten kamen wieder** – das ist der wartende Shop, der sich wieder öffnet, keine Wiederholung der Auslage.
-- **Der Shop, der aufging, gehört zu einem Rennen von vor Wochen** – ein nicht abgeholter Shop wartet durch jedes Rennen ohne Podium hindurch. Das Kürzel neben **Post-race** sagt dir, welches ihn ausgeteilt hat.
+- **Der Shop, der aufging, gehört zu einem Rennen von vor Wochen** – ein nicht abgeholter Shop wartet durch jedes Rennen ohne Podium hindurch. Das Kürzel neben **Nach dem Rennen** sagt dir, welches ihn ausgeteilt hat.
 - **Ich habe eine Karte weggeworfen, die ich wollte** – zu einer ersetzten Auslage führt kein Weg zurück. **↻ Reroll** geht nur vorwärts.
-- **Ich habe eine Karte unterschrieben und sie steckt in keinem Slot** – deine Slots waren voll, sie ging auf die Bank. Setz sie in **Sponsors** um.
+- **Ich habe eine Karte unterschrieben und sie steckt in keinem Slot** – deine Slots waren voll, sie ging auf die Bank. Setz sie in **Sponsoren** um.
 - **Letztes Mal wurden vier Karten ausgeteilt, diesmal drei** – die Karte, die eine vierte austeilt, liegt auf deiner Bank. Sie wirkt nur aus einem nummerierten Slot.
-- **Eine REP-Karte hat ausgelöst und die Zahl in der Ecke hat sich nicht bewegt** – diese Ecke ist dein Rating unter einem falschen Kürzel. Die Reputation steht auf der **REP**-Kachel in **Results** und in **Market**.
+- **Eine REP-Karte hat ausgelöst und die Zahl in der Ecke hat sich nicht bewegt** - in der Ecke steht dein Rating. Die Reputation findest du auf der **REP**-Karte in den **Ergebnissen**.
 
 ## Siehe auch
 
@@ -94,7 +93,7 @@ Ist er einmal geschlossen, zeigt **Sponsors** den Wartehinweis nicht mehr, und d
 
 [English](Card-Shop) · [Español](ES-Card-Shop) · [Português](PT-Card-Shop) · [Italiano](IT-Card-Shop) · **Deutsch** · [Français](FR-Card-Shop) · [Русский](RU-Card-Shop) · [한국어](KO-Card-Shop)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

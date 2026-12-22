@@ -4,9 +4,9 @@ La pestaña donde viven tus cartas de patrocinio: las que están pagando ahora m
 
 ## Qué muestra la pantalla
 
-La cabecera dice **Sponsors** sobre **Cartera de patrocinios: cartas activas y banquillo**, con un distintivo a la derecha que cuenta cuántas ranuras tienes ocupadas de las que has desbloqueado. Si sigue esperando la tienda de tu última carrera, al lado de ese distintivo aparece un botón: **Tienda pendiente de tu última carrera — Abrir**.
+La cabecera dice **Sponsors** sobre **Cartera de patrocinio — cartas activas y banquillo**, con un distintivo a la derecha que cuenta cuántas ranuras tienes ocupadas de las que has desbloqueado. Si sigue esperando la tienda de tu última carrera, al lado de ese distintivo aparece un botón: **Tienda pendiente de tu última carrera — Abrir**.
 
-El lado izquierdo es la cartera. **Cartas activas** es la fila de seis ranuras de arriba, con la nota *la vida útil solo corre si está en una ranura*. **Banquillo** es la tira de debajo, con la nota *el reloj se congela*, y dice **El banquillo está vacío** hasta que pongas algo ahí. Si no tienes ninguna carta, dice **Aún no tienes cartas**.
+El lado izquierdo es la cartera. **Cartas activas** es la fila de seis ranuras de arriba, con la nota *la vida útil solo corre si está en una ranura*. **Banquillo** es la tira de debajo, con la nota *el reloj se congela*, y dice **Banquillo vacío** hasta que pongas algo ahí. Si no tienes ninguna carta, dice **Sin cartas todavía**.
 
 El lado derecho es el carril de gestión. Hasta que elijas una carta dice **Selecciona una carta para gestionarla** —*Colócala, mándala al banquillo, mejórala o véndela.*—. Pulsa cualquier carta y el carril se llena con sus botones y sus condiciones: **Nivel**, **Vida útil**, **Rareza**, **Vender por**, más un bloque de **Cláusula** y otro de **Efecto especial** cuando la carta los tiene.
 
@@ -24,13 +24,13 @@ Empiezas con dos ranuras. Las demás se desbloquean con tu nivel profesional, y 
 | 5 | la **Fase 6** |
 | 6 | la **Fase 7** |
 
-Una casilla bloqueada muestra un candado, **Bloqueada** y la fase en la que abre. Una desbloqueada y vacía muestra su número y **Ranura libre**.
+Una casilla bloqueada muestra un candado, **Bloqueada** y la fase en la que abre. Una desbloqueada y vacía muestra su número y **Slot libre**.
 
-Para mover una carta, selecciónala y usa el carril —**Activar → RANURA 1** para una carta del banquillo, **Al banquillo ↓** para una activa— o arrástrala. Suéltala en una ranura libre para colocarla, en la tira del banquillo para aparcarla, o sobre otra carta para meterla en esa posición. Con todas las ranuras llenas, soltar una carta del banquillo sobre una activa las intercambia: la que desplazas se va al banquillo. Si hay una carta del banquillo seleccionada y no queda ninguna ranura libre, el botón dice **Sin ranura libre**.
+Para mover una carta, selecciónala y usa el carril —**Activar → RANURA 1** para una carta del banquillo, **Al banquillo ↓** para una activa— o arrástrala. Suéltala en una ranura libre para colocarla, en la tira del banquillo para aparcarla, o sobre otra carta para meterla en esa posición. Con todas las ranuras llenas, soltar una carta del banquillo sobre una activa las intercambia: la que desplazas se va al banquillo. Si hay una carta del banquillo seleccionada y no queda ninguna ranura libre, el botón dice **Sin slot libre**.
 
 Da igual en qué ranura esté una carta. Lo único que cuenta es que esté en una.
 
-Mover no cuesta nada y puedes hacerlo tantas veces como quieras entre carreras, que es lo que quiere decir la línea del pie de pantalla: **Cambios gratis entre carreras · venta al 40% del precio pagado**. Una carta que firmas en la tienda cae directa a la primera ranura libre; si no hay ninguna, aterriza en el banquillo, así que revisa la cartera después de una compra.
+Mover no cuesta nada y puedes hacerlo tantas veces como quieras entre carreras, que es lo que quiere decir la línea del pie de pantalla: **Cambio libre entre carreras · venta al 40% de lo pagado**. Una carta que firmas en la tienda cae directa a la primera ranura libre; si no hay ninguna, aterriza en el banquillo, así que revisa la cartera después de una compra.
 
 ## Leer una carta
 
@@ -42,29 +42,25 @@ El disparador es la condición que la carta le pide a una carrera:
 
 | Disparador | Qué pide |
 |---|---|
-| **Siempre activa** | nada; funciona en todas las carreras |
+| **Constante** | nada; funciona en todas las carreras |
 | **Al ganar** | una victoria |
-| **En podio** | acabar entre los tres primeros |
-| **En top-8** | acabar entre los ocho primeros |
+| **Al podio** | acabar entre los tres primeros |
+| **Al top-8** | acabar entre los ocho primeros |
 | **Carrera limpia** | que la carrera se puntúe como limpia |
 | **Sin daños** | que devuelvas el coche sin daños de verdad |
-| **Cuidado de neumáticos** | que tu peor neumático llegara a bandera en buen estado |
-| **Ahorro de combustible** | que terminaras con combustible de sobra |
+| **Cuidando gomas** | que tu peor neumático llegara a bandera en buen estado |
+| **Ahorro de gasolina** | que terminaras con combustible de sobra |
 | **En resistencia** | que la carrera fuera un evento de resistencia |
 
-Todo lo que no sea **Siempre activa** necesita que termines. Un abandono no dispara nada.
+Todo lo que no sea **Constante** necesita que termines. Un abandono no dispara nada.
 
-El efecto de debajo está escrito tal y como se va a pagar: **×1,15 premio de carrera** multiplica lo que paga la carrera, **+Cr 5.000 pago directo** es una cantidad fija, **−25% Neumáticos** (o **Combustible**, **Viajes**, **Inscripción**, **Alquiler**) recorta esa factura, y **×1,25 XP** o **×1,15 REP** multiplica lo que la carrera te da de cada cosa. Una carta de **Efecto especial** lleva una ★ y una frase en vez de un número; esas cambian la tienda, el mercado o una negociación en lugar del dinero de una carrera y, como todas las demás, solo funcionan desde una ranura.
+El efecto de debajo está escrito tal y como se va a pagar: **×1,15 premio de carrera** multiplica lo que paga la carrera (el premio más la prima por resultado que pague tu contrato), **+Cr 5.000 pago directo** es una cantidad fija, **−25% Neumáticos** (o **Combustible**, **Viajes**, **Inscripción**, **Alquiler**) recorta esa factura, y **×1,25 XP** o **×1,15 REP** multiplica lo que la carrera te da de cada cosa. Una carta de **Efecto especial** lleva una ★ y una frase en vez de un número; esas cambian la tienda o tus ofertas en lugar del dinero de una carrera y, como todas las demás, solo funcionan desde una ranura.
 
 Algunas cartas llevan una línea extra bajo la primera, y unas pocas llevan dos. Esas líneas siempre juegan en tu contra: una cuota por carrera, o un multiplicador por debajo de 1 sobre el premio de carrera, sobre la **XP** o sobre la **REP**. La carta se dispara como una sola pieza, así que lo que active la mitad buena activa con ella la mala. Lee todas las líneas antes de colocar una carta que parece demasiado generosa.
 
-## La REP de una carta no es la REP de la esquina
+## La REP de una carta no es tu Rating
 
-Una carta que dice **×1,15 REP** multiplica tus puntos de reputación, los que **Mercado** muestra bajo **REPUTACIÓN**, la cifra pequeña que empieza en cero.
-
-La esquina superior derecha de la app muestra la etiqueta **REP** seguida de un número de cuatro cifras. **Ese número es tu Rating, no tus puntos de reputación.** La etiqueta está en el sitio equivocado y se corregirá. Ninguna carta de patrocinio toca tu Rating. Las cartas mueven dinero, XP y puntos de reputación, y un puñado cambia lo que te ponen delante la tienda, el mercado o una negociación. Ninguna mueve la esquina.
-
-Así que una carta de REP haciendo su trabajo no va a cambiar la esquina. El movimiento se ve en **Resultados**, en la tarjeta **REP** de las cuatro casillas de progreso.
+Una carta que diga **×1,15 REP** multiplica tus puntos de reputación, la cifra de la tarjeta **REP** de **Resultados**. El número de la esquina superior derecha de la app, con la etiqueta **RATING**, es otro: ninguna carta de sponsor lo toca. Así que una carta de REP haciendo su trabajo no cambiará la esquina. Busca el movimiento en **Resultados**, en la tarjeta **REP** de las cuatro casillas de progresión.
 
 ## Cuánto dura una carta y cómo se pierde
 
@@ -85,19 +81,19 @@ Cuentan las dos mitades. Las carreras activas son las corridas con la carta en u
 
 El número de la pestaña **Sponsors** cuenta las cartas nuevas que aún no has mirado más las cartas con una mejora lista. Abrir la pestaña limpia lo primero. Lo segundo se queda hasta que compras la mejora, que es por lo que el aviso puede volver en una pestaña que acabas de visitar.
 
-## Vender, y entregarle una carta a un equipo
+## Vender
 
 **Vender** pregunta una vez —el botón pasa a **¿Confirmar?**— y te paga el 40% de todo lo que hayas puesto en esa carta, la compra y la mejora si la compraste. Vender funciona igual desde una ranura que desde el banquillo. No hay forma de recuperar una carta vendida salvo encontrarla en una tienda posterior.
 
-Una negociación también puede llevarse una carta. **Ofrecer un patrocinador** le entrega una al equipo a cambio de margen en la conversación; cuando firmas, esa carta sale de tu cartera y no recibes nada por ella. No es una venta.
+## Adónde ha ido la tienda de patrocinio
 
-## Dónde está la tienda de patrocinios
-
-La tienda no es una pestaña. Es un paso del flujo posterior a la carrera, justo después de **Resultados**: rótulo **Post-carrera**, título **Tienda de patrocinios**.
+La tienda no es una pestaña. Es un paso del flujo posterior a la carrera, justo después de **Resultados**: rótulo **Post-carrera**, título **Tienda de patrocinio**.
 
 **Solo se abre cuando terminas entre los tres primeros de tu clase.** Cualquier otro resultado te lleva de **Resultados** directo a la pestaña **Carreras**, sin paso de tienda. No falta nada cuando pasa eso: no había nada que enseñar.
 
 Una tienda de la que te fuiste tampoco se pierde. Espera, sobrevive a cerrar la app y sobrevive a los fines de semana malos que hagan falta hasta que vuelvas; para eso está el botón **Tienda pendiente de tu última carrera — Abrir** de arriba de esta pestaña. Lo que la cierra es salir con **Volver a carreras**, no comprar en ella. Y hay una cosa que sí la sustituye: otro podio reparte una tienda nueva encima de la vieja, así que quédate el juego de cartas que te guste antes de volver a salir.
+
+Tus cartas activas también se muestran en la pantalla de inscripción a la carrera, con un atajo para cambiarlas y volver a la misma carrera.
 
 Dentro se reparten tres cartas boca arriba, firmas como mucho una y el resto desaparecen al salir, cosa que la pantalla dice en voz alta: **Máx. 1 compra por tienda · las cartas no firmadas desaparecen al salir**. **Rebarajar** reparte un juego nuevo por créditos y dobla su precio cada vez que la usas en la misma tienda. Una carta que ya tienes nunca sale en un reparto. Tu nivel profesional decide qué rarezas pueden aparecer siquiera, así que las cartas caras empiezan a asomar según vas subiendo.
 
@@ -105,7 +101,7 @@ Hay tres cartas de patrocinio que mueven esos números, y solo desde una ranura.
 
 ## Qué le hacen tus cartas al dinero después de una carrera
 
-**Resultados** enseña el trabajo. El desglose de dinero gana una línea por cada carta que pagó, con el nombre de la marca: un pago fijo en dorado, un multiplicador de premio en cian. Las cartas de coste añaden sus propias líneas —**Descuento de inscripción**, **Descuento de neumáticos**, **Descuento de combustible**, **Descuento de viajes**, **Descuento de alquiler**— y la multa de una cláusula aparece en rojo bajo el nombre de la marca. Bajo el desglose, el panel de **Sponsors** muestra las cartas que se dispararon de verdad.
+**Resultados** enseña el trabajo. El desglose de dinero gana una línea por cada carta que pagó, con el nombre de la marca: un pago fijo en dorado, un multiplicador de premio en cian, y todo lo que te quita dinero, como una cuota por carrera o un multiplicador por debajo de uno, en rojo. Cada línea es lo que esa carta aportó o quitó de verdad, así que juntas cuadran con el cambio de tu saldo. Las cartas de coste añaden sus propias líneas —**Descuento de inscripción**, **Descuento de neumáticos**, **Descuento de combustible**, **Descuento de viajes**, **Descuento de alquiler**— y la multa de una cláusula aparece en rojo bajo el nombre de la marca. Bajo el desglose, el panel de **Sponsors** muestra las cartas que se dispararon de verdad.
 
 Dos cosas deciden si una carta de descuento merece su ranura:
 
@@ -114,26 +110,27 @@ Dos cosas deciden si una carta de descuento merece su ranura:
 
 Una cuota por carrera sale del premio de carrera, y las cartas nunca pueden dejar un premio por debajo de cero. La multa de una cláusula se cobra por encima de eso, así que un abandono con una multa sobre la mesa puede convertir la carrera en pérdidas.
 
-## Si algo parece que no cuadra
+Los multiplicadores de premio se apilan con rendimiento decreciente. El que más suma cuenta entero, el siguiente suma la mitad de lo que sumaría solo, el siguiente la cuarta parte. Pongas los que pongas, juntos nunca suman más del doble de lo que suma el mejor.
+
+## Si algo parece raro
 
 - **«Corro y corro y la tienda no abre nunca»** - abre cuando terminas entre los tres primeros de tu clase, no después de cada carrera. Mira dónde acabaste en **Resultados**.
 - **«La cartera vacía dice que las cartas se firman en la tienda que abre después de cada carrera»** - esa línea está desactualizada. Top tres, en tu clase.
-- **«Mi carta no hizo nada esta carrera»** - comprueba que está en una ranura y no en el banquillo, y luego compara su disparador con cómo fue la carrera. En una carrera que no terminaste, solo hacen algo las cartas **Siempre activa**, y las cuotas y cláusulas que haya entre ellas siguen mordiendo.
+- **«Mi carta no hizo nada esta carrera»** - comprueba que está en una ranura y no en el banquillo, y luego compara su disparador con cómo fue la carrera. En una carrera que no terminaste, solo hacen algo las cartas **Constante**, y las cuotas y cláusulas que haya entre ellas siguen mordiendo.
 - **«La vida útil de mi carta no baja»** - está en el banquillo. Los contadores solo corren desde una ranura.
 - **«El botón Mejorar está en gris»** - necesita las dos mitades: la cuenta de **carreras activas** cumplida y los créditos en mano. Las carreras corridas con la carta en el banquillo no cuentan.
-- **«Una carta multiplica REP y el número de la esquina no se ha movido»** - la esquina es tu Rating. Los puntos de reputación están en **Mercado**, bajo **REPUTACIÓN**, y el cambio se ve en la casilla **REP** de **Resultados**.
+- **«Una carta multiplica REP y el número de la esquina no se ha movido»** - la esquina es tu Rating. El cambio está en la tarjeta **REP** de **Resultados**.
 - **«Mi carta de descuento de neumáticos no me ahorra nada»** - no te están facturando neumáticos. O el equipo cubre el coche, o lo alquilaste y toda la factura del coche es **Descuento de alquiler**. Las cartas de neumáticos y combustible rinden en un coche propio que llevas tú.
 - **«Una carta ha desaparecido y no la he vendido»** - caducó o se la llevó una cláusula. **Resultados** la muestra apagada y con el sello **Caducada** o **Perdida** en la carrera en que ocurrió.
-- **«Ofrecí un patrocinador en una negociación y ya no está en mi cartera»** - se fue al equipo cuando firmaste. No hay reembolso y no es una venta.
 - **«El aviso de la pestaña ha vuelto y no he comprado nada»** - una carta tiene una mejora lista. Se limpia cuando compras la mejora.
 
-## Véase también
+## Ver también
 
 - [La tienda de sponsors](ES-Card-Shop)
 - [Cartas de sponsor](ES-Sponsor-Cards)
 - [Dinero](ES-Money)
 - [Leer tus resultados](ES-Reading-Your-Results)
-- [Negociar](ES-Negotiating)
+- [Paddock](ES-Paddock)
 - [Glosario](ES-Glossary)
 - [La escalera y el acceso a las series](ES-The-Ladder-And-Series-Access)
 
@@ -141,7 +138,7 @@ Una cuota por carrera sale del premio de carrera, y las cartas nunca pueden deja
 
 [English](Sponsors) · **Español** · [Português](PT-Sponsors) · [Italiano](IT-Sponsors) · [Deutsch](DE-Sponsors) · [Français](FR-Sponsors) · [Русский](RU-Sponsors) · [한국어](KO-Sponsors)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

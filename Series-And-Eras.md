@@ -14,7 +14,7 @@ One category often carries several championships, so **Championships** lists mor
 
 | Category | Championships built on it |
 |---|---|
-| GT3 Gen 2 | **GT3 Gen2 - IMSA GTD** · **GT3 Gen2 - GTWC** · **GT3 Gen2 - NLS** |
+| GT3 Gen 2 | **GT3 Gen2 - IMSA GTD** · **GT3 Gen2 - GTWC** · **GT3 Gen2 - NLS** · **GT3 Gen2 - WEC LMGT3** |
 | GT4 | **GT4 - Pirelli GT4 America** · **GT4 - GT4 European Series** |
 | LMDh/GTP | **LMDh - IMSA GTP** · **LMDh - WEC Hypercar** |
 | Copa Truck | **Copa Truck Brasil** · **British Truck Championship** · **FIA European Truck (ETRC)** |
@@ -32,7 +32,7 @@ Every championship belongs to exactly one of six families, and the same six are 
 | **Single-seater** | light blue | every formula championship, from **Formula Vee Brasil** up to **F1 2023-25 (Hybrid Gen3)**, plus the IndyCar and CART seasons |
 | **Touring** | amber | Stock Car Brasil, the NASCAR seasons, **V8 Supercars (Holden/Ford)**, the Copa Classic and Vintage Touring series, the Opala seasons, the truck championships |
 | **GT** | red | GT1 through GT5, **Porsche Carrera Cup**, **Lamborghini Super Trofeo**, **BMW M1 Procar 1979**, **International GT Open** |
-| **Endurance** | purple | prototypes: the LMP1, LMP2, LMDh and DPi championships, **Grupo C WSC 1988-90**, **Ligier European Series**, the Brazilian P1 to P4 ladder, **WEC LMGTE Pro** |
+| **Endurance** | purple | prototypes: the LMP1, LMP2, LMDh and DPi championships, **Grupo C WSC 1988-90**, **Ligier European Series**, the Brazilian P1 to P4 ladder, **WEC LMGTE Pro 2019** |
 | **Entry** | green | the karting championships, the Caterham ladder, **Copa Fusca**, **Ginetta G40 Cup** |
 | **Offroad** | grey | **World RX**, **Kartcross**, **Formula Dirt**, **Super Trophy Trucks** |
 
@@ -52,40 +52,51 @@ One disagreement survives on purpose, and it is between screens rather than insi
 
 ## Current seasons and period seasons
 
-The **Era** filter in **Race** has three settings: **All**, **Current** and **Historic**. The split is not about how old the cars look. A championship is **Historic** when it recreates one named season from before 2000 — the oldest is **F1 1967**, the newest is **Stock Car Brasil 1999**.
+The **Era** filter in **Race** has four settings: **All**, **Current**, **Classic** (series from 2000 to 2014) and **Historic**. Classic is only a filter and changes no rules. The split is not about how old the cars look. A championship is **Historic** when it recreates one named season from before 2000 — the oldest is **F1 1967**, the newest is **Stock Car Brasil 1999**.
 
 Being historic changes four things:
 
 - Its rounds carry the purple **Free time · no clock** chip. Racing one does not move the calendar forward, does not mark anything else as a no-show, does not end anything, and does not use up your one race for that day. You can run a period round and still race the modern round you had planned.
 - It appears in **Memories**, under **Era Memories**, alongside the ancestor of yours who raced it. The way in there is the car, not your career level and not a contract.
-- Nobody in the modern world can be hired into it. Its seats are never advertised in **Market** and never contested.
+- Nobody in the modern world can be hired into it. Its seats are never advertised in the **Paddock** and never contested.
 - It scores on the points table of its own period. **Championships** prints that scale as a chip above the standings, so a period F1 round shows **9·6·4·3·2·1** where a modern championship shows **25·18·15·12·10·8…**.
 
 The trap is a championship built out of old cars that is not a recreation of a dated season. **Vintage Touring 60s**, **Vintage Touring 70s**, **Copa Classic B**, **Copa Classic FL** and **Old Stock Race** all run cars from decades ago in invented championships, so they count as **Current**: they spend clock time, they advertise seats, and they never carry the free-time chip. **Lamborghini Super Trofeo 1996** is the one that catches people out, because it has a year in its name and is filed **Current** anyway.
 
 ### The seasons in between
 
-Between the two sits a third group nobody names on screen: a real season from 2000 to 2014. **CART 2000**, **F1 2001**, **FIA GT 2004**, the 2005 endurance set, **F1 2005**, **F1 2006**, **F1 2008** and **F1 2011 (Reiza RB7)** are all filed **Current**. Their rounds cost you clock time like any other, they have teams, and you can hold a contract in them.
+Between the two sits a third group nobody names on screen: a real season from 2000 onwards that a newer championship has since replaced. **CART 2000**, **F1 2001**, **FIA GT 2004**, the 2005 endurance set, **F1 2005**, **F1 2006**, **F1 2008**, **F1 2012 (Reiza RB7)**, **F1 2014-16**, **F1 2021**, **IMSA DPi 2017-22**, the GT3 Gen1 championships, the Stock Car Pro Series seasons before 2024 and the WEC's 2019 season (**WEC LMP2 2019** and **WEC LMGTE Pro 2019**) are all filed **Current**. Their rounds cost you clock time like any other, they have teams, and you can hold a contract in them.
 
-What they do not have is a moving field. Nobody in a pre-2015 season ages, changes team or retires, so the same names are still in the same cars several years later. Watch one of those grids in **Paddock** over a couple of seasons and it will not have shifted, while a modern grid will have shuffled around you. That is deliberate: those drivers are the ones who really ran that year.
+What they do not have is a moving field. Nobody in one of those seasons ages, changes team or retires, so the same names are still in the same cars several years later. Watch one of those grids in **Paddock** over a couple of seasons and it will not have shifted, while a modern grid will have shuffled around you. That is deliberate: those drivers are the ones who really ran that year.
+
+## Three F1 seasons: 1989, 1990 and 1991
+
+AMS2 1.7.0 splits its classic Formula cars by year, so **F1 1989** (F-Classic Gen3), **F1 1990** (Gen4) and **F1 1991** (Gen5) are separate championships with real drivers on the grids. Owning a 1990 car does not open F1 1989. Careers from before the update keep their cars, stats and difficulty on the same series and livery.
+
+Formula championships set before 2015 need only money: see [[The-Ladder-And-Series-Access]]. **Istanbul Park** is on the calendars where it was really raced: F1 2005, 2006, 2008 and 2021, the 2005 Le Mans Series finale and FIA GT 2005.
 
 ## Weekends shared with other classes
 
-A round badged **MULTICLASS** in cyan puts your car on track with other categories at the same time. Seven meetings work that way, and only these — two championships that merely happen to land on the same circuit on the same date still race separately.
+A round badged **MULTICLASS** in cyan puts your car on track with other categories at the same time. Eight meetings work that way, and only these — two championships that merely happen to land on the same circuit on the same date still race separately.
 
 | Meeting | Championships sharing the grid | Cars on track |
 |---|---|---|
-| WEC | **LMDh - WEC Hypercar** · **LMP2 Gen2 (Oreca 07)** · **WEC LMGTE Pro** | 36 |
-| IMSA | **LMDh - IMSA GTP** · **LMP2 Gen1 (Oreca 07)** · **GT3 Gen2 - IMSA GTD** | 30 |
+| WEC | **LMDh - WEC Hypercar** · **GT3 Gen2 - WEC LMGT3** | 36 |
+| IMSA | **LMDh - IMSA GTP** · **LMP2 Gen2 - IMSA LMP2** · **GT3 Gen2 - IMSA GTD** | 30 |
+| WEC 2019 | **WEC LMP2 2019** · **WEC LMGTE Pro 2019** | 20 |
 | Le Mans 2005 | **Le Mans LMP1 2005** · **LMP2 2005** · **FIA GT1 2005** · **LMES GT2 2005** | 28 |
 | FIA GT | **FIA GT 2004** · **FIA GT2 2005** | 22 |
 | GT3 and GT4 | **GT3 Gen1 - GTWC** · **GT4 - GT4 European Series** | 34 |
 | IMSA DPi | **IMSA DPi 2017-22** · **GT3 Gen1 - IMSA GTD** | 26 |
 | Endurance Brasil On Tour | the four **Endurance Brasil On Tour** cards, P1 to P4 | 32 |
 
-The grid figure on the card is the whole meeting, not your class: a WEC round reads 36 cars and a dozen of them are in your class. The field is split evenly between the classes present, which is why the number does not match what the same championship fields on a weekend it races alone.
+The grid figure on the card is the whole meeting, not your class: a WEC round reads 36 cars and eighteen of them are in your class. The field is split evenly between the classes present, which is why the number does not match what the same championship fields on a weekend it races alone.
 
 You enter one class, you score in that class's standings, and each championship keeps its own table. If **Settings** → **Performance** → **Most cars on track** is trimming your grids, the note there tells you what happens: *a multiclass weekend shares the limit between its classes*.
+
+The WEC runs the format it has had since 2024: Hypercars and LMGT3 cars, eighteen of each, over eight rounds and none of them in the United States, because the American endurance calendar is IMSA's. The order and the dates are the real season's. Four of its venues are not in Automobilista 2, so those rounds race somewhere that is: **Kyalami** for Qatar, **Silverstone** for Austin, **Kansai GP** for Fuji and **Cascais** for Bahrain. The card names the circuit you actually drive. The LMGT3 field is the real one, but the cars wear the game's GT3 Gen2 liveries, which come from IMSA's 2024 season, and each car carries the team name of its livery. Heart of Racing, Iron Lynx, Iron Dames and TF Sport match their real entries; the others run under another team's colours, and the Ferraris, Mustangs and Lexuses, which the game does not have, race as Lamborghinis, Porsches and Mercedes. The LMGT3 grid is open like every other GT3 championship, so you can enter it by paying; the Hypercar grid is closed and needs a contract.
+
+The LMP2 and GTE cars race where they really raced. The current LMP2 car is the LMP2 class of IMSA, with IMSA's 2024 liveries and drivers, on the same weekends as the GTP and GTD cars. The older LMP2 car and the GTE make up the WEC's 2019 season, **WEC LMP2 2019** and **WEC LMGTE Pro 2019**: a period championship whose grids are the drivers of that year, ten cars per class, because that season's LMP1 cars are not in Automobilista 2. It follows the real 2019 dates: Sebring, Spa, Le Mans, Silverstone, then **Kansai GP** for Fuji and **Cascais** for Bahrain. Shanghai has no stand-in and is left out.
 
 ## The prototype numbers count down
 
@@ -100,12 +111,12 @@ There are two ways to race them, and both exist on purpose:
 
 Four gates, and only one of them is your level.
 
-Your **career level**, **L1** to **L7**, is what dims cards on **Tree** and what **Championships** uses to decide whether a series is available to you. Nothing about that level is the four-digit number in the top right corner of the app. That corner is labelled **REP**, but the number under it is your **Rating**, not your reputation points. They are two different numbers on two different scales; the label is in the wrong place and it will be corrected. Until then, read that corner as your Rating and take your reputation points from **Market**. [[Glossary]] pulls the two apart properly.
+Your **career level**, **L1** to **L7**, is what dims cards on **Tree** and what **Championships** uses to decide whether a series is available to you. Nothing about that level is the four-digit number in the top right corner of the app. That corner reads **RATING**: your sporting level, not your reputation points, which are counted on a separate, much smaller scale.
 
 Then come three gates your own level does not open:
 
-- A **closed grid** shows **By invitation** and does not respond to clicks. Teams in those championships hire out of **Market**; buying or renting the car yourself gets you nothing. Roughly half the catalogue works that way, and it is not only the expensive half: the whole formula ladder from **Formula Vee Brasil** upward is closed, along with the Stock Car and NASCAR seasons and the works prototype championships.
-- A **superlicense** locks a handful of the biggest championships behind one standalone race. Three exist — **F1 Superlicense Test (Rookie)**, **WEC Superlicense Test (Prologue)** and **IMSA Superlicense Test (GTP)** — and every round card that needs one carries a gold **SUPERLICENSE TEST** chip that jumps you straight to it. [[Superlicenses]] covers them.
+- A **closed grid** shows **By invitation** and does not respond to clicks. Teams in those championships hire through the **Paddock**; buying or renting the car yourself gets you nothing. The closed ones are **F1 2014-16**, **F1 2021**, **F1 2023-25**, **IndyCar 2023**, **LMDh - WEC Hypercar**, **LMDh - IMSA GTP**, **WEC LMGTE Pro 2019** and **FIA GT1 2005**. F1 2012 and older are open to anyone who can pay.
+- A **super licence** locks four championships: F1 2023-25, WEC Hypercar, IMSA GTP and IndyCar 2023. Three have a standalone test race; see [[Superlicenses]].
 - **Requires DLC**, with the name of the pack. A round whose circuit is missing either moves to a stand-in of the same kind and era, marked with a small **⇄ swapped** whose hover names the circuit it is standing in for, or locks outright. A category you do not own stops offering you seats at all. [[DLC-And-Missing-Content]] covers the whole of it.
 
 Era memories ignore all four. A pre-2000 championship asks you to own one of its cars and nothing else — see [[Memories]].
@@ -117,7 +128,7 @@ Era memories ignore all four. A pre-2000 championship asks you to own one of its
 - **"The corner of the card is amber and the dot is red"** - the corner turns amber when that round clashes with another race you are entered in. The dot beside the class is always the discipline colour; the corner is only that colour while there is no conflict.
 - **"This series runs 1960s cars and there is no Free time chip on it"** - the filing goes by the season the championship recreates, not by the age of the cars. An invented championship of old cars is a current one, and it spends clock time.
 - **"I found two championships with exactly the same cars"** - one category, several championships. Check the region code before the circuit; they are separate seasons with separate standings and separate entry fees.
-- **"Nobody in this grid has changed team in three seasons"** - it recreates a real season before 2015, so its field is frozen on purpose. Compare it with a modern grid in **Paddock**.
+- **"Nobody in this grid has changed team in three seasons"** - it recreates a past season that a newer championship has replaced, so its field is frozen on purpose. Compare it with a modern grid in **Paddock**.
 - **"The grid number on a MULTICLASS card is far bigger than that class's field"** - it counts every car in the meeting, split between the classes present. Your own class is a share of it.
 - **"P4 is filed below P3 and that looks backwards"** - it is not. The prototype numbers count down, so P4 is the entry class and P1 the top one. If your build has them the other way round, update it.
 - **"I entered two Endurance Brasil championships and one came back DNF"** - the four single-class ones run on the same dates at the same circuits. Pick one, or run **Endurance Brasil On Tour**, whose dates sit in the gaps.
@@ -143,6 +154,6 @@ Era memories ignore all four. A pre-2000 championship asks you to own one of its
 
 **English** · [Español](ES-Series-And-Eras) · [Português](PT-Series-And-Eras) · [Italiano](IT-Series-And-Eras) · [Deutsch](DE-Series-And-Eras) · [Français](FR-Series-And-Eras) · [Русский](RU-Series-And-Eras) · [한국어](KO-Series-And-Eras)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

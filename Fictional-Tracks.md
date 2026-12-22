@@ -29,7 +29,7 @@ A day carrying more than one round is marked **One race per day** in **Race**. I
 
 ## Kansai is the Japanese round
 
-Thirty-four rounds across three of its four layouts, and which layout you get depends on the era of the field.
+Thirty-five rounds across three of its four layouts, and which layout you get depends on the era of the field.
 
 - **Kansai GP** takes the modern grids. The single-seaters run 53 laps. It also holds the six-hour meetings, which show **Endurance** and **6h** on the card instead of a lap count.
 - **Kansai Classic** takes the older ones. Most single-seaters from **F1 1967** to **F1 2001** race it over 53 laps as well, though a few run shorter: **Lotus 22** does 35, **F1 1978-79** does 46.
@@ -38,7 +38,7 @@ Thirty-four rounds across three of its four layouts, and which layout you get de
 
 Its dates sit late. Five rounds aside, the Japanese trip lands from 1 September onwards and the last of them is on 21 November, so for most championships it is a closing round rather than a mid-year stop.
 
-Two of those dates are multiclass meetings run as a single six-hour race. On 22 September **LMDh - WEC Hypercar**, **LMP2 Gen2 (Oreca 07)** and **WEC LMGTE Pro** share the circuit; on 13 November **Le Mans LMP1 2005**, **LMP2 2005** and **FIA GT1 2005** do the same.
+Three of those dates are multiclass meetings run as a single six-hour race. On 28 September **LMDh - WEC Hypercar** and **GT3 Gen2 - WEC LMGT3** share the circuit, and on 6 October **WEC LMP2 2019** and **WEC LMGTE Pro 2019** do, both standing in for the WEC's real round at Fuji; on 13 November **Le Mans LMP1 2005**, **LMP2 2005** and **FIA GT1 2005** do the same.
 
 ## Speedland and Ortona are real
 
@@ -103,6 +103,6 @@ The maps are generated from your own copy of AMS2 when you first set the app up.
 
 **English** · [Español](ES-Fictional-Tracks) · [Português](PT-Fictional-Tracks) · [Italiano](IT-Fictional-Tracks) · [Deutsch](DE-Fictional-Tracks) · [Français](FR-Fictional-Tracks) · [Русский](RU-Fictional-Tracks) · [한국어](KO-Fictional-Tracks)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

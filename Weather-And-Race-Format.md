@@ -4,7 +4,7 @@ Every race you launch gets written into Automobilista 2 for you: its length, its
 
 ## Where the controls live
 
-**Settings**, then the **Race setup** row, then **Open**. Three blocks live there:
+**Settings**, then the **Race setup** row, then **Open**. You can also change tyre wear, fuel use and weather from the pre-race screen, with the three buttons beside the race length. The weather you pick there is the one the race uses; in a special event it can only be changed when the event does not set it. Three blocks live in Settings:
 
 | Block | What it decides |
 |---|---|
@@ -27,7 +27,7 @@ Six fields, two buttons each. **Auto** means the career writes the value. **Inhe
 | **AI difficulty** | Skill, aggression and mistakes from your **Difficulty** settings |
 | **Practice & qualifying** | Session lengths, and qualifying on every race |
 
-Two things the row does not cover. A **Superlicense Test** runs at maximum AI whatever you set here. And weather is deliberately absent: it used to have a row here *and* its own mode below, and the row won in silence, so choosing a weather mode did nothing. The mode is the only weather control now.
+Two things the row does not cover. A **Superlicense Test** runs at maximum AI whatever you set here. Practice and qualifying also run in real time when the race uses accelerated time, so they never inherit an earlier race's multiplier. And weather is deliberately absent: it used to have a row here *and* its own mode below, and the row won in silence, so choosing a weather mode did nothing. The mode is the only weather control now.
 
 ## Race length
 
@@ -44,7 +44,7 @@ With **Time progression** on **Auto**, the in-race clock speeds up as you shorte
 The greyed-out selector always comes with a gold lock chip in the **Pre-Race** header. Three of them freeze the length:
 
 - **ASSESSMENT: ALL FIXED** — the calibration race. Car, livery and distance are all fixed so the measurement means something.
-- **TRYOUT: TEAM CAR** — a contract trial, run in the team's car over the trial's own distance.
+- **TRYOUT: TEAM CAR** — a free tryout, run in the team's car over the trial's own distance.
 - An accepted substitution from your **Inbox**: the team hands you its car for one round, at that round's distance.
 
 A works contract is **not** one of them, and neither is a special event. **SET BY CONTRACT** fixes your car and your livery. **CHAMPIONSHIP LIVERY** fixes nothing — it marks the car and colours you have already raced in that series this season, and you can still pick another; it just costs you, and the button says how much. Neither chip touches the length. If you remember signing in a series and losing the selector the following season, that was a bug and it is fixed — the distance selector is yours in every seat.
@@ -55,13 +55,13 @@ Each calendar card names its format next to the circuit: **Sprint**, **Feature**
 
 ## Tyre wear and fuel
 
-**Auto race multipliers** has two switches, **Tyre wear** and **Fuel usage**, each **On** or **Off**. With one **On**, the mod raises that setting on shorter races so strategy still matters, and puts your own game setting back when the race is over.
+**Auto race multipliers** has two switches, **Tyre wear** and **Fuel usage**, each **On** or **Inherited**. With one **On**, the mod raises that setting on shorter races so strategy still matters, and puts your own game setting back when the race is over.
 
 The scale is tied to the race's own full distance, not to a fixed yardstick: full and three-quarter distance run authentic, half distance doubles, a quarter quadruples, and both multipliers stop at x5, the highest step Automobilista 2's own menus offer. Because the scale is anchored to the race you are running, what you burn can never come out above one tank. Very short races are the honest trade-off: at 5% or 10% the multiplier no longer fully compensates for the full distance, but everything written is a value the game can actually do.
 
-The grey line under the **RACE LENGTH** buttons previews both axes for the length you have selected, before you launch, so you can plan a setup and a stop. It reads `x2`, `x4` and so on where it scales, **Scaling off** where you turned that switch off, and **Your setting** at lengths that need no scaling — that last label is a leftover from older behaviour, and what runs there is the game's authentic wear. At 5% and 10% the tyre figure on that line overshoots and reads `x7`; the race is run at x5.
+The grey line under the **RACE LENGTH** buttons previews both axes for the length you have selected, before you launch, so you can plan a setup and a stop. It reads `x2`, `x4` and so on where it scales, **Inherited** where you set that row to **Inherited**, and **Your setting** at lengths that need no scaling — that last label is a leftover from older behaviour, and what runs there is the game's authentic wear. At 5% and 10% the tyre figure on that line overshoots and reads `x7`; the race is run at x5.
 
-The **Your setting** label is the one that catches people out. With a switch **On**, the distance scale is the whole truth: your own Automobilista 2 gameplay setting only rules while the switch is **Off**. If you had tyre wear turned off in the game and ran full-length races on green tyres, turning the switch off is what you want; leaving it on will give you authentic wear.
+The **Your setting** label is the one that catches people out. With a switch **On**, the distance scale is the whole truth: your own Automobilista 2 gameplay setting only rules while the row is on **Inherited**. If you had tyre wear turned off in the game and ran full-length races on green tyres, setting the row to **Inherited** is what you want; leaving it on will give you authentic wear.
 
 ## Weather
 
@@ -87,9 +87,7 @@ One round on the whole calendar has its weather written in by hand, and it beats
 
 ### Rain and the AI
 
-When rain is on the card the AI carries a wet-weather handicap that grows with how hard it falls, from a small one in **Drizzle** to a large one in **Thunderstorm**. This is what stops the field lapping in the wet as if the track were dry.
-
-It has a side effect worth knowing. On **Random** the mod cannot know what will fall, so it prepares the field for rain either way. If you want the AI at its full dry pace, use **Your picks** with dry weather ticked. **Inherited** cuts the other way: the mod writes no weather, so it applies no wet handicap either — set a downpour in your own Custom Race and the field will drive it as if the track were dry. [[Difficulty-And-Adaptive-AI]] covers the difficulty number itself.
+Rain does not slow the field through a general handicap: the game's Wet AI Skill stays at 100%, and the difference between drivers in the wet comes from each one's own wet ability. There is one difficulty number per category, rain included; in heavy rain, TSI Cup and karting allow for how differently the AI drives there. [[Difficulty-And-Adaptive-AI]] covers the difficulty number itself.
 
 ## The safety car
 
@@ -121,16 +119,17 @@ If something could not be applied, the panel turns into **CHECK THE SETUP** — 
 
 ## If something looks wrong
 
+- **"Mist and Haze looked swapped"** — that was a bug (name and picture were the wrong way round) and it is fixed in 0.8.3.
 - **"I ticked only dry weather and it rained"** — check the source is on **Your picks** and not **Random** or **Inherited**, and check the round: the Group C round at Silverstone is authored as a **Thunderstorm** and overrides every mode, as does a special event's own weather.
 - **"The weather still jumps from sun to storm and back"** — you are on **Random**, which is the default and hands each slot to the game separately. **Your picks** is the mode that builds an arc.
 - **"I picked two weather types and the session never changed"** — that was a real bug and it is fixed. The session now steps between the types you ticked instead of walking the full scale and getting stranded on the far side of a gap.
 - **"I can't change the race distance any more"** — look for the gold lock chip in the **Pre-Race** header. **ASSESSMENT: ALL FIXED**, **TRYOUT: TEAM CAR** and an accepted substitution fix the length; **SET BY CONTRACT** and **CHAMPIONSHIP LIVERY** do not. If a works seat is greying out the selector, you are on a build from before that was fixed.
 - **"Some percentages are greyed out"** — they would produce a race under three laps or eight minutes. Hover one and it tells you which.
-- **"Every race is longer than the fuel tank"** — that was a real bug: the multiplier measured against a fixed yardstick instead of the race you were running, so a fourteen-lap race asked for twenty-one laps of fuel. It is now tied to your distance choice, and what you burn can never exceed one tank. If you still cannot make the distance, read the grey line under **RACE LENGTH** before launching, or set **Fuel usage** to **Off**.
+- **"Every race is longer than the fuel tank"** — that was a real bug: the multiplier measured against a fixed yardstick instead of the race you were running, so a fourteen-lap race asked for twenty-one laps of fuel. It is now tied to your distance choice, and what you burn can never exceed one tank. If you still cannot make the distance, read the grey line under **RACE LENGTH** before launching, or set **Fuel usage** to **Inherited**.
 - **"The AI ran out of fuel"** — in Formula One from 1984 to 1993 and from 2010 on, refuelling is banned for everyone, the AI included. That is the real regulation. Elsewhere, check the same wear line.
-- **"My tyres never wear"** — with **Tyre wear** **On** the distance scale rules and a full-length race runs authentic wear. If tyres stay green all race, the switch is **Off** and your own Automobilista 2 tyre wear setting is what is running.
+- **"My tyres never wear"** — with **Tyre wear** **On** the distance scale rules and a full-length race runs authentic wear. If tyres stay green all race, the row is on **Inherited** and your own Automobilista 2 tyre wear setting is what is running.
 - **"The wear line says x7 but the game shows x5"** — the tyre preview overshoots at 5% and 10%. **x5** is the top of the game's own scale, and x5 is what the race runs.
-- **"The wear note says Your setting but the game shows Authentic"** — the note's wording is a leftover; at lengths that need no scaling the mod writes authentic wear. Turn the switch **Off** if you want your own setting back.
+- **"The wear note says Your setting but the game shows Authentic"** — the note's wording is a leftover; at lengths that need no scaling the mod writes authentic wear. Set the row to **Inherited** if you want your own setting back.
 - **"There is a safety car in every race"** — **Safety car / Full Course Yellow** defaults to **On** and forces the rule on for the whole calendar. **Off** removes it, **Inherited** hands the decision back to your Custom Race.
 - **"Practice never appears"** — the mod sets practice's length but never switches it on. Enable practice in your own weekend setup. The cover says **if enabled** for exactly this reason.
 - **"The race was three times longer than I expected"** — the big number under **RACE LENGTH** is the length you will drive; the series' full length is not shown any more. Anything over an hour reads as hours and minutes.
@@ -156,6 +155,6 @@ If something could not be applied, the panel turns into **CHECK THE SETUP** — 
 
 **English** · [Español](ES-Weather-And-Race-Format) · [Português](PT-Weather-And-Race-Format) · [Italiano](IT-Weather-And-Race-Format) · [Deutsch](DE-Weather-And-Race-Format) · [Français](FR-Weather-And-Race-Format) · [Русский](RU-Weather-And-Race-Format) · [한국어](KO-Weather-And-Race-Format)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

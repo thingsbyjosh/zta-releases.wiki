@@ -31,7 +31,7 @@ There is one case where the app deliberately joins a game it did not start. Clos
 
 The **not linked** state deserves care, because it shows up during perfectly normal launches. The app decides the game is unlinked about ten seconds after the game process appears without answering, and Automobilista 2 takes far longer than that to reach its main menu. Seeing it while the game is still on its loading screens means nothing is wrong. Leave it alone: the moment the game answers, the screen switches to the app by itself. Only treat it as real if AMS2 has been sitting at its own main menu for a while.
 
-That message still ends with *Press Link to attach*. There is no Link button any more; the button under it reads **Restart AMS2**, and pressing it is a two-step affair on purpose. The first press only explains itself — **AMS2 is already open. Windows only reads the overlay file when the game starts, so it has to be restarted. Any race in progress will be lost.** — and turns into **Yes, close and restart**. Nothing closes until you press that second one.
+The button under that message reads **Restart AMS2**, and pressing it is a two-step affair on purpose. The first press only explains itself — **AMS2 is already open. Windows only reads the overlay file when the game starts, so it has to be restarted. Any race in progress will be lost.** — and turns into **Yes, close and restart**. Nothing closes until you press that second one.
 
 ## "AMS2 didn't start in time"
 
@@ -62,16 +62,15 @@ The tabs, your balance and your name appear along the top. The **Session** panel
 
 When AMS2 reaches its main menu the app brings itself to the front, in whichever window mode you left it in. That is **Auto-switch focus**, under **App preferences** in **Settings**, set to **Automatic**; switch it to **Manual** and you drive the windows yourself. In VR with the headset panel switched on the app deliberately does not steal focus, because taking focus away from the game there can stall its loading.
 
-One thing in that top bar is mislabelled. Under your name sits **REP** followed by a four-digit number. That number is your **Rating**, not your reputation points — it is the same figure the **Rating** panel on **Hub** shows, and you can hold the two side by side to check. The label is in the wrong place and it will be corrected; until it is, read that corner as your Rating. Your reputation points are the two- or three-digit number in **Market**, under **REPUTATION**.
+Under your name in that top bar sits **RATING** with a four-digit number, the same figure the **Rating** panel on **Hub** shows. Reputation points are a different number, shown as **REP** on **Results**.
 
-Two banners can appear across the top once you are linked, and both are about the link rather than about your career. **Shared Memory disabled in AMS2** means the mod cannot read your results at all, and it carries the exact fix. **The grids on track are out of date** means drivers have changed seats since the game started; AMS2 only reads grids when it launches, so the banner offers **Restart AMS2 now**, which closes and relaunches the game for you, and **Dismiss** if you would rather race the old line-ups.
+Two banners can appear across the top once you are linked, and both are about the link rather than about your career. **Shared Memory disabled in AMS2** means the mod cannot read your results at all, and it carries the exact fix. The app also warns you when another program has created that channel but nothing fills it. When drivers change seats, the app reloads the grids in the running game, also after you leave a race early. **The grids on track are out of date** appears only if that fails; it offers **Restart AMS2 now**, which closes and relaunches the game, and **Ignore** if you would rather race the old line-ups.
 
 Closing the app while the game is open asks **Close AMS2 too?**, with **Close both**, **App only** and **Cancel**.
 
 ## If something looks wrong
 
 - **"It says AMS2 is running but not linked, and the game is still on the loading screen"** - that is the app not having heard from the game yet. Wait until AMS2 is actually at its main menu before believing it, and do not press **Restart AMS2** in the meantime.
-- **"It told me to press Link and there is no Link button"** - the wording is out of date. The button under that line is **Restart AMS2**, and it asks for confirmation before closing anything.
 - **"I launched the game from Steam and the app never connected"** - the app has to start the game. `dinput8.dll` goes into your game folder when you press **Play**, and Windows only reads it while the game is starting, never after. Close AMS2 and press **Play**.
 - **"It timed out, and I had the antivirus off and everything"** - **AMS2 didn't start in time.** is not about the mod's files: it means Steam never got the game running inside two minutes. Steam being busy, a launch picker waiting for an answer, or a launch that was cancelled. Leave the app open and do not press **Play** again: it links itself when the game finally answers.
 - **"It sits on Connecting… forever"** - it does not stay there long. Within a few seconds it turns into either **AMS2 has closed. Press Reconnect to launch it again.** or **AMS2 is running but not linked to the app.**, and each of those has its own row in the table above. If it does sit there, the game is answering slowly rather than not at all — in VR especially, where the engine can take around fifteen seconds longer to reply.
@@ -79,7 +78,7 @@ Closing the app while the game is open asks **Close AMS2 too?**, with **Close bo
 - **"Play does nothing and the button stays greyed out"** - if it still reads **Play**, no career is selected, and the line underneath says **Pick a career, or create one, to start**. If it reads **Launching AMS2…** and Steam never opens, `dinput8.dll` could not be put in place — either something quarantined it or AMS2 would not close. See the section above.
 - **"It worked yesterday and today it will not link"** - if AMS2 updated overnight you get **AMS2 version not supported** instead of a link. Use **Check for a mod update**.
 - **"The app cannot find my game"** - the game folder is chosen once, in the first-run wizard, under **Finding Automobilista 2** → **Game installation**. Detection reads Steam's own library list, so the game can sit on any drive, but only if Steam itself was installed where Steam puts it. Otherwise you get **Not found** and pick the folder with **Choose folder…**.
-- **"I need to send this to someone"** - **Settings** → **Support** → **View log** opens the folder with the two files to attach. Every launch attempt, every path the app found or failed to find, and every dropped link is written there.
+- **"I need to send this to someone"** - **View log**, on the **Play** screen or in **Settings** → **Support**, opens the folder with the two files to attach. Every launch attempt, every path the app found or failed to find, and every dropped link is written there.
 
 ## See also
 
@@ -96,6 +95,6 @@ Closing the app while the game is open asks **Close AMS2 too?**, with **Close bo
 
 **English** · [Español](ES-Linking-With-AMS2) · [Português](PT-Linking-With-AMS2) · [Italiano](IT-Linking-With-AMS2) · [Deutsch](DE-Linking-With-AMS2) · [Français](FR-Linking-With-AMS2) · [Русский](RU-Linking-With-AMS2) · [한국어](KO-Linking-With-AMS2)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

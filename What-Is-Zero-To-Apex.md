@@ -7,7 +7,7 @@ Zero to Apex is a career mode for Automobilista 2: a separate app that runs besi
 AMS2 already has the cars, the tracks and the racing. What it does not have is a reason to enter one race rather than another. That is the part Zero to Apex adds:
 
 - A calendar that only moves forward. **Race** lays the season out day by day under **Continuous clock · manage your schedule**, and once a date is behind you it stays behind you.
-- Contracts. Teams offer you seats, you negotiate them, and you either meet the objective or you lose the drive.
+- Contracts. Teams offer you seats, you sign or decline them in **Paddock**, and you either meet what the team expects or you do not.
 - Money. Every race has an entry fee and a prize, and you can end a season poorer than you started it.
 - A ladder of seven levels, from **Karting & Club** up to **Works**, and gates that decide which series will let you in.
 - A paddock that moves on its own. The AI drivers hold contracts, change teams, retire and get promoted whether you are watching or not.
@@ -35,13 +35,13 @@ Two things in AMS2 have to be right, and the app checks both. The game must run 
 
 The first time you open it, a five-step wizard picks your language, finds your installation and your game user folder, checks the display mode, offers to build the car photos and track maps out of your own copy of the game, and ends on **Your career**. The images are the slow step, and it is the one you can skip: the app runs on placeholders until you generate them, and **Settings** → **Game assets** does it later with **Regenerate**.
 
-To put your rivals on track, the mod writes its own AI grids into your AMS2 user folder, backing up any file you already had there. **Settings** → **Game files** has a **Restore originals** button that puts yours back and removes the mod's — close AMS2 first, because the game holds those files open while it runs. AMS2 reads the grids only when it starts, so when drivers change seats the app puts up a banner and a **Restart AMS2 now** button.
+To put your rivals on track, the mod writes its own AI grids into your AMS2 user folder, backing up any file you already had there. **Restore originals**, at the bottom left of the **Play** screen, puts yours back and removes the mod's — close AMS2 first, because the game holds those files open while it runs. When drivers change seats the app reloads the grids in the running game; only if that fails does it put up a banner with a **Restart AMS2 now** button.
 
 Your career is not stored inside your AMS2 save. It lives in its own folder, `%LOCALAPPDATA%\ZeroToApex`, which is why updating the game does not put your progress at risk. You can keep several careers side by side: **Settings** → **Profiles** holds one save per profile, in **Career** mode or in **Sandbox**, which the app describes as *everything unlocked from the start plus 10,000,000 CR. No calibration race.*
 
 ## The app, tab by tab
 
-Thirteen tabs run across the top of the window, in this order.
+Twelve tabs run across the top of the window, plus the **Settings** gear, in this order.
 
 | Tab | What it is for |
 |---|---|
@@ -50,26 +50,26 @@ Thirteen tabs run across the top of the window, in this order.
 | [[Tree]] | The whole ladder as one grid, discipline by discipline, with what each locked series requires. |
 | [[Championships]] | The seasons you are enrolled in, the ones you could join, and the standings. |
 | [[Times]] | Every race you have run, with the full grid and lap times. |
-| [[Paddock]] | Offers, who drives where and until when, and what you are signed to. Three sub-tabs: **OPPORTUNITIES**, **THE PADDOCK**, **MY CONTRACTS**. |
+| [[Paddock]] | Offers, who drives where and until when, and what you are signed to. Four sub-tabs: **Offers**, **Drivers wanted**, **My contracts**, **The paddock**. |
 | [[Sponsors]] | Your sponsor cards: the ones paying out and the ones on the bench. |
 | [[Memories]] | Historic eras. You get into one when you own a car from it. |
-| [[Profile]] | Your full record: rating band, world rank, career arc, superlicenses. |
+| [[Profile]] | Your full record: rating band, world rank, career arc, racing licences and super licences. |
 | [[Inbox]] | Mail from Atenea, your manager, plus offers, renewals and press interviews. |
 | [[Garage]] | The cars you own. A team seat lends you a car; owning one lets you enter on your own. |
 | [[Skins]] | Liveries for your cars, and packs you can install into the game. |
 | [[Settings]] | Difficulty, app preferences, profiles, game files and assets, your account and the support log. |
 
-There is no Market tab. The driver market lives inside **Paddock**, on its first sub-tab, **OPPORTUNITIES** — that is where offers arrive and where the rest of the app sends you when it says to go and look at them. [[Market]] covers it.
+There is no Market tab: offers, open seats, renewals and invitations are all in **Paddock**.
 
-Some screens are not tabs and only turn up when the moment arrives: [[Pre-Race]] before you go out, [[Negotiation]] when you answer an offer, [[Tryouts]] when a team wants to see you drive first, [[Card-Shop]] after a podium, and [[Season-Rollover]] at the end of December.
+Some screens are not tabs and only turn up when the moment arrives: [[Pre-Race]] before you go out, [[Tryouts]] when a team wants to see you drive first, [[Card-Shop]] after a podium, and [[Season-Rollover]] at the end of December.
 
-## Rating and reputation, and one label that lies
+## Rating and reputation
 
 The career runs on two separate numbers, and this is where most new players get stuck.
 
 Your **Rating** is your sporting level. It starts at 1250, it is always four digits, and it moves with who you finish ahead of. Your **Reputation** is how well known you are, counted in points. It starts at 0, stays small for a long time, and moves with where you finish and what you say to the press.
 
-The top right corner of the app, under your name, shows the label **REP** followed by a four-digit number. **That number is your Rating, not your reputation points.** The label is in the wrong place and it will be corrected. Until then, read that corner as your Rating; your reputation points are the small figure in **Paddock** → **OPPORTUNITIES**, under the heading **REPUTATION**. [[Glossary]] sets both scales side by side, along with **XP**, which is a third number again and the only one that raises your career level.
+Under your name, in the top right corner, is **RATING** with a four-digit number: your sporting level. Reputation points are a separate number, shown as **REP** on **Results**.
 
 ## What it does not do
 
@@ -81,10 +81,9 @@ It does not touch the game's own cars, tracks or physics. What it adds to your A
 
 ## If something looks wrong
 
-- **"The corner says REP but that number looks like my ELO"** - it is your Rating. The label is wrong and it will be corrected. Your reputation points are in **Paddock** → **OPPORTUNITIES**, under **REPUTATION**.
 - **"I crossed the line and the app is still waiting"** - if it says **Race scored**, quit the session in AMS2 and go back to the game's main menu: the result screen opens there. If it never scores anything, check **Shared Memory** in AMS2's options. It has to say **Project CARS 2**, and the game needs a restart after you change it.
 - **"I started AMS2 from Steam and the app will not link to it"** - it cannot link to a game that was already running. The button turns into **Restart AMS2**; press it twice and it closes AMS2 and starts it again for you. Next time, press **Play** in the app first.
-- **"The drivers on track are not the ones the app listed"** - AMS2 reads the grids only when it starts. Restart the game; the app puts up a banner with a **Restart AMS2 now** button when that is the reason.
+- **"The drivers on track are not the ones the app listed"** - The app normally reloads changed grids in the running game. If that failed, it puts up a banner with a **Restart AMS2 now** button; press it.
 - **"The app says my AMS2 version is not supported"** - a game update has landed ahead of a mod update. Check for a mod update instead of forcing it: running on an unvalidated build can crash the game.
 - **"I keep winning races I never drove"** - **Race simulation (debug)** in **Settings** is on, and a **SIM** chip sits in the top bar while it is. It fabricates a result in a few seconds so career progress can be tested, and it skips the driving entirely.
 - **"A round says it runs somewhere else and I think it is locked"** - a **swapped** badge is not a lock. The round runs, on a circuit you own, because the one on the calendar belongs to a pack you do not have. A locked round says **Requires DLC** instead.
@@ -108,6 +107,6 @@ It does not touch the game's own cars, tracks or physics. What it adds to your A
 
 **English** · [Español](ES-What-Is-Zero-To-Apex) · [Português](PT-What-Is-Zero-To-Apex) · [Italiano](IT-What-Is-Zero-To-Apex) · [Deutsch](DE-What-Is-Zero-To-Apex) · [Français](FR-What-Is-Zero-To-Apex) · [Русский](RU-What-Is-Zero-To-Apex) · [한국어](KO-What-Is-Zero-To-Apex)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

@@ -6,7 +6,7 @@ What to check when the headset stays empty, when a race comes out half-written, 
 
 **Connected** on the **Play** screen means one thing only: the app and the game found each other. The panel inside the headset is a separate machine, with its own switch, its own conditions and its own ways of failing. **Connected** with an empty headset is not a contradiction. It means the half that carries your career is working and the half that draws it in front of you is not.
 
-Give the link a moment before you assume anything. In VR the engine takes roughly fifteen seconds longer to answer than on a flat launch, because the game is still loading while the app is asking. During that gap you can see **AMS2 is running but not linked to the app. Press Link to attach.** and it means nothing at all. It clears itself.
+Give the link a moment before you assume anything. In VR the engine takes roughly fifteen seconds longer to answer than on a flat launch, because the game is still loading while the app is asking. During that gap you can see **AMS2 is running but not linked to the app. Press Restart AMS2 to link it.** and it means nothing at all. It clears itself.
 
 Then work down this list. The first two account for most of it.
 
@@ -30,18 +30,15 @@ What the runtime button really decides is how Steam starts the game. **SteamVR**
 
 There is a tell for which panel you ended up with. Press **−** and **+** on **Panel size** or **Distance** with the headset on. If the panel moves while you watch, you are on the SteamVR one. If nothing happens, you are on the panel the mod draws inside the game, where those two are not wired up yet. The switch and the **VR confirm key** work on both.
 
-## OpenComposite: the panel is skipped on purpose
+## OpenComposite
 
-If OpenComposite is your active OpenVR runtime, the app checks before it touches the runtime at all and does not start its SteamVR panel. The game still runs in VR, the link still works, your career still records. The app simply stays on the monitor, and writes the reason to the log.
+OpenComposite works, with the app panel in your headset. If you play through it (with Virtual Desktop's VDXR, PimaxXR, WMR or Meta's OpenXR), the mod detects it by itself: pick **SteamVR** or **Oculus VR** as usual and the game starts straight into OpenComposite without opening SteamVR. In the menus the app is a panel in front of you, as in Oculus mode: aim with your head and confirm with your key or button.
 
-That check exists because there is no polite failure available here: asking that runtime for an overlay ends the app's process outright. It reached us as *AMS2 opens in VR fine, but the app closes when I click OK*. Detecting it first and standing aside is the whole fix, so if that is the crash you remember, this is what replaced it.
+Version 0.8.1 could make AMS2 show an OpenComposite error and close as soon as it loaded VR. 0.8.2 fixed it, so update if you are on 0.8.1.
 
-Only the runtime that is currently active counts. Having tried OpenComposite once and gone back to SteamVR does not block anything.
+## Stutter through Virtual Desktop and SteamVR
 
-You have two ways forward:
-
-- Point your active runtime back at SteamVR with OpenComposite's own switcher, launch again, and the panel comes back.
-- Or keep OpenComposite and set **VR overlay panel** to **Off**. That is not a downgrade to nothing. With the panel off, the app behaves exactly as it does in flat play: it comes to the front when the game reaches its menu, steps aside the moment your race launches, and comes back with your result. That is **Auto-switch focus** in **Settings** → **App preferences**, and it is only suppressed while the headset panel is on, because pulling focus from the game in VR can stall its loading.
+VR through Virtual Desktop and SteamVR can stutter with or without the mod. Quest Link in **Oculus VR** mode, or OpenComposite with VDXR, which skips SteamVR, run smoothly on the machine where this was seen.
 
 ## Motion rigs, and AMS2's OpenXR mode
 
@@ -98,9 +95,9 @@ It steps aside a few seconds after your race is configured, and says so as it go
 
 And it steps aside anyway, after about forty seconds, if the setup never confirms — an aborted attempt, or a game that never answered. That is on purpose too: a panel parked over the **Start** button you can never reach would be worse than no panel.
 
-## One label on the panel to read carefully
+## The number in the corner of the panel
 
-The panel is a copy of the app window, so the top bar comes with it, mistake included. Under your name the corner shows **REP** followed by a four-digit number. **That number is your Rating, not your reputation points.** The label is in the wrong place and it will be corrected. Until then, read that corner as your Rating; your reputation points are the two- or three-digit number in **Market**, under **REPUTATION**.
+The panel is a copy of the app window, so the top bar comes with it. Under your name the corner shows **RATING** with a four-digit number, which is your Rating. Reputation points are a separate number, shown as **REP** on **Results**.
 
 ## If something looks wrong
 
@@ -109,19 +106,16 @@ The panel is a copy of the app window, so the top bar comes with it, mistake inc
 - **"Quest 3: it works on the cable and not wirelessly"** - or the other way round. The runtime button only decides how Steam starts the game; the panel you get is decided by what the game loaded, and Link and Steam Link do not load the same thing. Both are covered, so start by reading the log rather than by changing the button.
 - **"I picked SteamVR but the game never opened in VR"** - that is the launch entry, not the panel. Relaunch with **Oculus VR** and see which entry your transport accepts.
 - **"Panel size and Distance do nothing"** - they move the SteamVR panel only, and they move it while you watch. If nothing moves, you are on the panel the mod draws inside the game, where those two are not wired up yet.
-- **"Nothing in the headset, and I use OpenComposite"** - the panel is skipped there on purpose, because asking that runtime for an overlay would close the app. Switch your active runtime back to SteamVR, or set **VR overlay panel** to **Off** and use the desktop flow, which then behaves exactly like flat play.
-- **"The app used to close when I clicked OK with OpenComposite"** - that was the same cause, and it is detected before the runtime is touched now.
+- **"Nothing in the headset, and I use OpenComposite"** - it should work; check you are on the latest version and that **VR overlay panel** is **On**.
 - **"My motion rig compensates when I start the game from Steam but not from the app"** - your tooling watches the OpenXR mode, and neither VR runtime option starts it. Use **VR runtime** → **Choose in Steam** and pick the OpenXR entry in Steam's own window. Nothing goes in the headset in that mode.
 - **"Play said AMS2 didn't start in time, and Steam had a window open"** - that window is Steam's launch picker waiting for an answer. The app cannot answer it, and it keeps listening after the message.
 - **"CHECK THE SETUP, and the car or the track is wrong"** - the game's desktop window was not in front while the setup ran, or something got clicked during it. Back out rather than starting that race, put the Automobilista 2 window in front, and launch again.
 - **"I set borderless in the wizard and races still come out half-applied in VR"** - the wizard reads the desktop window's display setting. A VR launch builds its window from the game's own VR display settings, which the app does not touch.
 - **"The mouse slides out of the game window after a few seconds"** - Automobilista 2 is not in borderless. The wizard's check runs once and only covers the desktop side, so a green tick from months ago proves nothing now.
-- **"I clicked nothing and the race was still wrong"** - the game's own gaze pointer fires where you look if you hold still long enough. Keep your eyes moving until you see **ALL SET**.
+- **"I clicked nothing and the race was still wrong"** - if **AMS2 gaze click** is on, the game's own gaze pointer fires where you look. It is off by default.
 - **"The race did not count"** - the panel would have shown **SHARED MEMORY OFF** before you pressed Start. Set it in the game's options and restart the game once.
 - **"The panel vanished the moment the race started"** - correct behaviour. It comes back on its own with your result. To see it mid-weekend, press your confirm key.
 - **"The panel is showing a frozen picture of the app"** - it is a live copy of the app window, so check the app is still open and not minimised.
-- **"The corner of the panel says REP and that number looks like my rating"** - it is your Rating. The label is wrong and will be corrected. Your reputation points are in **Market**, under **REPUTATION**.
-
 ## See also
 
 - [[Playing-In-VR]]
@@ -138,6 +132,6 @@ The panel is a copy of the app window, so the top bar comes with it, mistake inc
 
 **English** · [Español](ES-VR-Troubleshooting) · [Português](PT-VR-Troubleshooting) · [Italiano](IT-VR-Troubleshooting) · [Deutsch](DE-VR-Troubleshooting) · [Français](FR-VR-Troubleshooting) · [Русский](RU-VR-Troubleshooting) · [한국어](KO-VR-Troubleshooting)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

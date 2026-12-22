@@ -28,45 +28,46 @@ You drive. When the race settles, that same screen becomes **Race scored** and t
 
 The tabs are hidden on purpose while a race is up. A **Back** button returns you to **Hub** without touching the race. See [[Pre-Race]] and [[Reading-Your-Results]].
 
-## REP in the top right corner is your Rating
+## Rating and REP
 
-In the top right corner, under your driver name, the app prints **REP** and a four-digit number. That number is your Rating: your sporting level, the one teams read when they offer you a seat. It is not your reputation points, which start at 0 and stay a much smaller number for a long time. The label is in the wrong place. It will be corrected; until then, read that corner as your Rating.
+In the top right corner, under your driver name, the app prints **RATING** and a four-digit number: your sporting level, the one teams read when they offer you a seat. Your reputation points are a separate number, shown as **REP** on **Results** and as your tier and **FANBASE** bar on **Hub**. [[Glossary]] takes them apart and lists what moves each one.
 
-Your reputation points are in **Paddock** → **OPPORTUNITIES**, under the heading **REPUTATION**. After a race, **Results** puts both on screen at once as an **ELO** card and a **REP** card, side by side with their own before, after and change — the quickest proof that they are two separate numbers. [[Glossary]] takes them apart properly and lists what moves each one.
+## New in 0.8.3
+
+Zero to Apex 0.8.3 needs **Automobilista 2 V1.7.0**. On the Steam `previousbuild` branch, keep 0.8.2. Back up your saves first, and after installing go to **Settings** → **Game assets** → **Regenerate**. Driver **licences** and super licences arrive with it, F1 1989, 1990 and 1991 follow the new F-Classic classes, and grids reload without restarting AMS2. See [[Versions-And-Updates]].
 
 ## The app, tab by tab
 
-Thirteen tabs run across the top, in this order.
+Twelve tabs run across the top, in this order, and **Settings** is the gear next to your credits.
 
 | Tab | What is there | Page |
 |---|---|---|
 | **Hub** | Your Rating and the bar toward your next career level, the season at a glance, your next races, recent results, special events, and **NEXT AVAILABLE** to move the clock | [[Hub]] |
 | **Race** | The calendar day by day: round cards with class, track, format, length, grid size and prize, filters, and the way into a pre-race | [[Race]] |
+| **Paddock** | Four tabs: **Offers**, **Drivers wanted**, **My contracts** and **The paddock** (who drives where) | [[Paddock]] |
+| **Inbox** | Mail from your team, the press and rivals, invitations and offers | [[Inbox]] |
+| **Profile** | Your record: Rating band, world rank, career arc, honours, rivals, recent form, your racing licences and super licences | [[Profile]] |
+| **Memories** | The historic eras. A round reads **Requires its car** until you own it, and a locked era names the level it wants | [[Memories]] |
 | **Tree** | Every series in the game laid out by discipline and level, L1 to L7, with everything above your level dimmed | [[Tree]] |
 | **Championships** | The seasons you are enrolled in, round-by-round points tables, and how you get into the ones that are locked | [[Championships]] |
 | **Times** | Your race log. Open one and you get the full grid, lap times and gaps | [[Times]] |
-| **Paddock** | Three sub-tabs: **OPPORTUNITIES** (the driver market), **THE PADDOCK** (who drives where, and until when) and **MY CONTRACTS** | [[Paddock]] · [[Market]] |
 | **Sponsors** | Your sponsor cards: the slots that pay out, the bench that does not, and what each card asks of you | [[Sponsors]] |
-| **Memories** | The historic eras. A round reads **Requires its car** until you own it, and a locked era names the level it wants | [[Memories]] |
-| **Profile** | Your record: Rating band, world rank, career arc, honours, rivals, recent form and your superlicenses | [[Profile]] |
-| **Inbox** | Mail from your manager, press interviews, offers and negotiation threads | [[Inbox]] |
 | **Garage** | The cars you own, their real specs, and the strip with your active contract | [[Garage]] |
 | **Skins** | The livery catalogue, what is already installed, and the drop zone for packs | [[Skins]] |
-| **Settings** | Difficulty, race setup, the content you own, your controller, window behaviour, profiles, car and track image generation, your account and the support log | [[Settings]] |
+| **Settings** (gear) | Difficulty, race setup, career pace, the content you own, your controller, profiles, car and track image generation, your account and the support log | [[Settings]] |
 
-There is no Market tab. The driver market moved inside **Paddock**, as its **OPPORTUNITIES** sub-tab, and every "go and see the offers" button elsewhere in the app lands there.
+There is no Market tab: every offer, open seat, renewal and invitation is in **Paddock**.
 
 A small number on a tab means something new since you last looked. **Paddock**, **Sponsors** and **Memories** light up on a genuine increase; **Inbox** simply counts unread mail and clears as you read it.
 
-The top bar carries the rest: your credits, the **EN**/**ES** button that switches the interface language, and minimize, windowed and close. **Auto-switch focus** in **Settings** puts AMS2 in front when a race starts and the app back in front when it ends; turn it off and you manage the window yourself.
+The top bar carries the rest: your credits, the flag button that switches the interface language, and minimize, windowed and close. **Auto-switch focus** in **Settings** puts AMS2 in front when a race starts and the app back in front when it ends; turn it off and you manage the window yourself.
 
 ## Screens that are not tabs
 
 These open from a flow, so there is no point looking for them in the tab bar.
 
 - [[Pre-Race]] — the last screen before you drive. Opens from a round card in **Race**, from a special event, or from a stand-in drive you accepted in **Inbox**.
-- [[Offers]] — the full sheet of one offer. Opens by clicking its card in **OPPORTUNITIES**.
-- [[Negotiation]] — the back-and-forth with a team. Opens from an offer, and from renewal mail.
+- [[Offers]] — the full sheet of one offer, from **Paddock**.
 - [[Tryouts]] — the audition race a team can demand before it will put a real offer on the table.
 - [[Card-Shop]] — **Sponsorship shop**. It opens on its own after a race when you have earned a card, and from **Shop pending from your last race** on **Sponsors** if you closed it.
 - [[Season-Rollover]] — the **Season end** takeover that runs when the clock crosses into a new year.
@@ -76,7 +77,7 @@ These open from a flow, so there is no point looking for them in the tab bar.
 
 Start with [[Glossary]]. It separates Rating, reputation, XP and career level — four numbers the app labels in ways that overlap.
 
-Then, roughly in the order they start to matter: [[The-Ladder-And-Series-Access]] for what your level opens; [[The-Clock-And-The-Calendar]] for how time moves and what it costs to skip; [[Contracts]] for what you signed and when it starts; [[The-Driver-Market]] for how teams pick between candidates; [[Negotiating]] for what you can actually push for; [[Money]] for where the credits go; [[Sponsor-Cards]] for the cards that pay you back; [[Difficulty-And-Adaptive-AI]] for the AI level and how it learns your pace; [[Rivals-And-Grids]] for who you are racing against; [[Weather-And-Race-Format]] for what a race is made of; [[Superlicenses]] for the permits some championships demand; and [[The-Living-World]] for everything that happens on the weekends you did not race.
+Then, roughly in the order they start to matter: [[The-Ladder-And-Series-Access]] for what your level opens; [[The-Clock-And-The-Calendar]] for how time moves and what it costs to skip; [[Contracts]] for what you signed and when it starts; [[The-Driver-Market]] for how teams pick between candidates; [[Money]] for where the credits go; [[Sponsor-Cards]] for the cards that pay you back; [[Difficulty-And-Adaptive-AI]] for the AI level and how it learns your pace; [[Rivals-And-Grids]] for who you are racing against; [[Weather-And-Race-Format]] for what a race is made of; [[Superlicenses]] and [[Glossary]] for the licences series demand; and [[The-Living-World]] for everything that happens on the weekends you did not race.
 
 ## What you can race
 
@@ -94,13 +95,12 @@ When something is off, [[Troubleshooting]] is the long list of symptoms, [[FAQ]]
 
 ## If something looks wrong
 
-- **"The corner says REP but that number looks like my ELO"** - it is your Rating. The label is wrong and will be corrected. [[Glossary]] puts the two numbers side by side.
-- **"Where is the Market? There is no Market tab"** - inside **Paddock**, sub-tab **OPPORTUNITIES**. Buttons that still say **View in Market**, like the one on an offer mail in **Inbox**, land you exactly there. See [[Market]].
+- **"Where is the Market? There is no Market tab"** - everything about seats is in **Paddock**.
 - **"My tabs disappeared"** - they hide while a race is launched, so you cannot navigate away from a race in progress. **Back** returns you to **Hub** and brings them back; the race in AMS2 carries on without you watching.
 - **"I finished the race and the app is still waiting"** - results open when you leave the session in AMS2 and get back to its main menu. [[Reading-Your-Results]] covers what to do if they still do not arrive.
 - **"AMS2 didn't start in time."** - the app could not launch the game. Start with [[Linking-With-AMS2]], then [[Troubleshooting]].
-- **"Shared Memory disabled in AMS2"** - the mod cannot read your results without it. Fix it in [[Required-AMS2-Settings]].
-- **"The app is in the wrong language"** - the **EN**/**ES** button in the top bar switches it. That button is the only language switch once your career is running; **Settings** does not have one.
+- **"Shared Memory disabled in AMS2"** - the mod cannot read your results without it. Set it to **Project CARS 2** in AMS2: see [[Required-AMS2-Settings]].
+- **"The app is in the wrong language"** - the flag button in the top bar switches it. See [[Helping-With-Your-Language]].
 
 ## See also
 
@@ -113,6 +113,6 @@ When something is off, [[Troubleshooting]] is the long list of symptoms, [[FAQ]]
 
 **English** · [Español](ES-Home) · [Português](PT-Home) · [Italiano](IT-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Русский](RU-Home) · [한국어](KO-Home)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

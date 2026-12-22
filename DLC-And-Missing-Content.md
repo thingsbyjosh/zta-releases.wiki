@@ -4,7 +4,7 @@ What the career does with the Automobilista 2 packs you do not own, and how to c
 
 ## You do not need any of it
 
-Zero to Apex is built to run on base AMS2. On **Tree**, 27 of the 102 cards carry the purple **DLC** tag; the other 75 categories run on content the game already gave you. You can climb all seven levels, win championships and retire without buying a pack.
+Zero to Apex is built to run on base AMS2. On **Tree**, the categories that need paid content carry a purple **DLC** tag; the rest run on content the game already gave you. You can climb all seven levels, win championships and retire without buying a pack.
 
 Missing content never stops the career, it reroutes it. A round on a circuit you do not have moves to another circuit. A category with no car you can use locks, and the ladder carries on around it. Special events are the one place that neither moves nor reroutes.
 
@@ -44,6 +44,8 @@ The round moves rather than disappearing. On its card in **Race**, a small **⇄
 
 The stand-in is chosen, not random, and the same round always gets the same one. The app looks first for the same venue in a period you do have — an older or newer version of that circuit counts, and it takes the one closest to the series' own era — then any layout of that venue at all. Failing that it takes another circuit of the same kind: a road course is replaced by a road course, an oval by an oval, a kart track by a kart track, and it prefers one of similar standing on the same continent before it worries about matching the era or the country. The monster layouts, the Nordschleife and the full Gesamtstrecke, are never used as a stand-in for somebody else's round; they are raced when the calendar genuinely calls for them.
 
+A stand-in is not repeated within a season either. The app works through the championship's rounds in order and skips the circuits the championship already visits and the ones it has already handed to an earlier round, for as long as another suitable circuit is left. Only when every circuit of the right kind is taken does a venue come round twice, which can happen in the categories with few circuits to choose from, such as rallycross.
+
 Only the venue changes. The date, the format, the race length, the grid size, the points and the prize are the round the championship authored. When a weekend runs several classes together, the whole weekend moves to one stand-in, so a multiclass meeting is never split across two circuits.
 
 When nothing suitable is installed, the round locks instead. Its status chip reads **Locked**, the card carries **Requires DLC** followed by the pack name, and it cannot be entered. The **Locked** filter at the top of **Race** gathers all of them. That lock lives on **Race**: **Championships** is an informative view and keeps printing the round's original circuit name.
@@ -52,7 +54,7 @@ When nothing suitable is installed, the round locks instead. Its status chip rea
 
 Cars are not substituted. If a category ends up with no car you can use, the whole series locks — every round of it, all season, marked **Locked** and **Requires DLC** with the pack it needs. This check runs before the circuit one, so a series locked for its cars stays locked wherever it was going to race.
 
-That lock reaches further than the calendar. **Market** stops offering seats in that series, because an offer you could not race is a trap, and an academy promotion never routes you into it either. Rivals from the pack disappear too: a grid is built only from the models you can use, so a car you are missing never lines up next to you.
+That lock reaches further than the calendar. **Paddock** stops offering seats in that series, because an offer you could not race is a trap, and an academy promotion never routes you into it either. Rivals from the pack disappear too: a grid is built only from the models you can use, so a car you are missing never lines up next to you.
 
 When a category still has some of its cars, nothing locks. The grid simply uses the ones you have.
 
@@ -120,6 +122,6 @@ The car is not sold, not lost and not refunded. Ownership lives in your career s
 
 **English** · [Español](ES-DLC-And-Missing-Content) · [Português](PT-DLC-And-Missing-Content) · [Italiano](IT-DLC-And-Missing-Content) · [Deutsch](DE-DLC-And-Missing-Content) · [Français](FR-DLC-And-Missing-Content) · [Русский](RU-DLC-And-Missing-Content) · [한국어](KO-DLC-And-Missing-Content)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

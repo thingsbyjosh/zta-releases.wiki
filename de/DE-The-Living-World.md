@@ -8,26 +8,26 @@ Vier Bildschirme zeigen dieselbe Welt aus verschiedenen Blickwinkeln.
 
 | Wo | Was du siehst |
 |---|---|
-| **Paddock** → **THE PADDOCK** | Wer wo fährt, in welchem Alter und bis zu welchem Jahr |
-| **Profile** → **World rank**, dann **View all** | Jeder bewertete Fahrer der Reihe nach, nach Serie filterbar |
-| **Inbox** | Die Post, die die Wechsel beim Namen nennt, von deinem Manager und aus der Presse |
+| **Paddock** → **Das Paddock** | Wer wo fährt, in welchem Alter und bis zu welchem Jahr |
+| **Profil** → **Weltrang**, dann **Alle ansehen** | Jeder bewertete Fahrer der Reihe nach, nach Serie filterbar |
+| **Posteingang** | Die Post, die die Wechsel beim Namen nennt, von deinem Manager und aus der Presse |
 | **Season end** | Die Übernahme, die beim Jahreswechsel läuft |
 
 ## Die Paddock-Karte
 
-**Paddock** → **THE PADDOCK** ist die ganze Welt ausgebreitet, und es lohnt sich, sie das ganze Jahr über zu lesen, nicht nur wenn du ein Cockpit suchst.
+**Paddock** → **Das Paddock** ist die ganze Welt ausgebreitet, und es lohnt sich, sie das ganze Jahr über zu lesen, nicht nur wenn du ein Cockpit suchst.
 
-Die linke Leiste listet jede Serie, gruppiert nach Disziplin — **Single-seater**, **Touring**, **GT**, **Endurance**, **Entry**, **Offroad** —, wobei die, in der du fährst, zuerst aufgeklappt und mit **you race here** markiert ist. Unter jedem Namen steht **{{n}} seats**, rechts davon bis zu drei Zähler. Jeder ist eine nackte Zahl, bis du mit der Maus darüberfährst — dann nennt er sich selbst:
+Die linke Leiste listet jede Serie, gruppiert nach Disziplin — **Single-seater**, **Touring**, **GT**, **Langstrecke**, **Entry**, **Offroad** —, wobei die, in der du fährst, zuerst aufgeklappt und mit **du fährst hier** markiert ist. Unter jedem Namen steht **N Cockpits**, rechts davon bis zu drei Zähler. Jeder ist eine nackte Zahl, bis du mit der Maus darüberfährst — dann nennt er sich selbst:
 
-- Der in der Akzentfarbe, mit Stern: **{{n}} seats you are in**. Die Cockpits, auf die du dich beworben hast, plus die, die sich nach dir erkundigt haben.
-- Der cyanfarbene: **{{n}} seats in play**. Die übrigen Cockpits, die in diesem Fenster entschieden werden.
-- Der golden umrandete: **{{n}} contracts expire this year**.
+- Der in der Akzentfarbe, mit Stern: **N Cockpits, in denen du bist**. Die Cockpits, auf die du dich beworben hast, plus die, die sich nach dir erkundigt haben.
+- Der cyanfarbene: **N Cockpits im Spiel**. Die übrigen Cockpits, die in diesem Fenster entschieden werden.
+- Der golden umrandete: **N Verträge laufen dieses Jahr aus**.
 
 Diese goldene Zahl wird am häufigsten falsch gelesen. Sie ist keine offene Tür. Das sind die Verträge, die am Ende dieser Saison auslaufen — also die Cockpits, die zu Gelegenheiten werden, wenn sich das Fenster öffnet. Sie bleibt mit Absicht auch dann stehen, wenn das Fenster offen ist: Zu wissen, dass noch drei weitere fallen werden, ist genau das, was dich warten lässt, statt das erste Angebot zu unterschreiben.
 
-Wähl eine Serie, und die rechte Seite füllt sich mit ihren Teams, jedes als eine aufklappbare Zeile, deren Kopf **TIER {{n}}** · **{{n}} seats** · **{{n}} expire this year** · **{{n}} in play** wiederholt. Die Reihenfolge ist nicht die Startaufstellung. Alles, worauf du reagieren kannst, schwimmt nach oben: zuerst **YOUR TEAM**, dann ein Cockpit, das dir **OFFERED** wurde, dann eines mit **SOUNDED OUT** oder **CONTESTED**, dann die in diesem Fenster bereits entschiedenen Cockpits, dann Teams mit einem in diesem Jahr auslaufenden Vertrag, und erst dann der Rest in Startaufstellungsreihenfolge. Diese Status-Chips — **FREE**, **SOUNDED OUT**, **CONTESTED**, **OFFERED**, **TURNED DOWN**, **RENEWED** — erscheinen nur, solange dieses Cockpit im diesjährigen Fenster liegt. Außerhalb davon sind die Zeilen schlicht, weil es nichts zu markieren gibt.
+Wähl eine Serie, und die rechte Seite füllt sich mit ihren Teams, jedes mit seinen Fahrern. Dein eigenes Team ist markiert.
 
-Klapp ein Team auf, und du bekommst seine Cockpits, eines pro Zeile: der Fahrer, sein Alter und **until {{year}}**. Ein Cockpit, das niemand hält, zeigt **open seat**.
+Klapp ein Team auf, und du bekommst seine Cockpits, eines pro Zeile: der Fahrer, sein Alter und **bis 2028**. Ein Cockpit, das niemand hält, zeigt **offenes Cockpit**.
 
 Dieses **until** macht aus dem Paddock statt einer Liste ein Werkzeug. Du siehst ein Cockpit zwei Saisons im Voraus frei werden und kannst darauf zielen.
 
@@ -43,13 +43,13 @@ Der Übertritt über den 31. Dezember löst den Jahreswechsel aus, und die Welt 
 
 ## Niemand tritt zurück, nur weil er vierzig wird
 
-Ein Fahrer geht, wenn er nirgendwo mehr ein Cockpit halten kann, wohin er absteigen könnte. Das Alter ist die Ursache, nicht die Regel: Die Jahre nehmen ihm Tempo, sein Niveau rutscht unter den Standard seiner Kategorie, und die Kaskade erledigt den Rest. Darüber liegt eine harte Obergrenze, damit niemand mit siebzig noch fährt, aber sie sollte fast nie diejenige sein, die auslöst. Echte Fahrer mit belegtem Rücktritt gehen ungeachtet dessen an ihrem eigenen Datum.
+Es gibt kein Rentenalter und keine Altersgrenze. Jeden Winter wägt jeder Fahrer sein Alter, seine Saison, sein Geld und seinen Stolz ab und entscheidet, ob er weitermacht, eine Stufe tiefer geht oder aufhört. Ein Veteran, der seit Jahren im Kart feststeckt, macht eher Schluss; ein Vierzigjähriger, der noch gewinnt, behält sein Cockpit.
 
-Wenn dir also **Season end** oder die Post sagt, dass ein Name fertig ist, dann ist keine Uhr abgelaufen. Er hat es nicht mehr geschafft.
+Juniorteams suchen den Fahrer, von dem sie den größten Aufstieg erwarten, nicht einfach den jüngsten. Auch KI-Fahrer brauchen Rennlizenzen, dieselben wie du.
 
 ## Das Alter gehört zur Kategorie, nicht zum Fahrer
 
-Jede Kategorie bringt die Altersspanne mit, die zu ihr passt, und genau deshalb ist eine Kartschule voller Teenager und ein Langstreckenfeld nicht. Klapp in **THE PADDOCK** ein paar Serien auf, und die Altersangaben neben den Namen zeigen es sofort.
+Jede Kategorie bringt die Altersspanne mit, die zu ihr passt, und genau deshalb ist eine Kartschule voller Teenager und ein Langstreckenfeld nicht. Klapp in **Das Paddock** ein paar Serien auf, und die Altersangaben neben den Namen zeigen es sofort.
 
 | Art der Kategorie | Die Alter, die du siehst |
 |---|---|
@@ -74,19 +74,19 @@ Sie nimmt dir kein Cockpit, für das du unter Vertrag stehst. Kein Rücktritt, k
 
 Was dich dieses Cockpit trotzdem kosten kann, bist du selbst. Verpass drei Läufe, zu denen du vertraglich verpflichtet bist, und der Vertrag löst sich mitten in der Saison selbst auf — mit derselben Gebühr und demselben Reputationsverlust wie bei einem Ausstieg. Die Warnung vor einem Zeitsprung sagt es vorher: *Miss enough and you risk losing your seat before the season ends.* Davon abgesehen wechselt das Cockpit nur über die Verlängerungsentscheidung am Ende deines Vertrags den Besitzer, die du auf **Season end** liest und aus deiner Verlängerungspost beantwortest. Siehe [Verträge](DE-Contracts) und [Der Jahreswechsel](DE-Season-Rollover).
 
-Die historischen Epochen rotieren ebenfalls nicht. Eine Serie in einer vergangenen Epoche ist ein Memory: Ihr Feld ist eine Momentaufnahme ihrer Zeit, dort altert also niemand, tritt niemand zurück und wechselt niemand das Cockpit. Siehe [Memories](DE-Memories).
+Auch die historischen Epochen rotieren nicht. Eine Serie aus einer vergangenen Epoche ist eine Erinnerung: Ihr Feld ist eine Momentaufnahme ihrer Zeit, also altert dort niemand, tritt zurück oder wechselt das Cockpit. Siehe [Memories](DE-Memories). Dasselbe gilt für vergangene Saisons, die eine neuere Meisterschaft ersetzt hat, etwa **F1 2012 (Reiza RB7)** oder **F1 2021 (Hybrid Gen2)**. Siehe [Serien und Epochen](DE-Series-And-Eras).
 
 ## Ratings bewegen sich an Wochenenden, an denen du nicht gefahren bist
 
-**Profile** stellt deinen **World rank** neben dein Rating-Hexagon, und **View all** öffnet **Full world ranking** mit **{{n}} drivers** und einem Serienfilter, der auf **All series** steht.
+**Profil** stellt deinen **Weltrang** neben dein Rating-Hexagon, und **Alle ansehen** öffnet **Komplettes Weltranking** mit **N Fahrer** und einem Serienfilter, der auf **Alle Serien** steht.
 
 Diese Tabelle bewegt sich ohne dich, denn ein Rating wird über eine ganze Zielankunft verrechnet, und was ein Fahrer gewinnt, verliert der Rest des Feldes. Deine eigenen Rennen bewegen sie. Und ebenso die Läufe deiner eigenen Meisterschaften, die du ausgelassen hast: Die laufen trotzdem, die KI-Fahrer bestreiten sie, die Meisterschaftstabelle nimmt ihre Punkte, und ihre Ratings pendeln sich ein — du kommst schlicht als Letzter mit einem **DNF** hinein. Was dich das kostet, steht in [Die Uhr und der Kalender](DE-The-Clock-And-The-Calendar).
 
 Die Tabelle führt nur die moderne Leiter. Zurückgetretene Fahrer fallen heraus, historische Felder tauchen nie auf, und Fahrer jenseits des Altersfensters sind ebenfalls verschwunden. Ein Name, gegen den du letzte Saison gefahren bist, kann also fehlen, ohne dass irgendetwas kaputt ist.
 
-### Das Label in der Ecke ist falsch, und das ist die Zahl, die es meint
+### Die Zahl in der Ecke
 
-Unter deinem Namen druckt die App auf jedem Bildschirm **REP** und eine vierstellige Zahl. **Diese Zahl ist dein Rating, nicht deine Reputationspunkte.** Es ist dieselbe Skala, um die es auf dieser ganzen Seite geht: die, auf der jeder Fahrer der Welt gemessen wird, die deinen **World rank** bestimmt, und die ein Team liest, wenn es dir ein Cockpit anbietet. Deine Reputationspunkte sind eine eigene, viel kleinere Zahl: Du liest sie im **Market** unter der Überschrift **REPUTATION** und nach jedem Rennen auf der Karte **REP** in den **Results**, direkt neben der Karte **ELO**, die die Zahl trägt, um die es hier geht. Das Label in der Ecke sitzt an der falschen Stelle. Es wird korrigiert; bis dahin lies diese Ecke als dein Rating. [Glossar](DE-Glossary) nimmt die beiden Zahlen vollständig auseinander.
+**RATING** unter deinem Namen hat dieselbe Skala wie jeder Fahrer der Welt: Es bestimmt deinen **Weltrang** und ist, was ein Team liest, wenn es ein Cockpit anbietet. Reputationspunkte sind eine eigene, viel kleinere Zahl. [Glossar](DE-Glossary) nimmt die beiden auseinander.
 
 ## Deine Generation
 
@@ -94,15 +94,15 @@ Achtundzwanzig erfundene Fahrer beginnen ihre Karriere zusammen mit dir im Kart,
 
 Ihr Können ist angeboren und wächst nicht mit den Jahren. Was mit ihren Ergebnissen wächst, ist ihr Ansehen, auf derselben Skala wie deines. Sie altern mit dir und treten mit dir zurück.
 
-**Profile** wählt drei Fahrer der Welt als deine **Rivals** aus und benennt, warum jeder dort steht: **Nearest ELO neighbor**, **2nd ELO neighbor**, **Market rival (seat)** und, sobald du mit einem von ihnen genug Vorgeschichte hast, **Your nemesis** in Rot. Jede Karte trägt den Direktvergleich. Genau diesen Direktvergleich zitiert dir die Post am Saisonende zurück.
+**Profil** wählt drei Fahrer der Welt als deine **Rivalen** aus und benennt, warum jeder dort steht: **Nächster ELO-Nachbar**, **2. ELO-Nachbar**, **Marktrivale (Cockpit)** und, sobald du mit einem von ihnen genug Vorgeschichte hast, **Deine Nemesis** in Rot. Jede Karte trägt den Direktvergleich. Genau diesen Direktvergleich zitiert dir die Post am Saisonende zurück.
 
 ## Teams haben eine Geschichte miteinander
 
 Teams sind keine flache Liste. Sie haben Schwestermarken, Partner, direkte Konkurrenten und alte Rechnungen, und das zeigt sich an zwei Stellen.
 
-In einem Angebot buchstabiert das Panel **Relations** aus, was eine Unterschrift dort für den Rest des Paddocks bedeutet: **Opens a path toward: {{list}}**, **Signing here warms {{list}} to you** und **...and cools {{list}}**. Die Angebotskarte trägt eine Kurzfassung der ersten Zeile als Chip. Auf einem Cockpit-Datenblatt im **Paddock** zeigt ein Balken **RELATION**, wie das Team speziell zu dir steht — und das entscheidet, ob es überhaupt nach dir sucht.
+In einem Angebot buchstabiert das Panel **Beziehungen:** aus, was eine Unterschrift dort für den Rest des Paddocks bedeutet: **Opens a path toward: …**, **Signing here warms … to you** und **...and cools …**. Die Angebotskarte trägt eine Kurzfassung der ersten Zeile als Chip. Auf einem Cockpit-Datenblatt im **Paddock** zeigt ein Balken **RELATION**, wie das Team speziell zu dir steht — und das entscheidet, ob es überhaupt nach dir sucht.
 
-Jedes Team hat außerdem einen Charakter, der auf dem Datenblatt unter **WHAT THEY ASK, OUT LOUD** in einer Zeile steht: **They pick on merit**, **They build around youth**, **They want a safe pair of hands**, **They follow the money**, **They race under their own flag** oder **They reward loyalty to the brand**. Die Zeilen darunter zeigen, was dieses Team gewichtet und wie du in jedem Punkt abschneidest. Zwei Teams mit demselben offenen Cockpit können dieselben Kandidaten in umgekehrter Reihenfolge einsortieren. Siehe [Der Fahrermarkt](DE-The-Driver-Market) und [Verhandeln](DE-Negotiating).
+Jedes Team sucht außerdem etwas anderes: Pace, Jugend, Geld, Zuverlässigkeit oder Nationalität, und eine Anzeige kann dir sagen, warum du nicht passt. Zwei Teams mit demselben Autoniveau können ganz verschiedene Fahrer wollen.
 
 ## Das Auto gehört dem Team, nicht dem Fahrer
 
@@ -110,21 +110,19 @@ Ein Team bringt für beide Autos immer dasselbe Material. Es gibt keine Saison, 
 
 ## Cockpits werden nicht nur im Dezember frei
 
-Das Paddock bewegt sich auch während der Saison. Im Vorlauf zum eigenen Saisonstart lässt eine Serie einen Teil des hinteren Feldes ziehen, deshalb tauchen Zeilen mit **open seat** in **THE PADDOCK** für verschiedene Meisterschaften zu verschiedenen Zeiten auf. Unterschreiben kannst du weiterhin nur im Transferfenster; was sich dazwischen ändert, ist das Bild, gegen das du planst.
+Das Paddock bleibt während der Saison in Bewegung. Jede Meisterschaft öffnet ihr eigenes Transferfenster, wenn noch drei Läufe übrig sind, und schließt es zwei Wochen nach dem letzten Lauf. Siehe [Der Fahrermarkt](DE-The-Driver-Market).
 
-Auch die Entscheidung des Marktes fällt nach Plan, ob du dabei bist oder nicht. Springst du mit der Uhr über die Woche, in der die Teams entscheiden, wird sie an dem Datum beurteilt, an dem sie hätte beurteilt werden müssen, mit den Ergebnissen, die du bis dahin hattest, und du liest das Urteil bei deiner Ankunft. Siehe [Die Uhr und der Kalender](DE-The-Clock-And-The-Calendar) und [Der Fahrermarkt](DE-The-Driver-Market).
+Teams halten ihre eigenen Fristen, ob du zuschaust oder nicht: Spring über die Uhr, und du liest, was unterwegs entschieden wurde. Meldest du dich für einen Lauf in mehreren Wochen an, läuft die Zeit Tag für Tag vor, vorher mit einer Bestätigung, die das Datum, die Läufe, die du verlierst, und die ablaufenden Angebote auflistet. Siehe [Die Uhr und der Kalender](DE-The-Clock-And-The-Calendar) und [Der Fahrermarkt](DE-The-Driver-Market).
 
-## Wenn sich die Welt bewegt, veralten die Felder auf der Strecke
+## Wenn sich die Welt bewegt, die Aufstellungen auf der Strecke
 
-AMS2 liest seine Felder einmal, beim Start. Wenn die Welt also den Besitzer wechselt, während das Spiel bereits offen ist, blendet die App eine Leiste ein: **The grids on track are out of date** — *Drivers have changed seats since AMS2 started. The game only reads the grids when it launches, so restart it to race against the new line-ups.* — daneben **Restart AMS2 now**.
-
-Sie erscheint, wenn die Welt Fahrer zwischen Cockpits verschoben hat, nicht wenn du etwas unterschreibst. Eine Unterschrift betrifft nur dein eigenes Auto, und schlimmstenfalls ist ein Auto weniger auf der Strecke — deshalb hält dich die App dafür nicht auf.
+Ändern sich die Fahreraufstellungen, während AMS2 läuft, lädt die App sie im Spiel neu, auch nachdem du ein Rennen vorzeitig verlassen hast. Sie bittet nur um einen Neustart, wenn das scheitert.
 
 ## Was Season end zeigt und was nicht
 
-Die Übernahme **Season end** hat oben drei Spalten — **Retirements**, **Promotions** und **Market moves**. Diese Spalten drucken in jeder Karriere dieselben Beispielnamen. Wenn dort ein Fahrer auftaucht, gegen den du nie gefahren bist und von dem du nie gehört hast, liegt es daran: Sie zeigen die Form des Bildschirms, nicht die Wechsel, die deine Welt tatsächlich gemacht hat.
+Die Übersicht **Season end** hat oben drei Spalten, **Retirements**, **Promotions** und **Market moves**, jede mit der Gesamtzahl der Bewegungen dieses Winters und einer Auswahl von Namen.
 
-Live auf diesem Bildschirm ist der Rest: **Your contract**, mit einem von **Better terms offered**, **Same terms**, **Worse terms offered** oder **No renewal offered**, und darunter die rote Rechnung **Insurance premium**. Unterschrieben wird der Vertrag über **Renew** dort allerdings nicht — unterschreibe ihn aus der Verlängerungspost in der **Inbox** oder aus dem Angebot im **Market**.
+**Dein Vertrag** zeigt Team und Serie, die du behältst, oder **No contract for the new season**, und darunter erscheint die Rechnung **Insurance premium**, wenn du eine schuldest.
 
 Die echten Bewegungen deiner Welt kommen als Post, und sie nennen Namen:
 
@@ -139,12 +137,10 @@ Die echten Bewegungen deiner Welt kommen als Post, und sie nennen Namen:
 
 ## Wenn etwas nicht stimmt
 
-- **„In der Ecke steht REP, aber die Zahl sieht aus wie mein ELO"** – es ist dein Rating, auf derselben Skala wie bei jedem Fahrer der Welt. Das Label ist falsch und wird korrigiert. Deine Reputationspunkte stehen im **Market**, unter **REPUTATION**.
-- **„In jeder Karriere, die ich starte, treten dieselben Fahrer zurück"** – die drei Spalten auf **Season end** sind Beispielzeilen. Die echten liest du in der **Inbox** und in **THE PADDOCK**.
 - **„Ein Fahrer im Paddock hat kein Alter neben seinem Namen"** – die App druckt nur ein Alter, das sie tatsächlich kennt. Ein Fahrer, den die Welt nach dem Start deiner Karriere erfunden hat, trägt keines, und ein echter Fahrer, dessen Geburtsjahr in unseren Daten fehlt, ebenso wenig.
 - **„Mein World rank hat sich geändert, obwohl ich in dieser Woche nicht gefahren bin"** – die Läufe, die du in deinen eigenen Meisterschaften ausgelassen hast, sind trotzdem gelaufen, und jede Zielankunft bewegt die Zahlen aller, nicht nur deine.
-- **„Ein Fahrer, von dem ich weiß, dass er zurückgetreten ist, steht in AMS2 noch im Feld"** – das Spiel liest die Felder nur beim Start. Nimm die Leiste **Restart AMS2 now** oder starte es selbst neu.
-- **„THE PADDOCK ist leer"** – wenn dort *No seats in play — the window opens later in the year* steht, ist nichts kaputt: Außerhalb des Fensters gibt es keine Cockpits im Spiel, die man zeigen könnte. Die Teamliste darunter kannst du weiterhin lesen.
+- **„Ein Fahrer, von dem ich weiß, dass er aufgehört hat, steht in AMS2 noch im Feld"** - hat die App um einen Neustart gebeten, starte AMS2 neu.
+- **„Eine Serie zeigt keine freien Cockpits"** - ihr Fenster ist vielleicht noch nicht offen.
 - **„Ein Fahrer ist in einem Winter zwei ganze Kategorien gefallen"** – zwei Stufen sind die Grenze, kein Fehler. Er hat das höchste Cockpit behalten, das er noch halten konnte, und die Alternative war das Ende seiner Laufbahn.
 - **„Jemand, gegen den ich letztes Jahr gefahren bin, fehlt in der Weltrangliste"** – die Tabelle deckt nur die moderne Leiter ab und lässt zurückgetretene Fahrer und historische Felder weg.
 - **„Ein Rookie ist in einer Spitzenserie aufgetaucht"** – er hat das Niveau dieser Kategorie aus eigener Kraft erreicht. Das soll selten sein, und genau deshalb führt die Pressekolumne damit auf.
@@ -168,7 +164,7 @@ Die echten Bewegungen deiner Welt kommen als Post, und sie nennen Namen:
 
 [English](The-Living-World) · [Español](ES-The-Living-World) · [Português](PT-The-Living-World) · [Italiano](IT-The-Living-World) · **Deutsch** · [Français](FR-The-Living-World) · [Русский](RU-The-Living-World) · [한국어](KO-The-Living-World)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

@@ -2,15 +2,19 @@
 
 Cómo se actualiza la app, qué escribe en tu carpeta de Automobilista 2, y cómo recuperar cada uno de esos archivos.
 
+## Actualizar a la 0.8.3
+
+Haz antes copia de `%LocalAppData%\ZeroToApex\saves`. Esta versión funciona solo con AMS2 V1.7.0; si sigues en la rama `previousbuild` de Steam, quédate en la 0.8.2. Después de instalar, ve a **Ajustes** → **Assets del juego** → **Regenerar**, y no vuelvas a abrir con la 0.8.2 una carrera actualizada. [Versiones y actualizaciones](ES-Versions-And-Updates) tiene los pasos.
+
 ## Actualizar la app
 
-La app busca una versión nueva cada vez que se abre. Si la hay, aparece un panel titulado **Actualización disponible** con el número de versión, una lista de **Novedades** y dos botones.
+La app busca una versión nueva cada vez que se abre. Si la hay, aparece un panel titulado **Actualización disponible** con el número de versión, una lista de **Qué trae** y dos botones.
 
-**Novedades** es un titular por cambio, con el número de cambios contado al lado. **Ver el detalle** abre el párrafo que hay bajo cada titular y **Solo titulares** los vuelve a plegar. Cuando las notas de una publicación no están escritas con esa forma, el bloque simplemente no se dibuja, y el resto del panel funciona como siempre.
+**Qué trae** es un titular por cambio, con el número de cambios contado al lado. **Ver el detalle** abre el párrafo que hay bajo cada titular y **Solo titulares** los vuelve a plegar. Cuando las notas de una publicación no están escritas con esa forma, el bloque simplemente no se dibuja, y el resto del panel funciona como siempre.
 
 **Más tarde** guarda el panel hasta la próxima vez que abras la app. Nunca aparece encima de una carrera que ya has lanzado.
 
-También puedes ir a buscarla tú. **Ajustes** → **Actualizaciones** muestra la **Versión actual** y un botón **Buscar actualizaciones**, y responde con **Estás al día** o con la versión que hay disponible, seguida del mismo bloque de **Novedades** y un botón **Instalar ahora**. La pantalla del botón **Jugar** imprime la versión instalada en la esquina inferior izquierda, con esa misma línea de estado al lado.
+También puedes ir a buscarla tú. **Ajustes** → **Actualizaciones** muestra la **Versión actual** y un botón **Buscar actualizaciones**, y responde con **Estás al día** o con la versión que hay disponible, seguida del mismo bloque de **Qué trae** y un botón **Instalar ahora**. La pantalla del botón **Jugar** imprime la versión instalada en la esquina inferior izquierda, con esa misma línea de estado al lado.
 
 **Instalar ahora** descarga la publicación, mostrando **Descargando…** con un porcentaje, luego dice **Reiniciando para aplicar la actualización…** y reinicia la app por ti. Si algo falla, la línea dice **Error de actualización** con el motivo y no se instala nada. El panel de arranque te deja entonces solo con **Más tarde**; **Ajustes** → **Actualizaciones** devuelve su botón a **Buscar actualizaciones**, que es donde vuelves a intentarlo. La app solo coge actualizaciones de las publicaciones oficiales, que es lo que dice la línea bajo ese encabezado.
 
@@ -18,7 +22,7 @@ Cierra Automobilista 2 antes de instalar una. La actualización no cierra el jue
 
 ## Qué le hace una actualización a tu carrera
 
-Nada. Las carreras, los perfiles, los ajustes y los registros viven en `%LOCALAPPDATA%\ZeroToApex`, y ninguna actualización toca esa carpeta. Una partida escrita por una versión anterior se abre después de actualizar con su dificultad por categoría, su modo de clima, su ajuste de bandera amarilla, su elección de telemetría y sus contratos tal como estaban. Si tu carrera venía de una versión que guardaba sus archivos con el nombre de carpeta antiguo, la app la sigue encontrando. Una carrera que quedó suelta fuera de la carpeta de partidas se archiva dentro de ella en el siguiente arranque, con las clasificaciones de temporada y de campeonato incluidas, y nunca sobrescribe una más reciente que hubiera ahí.
+Las carreras, los perfiles, los ajustes y los registros viven en `%LOCALAPPDATA%\ZeroToApex`, e instalar una versión no toca esa carpeta. Una carrera abierta en una versión más nueva se actualiza, y volver a una anterior no está soportado. Una partida escrita por una versión anterior se abre después de actualizar con su dificultad por categoría, su modo de clima, su ajuste de bandera amarilla, su elección de telemetría y sus contratos tal como estaban. Si tu carrera venía de una versión que guardaba sus archivos con el nombre de carpeta antiguo, la app la sigue encontrando. Una carrera que quedó suelta fuera de la carpeta de partidas se archiva dentro de ella en el siguiente arranque, con las clasificaciones de temporada y de campeonato incluidas, y nunca sobrescribe una más reciente que hubiera ahí.
 
 Lo que sí cambia una actualización son los datos del propio mod: calendarios, series y la lista de libreas recomendadas. La app comprueba esos datos cada vez que arranca y copia la versión nueva cuando ha cambiado, así que llegan en el primer arranque tras la instalación, que es el reinicio que hace por ti el actualizador.
 
@@ -26,9 +30,9 @@ Lo que sí cambia una actualización son los datos del propio mod: calendarios, 
 
 Hay dos cosas que conviene hacer cuando se actualiza el propio juego.
 
-Los coches y circuitos nuevos necesitan sus fotos. **Ajustes** → **Recursos del juego** → **Regenerar**, que te dice lo que va a hacer: *Regenera después de una actualización de AMS2 para recoger los coches y circuitos nuevos. Las imágenes existentes se conservan; solo se crean las que faltan.*
+Los coches y circuitos nuevos necesitan sus fotos. **Ajustes** → **Assets del juego** → **Regenerar**, que te dice lo que va a hacer: *Regenera después de una actualización de AMS2 para recoger los coches y circuitos nuevos. Las imágenes existentes se conservan; solo se crean las que faltan.*
 
-Si el mod todavía no se ha puesto al día con el juego, sale la pantalla **Versión de AMS2 no compatible**, que nombra la versión que tienes y las versiones que admite esta versión del mod, y ofrece **Buscar una actualización del mod** y **Continuar de todas formas (bajo tu responsabilidad)**. Coge la primera antes que la segunda.
+Si el mod todavía no se ha puesto al día con el juego, sale la pantalla **Versión de AMS2 no soportada**, que nombra la versión que tienes y las versiones que admite esta versión del mod, y ofrece **Buscar actualización del mod** y **Continuar igualmente (bajo tu responsabilidad)**. Coge la primera antes que la segunda.
 
 ## Qué escribe el mod en tu carpeta de juego
 
@@ -36,7 +40,7 @@ Tres cosas, y vuelven de tres formas distintas.
 
 | Qué | Dónde | Quién lo retira |
 |---|---|---|
-| Parrillas de IA de las clases que corres | `UserData\CustomAIDrivers` | **Restaurar originales**, y el desinstalador |
+| Parrillas de IA de las clases que corres | `UserData\CustomAIDrivers` | la app al cerrarla, **Restaurar originales** y el desinstalador |
 | `dinput8.dll`, el archivo con el que el juego carga el mod | junto al ejecutable del juego | la app al cerrarla, y el desinstalador |
 | Packs de libreas que instalaste desde **Skins** | `Vehicles\Textures\CustomLiveries\Overrides` | nadie |
 
@@ -58,7 +62,7 @@ Si prefieres mirarlo tú mismo, las copias están en esa misma carpeta, al lado 
 
 El botón toca esa única carpeta y nada más. `dinput8.dll` no forma parte de esto, y se va cuando cierras la app.
 
-Las dos cuentas quedan anotadas en el registro, en **Ajustes** → **Soporte** → **Ver registro**, para que puedas comprobar después que se ejecutó.
+Las dos cuentas quedan anotadas en el registro, en **Ajustes** → **Soporte** → **Ver log**, para que puedas comprobar después que se ejecutó.
 
 **No se ha encontrado configuración: completa antes el asistente de primera ejecución.** significa que la app no sabe dónde está instalado Automobilista 2. Termina el asistente de bienvenida, que es con lo que abre la app cuando no tiene configuración, y vuelve a intentarlo.
 
@@ -85,7 +89,7 @@ Tus datos se borran al final, después de esa limpieza. Cancela en cualquiera de
 
 Tus libreas. La pestaña **Skins** instala los packs dentro del propio Automobilista 2, una carpeta por coche bajo `Vehicles\Textures\CustomLiveries\Overrides`, y eso es contenido del juego más que contenido del mod: el juego lee esas libreas esté este mod instalado o no, los packs que consiguieras en otro sitio viven en el mismo lugar, y vaciar la carpeta se llevaría por delante el trabajo de otra gente. Así que el desinstalador nunca la abre. Para deshacerte de una librea, cierra el juego, borra la carpeta del coche que ya no quieras y vuelve a arrancar AMS2.
 
-Tu ajuste de pantalla. Si dejaste que el asistente de bienvenida pusiera el juego en ventana sin bordes con **Arreglarlo por mí**, esa edición fue a la configuración de pantalla del propio juego, y desinstalar no la deshace. Al lado hay una copia del archivo tal como estaba antes de la edición. Pon el modo de ventana que quieras en los ajustes de vídeo del juego.
+Tu ajuste de pantalla. Si dejaste que el asistente de bienvenida pusiera el juego en ventana sin bordes con **Corregirlo por mí**, esa edición fue a la configuración de pantalla del propio juego, y desinstalar no la deshace. Al lado hay una copia del archivo tal como estaba antes de la edición. Pon el modo de ventana que quieras en los ajustes de vídeo del juego.
 
 Tus propios archivos de IA, que es el sentido del paso de restauración. Después de una desinstalación, esa carpeta contiene lo que tú pusiste y nada más.
 
@@ -112,14 +116,14 @@ primer día. El orden importa, y hay una trampa dentro.
    `%LOCALAPPDATA%\AMS2Career`. Las carreras salieron de ella automáticamente, así que a estas
    alturas no guarda nada que necesites.
 4. **Instala otra vez**, y señálale tu juego al asistente de bienvenida como hiciste la primera vez.
-5. **Recupera tus carreras** con **Importar partida existente** en el asistente, o devolviendo a su
+5. **Recupera tus carreras** con **Importar save existente** en el asistente, o devolviendo a su
    sitio la carpeta que copiaste en el paso 1.
 
 Hay dos cosas que una reinstalación limpia no toca, porque ninguna es del mod: las libreas que
 instalaste dentro de Automobilista 2, y el ajuste de pantalla sin bordes si dejaste que el asistente
 lo cambiara. Las dos están más arriba, en lo que deja atrás la desinstalación.
 
-## Si algo no cuadra
+## Si algo parece raro
 
 - **«He desinstalado y las skins del mod siguen en el juego»**: son libreas que instalaste dentro de Automobilista 2, no archivos del mod, y el desinstalador deja en paz la carpeta de libreas del juego a propósito. Cierra el juego y borra las carpetas de coche que ya no quieras bajo `Vehicles\Textures\CustomLiveries\Overrides`.
 - **«Restaurar originales me dice que cierre AMS2 y el juego está cerrado»**: un proceso que se quedó colgado cuenta igual. Busca AMS2AVX.exe en el Administrador de tareas y vuelve a intentarlo. Si el mensaje es un error raro en vez de esa línea, es que falló la propia comprobación y no se tocó nada, y eso es deliberado.
@@ -128,7 +132,7 @@ lo cambiara. Las dos están más arriba, en lo que deja atrás la desinstalació
 - **«He desinstalado y el juego se sigue comportando como si el mod estuviera»**: un `dinput8.dll` olvidado en la carpeta del juego, que es justo a lo que apunta el aviso de la limpieza. Bórralo con el juego cerrado. Si tenías uno propio, su copia está al lado con `.ztobak` al final; quítale esa terminación para devolverlo a su sitio.
 - **«He actualizado y un calendario o una serie sigue con la pinta de antes»**: los datos nuevos llegan en el primer arranque de la app posterior a la actualización. Cierra la app del todo, ábrela otra vez, y después reinicia AMS2 para que relea las parrillas.
 - **«El panel de actualización no para de volver»**: **Más tarde** solo lo esconde durante esa sesión, no para siempre.
-- **«Marqué Borrar los datos de la aplicación y quiero mi carrera de vuelta»**: no quedó ninguna copia. Si tienes un `career.sav` de antes, **Importar partida existente** del asistente de bienvenida lo trae.
+- **«Marqué Borrar los datos de la aplicación y quiero mi carrera de vuelta»**: no quedó ninguna copia. Si tienes un `career.sav` de antes, **Importar save existente** del asistente de bienvenida lo trae.
 
 ## Ver también
 
@@ -144,7 +148,7 @@ lo cambiara. Las dos están más arriba, en lo que deja atrás la desinstalació
 
 [English](Updating-And-Uninstalling) · **Español** · [Português](PT-Updating-And-Uninstalling) · [Italiano](IT-Updating-And-Uninstalling) · [Deutsch](DE-Updating-And-Uninstalling) · [Français](FR-Updating-And-Uninstalling) · [Русский](RU-Updating-And-Uninstalling) · [한국어](KO-Updating-And-Uninstalling)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

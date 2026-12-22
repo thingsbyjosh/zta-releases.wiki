@@ -12,7 +12,7 @@ What Zero to Apex needs on your PC, which versions of Automobilista 2 it is vali
 | About 10 GB free on the drive Windows uses for temporary files, and about 450 MB kept afterwards | First run generates car photos and track maps from your own installation. The 10 GB is temporary and is freed automatically when the step finishes. |
 | The .NET Runtime for 64-bit Windows | Only for that image step. Without it you get a message naming the download page, and you can skip the step and play with placeholder images. |
 
-Two settings inside AMS2 also have to be right: **Shared Memory** on **Project CARS 2**, and borderless. [[Required-AMS2-Settings]] covers both; the first-run wizard checks the borderless one for you.
+On Steam your game has to be on AMS2 1.7.0 (see below). Two settings inside AMS2 also have to be right: **Shared Memory** on **Project CARS 2**, and borderless. [[Required-AMS2-Settings]] covers both; the first-run wizard checks the borderless one for you.
 
 Everything the mod does is single-player. It writes your race into the game's own **Custom Race** and reads the result back; it has nothing to do with online lobbies.
 
@@ -40,7 +40,7 @@ The app itself is an ordinary window on one of your screens. It remembers where 
 
 ## Which versions of AMS2 work
 
-Each release of the mod is validated against specific builds of the game, currently 1.6.9.9 and 1.6.9.91. The list that matters is the one printed in the app, not one written down anywhere else.
+Each release of the mod is validated against specific builds of the game. Zero to Apex 0.8.3 needs **Automobilista 2 V1.7.0**: builds 1.7.0.24 and 1.7.0.25. If you stay on the `previousbuild` branch on Steam, keep Zero to Apex 0.8.2. The list that matters is the one printed in the app.
 
 When you press **Play** on a build that is not on that list, the app stops before starting anything and shows an amber panel, **AMS2 version not supported**, naming the version it read from your game and the ones this build supports. You get two ways out. **Check for a mod update** looks for a newer Zero to Apex, and turns into **Install now** when there is one. **Continue anyway (at your own risk)** plays regardless, and the panel says what you are accepting: running on an unvalidated build can crash the game.
 
@@ -64,7 +64,7 @@ To get inside the game the mod puts a file called `dinput8.dll` in your AMS2 fol
 
 The file is removed when you close the app — if AMS2 is still open, the app waits a short while for the game to close, because Windows will not delete a file the game has loaded — and if it could not be removed then, it is cleaned up the next time the app starts. So AMS2 launched straight from Steam, with Zero to Apex closed, is your plain unmodded game.
 
-If you already had a file with that name from another mod, it is moved aside and never overwritten, and it goes back when ours is removed. While ours is in place, though, that other mod is the one not loading. Anything that hooks the game a different way is unaffected, and wheel and pedal input passes straight through untouched.
+If another program had put its own `dinput8.dll` in your AMS2 folder (wheel and force feedback tools do), it is moved aside, never overwritten, and goes back when ours is removed. While ours is in place the mod passes everything through that program's file, so it keeps working.
 
 Windows only reads that file when the game starts. That is why, if you launch AMS2 yourself and then open the app, you get **AMS2 is running but not linked to the app.** and the main button becomes **Restart AMS2**. Pressing it does not close anything yet: it explains itself with **AMS2 is already open. Windows only reads the overlay file when the game starts, so it has to be restarted. Any race in progress will be lost.** and waits for a second press on **Yes, close and restart**.
 
@@ -84,15 +84,15 @@ Proton runs Windows programs, so the question keeps coming back. The catch is th
 
 ## VR
 
-VR is supported and has its own pages. In short: the row on the **Play** screen switches between **Flat** and **VR**, and under **VR** the runtime choice is **SteamVR**, **Oculus VR** or **Choose in Steam** for anything that needs Steam's own launch picker. The floating panel inside the headset works on SteamVR and on Oculus. With OpenComposite as the active runtime that panel does not start: the game still runs in VR, the app stays on your monitor, and the support log records the reason.
+VR is supported and has its own pages. In short: the row on the **Play** screen switches between **Flat** and **VR**, and under **VR** the runtime choice is **SteamVR**, **Oculus VR** or **Choose in Steam** for anything that needs Steam's own launch picker. The floating panel inside the headset works on SteamVR and on Oculus. OpenComposite (with VDXR, PimaxXR, WMR or Meta's OpenXR) is detected by itself, and the panel shows in the headset there too.
 
 ## If something looks wrong
 
-- **"It says Not found and my game is right there on my D: drive"** - the drive is not the problem. The app finds any Steam library; what it only looks for in the standard place is the Steam client itself. Use **Choose folder…** on the **Game installation** row and point it at the folder holding AMS2AVX.exe.
+- **"It says Not found and my game is right there on my D: drive"** - the drive is not the problem. The app finds any Steam library; what it only looks for in the standard place is the Steam client itself. Use **Choose folder…** on the **Game installation** row and point it at the folder holding AMS2AVX.exe or AMS2.exe.
 - **"Continue is greyed out and I cannot get past the wizard"** - one of the two rows on the detection step is not green, or the display step has not read borderless yet. Both gates are on the step you are looking at.
 - **"With three screens it won't start"** - triple screens are supported. Check the **Display requirement** step first: those rigs are often left in a full-screen mode, and the wizard will not continue until it reads **Borderless is enabled.** Then check whether the app window opened on a screen you are not looking at; it reopens where you last left it.
 - **"AMS2 didn't start in time."** - the app waits two minutes for the game to appear. Steam updating itself, a shader rebuild or a slow disk can beat that. Press **Play** again once the game is up.
-- **"The amber panel says my AMS2 version is not supported"** - your game patched before the mod did. Use **Check for a mod update** first. **Continue anyway (at your own risk)** is there if you accept the crash risk.
+- **"The amber panel says my AMS2 version is not supported"** - your game is not on 1.7.0, or it patched ahead of the mod. Check the version it names, then **Check for a mod update**. **Continue anyway (at your own risk)** is there if you accept the crash risk.
 - **"Hub says Safe mode and nothing to do with the game works"** - the mod is linked but cannot attach to that build of AMS2. Same cause, same fix: update the mod.
 - **"Generation failed and it talks about .NET"** - the tool that reads the game's files needs the 64-bit .NET Runtime. Install it and press **Retry**, or press **Continue** and generate the images later from **Settings**.
 - **"Not enough temporary disk space (~10 GB needed during generation)."** - the space is needed on the drive Windows keeps temporary files on, usually the one Windows itself is installed on, not the one holding the game.
@@ -116,6 +116,6 @@ VR is supported and has its own pages. In short: the row on the **Play** screen 
 
 **English** · [Español](ES-Requirements-And-Compatibility) · [Português](PT-Requirements-And-Compatibility) · [Italiano](IT-Requirements-And-Compatibility) · [Deutsch](DE-Requirements-And-Compatibility) · [Français](FR-Requirements-And-Compatibility) · [Русский](RU-Requirements-And-Compatibility) · [한국어](KO-Requirements-And-Compatibility)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

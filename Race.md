@@ -8,13 +8,13 @@ The tab does not appear at all until you have run or skipped the calibration rac
 
 The header reads **Real series · Calendar**, and under it **Continuous clock · manage your schedule**, then **Phase** and a number. That number is your career level, the same one **Tree** draws as **L1** to **L7**.
 
-Below that, **YOUR COMMITMENTS** and a count: **{{enrolled}} enrolled · {{clashes}} clashes**. Enrolled means rounds you are expected at and have not run yet; clashes means how many pairs of them fall on top of each other.
+Below that, **YOUR COMMITMENTS** and a count: **N enrolled · N clashes**. Enrolled means rounds you are expected at and have not run yet; clashes means how many pairs of them fall on top of each other.
 
 In the middle sits the **TODAY** pill with the weekday, date and year. The list already opens on today when you arrive; click the pill to come back to it after scrolling.
 
 On the right are the time controls: day, month and year pickers with **GO TO DATE**, then **NEXT AVAILABLE** and **NEXT ENROLLED**. They all open the same two-step confirmation. Everything about how they behave, what a jump costs and how the clock works is on [[The-Clock-And-The-Calendar]].
 
-Then the filter bar, then the day list. A **SEASON RESULT** card can be stacked in the bottom-left corner, and once you scroll near the bottom a **Jump to year {{year}}** button appears in the bottom-right.
+Then the filter bar, then the day list. A **SEASON RESULT** card can be stacked in the bottom-left corner, and once you scroll near the bottom a **Jump to year 2028** button appears in the bottom-right.
 
 ## Reading a round card
 
@@ -74,15 +74,13 @@ Four different things produce a **Locked** chip, and they have different answers
 - **Content you have not installed.** The card shows **Requires DLC** with the pack name when it is known. This is for a series or a circuit with no possible stand-in — anything that could be substituted already was, and carries the ⇄ instead.
 - **A historic series whose car you do not own.** Era rounds are not gated by level. They open when a car of that class is in your garage, and until then they sit locked with the **Free time · no clock** badge on them.
 
-**By invitation** is separate from all of that. Those grids are closed: no amount of level, licence or money gets you in, and neither renting nor buying a car does. The only door is a contract with a team in that series, from [[Market]]. Time jumps know it too — **NEXT AVAILABLE** will never land you on one while you have no contract.
+**By invitation** is separate from all of that. Those grids are closed: no amount of level, licence or money gets you in, and neither renting nor buying a car does. The only door is a contract with a team in that series, from the [[Paddock]]. Time jumps know it too — **NEXT AVAILABLE** will never land you on one while you have no contract.
 
-## What opens a round is your level, not the number in the corner
+## What opens a round
 
-This is worth saying plainly, because the top right corner of the app invites the opposite conclusion.
+The number in the top right corner of the app, labelled **RATING**, is your Rating, and no round unlocks because it went up. Your career level opens rounds, a super licence opens the four series that need one (see [[Superlicenses]]), and a contract opens the closed grids. Teams also need you to hold the right racing licence before they can sign you.
 
-That corner shows the label **REP** followed by a four-digit number. **That number is your Rating, not your reputation points.** The label is in the wrong place and it will be corrected. Nothing on this screen reads it: no round on the calendar unlocks because your Rating went up. Your career level opens rounds, a superlicense opens the gated ones, and a contract opens the closed ones.
-
-Your Rating still matters here, just later — it is what teams read when they decide whether to offer you a seat, and a seat is how you get into a closed grid. Your reputation points are the small number in **Market** under **REPUTATION**. [[Glossary]] has the full split.
+Formula championships set before 2015 are the exception: anyone with the money can enter them as a privateer, with no contract, licence or reputation. You have to buy the car (no renting in these series) and pay for the race. Teams in them can also sign you without a licence.
 
 ## Filters
 
@@ -90,11 +88,11 @@ Three groups, left to right.
 
 **Status** — **All**, **Available**, **Enrolled**, **Locked**. **Available** is the useful one when the list gets long: it leaves only rounds you could start right now.
 
-**Era** — **All**, **Current**, **Historic**. Historic means a pre-2000 series, the ones badged **Free time · no clock**.
+**Era** — **All**, **Current**, **Classic**, **Historic**. **Classic** covers series from 2000 to 2014; **Historic** means a pre-2000 series. It is only a filter and no rules change.
 
 **Discipline** — one chip per discipline present in your calendar: **Single-seater**, **Touring**, **GT**, **Endurance**, **Entry**, **Offroad**. These are multi-select; picking two shows both.
 
-A **Clear** button appears as soon as any filter is set, and filtering everything out gives you **No races match these filters** with a second **Clear** underneath. Your choice survives leaving the tab and coming back, but not restarting the app.
+A **Clear** button appears as soon as any filter is set, and filtering everything out gives you **No races match these filters** with a second **Clear** underneath. Your choice is remembered, also when you reopen the app.
 
 ## Why Race and Tree can file the same cars differently
 
@@ -102,7 +100,7 @@ They are sorting two different things, and it shows up as a colour and a filter 
 
 **Tree** is a shelf of **car classes**. A row there answers "what kind of car is this". **Race** is a list of **championships**. The dot and the discipline filter here answer "what kind of racing is this season". Most of the time those give the same word, which is why the disagreement is startling when it happens.
 
-The clean case is endurance. **GTE** sits in the **GT** row of **Tree**, because a GTE car is a GT car. But **WEC LMGTE Pro** is an endurance championship, so its rounds in **Race** carry the purple **Endurance** dot and turn up under the **Endurance** filter, not **GT**. Both are correct about their own question.
+The clean case is endurance. **GTE** sits in the **GT** row of **Tree**, because a GTE car is a GT car. But **WEC LMGTE Pro 2019** is an endurance championship, so its rounds in **Race** carry the purple **Endurance** dot and turn up under the **Endurance** filter, not **GT**. Both are correct about their own question.
 
 A handful of classes are simply filed oddly in **Tree** and do not match any championship they run in: **Copa Truck** sits in the **GT** row, **Sprint Race** in the **Offroad** row, **Copa Uno** in **Entry** while its championships are **Touring**. If you are hunting a specific round, go by the **Race** filter, which follows the championship. If you are looking at what you can drive next, go by **Tree**.
 
@@ -112,9 +110,9 @@ The left column of each band gives the day number and month. When a day holds mo
 
 An accent bar labelled **TODAY** marks where you are. Days above it are dimmed. Days where every round is settled — raced or written off as a DNF — get a soft grey backing so a closed weekend reads as done at a glance.
 
-Some days have no cards and still carry a label. The day the transfer window opens is marked **Paddock open** in grey, and every day of the decision week is marked **Teams are deciding** in gold. Those are the market's dates, drawn day by day so a stretch of preseason does not read as a week where nothing happens. See [[Paddock]] and [[The-Driver-Market]].
+Each championship has its own transfer window, so there is no single market date for everyone. See [[Paddock]] and [[The-Driver-Market]].
 
-At the bottom, after a **SEASON {{year}}** divider, you get a preview of next year's opening rounds — up to six of them, each badged **NEXT SEASON**, dimmed and unclickable.
+At the bottom, after a **SEASON 2028** divider, you get a preview of next year's opening rounds — up to six of them, each badged **NEXT SEASON**, dimmed and unclickable.
 
 The full rules on what a "day" means, why two rounds days apart can still clash, and what a missed round costs are on [[The-Clock-And-The-Calendar]].
 
@@ -122,9 +120,9 @@ The full rules on what a "day" means, why two rounds days apart can still clash,
 
 Clicking a card with an **ENTER →** pill does one of two things.
 
-If that round would run over a round you are already committed to, you get **Schedule conflict** first: *You already have {{series}} that day. Racing this will mark that race as a DNF. Continue?* Your options are **Race anyway** and **Cancel**. Nothing is spent and nothing is lost until you choose.
+If that round would run over a round you are already committed to, you get **Schedule conflict** first: *You already have … that day. Racing this will mark that race as a DNF. Continue?* Your options are **Race anyway** and **Cancel**. Nothing is spent and nothing is lost until you choose.
 
-Nothing stops you entering a round dated months ahead. Racing it drags the clock to its day, and every round you were enrolled in between here and there is written off as a **DNF** — with the same reputation and contract consequences as any other no-show. Unlike a time jump, this route shows you no list of what you are about to miss; the **Schedule conflict** dialog only looks at races that overlap the one you clicked. If you are jumping a long way, use **GO TO DATE** or **NEXT AVAILABLE** first and read what the dialog says it will cost. See [[The-Clock-And-The-Calendar]]. Historic rounds are the exception: they never move the date.
+Entering a round that is weeks away moves time forward day by day: emails, offers and deadlines arrive on their own dates, as if you had waited. A confirmation comes first and tells you up to which date the clock will advance, the rounds you will lose and the offers that expire on the way. You can cancel and nothing changes. Skipping rounds of your contracted series counts as a no-show: the warning shows how many you have out of 3 and turns red at the limit. At the third, the team ends the contract, charges the break clause and takes reputation off you; you then race that round as a privateer with your own car, if the series allows it. See [[The-Clock-And-The-Calendar]].
 
 Otherwise it takes you straight to the pre-race screen. That is where you pick your car and your livery, where **PER-RACE COSTS** prices the weekend and **YOU PAY** gives the total, and where the entry fee is actually charged. The card on the calendar shows the **PRIZE** the winner takes, never what entering costs you — those live on the next screen. See [[Pre-Race]] and [[Money]].
 
@@ -152,25 +150,25 @@ Crossing the finish line is not the last step. When the result lands the screen 
 
 When a championship you were in finishes its season, a **SEASON RESULT** card appears in the bottom-left corner with the series, the year, **Your finish** as a position or **DNF**, and the **Champion**. Up to three stack at once.
 
-**GO TO NEXT EVENT** on the card jumps you to that championship's next round without hunting for it in the list — through the same confirmation as any other jump. **Dismiss** (✕) removes the card for good; it does not come back when you reopen the app.
+**GO TO NEXT EVENT** on the card takes you to that championship's next round without hunting for it in the list — through the same **Advance time** panel as everything else that moves the clock. **Dismiss** (✕) removes the card for good; it does not come back when you reopen the app.
 
 ## If something looks wrong
 
 - **"I can't change my race distance any more, and I could last season"** - the length selector is on the pre-race screen, not here, and a contract no longer locks it. Check whether the percentages you want are greyed out for being under three laps or eight minutes, and whether you are in a calibration race, a tryout or a stand-in drive, which are the three that do fix it. The tutorial tip that says contracts fix the length is stale.
 - **"The discipline in Race doesn't match the one in Tree"** - **Tree** files car classes, **Race** files championships. A GT car running an endurance season is **GT** in one and **Endurance** in the other, and both are right. A few classes are also plainly misfiled in **Tree**; the **Race** filter follows the championship.
-- **"The discipline filter hides a round I know is there"** - it filters by the championship's discipline, so **WEC LMGTE Pro** is under **Endurance** even though the class beside it reads GTE. Press **Clear** and scroll.
+- **"The discipline filter hides a round I know is there"** - it filters by the championship's discipline, so **WEC LMGTE Pro 2019** is under **Endurance** even though the class beside it reads GTE. Press **Clear** and scroll.
 - **"I clicked Enter and nothing happened"** - it should always open the pre-race screen. If the screen does not change, nothing has been charged; note the round and report it. See [[Reporting-A-Bug]].
 - **"A round I can afford says Locked and won't say why"** - money never locks a card here. It is your career level, unless the card also shows **Requires superlicense** or **Requires DLC**. Historic rounds unlock by owning a car of that class instead.
-- **"This series is unlocked in Tree but I can't enter it in Race"** - closed grids show **By invitation** and are never clickable. The way in is a contract from **Market**. **Tree** shows what exists at your level, not what will let you in.
+- **"This series is unlocked in Tree but I can't enter it in Race"** - closed grids show **By invitation** and are never clickable. The way in is a contract signed in the **Paddock**. **Tree** shows what exists at your level, not what will let you in.
 - **"The prize on the card is much more than I got paid"** - **PRIZE** is what the winner takes. What you earned, minus what the weekend cost, is on the results breakdown.
 - **"I chose 25%, so is my prize cut to a quarter?"** - no. On a calendar round the length percentage changes the distance and not the money. Only a special event scales its reward with the length you pick.
 - **"I won my round and only got half the points"** - the card said **(1/2 points)**. Some rounds score at half rate, and it is decided per round, not per series.
-- **"MULTICLASS says Grid 36 but my class only had a dozen cars"** - the grid number on a multiclass card counts every car at the meeting. Your class is a slice of it, and the results screen ranks you inside your own class.
-- **"NEXT AVAILABLE is greyed out"** - there is no enterable round left ahead of you this year. Scroll to the bottom of the list and use **Jump to year {{year}}**.
-- **"My filters were still set when I came back"** - that is deliberate. They survive tab changes, and reset when you restart the app. **Clear** resets them now.
+- **"MULTICLASS says Grid 36 but my class only had eighteen cars"** - the grid number on a multiclass card counts every car at the meeting. Your class is a slice of it, and the results screen ranks you inside your own class.
+- **"NEXT AVAILABLE is greyed out"** - there is no enterable round left ahead of you this year. Scroll to the bottom of the list and use **Jump to year 2028**.
+- **"My filters were still set when I came back"** - that is deliberate. They survive tab changes and reopening the app. **Clear** resets them.
 - **"A round moved to a circuit that isn't on its calendar"** - the ⇄ badge next to the track name. You are missing the DLC for the authored circuit and the round moved to a stand-in. Hover it for the original and the pack.
 - **"I raced this morning and now everything else today says Elsewhere"** - one race per day, and you cannot be at two circuits. Those cards come back to normal when the clock moves on.
-- **"I entered a race in September and lost half a season of rounds"** - racing a round moves the clock to its date, and everything you were enrolled in on the way becomes a **DNF**. Entering a distant round warns you about overlaps only, not about the months in between. The jump dialog is the one that lists them.
+- **"I entered a race in September and lost half a season of rounds"** - racing a round moves the clock to its date, and everything you were enrolled in on the way is missed. Read the confirmation: it lists those rounds before anything moves.
 
 ## See also
 
@@ -181,7 +179,7 @@ When a championship you were in finishes its season, a **SEASON RESULT** card ap
 - [[Championships]]
 - [[Superlicenses]]
 - [[The-Ladder-And-Series-Access]]
-- [[Market]]
+- [[Paddock]]
 - [[Memories]]
 - [[Special-Events]]
 - [[DLC-And-Missing-Content]]
@@ -193,6 +191,6 @@ When a championship you were in finishes its season, a **SEASON RESULT** card ap
 
 **English** · [Español](ES-Race) · [Português](PT-Race) · [Italiano](IT-Race) · [Deutsch](DE-Race) · [Français](FR-Race) · [Русский](RU-Race) · [한국어](KO-Race)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

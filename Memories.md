@@ -30,6 +30,8 @@ Era seats never appear in **Paddock**. No team will offer you a 1988 F1 drive an
 
 The car is the only gate this screen applies. **Race** adds the one every round has: a round whose cars or circuit come from a DLC you do not own reads **Requires DLC** there, with the pack named.
 
+**F1 1989**, **F1 1990** and **F1 1991** are separate memories with their own cars: owning a 1990 car does not open 1989. F1 1989 has its history text in English, Spanish and Italian.
+
 ## The car you are given
 
 You do not have to buy your first one. Finish your third race and a 1967 F1 lands in your **Garage**, free. The next time you open **Memories** a panel takes over the screen: **A gift for you**, with *Your first period car: a 1967 F1. It is yours, no charge. Buy the others when you can afford them.* The **See my car** button dismisses that panel; the car itself is in **Garage**, and F1 1967 is now unlocked in the rail.
@@ -54,7 +56,7 @@ You cannot start a race from this screen. Entering is done on **Race**, on the r
 
 The rest is ordinary. You pay **Race entry**, **Season entry** once for that championship, and tyres, fuel, fluids, insurance and travel like anywhere else. The prize, the XP and your rating all settle the same way. What is not ordinary is the grid: these fields are the real drivers of the period, Jim Clark and Jackie Stewart in 1967, Senna and Mansell in 1991, in the liveries of the year.
 
-## Before you jump the clock
+## Before you advance the clock
 
 Entering round 5 of a championship you have never raced records rounds 1 to 4 as missed, and so does advancing the clock past a round of a season you have already started. Those rounds then read **DNF** on **Race**. The **Free time · no clock** chip means the race costs you no days; it does not mean the calendar waits for you. If you want a full historic season, run its rounds as their dates come round.
 
@@ -85,6 +87,6 @@ Entering round 5 of a championship you have never raced records rounds 1 to 4 as
 
 **English** · [Español](ES-Memories) · [Português](PT-Memories) · [Italiano](IT-Memories) · [Deutsch](DE-Memories) · [Français](FR-Memories) · [Русский](RU-Memories) · [한국어](KO-Memories)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

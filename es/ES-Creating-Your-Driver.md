@@ -6,7 +6,7 @@ Entre instalar el mod y tu primera carrera hay dos pantallas: la ranura de carre
 
 La ventana de Jugar tiene tres ranuras de carrera bajo **Perfil de piloto**. El botón grande de **Jugar** sigue atenuado hasta que eliges una, y debajo la app te dice por qué: **Elige una carrera, o crea una, para empezar**. Pulsar una ranura solo la marca como la que va a lanzarse. No pasa nada más hasta que pulsas **Jugar**.
 
-Una ranura vacía muestra un **+** y **NUEVA CARRERA**. Púlsala y la ranura se convierte en la elección de **Ritmo de carrera**: **FÁCIL** (**+25%**), **NORMAL** (**estándar**) o **DIFÍCIL** (**-25%**), con un **Cancelar** debajo por si la abriste sin querer. Elegir uno crea la carrera en el acto y la selecciona. No se te pide un nombre: las partidas se llaman **Partida 1**, **Partida 2**, **Partida 3**. Una ranura que no está en Normal lleva su ritmo como una insignia pequeña, porque la elección no se puede cambiar después y tienes que poder comprobarla.
+Una ranura vacía muestra un **+** y **NUEVA CARRERA**. Púlsala y la ranura se convierte en la elección de **Ritmo de carrera**: **FÁCIL** (**+25%**), **NORMAL** (**estándar**) o **DIFÍCIL** (**-25%**), con un **Cancelar** debajo por si la abriste sin querer. Elegir uno crea la carrera en el acto y la selecciona. No se te pide un nombre: las partidas se llaman **Partida 1**, **Partida 2**, **Partida 3**. Una ranura que no está en Normal lleva su ritmo como una insignia pequeña, Puedes cambiar el ritmo más adelante desde **Ajustes**.
 
 Con una ranura elegida, la línea bajo **Jugar** cambia a **Carrera: Partida 1**, el nombre de la que va a lanzarse.
 
@@ -18,11 +18,11 @@ Tres ranuras es el límite. **Ajustes** → **Perfiles** gestiona esas mismas tr
 
 ## El ritmo de carrera no es la dificultad de la IA
 
-Esto es lo que más gente confunde. El **Ritmo de carrera** escala lo que ganas y nada más. La nota bajo la elección lo dice sin rodeos: *Escala el dinero, la REP y la XP que ganas, y queda fijado para esta carrera. No cambia a la IA en pista: esa se ajusta sola a tu ritmo.*
+Esto es lo que más gente confunde. El **Ritmo de carrera** escala lo que ganas y nada más: el dinero, la REP y la XP. No cambia a la IA en pista, que se ajusta sola a tu ritmo.
 
 Pasa el ratón por uno de los tres botones y te lo detalla: *Ganas un 25% más de dinero, REP y XP* en Fácil, *Dinero, REP y XP estándar* en Normal, *Ganas un 25% menos de dinero, REP y XP* en Difícil. Una carrera en Difícil tiene los mismos coches yendo a la misma velocidad que una carrera en Fácil. Si elegiste Difícil esperando rivales más rápidos, no los has conseguido; si elegiste Fácil esperando rivales más lentos, tampoco.
 
-El número de la IA es otra cosa, con su propia pantalla. Su punto de partida lo fijas en la pantalla de calibración que viene justo después de la ficha, y a partir de ahí vive en **Ajustes** → **Dificultad**, donde se reajusta solo a partir de tus carreras. Tu elección de ritmo pasa a ser de solo lectura en cuanto la carrera existe: **Ajustes** lleva una fila de **Ritmo de carrera** que muestra **Fácil**, **Normal** o **Difícil** con su porcentaje al lado, y ningún control para cambiarlo.
+El número de la IA es otra cosa, con su propia pantalla. Su punto de partida lo fijas en la pantalla de calibración que viene justo después de la ficha, y a partir de ahí vive en **Ajustes** → **Dificultad**, donde se reajusta solo a partir de tus carreras. Puedes cambiar el ritmo cuando quieras desde la fila **Ritmo de carrera** de **Ajustes**; lo que ya has ganado se queda como está.
 
 ## Rellenar la ficha
 
@@ -39,7 +39,7 @@ Se piden cinco cosas, y las cinco son obligatorias antes de que se encienda **Em
 
 En cuanto eliges un año, la app escribe tu edad bajo la fecha, tal que **Edad: 24 años**. Si es muy baja o muy alta, se pone ámbar y dice **⚠ Edad poco habitual para competir**, con la edad entre paréntesis detrás. Es un aviso, no un bloqueo: **Empezar** sigue funcionando. La edad cuenta desde la primera temporada de la carrera, así que es la edad con la que vas a estar corriendo, no la que tienes hoy.
 
-La parte de abajo del panel muestra una vista previa de la ficha tal como quedará: tus iniciales en un cuadrado, tu nombre y tu nacionalidad con su bandera. El botón **EN**/**ES** de la esquina superior derecha cambia el idioma de la app, en esta pantalla y en todas las siguientes.
+La parte de abajo del panel muestra una vista previa de la ficha tal como quedará: tus iniciales en un cuadrado, tu nombre y tu nacionalidad con su bandera. El botón de la bandera de la esquina superior derecha cambia el idioma de la app, en esta pantalla y en todas las siguientes.
 
 Si **Empezar** no hace nada y aparece una línea ámbar bajo el botón, léela. **Ese nombre pertenece a un piloto de la parrilla. Elige otro.** significa lo que dice: ya hay alguien corriendo en el mundo que se llama así, y la app no te deja compartir nombre con él, porque las tablas de campeonato archivan los resultados por nombre y acabarías compartiendo sus puntos. **No se ha podido guardar tu ficha de piloto. Inténtalo de nuevo.** cubre cualquier otro fallo.
 
@@ -57,7 +57,7 @@ Así que un cambio de nombre no te cuesta puntos y no crea un segundo piloto. Si
 
 **Empezar** crea la carrera y te entrega tres cosas a la vez.
 
-Tienes **₡ 20.000** en la esquina superior derecha para arrancar. El calendario se abre el 1 de enero de la primera temporada, lo que te deja en pretemporada, así que la ventana de fichajes está abierta desde el primer día y el **Mercado** ya tiene asientos de nivel de entrada en lugar de quedarse vacío hasta que cambie el año.
+Empiezas con **₡ 20.000** en la esquina superior derecha. El calendario arranca el 1 de enero de la primera temporada, y tras la carrera de calibración recibes siete ofertas sorteadas para tu carrera entre las series de entrada que tengas instaladas, siempre con al menos un kart, un turismo y un monoplaza.
 
 Después la app va directa al mensaje de tu mánager sobre un asiento en la **Caterham Academy**. Esa es la carrera de calibración, y hasta que la corras —o cojas el enlace pequeño de **Saltar la medición (dificultad por defecto)** que hay bajo el botón— no aparece ninguna pestaña. Esa pantalla tiene un control que conviene leer antes de arrastrarlo, y [La carrera de calibración](ES-The-Calibration-Race) lo cubre.
 
@@ -65,17 +65,15 @@ A partir de tu fecha de nacimiento llega una cosa más cada año: una nota de cu
 
 ## Cambiar la ficha después
 
-**Ajustes** → **Perfil de piloto** tiene una fila de **Editar tu ficha**: *Cambia tu nombre, sexo, nacionalidad o fecha de nacimiento. Tus créditos, tu calendario y tu progreso de carrera quedan intactos.* Su botón **Editar perfil** vuelve a abrir el mismo formulario, ahora titulado **Edita tu piloto**, con **Guardar cambios** y **Cancelar** donde antes estaba **Empezar**.
+**Ajustes** → **Perfil de piloto** tiene una fila de **Edita tu ficha**: *Cambia tu nombre, sexo, nacionalidad o fecha de nacimiento. Tus créditos, tu calendario y tu progreso de carrera quedan intactos.* Su botón **Editar ficha** vuelve a abrir el mismo formulario, ahora titulado **Edita tu piloto**, con **Guardar cambios** y **Cancelar** donde antes estaba **Empezar**.
 
 Aquí se aplica la misma norma del nombre, así que un nombre que pertenezca a un piloto de la parrilla también se rechaza en esta pantalla.
 
-Lo que no puedes cambiar después es el **Ritmo de carrera** ni la ranura en la que vive la carrera. Las dos cosas quedaron decididas al crear la carrera.
+Lo que no puedes cambiar después es la ranura en la que vive la carrera: quedó decidida al crearla. El **Ritmo de carrera** se puede cambiar desde **Ajustes**, y se aplica a partir de tu siguiente resultado.
 
-## La etiqueta REP de la esquina
+## La etiqueta RATING de la esquina
 
-Bajo tu nombre, en la esquina superior derecha, la app escribe **REP** y un número de cuatro cifras. **Ese número es tu Rating, no tus puntos de reputación.** La etiqueta está mal puesta y se corregirá. Hasta entonces, lee esa esquina como tu Rating: arranca en 1250 y se mueve según a quién dejes por detrás.
-
-Tus puntos de reputación son un número distinto y mucho más pequeño, y viven en **Mercado**, bajo el encabezado **REPUTACIÓN**. [Glosario](ES-Glossary) pone los dos uno al lado del otro.
+Bajo tu nombre, en la esquina superior derecha, la app imprime **RATING** y un número. Ese es tu Rating: empieza en 1250 y se mueve según a quién terminas por delante. Tus puntos de reputación son otro número, mucho más pequeño, en la tarjeta **REP** de **Resultados**. [Glosario](ES-Glossary) los pone uno al lado del otro.
 
 ## Escribir tu nombre con el casco puesto
 
@@ -83,13 +81,13 @@ Pulsa una casilla de texto con el casco puesto y se abre un teclado a lo largo d
 
 No hay letras acentuadas ni Ñ, a propósito. Si tu nombre lleva alguna, escríbelo sin ella y arréglalo después con un teclado, o rellena la ficha antes de ponerte el casco. Los desplegables de **Día**, **Mes** y **Año** se abren dentro de la ventana y no en una lista de escritorio aparte, así que se pueden pulsar con la mirada o con el láser como cualquier otro botón.
 
-## Si algo no cuadra
+## Si algo parece raro
 
 - **«Elegí Fácil (o Difícil) y la IA conduce exactamente igual»**: así tiene que ser. El **Ritmo de carrera** solo escala el dinero, la REP y la XP. El número de la IA está en **Ajustes** → **Dificultad**, y la carrera de calibración fija dónde empieza.
 - **«El botón Empezar está atenuado y lo he rellenado todo»**: las dos casillas del nombre necesitan al menos dos caracteres, y la fecha necesita **Día**, **Mes** y **Año**. El aviso de edad poco habitual no es lo que lo bloquea.
 - **«Dice que mi nombre pertenece a un piloto de la parrilla»**: alguien que corre en el mundo ya lo tiene. Cambia una de las dos casillas.
 - **«He cambiado el nombre de mi piloto y la tabla de campeonato me cuenta dos veces»**: las tablas se mueven con el cambio de nombre, así que una segunda fila varada está bajo un nombre que nunca se movió. Mira en **Campeonatos** la fila con el nombre antiguo, y comprueba que el nombre que AMS2 pone en la pantalla de tiempos es el que esperas.
-- **«La esquina pone REP pero el número tiene cuatro cifras»**: es tu Rating. La etiqueta está mal y se corregirá. Los puntos de reputación están en **Mercado**, bajo **REPUTACIÓN**.
+- **«El número de la esquina no es mi reputación»** - es tu Rating. Los puntos de reputación están en la tarjeta **REP** de **Resultados**.
 - **«Jugar está atenuado»**: no hay ninguna carrera seleccionada. Pulsa una de las tres ranuras bajo **Perfil de piloto**, o crea una en una ranura vacía.
 - **«Las tres ranuras han desaparecido de la ventana de Jugar»**: solo aparecen antes de que la app se enlace con AMS2. Después de eso el botón dice **Reconectar**. Usa **Ajustes** → **Perfiles** para cambiar, o reinicia la app para recuperar las ranuras.
 - **«No hay sitio para otra carrera»**: tres es el máximo. Borra una con la ✕ de su ranura, o desde **Ajustes** → **Perfiles**, que no borra la carrera que estás jugando.
@@ -113,7 +111,7 @@ No hay letras acentuadas ni Ñ, a propósito. Si tu nombre lleva alguna, escríb
 
 [English](Creating-Your-Driver) · **Español** · [Português](PT-Creating-Your-Driver) · [Italiano](IT-Creating-Your-Driver) · [Deutsch](DE-Creating-Your-Driver) · [Français](FR-Creating-Your-Driver) · [Русский](RU-Creating-Your-Driver) · [한국어](KO-Creating-Your-Driver)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

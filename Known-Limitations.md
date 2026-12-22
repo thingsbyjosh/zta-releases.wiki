@@ -2,6 +2,19 @@
 
 The things Zero to Apex cannot do, and the ones it does in a way you would rather hear now than find out halfway through a season.
 
+## Known issues in 0.8.3
+
+- **Cars bought before 0.8.3** can still be resold the old way, and so can a car bought with a 100 % discount.
+- **Tryouts** may still change your rating, XP and REP. It has not been confirmed that a tryout never scores in a championship.
+- **Results not recorded.** Some players report races that are not registered. The app warns you when AMS2 has a Shared Memory block that is never filled; other causes are still open. Send your log if it happens to you.
+- **Invitations that do not arrive.** Some high-level players report none. No rule changed in this version.
+- **AI pace in qualifying** can feel much faster than in the race.
+- **Crash on launch** reported by one player. No fix yet.
+- **Entering a future round** can show two different dates in the warning, the arrival date and the race date.
+- **A few F-Classic drivers** (Erik Comas, Mauricio Gugelmin) are still missing from the driver list.
+- **New car photos** do not show until you regenerate the game assets (**Settings** → **Game assets** → **Regenerate**).
+- **VR through Virtual Desktop and SteamVR can stutter**, with or without the mod.
+
 ## The app has to start the game. There is no way round it.
 
 The mod gets inside Automobilista 2 through a file the app drops into your game folder before the game launches, and Windows reads that file once, at startup. The file is only there while the app is open, and it is taken out again when you close it.
@@ -14,11 +27,11 @@ There is no setting to turn this off, and there will not be one.
 
 ## AMS2 reads what we write once, at launch
 
-The game loads grids, liveries and career data when it starts and never looks again. Anything that changes while AMS2 is running reaches the track on the next launch, not before. That is the same restart in five different disguises:
+The game loads liveries and settings when it starts, so most changes made while AMS2 is running reach the track on the next launch. Driver grids are the exception: the app reloads them without a restart.
 
 | What changed | Where you see it | What it takes |
 |---|---|---|
-| Drivers moved seats after a signing or a rollover | Banner **The grids on track are out of date** — *Drivers have changed seats since AMS2 started. The game only reads the grids when it launches, so restart it to race against the new line-ups.* | **Restart AMS2 now**, on the banner |
+| Drivers moved seats after a signing or a rollover | Nothing: the app reloads the grids in the running game. Only if that fails, a window, **The grids on track are out of date** | **Restart AMS2 now** in that window, or **Ignore** to keep racing the old line-ups. |
 | You installed a livery | **Installed — restart AMS2 to see it** | Restart |
 | You changed **Most cars on track** | **New limit saved. AMS2 reads it when it starts — if the game is open right now, restart it to race with this limit.** | Restart |
 | You switched career profile and the grids were rebuilt | **The grids were regenerated for this profile. Restart AMS2 to apply them.** | Restart |
@@ -83,19 +96,13 @@ You are told before it costs you anything. **Race** puts **⚠** on a clashing d
 
 That DNF is not a blank line. In a series you are contracted to, it counts as a round you did not turn up for: your Rating takes the no-show hit, the miss goes on your contract's record, and enough misses tear the contract up before the season ends.
 
-## Clashes are checked against the season you are in, and nothing else
+## Clash warnings
 
-On an offer in **Market**, the **⚠ Calendar conflict** chip — hover it for **Clashes with: …** — compares that series against the seasons you are *already enrolled in*, using this year's calendar and only the rounds still ahead of today.
-
-Deals signed during a transfer window start the next season, and a seat you sign in that window is not enrolled until the year turns. So two offers signed in the same window can clash with each other all season and neither one wears the chip. Late in the year, with most rounds behind you, the check has very little left to compare and the chip goes quiet for the same reason.
-
-The chip is also only drawn on offers you could sign right now. An offer held for a later career level, one you already declined, and one whose rating requirement you do not meet all show nothing.
-
-Until the year turns, read the ⚠ marks on **Race** and **Championships** as the real answer, and treat a second signing in the same window as unchecked.
+Before you sign, the app warns about clashes with what you have already signed and with offers still open, round by round, including next season's calendar during a transfer window. It warns and does not block you.
 
 ## Your own Custom AI files
 
-The mod writes its grids into the game's own AI drivers folder, and it does not overwrite yours. For every class it writes, your file is set aside with a backup next to it first, and **Settings** → **Game files** → **Restore originals** puts them all back and deletes ours: *The career mod writes its own AI grids to UserData\CustomAIDrivers, backing up any file you already had… Close AMS2 first; the mod will rewrite its grids next time you play.* Close the game or the button refuses — **Close Automobilista 2 first — its files are in use while the game runs.** — and when it runs it reports what it did: **Done — {n} of your files restored, {n} mod files removed.**
+The mod writes its grids into the game's own AI drivers folder while the app is open, and hands the folder back when you close it. For every class it writes, your file is set aside with a backup next to it first; closing the app removes the mod's files and puts yours back, so AMS2 started on its own races with your files. The grids are written again the next time you open the app. **Restore originals**, at the bottom left of the **Play** screen, does the same by hand, at any moment: *The career mod writes its own AI grids to UserData\CustomAIDrivers, backing up any file you already had… Close AMS2 first; the mod will rewrite its grids next time you play.* Close the game or the button refuses — **Close Automobilista 2 first — its files are in use while the game runs.** — and when it runs it reports what it did: **Done — {n} of your files restored, {n} mod files removed.**
 
 Classes the mod never races are never touched. For a class it does race, though, your file is not the one running while the mod's grid is in place: the two cannot both be the field. Restoring gives it back, and the mod writes its own again the next time you play, so this is a swap, not a merge.
 
@@ -108,12 +115,6 @@ One class of round runs generic drivers for a different reason. Low-downforce ci
 Everything the mod does is single-player. It writes your race into Automobilista 2's own Custom Race, watches it, and reads the result back. There is no co-op, no shared career, no online lobby, and nothing in the design that leans that way.
 
 Going online after a career session is a clean break rather than a mode switch, and the game says so on the pre-race screen: *Racing online next? Close the app and restart the game first.* That takes the mod's file back out of your game folder, which is what an online session should have.
-
-## REP in the corner is your Rating
-
-The top right corner of the app, under your name, shows **REP** followed by a four-digit number. That number is your **Rating**, not your reputation points. The label is in the wrong place. It will be corrected.
-
-Until then, read that corner as your Rating. Your reputation points are the two- or three-digit number in **Market**, under **REPUTATION**. They are two different numbers that move for different reasons, and [[Glossary]] separates them properly.
 
 ## If something looks wrong
 
@@ -129,12 +130,9 @@ Until then, read that corner as your Rating. Your reputation points are the two-
 - **"I raced and another series went DNF"** - their occupied days overlapped. The **Schedule conflict** dialog says so before you launch, and **Race anyway** is the button that accepts it.
 - **"The two races were on different days and one still went DNF"** - a big weekend holds the days around it, not only its own. The ⚠ marks on **Race** show the days a round actually takes.
 - **"The other race that day now says Elsewhere"** - you already raced somewhere else that day. One race per day, unless it is the same circuit at a time that does not overlap.
-- **"I signed two deals and they clash all season, and nothing warned me"** - the clash chip on an offer only looks at seasons you are already enrolled in. A second signing in the same window is unchecked until the year turns.
-- **"Will the app delete my own AI driver files?"** - no. They are backed up per class and **Settings** → **Game files** → **Restore originals** hands them back.
+- **"Will the app delete my own AI driver files?"** - no. They are backed up per class and **Restore originals** on the **Play** screen hands them back.
 - **"I restored my files and the mod's grids came back"** - they are rewritten the next time you play. Restoring is not an off switch.
 - **"Is there co-op or multiplayer?"** - no, and none is planned.
-- **"The corner says REP but the number looks like my rating"** - it is your Rating. The label is wrong and will be fixed.
-
 ## See also
 
 - [[Linking-With-AMS2]]
@@ -153,6 +151,6 @@ Until then, read that corner as your Rating. Your reputation points are the two-
 
 **English** · [Español](ES-Known-Limitations) · [Português](PT-Known-Limitations) · [Italiano](IT-Known-Limitations) · [Deutsch](DE-Known-Limitations) · [Français](FR-Known-Limitations) · [Русский](RU-Known-Limitations) · [한국어](KO-Known-Limitations)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

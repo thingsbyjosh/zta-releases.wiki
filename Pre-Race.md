@@ -4,9 +4,9 @@ The last screen the app owns before Automobilista 2 takes over: you pick the car
 
 ## How you get here
 
-**ENTER →** on a round in **Race** opens it. So does accepting a tryout in **Market**, and so does the calibration race, which is the only round on the calendar until you have run it. Special events from **Hub** and stand-in drives accepted in **Inbox** open a different-looking version of the same screen, covered at the bottom of this page.
+**ENTER →** on a round in **Race** opens it. So does a tryout from the **Paddock**, and so does the calibration race, which is the only round on the calendar until you have run it. Special events from **Hub** and stand-in drives accepted in **Inbox** open a different-looking version of the same screen, covered at the bottom of this page.
 
-**← CALENDAR** at the top left backs out, and backing out costs nothing. Nothing here moves money except **BUY**, which charges the moment you confirm it. Entry fees, consumables and travel are all settled after the race, out of the result.
+**← CALENDAR** at the top left backs out, and backing out costs nothing. Nothing here moves money except **BUY**, which charges the moment you confirm it. Entry fees, consumables and travel are all settled after the race, out of the result. Your active sponsor cards and what they do are shown here, with a shortcut to change them and come back to the same race.
 
 The header names the class, the round, the circuit, the length you currently have selected and the grid size, with the winner's prize in gold on the right and your reputation tier under it. Guided bubbles — **Pre-race**, **Your options**, **Race length**, **Launch** — appear here the first time and never again once you have seen them through.
 
@@ -26,7 +26,7 @@ Picking a car fills the right side with a photo of that exact car in that exact 
 
 **PER-RACE COSTS** beside it is the bill for this one race. Running a car of your own it breaks into **Tyres**, **Fuel**, **Fluids** and **Insurance**; renting collapses all of that into **Car rental (all-in)**. Under either come **Race entry**, **Season entry** and **Travel**, then **Covered (team/spon.)** in green with a minus sign if your contract or a sponsor card takes part of it. The bottom line, **YOU PAY**, is what will actually leave your balance. The larger figure repeated under the buttons beside *estimated total race cost* is the same number.
 
-Three cases replace the list outright. An audition reads **Free audition** — *No cost — the team provides the car. Finish inside the target to earn the seat.* The calibration race reads **Free (calibration)**. A contracted factory seat reads the opposite: a green **Factory salary / race** and *seat costs covered by the team*.
+Three cases replace the list outright. An audition reads **Free audition** — *No cost — the team provides the car. Finish inside the target to earn the seat.* The calibration race and substitute rounds show free entry. A contracted factory seat reads the opposite: a green **Factory salary / race** and *seat costs covered by the team*. A car you can only buy is not billed as a rental.
 
 Those figures are an estimate for the round. When the race settles, **Tyres** and **Fuel** are adjusted by how much you actually used, so a punishing afternoon costs more than the screen said and a careful one costs less. [[Money]] goes through the settlement line by line.
 
@@ -48,7 +48,7 @@ On a calendar round the length is a convenience and nothing else: it does not sh
 
 The length is fixed for you, with the buttons dead, on the calibration race, on a tryout, and on stand-in drives. A team contract does not fix it: a works seat assigns your car and your livery, but the distance stays yours.
 
-The screen never tells you the weather. That is deliberate, and **Settings** → **Race setup** says so where the weather controls live: *the prerace screen never tells you what is coming: the weather is a surprise.*
+Beside the race length are three buttons, **Tyres**, **Fuel** and **Weather**: the same settings you have in **Settings**, without leaving the race. The weather you pick here is the weather the race uses. In a special event, weather can only be changed when the event does not set it (**Set by the event** otherwise). See [[Weather-And-Race-Format]].
 
 ## Tyre wear and fuel usage
 
@@ -87,9 +87,9 @@ Which button you get depends on what you have selected.
 - **RENT · Cr n** — arrive and drive. The fee in the button is the rental alone; the figure under the buttons is everything.
 - **BUY · Cr n** — keep the car. It opens **Buy this car?** first, with the price and your **Balance** before and after; Escape or a click outside cancels. Buying is never one click.
 - **Need · Cr n** — you cannot cover it. The button is dead and the number is the total the race would cost you, not the shortfall.
-- **Requires Title reputation (REP 400)** — a factory car above your standing. That gate reads reputation points, and 400 is the points figure it wants. Your points are the small number in **Market** under **REPUTATION**, not the four-digit figure in the top right corner.
+- **Requires Title reputation (REP 400)** — a factory car above your standing. That gate reads reputation points (the **REP** card on **Results**), not the **RATING** figure in the top right corner.
 
-That corner is worth a paragraph of its own. It shows the label **REP** followed by a four-digit number, and **that number is your Rating, not your reputation points**. They are two separate scales that happen to share a label: the Rating starts at 1250 and moves with who you finish ahead of, the points start at 0 and move with where you finish. The label is in the wrong place and it will be corrected. Until then, read the corner as your Rating and read **Market** for your reputation. [[Glossary]] has both side by side.
+That corner shows the label **RATING**: it is your Rating, not your reputation points. They are two separate scales: the Rating starts at 1250 and moves with who you finish ahead of, the points start at 0 and move with where you finish. [[Glossary]] has both side by side.
 
 One more line can appear under the buttons, and a matching **−Cr n** inside the button itself. If you race on your own money and you have already settled on a car and a livery this season, changing either is charged: *Switching colours mid-season costs −Cr n, settled after the race, and your image with sponsors takes the hit. The new car & livery become your ride.* Between seasons the change is free. [[Glossary]] covers the pairing under **Privateer**.
 
@@ -98,6 +98,8 @@ One more line can appear under the buttons, and a matching **−Cr n** inside th
 **RENT** and **RACE THIS CAR** do not launch anything yet. **Hands off for a few seconds** comes up with a five-second countdown, because what happens next is the mod walking through Automobilista 2's own menus and typing your race into its Custom Race screen. The game cannot tell your input from the mod's while that runs, so a click of yours lands in the same menu and undoes what was just written. A manual Alt+Tab does the same thing, by handing focus back mid-sequence. In a headset there is a third way in: rest your eyes on one spot and the game fires its pointer there, which counts as a click.
 
 The notice blocks nothing. It counts down and releases the race by itself; **Continue** only skips the wait. **Don't show this again** turns it off permanently and the click launches straight through from then on; **Settings** → **App preferences** → **Pre-race reminder** brings it back.
+
+The race ready screen then shows what was set: opponents, length, sessions, weather, time of day and AI, so you can spot anything wrong before you drive. If AMS2 sends no live data, the app warns you instead of launching with the wrong car or track.
 
 Then the app steps aside and the game comes forward — that is **Auto-switch focus** on **Automatic**; on **Manual** you move the windows yourself. On the game screen you get a full-screen cover, **Setting up your race…**, listing what is being written — **RACE**, **RIVALS**, **AI DIFFICULTY**, **WEATHER**, **START TIME**, **START**, **PIT RULES**, **PRACTICE / QUALI**, **CAR**, **TRACK** — with anything the mod is deliberately leaving alone listed as **Your setup**. The mod writes twice: once as the Custom Race screen opens, once again a couple of seconds later when it has settled. The cover stays up for both, which is why it does not lift the instant the screen appears.
 
@@ -174,10 +176,9 @@ Instead of the car list you can also get a single message, which is the screen t
 - **"I entered a fifteen-minute race and it lasted an hour"** - the header is the full round. What you will drive is the large number under the **RACE LENGTH** buttons.
 - **"A car I bought is asking me to buy it again"** - the livery on screen is not the one you own. Each car-and-livery pairing is its own unit. Click through the **LIVERY** strip until the button reads **RACE THIS CAR**.
 - **"The button says Need and does nothing"** - the number beside it is the total the race would cost you, not the shortfall. Rent instead of buying, or pick a cheaper car.
-- **"A seat says Requires Title reputation (REP 400) and my REP is far higher"** - that gate reads reputation points, the small number in **Market** under **REPUTATION**. The four-digit figure in the corner is your Rating.
-- **"The corner says REP but the number has four digits"** - it is your Rating, not reputation. The label is in the wrong place and will be corrected.
+- **"A seat says Requires Title reputation (REP 400) and my corner number is far higher"** - that gate reads reputation points, not your Rating.
 - **"The length buttons are greyed out"** - either that percentage would leave under three laps or eight minutes, or the round fixes the distance. The gold chip beside the round name says which.
-- **"There is no weather anywhere on this screen"** - correct. It is not shown before the race, on purpose.
+- **"Which weather will I get?"** - the one selected under **Weather** on this screen, unless the event sets its own.
 - **"The screen says Choose a race first"** - no round is armed. Go to **Race** and enter one.
 
 ## See also
@@ -201,6 +202,6 @@ Instead of the car list you can also get a single message, which is the screen t
 
 **English** · [Español](ES-Pre-Race) · [Português](PT-Pre-Race) · [Italiano](IT-Pre-Race) · [Deutsch](DE-Pre-Race) · [Français](FR-Pre-Race) · [Русский](RU-Pre-Race) · [한국어](KO-Pre-Race)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

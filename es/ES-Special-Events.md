@@ -6,13 +6,15 @@ No forman parte del calendario de tu carrera. No aparecen nunca en **Carreras**,
 
 ## Dónde están
 
+Un evento que abre en las próximas 72 horas ya aparece, atenuado y marcado como **AÚN NO DISPONIBLE** con su cuenta atrás.
+
 **Inicio** tiene un panel con borde dorado titulado **Eventos especiales**. Va rotando por todo lo que no haya terminado aún, uno cada pocos segundos, con una flecha a cada lado y un punto por evento debajo. Al hacer clic en el panel entras en el evento que esté a la vista. El botón de su esquina, **Ver todos (N)**, abre en cambio la rejilla completa, donde N cuenta todos los eventos de la temporada, terminados incluidos.
 
 Esa rejilla se titula **TEMPORADA · TIEMPO LIMITADO** / **Eventos especiales**, y bajo el título te los cuenta: **{live} en marcha · {total} esta temporada · ventanas en tiempo real**. El orden es fijo — primero los que están en marcha, luego los que no han abierto, luego los terminados, apagados. **← Inicio** o Escape vuelve atrás.
 
 Cada ficha lleva una imagen de portada, el título y la entradilla, la clase o clases, el circuito, la distancia y la bolsa en créditos. Una etiqueta en la esquina dice en qué punto de su ventana está el evento:
 
-| Etiqueta | Qué significa |
+| Distintivo | Qué significa |
 |---|---|
 | **EN MARCHA · N DÍAS** | En marcha ahora. Es el único estado desde el que se puede entrar. |
 | **EMPIEZA EN N HORAS** / **EMPIEZA EN N DÍAS** | Aún no está abierto. La cuenta atrás pasa a horas el último día. |
@@ -28,23 +30,23 @@ Hay cuatro cosas que te frenan, y cada una lo dice a su manera.
 
 **Es contenido para mecenas.** Algunos eventos solo se pueden jugar con un nivel de pago. En **Inicio** la ficha queda tapada por un velo rayado que pone **CONTENIDO SUPPORTER** y **Disponible para Supporter** (o **Disponible para Supporter Plus**), con **Únete al Patreon para desbloquearlo** debajo. Al hacer clic en el velo se abre Patreon en tu navegador y nunca se entra en el evento; en la rejilla completa esa misma ficha te manda a Patreon también. El adelanto sigue mostrando el título, la entradilla y la bolsa, para que veas lo que te estás perdiendo, pero la carrera en sí no llega nunca a tu máquina mientras tu cuenta esté en **Free**.
 
-La cuenta se enlaza en **Ajustes** → **Cuenta** con **Conectar Patreon**. Cuando vuelve como **Conectado · Supporter**, el candado cae en el acto: la app vuelve a comprobar los eventos y refresca las pantallas sin reiniciar. Desconéctate, o deja que la sesión decaiga a **Sesión caducada: vuelve a conectar**, y el velo regresa igual de rápido.
+La cuenta se enlaza en **Ajustes** → **Cuenta** con **Conectar Patreon**. Cuando vuelve como **Conectado · Supporter**, el candado cae en el acto: la app vuelve a comprobar los eventos y refresca las pantallas sin reiniciar. Desconéctate, o deja que la sesión decaiga a **Sesión caducada — vuelve a conectar**, y el velo regresa igual de rápido.
 
 **Te falta contenido.** Un evento es su circuito y su coche. No recurre a un circuito sustituto ni relaja una clase como sí hace una cita de calendario, así que si no tienes lo que corre, la ficha pone **NECESITA {PRODUCTO}** con el pack que te haría falta, o **FALTA CONTENIDO** cuando no podemos nombrarlo, y no entra en absoluto. Esto se impone al velo de mecenas, porque mandarte a Patreon no serviría de nada cuando lo que necesitas está en Steam. La pantalla de precarrera lo explica largo y tendido: **Necesitas {producto}** — *Este evento usa contenido que aún no tienes: {producto}. En cuanto lo tengas, el evento se abre solo.*
 
 Un evento multiclase solo bloquea del todo cuando no tienes ninguna de sus clases. Si tienes una y las otras no, entras y corres la que tienes; la clase que falta se queda fuera de la parrilla, y su pestaña en la pantalla de precarrera es el único sitio donde se avisa.
 
-**Falló la preparación.** Cualquier otra cosa acaba en **No se ha podido preparar este evento**. Ese es raro y merece un aviso.
+**Falló la preparación.** Cualquier otra cosa acaba en **No se ha podido preparar el evento**. Ese es raro y merece un aviso.
 
 ## La pantalla de precarrera
 
 Entrar en un evento abre una pantalla propia, no la precarrera de siempre. La mitad izquierda es el evento; la derecha, titulada **TU INSCRIPCIÓN** con tu saldo de créditos al lado, eres tú.
 
-Cruzando el centro de la mitad izquierda hay una banda de cuatro cifras: **Circuito**, **Fecha del evento**, **Vueltas** o **Duración**, y **Premio** en dorado. Debajo, **CONDICIONES** detalla a qué te estás metiendo.
+Cruzando el centro de la mitad izquierda hay una banda de cuatro cifras: **Circuito**, **Fecha del evento**, **Vueltas** o **Duración**, y **Premio** en dorado. Si ya has cobrado algo en este evento, una línea dorada bajo la banda dice cuánto: **Ya cobrado aquí: {amount} · un resultado mejor paga la diferencia**. Debajo, **CONDICIONES** detalla a qué te estás metiendo.
 
 | Casilla | Lo que te dice |
 |---|---|
-| **Meteorología** | Con nombre, nunca con un número en bruto: **Despejado**, **Lluvia**, **Tormenta**, **Niebla densa**, **Aleatoria** y demás. El tiempo mojado tiñe la casilla y moja la ilustración. |
+| **Clima** | Con nombre, nunca con un número en bruto: **Despejado**, **Lluvia**, **Tormenta eléctrica**, **Niebla densa**, **Aleatorio** y demás. El tiempo mojado tiñe la casilla y moja la ilustración. |
 | **Hora de salida** | La hora a la que empieza la carrera, con **· Noche** añadido a partir de las 19:00. |
 | **Parrilla** | Cuántos coches, y cuántas clases si es multiclase. |
 | **Distancia** | Las vueltas o los minutos que vas a rodar de verdad, con el porcentaje si la has acortado. |
@@ -57,29 +59,31 @@ Hay algo que un evento hace y no hace nada más: **aquí no hay coches por contr
 
 **LIBREA**, debajo, elige la librea, y el coche de la ilustración cambia con ella. La **DURACIÓN DE CARRERA** ofrece 5, 10, 25, 50, 75 y 100 %; lo que saldría por debajo de tres vueltas u ocho minutos está apagado. La línea gris que hay bajo esos botones es el desgaste al que te estás apuntando, **Desgaste de neumáticos** y **Consumo de combustible**, cada uno con un multiplicador tipo **x2** — una carrera corta se corre con más desgaste para que la estrategia siga significando algo — o **Heredado** cuando has apagado ese escalado en **Ajustes**.
 
-Luego **COMPRAR**, **ALQUILAR · {precio}** o **CORRER CON ESTE COCHE**, con el **coste total estimado de la carrera** abajo a la derecha. Un botón que ponga **Faltan · {cantidad}** significa que tu saldo no llega.
+Luego **COMPRAR**, **ALQUILAR · {precio}** o **CORRER CON ESTE COCHE**, con el **coste total aproximado de la carrera** abajo a la derecha. Un botón que ponga **Faltan · {cantidad}** significa que tu saldo no llega.
 
-Pulsar **ALQUILAR** o **CORRER CON ESTE COCHE** cede el mando al lanzador: **No toques nada durante unos segundos** mientras la app recorre los menús de Automobilista 2 y escribe la carrera en Custom Race. No toques nada hasta que veas **TODO LISTO**.
+Pulsar **ALQUILAR** o **CORRER CON ESTE COCHE** cede el mando al lanzador: **Aparta las manos unos segundos** mientras la app recorre los menús de Automobilista 2 y escribe la carrera en Custom Race. No toques nada hasta que veas **TODO LISTO**.
 
 ## La carrera en sí
 
-El formato lo decide el evento y no se discute: el circuito, la clase o clases, la meteorología de toda la sesión, la hora de salida, la salida parada o lanzada, las reglas de boxes y el repostaje vienen con el evento. Siempre se corre clasificación. Nunca hay vuelta de formación. Lo único tuyo son la duración y el coche. Cuando un evento no fija su propia meteorología, el tiempo se genera igual que en una cita de calendario, siguiendo tu ajuste de **Meteorología**.
+El formato lo decide el evento y no se discute: el circuito, la clase o clases, la meteorología de toda la sesión, la fecha y la hora de salida (el autor de un evento puede fijar además a qué velocidad pasa el tiempo), la salida parada o lanzada, las reglas de boxes y el repostaje vienen con el evento. Una regla de boxes que el evento deja abierta se corre con repostaje permitido, sin parada obligatoria y sin mínimo de neumáticos, nunca con lo que tu carrera anterior dejara en el juego. Cuántos errores comete la IA también viene con el evento; el que no lo dice se corre con el ajuste **x2** del juego. Siempre se corre clasificación. Nunca hay vuelta de formación. Lo único tuyo son la duración y el coche. Cuando un evento no fija su propia meteorología, el tiempo se genera igual que en una cita de calendario, siguiendo tu ajuste de **Clima**.
+
+Los eventos pueden usar tres clases que no están en la carrera deportiva (Hypercars, los Supercars urbanos y la Lancer Cup), cuyos pilotos de IA son los del propio juego.
 
 La IA corre a tu propio nivel adaptativo para esa clase — el mismo número que usaría una cita normal de esa categoría —, así que un evento no es en secreto ni más difícil ni más fácil que el resto de tu carrera.
 
-Al bajar la bandera se liquida como cualquier otra carrera, sale en **Resultados** y entra en **Tiempos** con su parrilla completa. **Resultados** pone **Carrera suelta** donde una cita de campeonato nombraría su serie.
+Al bajar la bandera se liquida como cualquier otra carrera, sale en **Resultados** y entra en **Tiempos** con su parrilla completa. **Resultados** pone **Carrera independiente** donde una cita de campeonato nombraría su serie.
 
 ## Lo que paga
 
-La bolsa es el número impreso en dorado en la ficha y en la casilla **Premio**. Se abona una vez, cuando la carrera se liquida, y aterriza en **Resultados** como **Bonus por resultado**, no como **Premio**, que es el dinero normal por posición y es una cantidad simbólica en un evento, porque un evento no tiene detrás la bolsa de una serie.
+La bolsa es el número impreso en dorado en la ficha y en la casilla **Premio**. Se abona cuando la carrera se liquida, y aterriza en **Resultados** como **Prima por resultado**, no como **Premio**, que es el dinero normal por posición y es una cantidad simbólica en un evento, porque un evento no tiene detrás la bolsa de una serie.
 
 Hay tres cosas sobre ella que conviene saber antes de entrar.
 
 **Escala con la duración que elijas.** La mitad de carrera, la mitad de la bolsa. La línea de debajo de los botones lo dice: **Menos duración → recompensa proporcionalmente menor**, y la lectura junto a **DURACIÓN DE CARRERA** muestra con qué te estás conformando como **recompensa {pct}%**.
 
-**Se paga una vez por evento.** Corre el mismo evento otra vez y la segunda no hay bolsa. Los costes de entrar sí siguen siendo reales.
+**Un resultado mejor paga la diferencia.** La bolsa es lo que paga ganar, y cada puesto por detrás del ganador paga menos. Si corres el mismo evento otra vez y acabas más arriba, cobras lo que vale el mejor resultado menos lo que ya habías cobrado ahí; si acabas igual o más abajo, no hay nada más. Los puntos de reputación llegan solo con tu primer final. Los costes de entrar son reales cada vez.
 
-**Los costes no escalan con ella.** Alquilar es una parte del valor del coche y es la misma cifra para una tirada de cinco minutos que para una hora entera; correr con un coche tuyo se factura sobre la distancia nominal del evento, no sobre la porción que hayas elegido. Ahí está la respuesta entera a la queja clásica de ganar un evento y salir perdiendo: una versión corta de la carrera de un coche caro paga una fracción de la bolsa contra el alquiler completo. Fija primero la **DURACIÓN DE CARRERA**, luego compara el **coste total estimado de la carrera** con la casilla **Premio**, y si no salen las cuentas, coge la distancia completa, elige un coche más barato, o compra en vez de alquilar para que el dinero se te quede en forma de coche. **Resultados** lleva además una pequeña línea de **Cuota de inscripción** en un evento, que esa estimación no incluye.
+**Los costes no escalan con ella.** Alquilar es una parte del valor del coche y es la misma cifra para una tirada de cinco minutos que para una hora entera; correr con un coche tuyo se factura sobre la distancia nominal del evento, no sobre la porción que hayas elegido. Ahí está la respuesta entera a la queja clásica de ganar un evento y salir perdiendo: una versión corta de la carrera de un coche caro paga una fracción de la bolsa contra el alquiler completo. Fija primero la **DURACIÓN DE CARRERA**, luego compara el **coste total aproximado de la carrera** con la casilla **Premio**, y si no salen las cuentas, coge la distancia completa, elige un coche más barato, o compra en vez de alquilar para que el dinero se te quede en forma de coche. **Resultados** lleva además una pequeña línea de **Inscripción** en un evento, que esa estimación no incluye.
 
 La reputación y el XP van aparte, y se comportan de distinta manera.
 
@@ -87,7 +91,7 @@ La reputación y el XP van aparte, y se comportan de distinta manera.
 
 **XP.** No hay bonus de XP por evento. Recibes el XP normal por donde acabaste, y un evento se puntúa en la parte baja de la escalera, así que cuanto más haya subido tu nivel de carrera por encima de eso, más se recorta el XP. Una carrera ya asentada gana muy poco XP en un evento, y eso no es un fallo. **Resultados** → **EXP** es el número honesto.
 
-Los tres los escala el **Ritmo de carrera profesional** que elegiste al crear a tu piloto: *Ganas un 25 % más de dinero, REP y XP* en el ajuste fácil, un 25 % menos en el difícil.
+Los tres los escala el **Ritmo de carrera** que elegiste al crear a tu piloto: *Ganas un 25 % más de dinero, REP y XP* en el ajuste fácil, un 25 % menos en el difícil.
 
 ## El descuento fuera del evento
 
@@ -111,23 +115,21 @@ Los eventos te llegan por internet; nada de ellos se genera en tu máquina. La a
 
 La esquina del panel de **Inicio** te dice en cuál de las situaciones estás. **Ver todos (N)** significa que la lista llegó y que hay N eventos que ir a leer. Una etiqueta **PRÓXIMAMENTE** significa que tu máquina no tiene ningún evento. Si el centro del panel muestra **Eventos especiales** con *Invitacionales, enfrentamientos y duelos de leyenda: muy pronto*, es que ahora mismo no hay nada en marcha ni en camino: o todo lo que tienes ha terminado, o no hay nada publicado para ti, o todo lo que está en marcha es contenido para mecenas y tu cuenta está en **Free**. Ninguna de las tres es una instalación rota.
 
-## El REP de la esquina superior derecha
+## Tu reputación no es el número de la esquina
 
-Tu nombre, arriba a la derecha, está encima de la etiqueta **REP** y un número de cuatro cifras. Ese número es tu Rating, no tus puntos de reputación. La etiqueta está en el sitio equivocado y se corregirá; hasta entonces, lee esa esquina como tu Rating.
-
-Aquí importa porque la bolsa de un evento paga puntos de reputación de verdad, y esos son un número completamente distinto. Salen en **Resultados**, en la tarjeta **REP**, y tu total acumulado vive en **Mercado**, bajo **REPUTACIÓN**. Mirar la esquina después de un evento no te va a enseñar lo que pagó el evento.
+El número de la esquina superior derecha lleva la etiqueta **RATING**: es tu Rating. La bolsa de un evento paga puntos de reputación, un número distinto, que se ve en **Resultados** en la tarjeta **REP**. Mirar la esquina después de un evento no te dirá lo que ha pagado.
 
 ## Si algo parece raro
 
 - **«¿Cuánto XP y cuánta reputación da un evento en realidad?»** - la bolsa de REP está en **Resultados**, en la tarjeta **REP**, y escala con la duración que elegiste. El XP es sencillamente el XP normal por tu posición final, recortado a fondo porque un evento se puntúa en la parte baja de la escalera, así que una carrera de nivel alto recibe poco. Ninguno de los dos se anuncia por adelantado en la ficha; solo los créditos.
-- **«Gané el evento de una hora y perdí dinero: el alquiler costó más que el premio.»** - el alquiler es una parte del valor del coche y no encoge cuando encoge la carrera, pero la bolsa sí. Fija primero la **DURACIÓN DE CARRERA** y luego compara el **coste total estimado de la carrera** con la casilla **Premio** antes de comprometerte. La distancia completa, un coche más barato o comprar en vez de alquilar lo arreglan.
-- **«Corrí el evento otra vez y no me dieron nada.»** - la bolsa se paga una vez por evento. Los costes no.
-- **«La casilla Premio dice ganador y acabé octavo y me pagaron igual.»** - la bolsa se abona por completar el evento, una vez, acabes donde acabes. Búscala en **Resultados** como **Bonus por resultado**.
-- **«No consigo entrar en algunos eventos.»** - mira primero la etiqueta de la ficha: solo entra **EN MARCHA · N DÍAS**. Después busca un velo rayado (contenido para mecenas: al hacer clic abre Patreon) o un **NECESITA {PRODUCTO}** (un pack que falta, que bloquea del todo). Cualquier otra cosa muestra **No se ha podido preparar este evento**.
+- **«Gané el evento de una hora y perdí dinero: el alquiler costó más que el premio.»** - el alquiler es una parte del valor del coche y no encoge cuando encoge la carrera, pero la bolsa sí. Fija primero la **DURACIÓN DE CARRERA** y luego compara el **coste total aproximado de la carrera** con la casilla **Premio** antes de comprometerte. La distancia completa, un coche más barato o comprar en vez de alquilar lo arreglan.
+- **«Corrí el evento otra vez y no me dieron nada.»** - no acabaste más arriba que la otra vez. Repetir solo paga la diferencia entre lo que vale el nuevo resultado y lo que ya habías cobrado ahí. Los costes se pagan enteros cada vez.
+- **«La casilla Premio dice ganador y acabé octavo y me pagaron igual.»** - la casilla es lo que paga ganar; cualquier final clasificado cobra su parte, menor cuanto más atrás acabes. Búscala en **Resultados** como **Prima por resultado**, y si vuelves y acabas más arriba, te llega la diferencia.
+- **«No consigo entrar en algunos eventos.»** - mira primero la etiqueta de la ficha: solo entra **EN MARCHA · N DÍAS**. Después busca un velo rayado (contenido para mecenas: al hacer clic abre Patreon) o un **NECESITA {PRODUCTO}** (un pack que falta, que bloquea del todo). Cualquier otra cosa muestra **No se ha podido preparar el evento**.
 - **«El botón Abrir evento de mi correo no hace nada.»** - el evento no está en tu lista descargada: normalmente porque su ventana se cerró desde que llegó la carta, y a veces porque la app aún no ha sincronizado. El motivo se escribe en **Ajustes** → **Soporte** → **Registro de actividad**. Reinicia la app para volver a comprobarlo.
 - **«La ficha del evento en Inicio no responde al clic.»** - no está en marcha. Una ficha por llegar pone **EMPIEZA EN N HORAS** o **EMPIEZA EN N DÍAS** y sigue inerte hasta que se abre su ventana; una terminada está apagada. Solo responden las flechas y los puntos.
 - **«¿Están parados los eventos especiales, o tengo la instalación rota?»** - si el panel de **Inicio** ofrece **Ver todos (N)**, la lista te ha llegado y la rejilla te dirá qué hay en marcha. **PRÓXIMAMENTE** significa que tu máquina no tiene ningún evento. Ninguna de las dos es un fallo de instalación.
-- **«He enlazado Patreon y el evento sigue bloqueado.»** - comprueba que **Ajustes** → **Cuenta** ponga de verdad **Conectado · Supporter** o **Conectado · Supporter Plus**. Con **Free** o con **Sesión caducada: vuelve a conectar** el velo se mantiene. En cuanto el nivel es el correcto, el candado cae sin reiniciar.
+- **«He enlazado Patreon y el evento sigue bloqueado.»** - comprueba que **Ajustes** → **Cuenta** ponga de verdad **Conectado · Supporter** o **Conectado · Supporter Plus**. Con **Free** o con **Sesión caducada — vuelve a conectar** el velo se mantiene. En cuanto el nivel es el correcto, el candado cae sin reiniciar.
 - **«Un evento que vi anunciado no está en mi app.»** - la app busca eventos nuevos al arrancar. Ciérrala y vuelve a abrirla. Su correo de invitación llega en la sesión siguiente.
 - **«La cuenta atrás parece mal.»** - las ventanas de los eventos van con nuestro reloj, no con el de tu PC, así que una máquina con la fecha mal puesta abre y cierra los eventos igualmente en el momento correcto.
 - **«Dice que necesito un DLC que estoy seguro de tener.»** - **Ajustes** → **Contenido y DLC** muestra qué se ha detectado de cada pack y te deja corregirlo a mano. Una corrección ahí resuelve también la ficha del evento.
@@ -150,7 +152,7 @@ Aquí importa porque la bolsa de un evento paga puntos de reputación de verdad,
 
 [English](Special-Events) · **Español** · [Português](PT-Special-Events) · [Italiano](IT-Special-Events) · [Deutsch](DE-Special-Events) · [Français](FR-Special-Events) · [Русский](RU-Special-Events) · [한국어](KO-Special-Events)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

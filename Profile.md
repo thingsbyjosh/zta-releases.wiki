@@ -1,6 +1,6 @@
 # Profile
 
-Your record as a driver: your rating and the letter that goes with it, your place in the world, who you are measured against, and which superlicenses you still owe.
+Your record as a driver: your rating and the letter that goes with it, your place in the world, who you are measured against, and which racing licences you hold.
 
 The tab is **Profile** and the line under the title reads **Rating, rivals and career arc**. Nothing here changes your career. It is all read-only except the ranking filter and **View all**.
 
@@ -16,15 +16,11 @@ The panel prints its own definition underneath: **Your sporting level (ELO): it 
 
 On the far right of the panel, a large **#12** over **WORLD RANK**. That is your position in the whole active world, and it stays global whatever you set the filter on the ranking panel to.
 
-## The corner says REP. This panel says ELO. They are the same number
+## The corner says RATING. This panel says ELO. They are the same number
 
-Top right of every screen, under your name, the app prints **REP** and four digits. That number is your **Rating** — the one in the hexagon on this screen, the one the line above calls **ELO**.
+Top right of every screen, under your name, the app prints **RATING** and four digits. That is the number in the hexagon on this screen, the one the line above calls **ELO**.
 
-It is not your reputation points. The label is in the wrong place and it will be corrected. Until then, read that corner as your Rating.
-
-The interface tutorial repeats the mistake on this very panel: the bubble over the hexagon says *REP is your reputation as a number*. Same wrong word, same number underneath.
-
-Your reputation points are a separate score. They start at 0 and stay two or three digits for a long time, and you read them in **Market**, in the panel headed **REPUTATION**, printed under your tier name. The quickest proof that they are two things: after a race, **Results** shows an **ELO** card and a **REP** card side by side, each with its own before, after and change.
+It is not your reputation points. Those are a separate score that starts at 0 and stays two or three digits for a long time: after a race, **Results** shows an **ELO** card and a **REP** card side by side.
 
 ## CAREER ARC
 
@@ -77,21 +73,9 @@ For your actual ladder progress, read the bar in the **Rating** panel on **Hub**
 
 **AGE** works off the year alone, so it ticks over at the season rollover rather than on your birthday.
 
-## SUPERLICENSES
+## Racing licences
 
-One row per championship a superlicense opens, whether you hold it or not. Held ones carry a green **HELD**; the rest carry a gold **PENDING** with a padlock and then list what to do about it.
-
-A pending row can show two ways in.
-
-**WIN THE TEST** names the one-off test race and the date it runs this season, then closes with **WIN the race · max AI**. Second place is not enough, and the test runs at maximum AI whatever your own difficulty is set to. The line also carries the tier the test itself opens at, as **opens at Tier 6**: that round stays locked until your career level reaches that tier, even if you can already drive the cars.
-
-**BY SEASON RESULT** reads like **Finish top-10 in a GT3_Gen2-class season** — a full championship in the feeder class, finished inside the places named. If you are enrolled in a season that qualifies, the line adds **currently P4 in** and the name of that championship, so you can see how far off you are without leaving the screen.
-
-Either route is enough on its own. A row showing only **BY SEASON RESULT** is a championship whose test has no round on this year's calendar.
-
-Every pending row ends with **Until earned: its calendar rounds stay locked and its market offers stay held.** That is the same rule you meet in **Race**, where the locked rounds read **Requires superlicense**, and in **Paddock**, where signing is refused with **You need this championship's superlicense first**.
-
-The panel is absent altogether when the app cannot get the list from the mod, which is what happens when the two are not on the same version. [[Superlicenses]] covers the rest.
+The **Racing licences** panel shows the NAT, C, B and A ladder as chips, a **Next:** line with a progress bar and the requirements still open, and a warning for any licence about to expire. Under **Super licences**, one row each for F1, WEC, IMSA and IndyCar is stamped **HELD** or **PENDING**; click it to see every route and what it opens. [[Superlicenses]] has the rules.
 
 ## WORLD RANK
 
@@ -107,7 +91,7 @@ The dropdown filters the table by series. **All series** is the default, and the
 
 ## If something looks wrong
 
-- **"The corner says REP but that is clearly my ELO"** - it is. The label is wrong and it will be corrected. This screen shows the same number in the hexagon and calls it **ELO** in the line under it. Your reputation points are in **Market**, in the **REPUTATION** panel.
+- **"The corner and the hexagon show the same number"** - they are both your Rating. Reputation points are the **REP** card on **Results**.
 - **"There is no arrow next to my rating"** - the arrow is what your last race did. It is not saved, so it is gone after a restart or a profile switch until you race again. It is also hidden when the race did not move your rating at all.
 - **"My hexagon says Established and my Hub chip says Established too"** - two different ladders reusing one word. The hexagon is your rating band; the star chip on **Hub** is your reputation tier. [[Glossary]] takes them apart.
 - **"RACES says 3 and I have won twelve times"** - **RACES** counts this season only and resets at the year change. **WINS**, **PODIUMS** and **TITLES** are for the whole career. Your lifetime race count is the **RACES** figure on your driver card on **Hub**.
@@ -142,6 +126,6 @@ The dropdown filters the table by series. **All series** is the default, and the
 
 **English** · [Español](ES-Profile) · [Português](PT-Profile) · [Italiano](IT-Profile) · [Deutsch](DE-Profile) · [Français](FR-Profile) · [Русский](RU-Profile) · [한국어](KO-Profile)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

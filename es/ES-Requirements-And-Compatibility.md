@@ -12,7 +12,7 @@ Qué necesita Zero to Apex en tu PC, contra qué versiones de Automobilista 2 es
 | Unos 10 GB libres en la unidad que Windows usa para archivos temporales, y unos 450 MB que se quedan después | La primera ejecución genera las fotos de los coches y los mapas de los circuitos a partir de tu propia instalación. Los 10 GB son temporales y se liberan solos cuando termina el paso. |
 | El Runtime de .NET para Windows de 64 bits | Solo para ese paso de las imágenes. Sin él sale un mensaje con la página de descarga, y puedes saltarte el paso y jugar con imágenes de relleno. |
 
-También hay dos ajustes dentro de AMS2 que tienen que estar bien: **Shared Memory** en **Project CARS 2**, y la ventana sin bordes. [Ajustes necesarios en AMS2](ES-Required-AMS2-Settings) cubre los dos; el del modo sin bordes lo comprueba por ti el asistente de la primera ejecución.
+En Steam tu juego tiene que estar en AMS2 1.7.0 (ver más abajo). También hay dos ajustes dentro de AMS2 que tienen que estar bien: **Shared Memory** en **Project CARS 2**, y la ventana sin bordes. [Ajustes necesarios en AMS2](ES-Required-AMS2-Settings) cubre los dos; el del modo sin bordes lo comprueba por ti el asistente de la primera ejecución.
 
 Todo lo que hace el mod es para un jugador. Escribe tu carrera en la **Carrera Personalizada** del propio juego y lee el resultado; no tiene nada que ver con las salas en línea.
 
@@ -30,7 +30,7 @@ Cuando una fila sale **No encontrado** en la búsqueda automática, la línea de
 
 AMS2 tiene que correr en ventana sin bordes. El asistente explica por qué en el paso **Requisito de pantalla**: **La app tapa la ventana del juego en modo gestión, así que AMS2 debe correr en ventana sin bordes.** Lee tu ajuste y muestra o bien **La ventana sin bordes está activada.** o bien **AMS2 no está en modo sin bordes.**, y **Continuar** no se enciende hasta que lee lo primero.
 
-**Arreglarlo por mí** hace el cambio y guarda una copia de la configuración de pantalla original al lado. Necesita el juego cerrado: con AMS2 abierto sale **Cierra AMS2 antes para que pueda editar la configuración de pantalla.** y el botón queda desactivado. Si prefieres cambiarlo dentro de AMS2, hazlo ahí y pulsa **Volver a comprobar**.
+**Corregirlo por mí** hace el cambio y guarda una copia de la configuración de pantalla original al lado. Necesita el juego cerrado: con AMS2 abierto sale **Cierra AMS2 antes para que pueda editar la configuración de pantalla.** y el botón queda desactivado. Si prefieres cambiarlo dentro de AMS2, hazlo ahí y pulsa **Re-comprobar**.
 
 Este paso es lo que suele frenar a un equipo de triple pantalla, porque esas configuraciones se quedan normalmente en algún modo de pantalla completa y el paso no se pone en verde hasta que lee la ventana sin bordes.
 
@@ -40,9 +40,9 @@ La app en sí es una ventana normal en una de tus pantallas. Recuerda dónde la 
 
 ## Qué versiones de AMS2 funcionan
 
-Cada versión del mod está validada contra versiones concretas del juego, ahora mismo la 1.6.9.9 y la 1.6.9.91. La lista que cuenta es la que aparece impresa en la app, no una escrita en cualquier otro sitio.
+Cada versión del mod se valida contra builds concretas del juego. Zero to Apex 0.8.3 necesita **Automobilista 2 V1.7.0**: builds 1.7.0.24 y 1.7.0.25. Si sigues en la rama `previousbuild` de Steam, quédate en Zero to Apex 0.8.2. La lista que manda es la que imprime la app.
 
-Cuando pulsas **Jugar** con una versión que no está en esa lista, la app se detiene antes de arrancar nada y muestra un panel ámbar, **Versión de AMS2 no compatible**, que nombra la versión que ha leído de tu juego y las que admite esta versión del mod. Tienes dos salidas. **Buscar una actualización del mod** busca un Zero to Apex más reciente, y se convierte en **Instalar ahora** cuando lo hay. **Continuar de todas formas (bajo tu responsabilidad)** juega igualmente, y el panel dice qué estás aceptando: correr sobre una versión sin validar puede colgar el juego.
+Cuando pulsas **Jugar** con una versión que no está en esa lista, la app se detiene antes de arrancar nada y muestra un panel ámbar, **Versión de AMS2 no soportada**, que nombra la versión que ha leído de tu juego y las que admite esta versión del mod. Tienes dos salidas. **Buscar actualización del mod** busca un Zero to Apex más reciente, y se convierte en **Instalar ahora** cuando lo hay. **Continuar igualmente (bajo tu responsabilidad)** juega igualmente, y el panel dice qué estás aceptando: correr sobre una versión sin validar puede colgar el juego.
 
 Si la versión no se puede leer en absoluto, no se te bloquea y el juego arranca con normalidad.
 
@@ -52,7 +52,7 @@ Hay un segundo caso, más silencioso: el juego arranca y se enlaza, pero el mod 
 
 Si otro programa mete su propia capa entre AMS2 y tu pantalla, el panel del mod dentro del juego se puede quedar sin sitio donde dibujarse: las carreras se preparan bien, pero tú no ves nada en el juego.
 
-El mod detecta esa envoltura cuando arranca el juego y escribe una línea en el registro de soporte con el nombre del programa responsable. Cuando reconoce NVIDIA Smooth Motion, la línea lleva la solución: NVIDIA App > Gráficos > Automobilista 2 > Smooth Motion desactivado, y reiniciar el juego. Para cualquier otra cosa te dice que cierres tus herramientas de captura y superposición, o que desactives su enganche de DirectX para AMS2, y reinicies el juego. El registro se lee desde **Ajustes**, **Soporte**, **Ver registro**.
+El mod detecta esa envoltura cuando arranca el juego y escribe una línea en el registro de soporte con el nombre del programa responsable. Cuando reconoce NVIDIA Smooth Motion, la línea lleva la solución: NVIDIA App > Gráficos > Automobilista 2 > Smooth Motion desactivado, y reiniciar el juego. Para cualquier otra cosa te dice que cierres tus herramientas de captura y superposición, o que desactives su enganche de DirectX para AMS2, y reinicies el juego. El registro se lee desde **Ajustes**, **Soporte**, **Ver log**.
 
 ## Memoria
 
@@ -64,7 +64,7 @@ Para meterse dentro del juego, el mod pone un archivo llamado `dinput8.dll` en t
 
 El archivo se quita cuando cierras la app —si AMS2 sigue abierto, la app espera un poco a que el juego se cierre, porque Windows no borra un archivo que el juego tiene cargado— y, si no se pudo quitar entonces, se limpia la próxima vez que arranca la app. Así que AMS2 lanzado directamente desde Steam, con Zero to Apex cerrado, es tu juego sin modificar.
 
-Si ya tenías un archivo con ese nombre de otro mod, se aparta y no se sobrescribe nunca, y vuelve a su sitio cuando se quita el nuestro. Eso sí, mientras el nuestro está puesto, el que no se carga es ese otro mod. Cualquier cosa que se enganche al juego de otra forma no se ve afectada, y la entrada del volante y los pedales pasa intacta.
+Si otro programa había puesto su propio `dinput8.dll` en tu carpeta de AMS2 (las herramientas de volante y force feedback lo hacen), se aparta, nunca se sobrescribe, y vuelve cuando se quita el nuestro. Mientras el nuestro está en su sitio, el mod pasa todo por el archivo de ese programa, así que sigue funcionando.
 
 Windows solo lee ese archivo cuando arranca el juego. Por eso, si lanzas AMS2 por tu cuenta y luego abres la app, sale **AMS2 está en marcha pero no enlazado con la app.** y el botón principal pasa a ser **Reiniciar AMS2**. Pulsarlo no cierra nada todavía: se explica con **AMS2 ya está abierto. Windows solo lee el archivo de superposición cuando arranca el juego, así que hay que reiniciarlo. Se perderá cualquier carrera en curso.** y espera a una segunda pulsación en **Sí, cerrar y reiniciar**.
 
@@ -74,7 +74,7 @@ Las libreas reales opcionales se instalan en la carpeta `Overrides` del juego, e
 
 ## Antivirus
 
-A veces el software de seguridad se interesa por ese archivo, o por la propia app. Si lo pone en cuarentena, **Jugar** falla con el panel **El puente con AMS2 no ha podido arrancar** y una línea que nombra lo que falta, seguida de tres pasos: mirar en el historial de protección de Seguridad de Windows si hay algo de Zero to Apex en cuarentena, reinstalar solo desde la publicación oficial y verificar su SHA-256 publicado, y enviar el archivo a tu proveedor de seguridad como falso positivo si fue bloqueado. El paso de generación de imágenes puede sufrir lo mismo, y lo dice: **La herramienta de extracción que viene con la app (PCarsTools.exe) está dañada, así que no puede arrancar.**
+A veces el software de seguridad se interesa por ese archivo, o por la propia app. Si lo pone en cuarentena, **Jugar** falla con el panel **No se pudo iniciar el puente de AMS2** y una línea que nombra lo que falta, seguida de tres pasos: mirar en el historial de protección de Seguridad de Windows si hay algo de Zero to Apex en cuarentena, reinstalar solo desde la publicación oficial y verificar su SHA-256 publicado, y enviar el archivo a tu proveedor de seguridad como falso positivo si fue bloqueado. El paso de generación de imágenes puede sufrir lo mismo, y lo dice: **La herramienta de extracción que viene con la app (PCarsTools.exe) está dañada, así que no puede arrancar.**
 
 ## Linux, Proton y la Steam Deck
 
@@ -84,15 +84,15 @@ Proton ejecuta programas de Windows, así que la pregunta vuelve una y otra vez.
 
 ## VR
 
-VR está soportado y tiene sus propias páginas. En resumen: la fila de la pantalla de **Jugar** cambia entre **Plano** y **VR**, y bajo **VR** la elección de runtime es **SteamVR**, **Oculus VR** o **Elegir en Steam** para lo que necesite el selector de lanzamiento del propio Steam. El panel flotante dentro del casco funciona en SteamVR y en Oculus. Con OpenComposite como runtime activo, ese panel no arranca: el juego sigue funcionando en VR, la app se queda en tu monitor, y el registro de soporte anota el motivo.
+VR está soportado y tiene sus propias páginas. En resumen: la fila de la pantalla de **Jugar** cambia entre **Pantalla** y **VR**, y bajo **VR** la elección de runtime es **SteamVR**, **Oculus VR** o **Elegir en Steam** para lo que necesite el selector de lanzamiento del propio Steam. El panel flotante dentro del casco funciona en SteamVR y en Oculus. OpenComposite (con VDXR, PimaxXR, WMR u OpenXR de Meta) se detecta solo, y el panel aparece también en el casco.
 
-## Si algo no cuadra
+## Si algo parece raro
 
-- **«Dice No encontrado y mi juego está ahí mismo, en la unidad D:»**: la unidad no es el problema. La app encuentra cualquier biblioteca de Steam; lo único que busca solo en el sitio estándar es el propio cliente de Steam. Usa **Elegir carpeta…** en la fila **Instalación del juego** y señálale la carpeta donde está AMS2AVX.exe.
+- **«Dice No encontrado y mi juego está ahí mismo, en la unidad D:»**: la unidad no es el problema. La app encuentra cualquier biblioteca de Steam; lo único que busca solo en el sitio estándar es el propio cliente de Steam. Usa **Elegir carpeta…** en la fila **Instalación del juego** y señálale la carpeta donde está AMS2AVX.exe o AMS2.exe.
 - **«Continuar está atenuado y no puedo pasar del asistente»**: una de las dos filas del paso de detección no está en verde, o el paso de pantalla todavía no ha leído la ventana sin bordes. Las dos puertas están en el paso que tienes delante.
 - **«Con tres pantallas no arranca»**: las triples pantallas están soportadas. Revisa primero el paso **Requisito de pantalla**: esos equipos se dejan a menudo en algún modo de pantalla completa, y el asistente no continúa hasta que lee **La ventana sin bordes está activada.** Después comprueba si la ventana de la app se abrió en una pantalla que no estás mirando; se reabre donde la dejaste.
 - **«AMS2 no ha arrancado a tiempo.»**: la app espera dos minutos a que aparezca el juego. Steam actualizándose, una recompilación de sombreadores o un disco lento pueden pasarse de ahí. Vuelve a pulsar **Jugar** cuando el juego esté arriba.
-- **«El panel ámbar dice que mi versión de AMS2 no es compatible»**: tu juego se ha actualizado antes que el mod. Usa primero **Buscar una actualización del mod**. **Continuar de todas formas (bajo tu responsabilidad)** está ahí si aceptas el riesgo de cuelgue.
+- **«El panel ámbar dice que mi versión de AMS2 no es compatible»**: tu juego no está en la 1.7.0, o se ha actualizado antes que el mod. Comprueba la versión que indica y después **Buscar actualización del mod**. **Continuar igualmente (bajo tu responsabilidad)** está ahí si aceptas el riesgo de cuelgue.
 - **«Inicio dice Modo seguro y no funciona nada relacionado con el juego»**: el mod está enlazado pero no puede engancharse a esa versión de AMS2. Misma causa, misma solución: actualizar el mod.
 - **«La generación ha fallado y habla de .NET»**: la herramienta que lee los archivos del juego necesita el Runtime de .NET de 64 bits. Instálalo y pulsa **Reintentar**, o pulsa **Continuar** y genera las imágenes más tarde desde **Ajustes**.
 - **«No hay suficiente espacio temporal en disco (~10 GB necesarios durante la generación).»**: el espacio hace falta en la unidad donde Windows guarda los archivos temporales, normalmente en la que está instalado el propio Windows, no en la que tiene el juego.
@@ -116,7 +116,7 @@ VR está soportado y tiene sus propias páginas. En resumen: la fila de la panta
 
 [English](Requirements-And-Compatibility) · **Español** · [Português](PT-Requirements-And-Compatibility) · [Italiano](IT-Requirements-And-Compatibility) · [Deutsch](DE-Requirements-And-Compatibility) · [Français](FR-Requirements-And-Compatibility) · [Русский](RU-Requirements-And-Compatibility) · [한국어](KO-Requirements-And-Compatibility)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

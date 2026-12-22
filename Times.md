@@ -71,9 +71,9 @@ If an opened race ever says **No per-driver data for this race.**, that race was
 
 ## The number in the top right corner
 
-On this screen, like every other, the top right shows your name with the label **REP** and a four-digit number under it. That number is your **Rating**, not your reputation points. The label is in the wrong place, and it will be corrected. Until then, read that corner as your Rating.
+On this screen, like every other, the top right shows **RATING** and a four-digit number under your name: your sporting level, not your reputation points.
 
-**Times** shows neither number. Your rating race by race is drawn on **Profile**, under **Career arc**, from the same log this screen lists.
+**Times** shows neither as a history. Your rating race by race is drawn on **Profile**, under **Career arc**, from the same log this screen lists.
 
 ## If something looks wrong
 
@@ -102,6 +102,6 @@ On this screen, like every other, the top right shows your name with the label *
 
 **English** · [Español](ES-Times) · [Português](PT-Times) · [Italiano](IT-Times) · [Deutsch](DE-Times) · [Français](FR-Times) · [Русский](RU-Times) · [한국어](KO-Times)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

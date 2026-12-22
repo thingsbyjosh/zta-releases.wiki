@@ -6,19 +6,19 @@ Qué comprobar cuando el casco se queda vacío, cuando una carrera sale a medio 
 
 **Conectado** en la pantalla **Jugar** significa una sola cosa: que la app y el juego se han encontrado. El panel de dentro del casco es otra máquina, con su propio interruptor, sus propias condiciones y sus propias formas de fallar. **Conectado** con el casco vacío no es una contradicción. Significa que la mitad que lleva tu carrera profesional funciona y la mitad que la dibuja delante de ti no.
 
-Dale un momento al enlace antes de dar nada por supuesto. En VR el motor tarda unos quince segundos más en contestar que en un lanzamiento plano, porque el juego todavía está cargando mientras la app pregunta. Durante ese hueco puedes ver **AMS2 está en marcha pero no vinculado a la app. Pulsa Vincular para engancharlo.** y no significa absolutamente nada. Se despeja solo.
+Dale un momento al enlace antes de dar nada por supuesto. En VR el motor tarda unos quince segundos más en contestar que en un lanzamiento plano, porque el juego todavía está cargando mientras la app pregunta. Durante ese hueco puedes ver **AMS2 está en marcha pero no vinculado a la app. Pulsa Reiniciar AMS2 para vincularlo.** y no significa absolutamente nada. Se despeja solo.
 
 Después baja por esta lista. Los dos primeros puntos explican casi todos los casos.
 
 **Pulsa Jugar primero, y ponte el casco después.** El panel arranca cuando pulsas **Jugar**, no cuando abres la app. Ese orden es deliberado: una app abierta antes de tener el casco puesto no encuentra ningún casco, falla una vez y te dejaría sin nada durante el resto de la sesión. Atado a **Jugar**, el orden natural pasa a ser el correcto: púlsalo y ponte el casco mientras carga Automobilista 2. La app sigue buscando unos dos minutos desde que lo pulsas.
 
-**El interruptor se lee al lanzar.** Junto a **Jugar**, **Modo de lanzamiento del juego** tiene que estar en **VR**, lo que abre el bloque de opciones de debajo, y **Panel VR** en ese bloque tiene que poner **Activado**. Su propia descripción termina con la parte que la gente se salta: *Se despliega en los menús y se retira mientras conduces. Se aplica la próxima vez que lances el juego.* Encenderlo con el juego ya abierto no cambia nada hasta que vuelvas a lanzar. Con la **Tecla de confirmación en VR** pasa lo mismo.
+**El interruptor se lee al lanzar.** Junto a **Jugar**, **Modo de lanzamiento del juego** tiene que estar en **VR**, lo que abre el bloque de opciones de debajo, y **Panel overlay en VR** en ese bloque tiene que poner **Activado**. Su propia descripción termina con la parte que la gente se salta: *Se despliega en los menús y se retira mientras conduces. Se aplica la próxima vez que lances el juego.* Encenderlo con el juego ya abierto no cambia nada hasta que vuelvas a lanzar. Con la **Tecla de confirmación en VR** pasa lo mismo.
 
-**Elegir en Steam no arma nada en el casco.** De las tres entradas de **Runtime VR**, solo **SteamVR** y **Oculus VR** ponen algo dentro del casco. **Elegir en Steam** le entrega la decisión a la propia ventana de arranque de Steam y, como la app no puede saber qué entrada elegiste allí, no arma nada de la maquinaria del casco: ni panel, ni teclado en pantalla, ni pantalla de configuración de carrera. Ese es el modo para plataformas de movimiento, y tiene su propia sección más abajo.
+**Elegir en Steam no arma nada en el casco.** De las tres entradas de **Runtime de VR**, solo **SteamVR** y **Oculus VR** ponen algo dentro del casco. **Elegir en Steam** le entrega la decisión a la propia ventana de arranque de Steam y, como la app no puede saber qué entrada elegiste allí, no arma nada de la maquinaria del casco: ni panel, ni teclado en pantalla, ni pantalla de configuración de carrera. Ese es el modo para plataformas de movimiento, y tiene su propia sección más abajo.
 
 **Deja la app abierta y sin minimizar.** Lo que ves en el casco es una copia en vivo de la propia ventana de la app. Cierra la app con el juego en marcha y el panel se retira a propósito, en lugar de quedarse colgado sobre tu carrera como una foto congelada.
 
-**Y luego lee el registro.** **Ajustes** → **Soporte** → **Ver registro** lleva una línea por cada motivo por el que el panel no arrancó: el interruptor estaba apagado en tus preferencias, no hay runtime de SteamVR en este PC, el runtime es uno al que no puede engancharse, o el panel del propio juego tomó el relevo. Cuatro causas que desde dentro de un casco son idénticas, nombradas de una en una. Léelo antes de ponerte a cambiar de runtime.
+**Y luego lee el registro.** **Ajustes** → **Soporte** → **Ver log** lleva una línea por cada motivo por el que el panel no arrancó: el interruptor estaba apagado en tus preferencias, no hay runtime de SteamVR en este PC, el runtime es uno al que no puede engancharse, o el panel del propio juego tomó el relevo. Cuatro causas que desde dentro de un casco son idénticas, nombradas de una en una. Léelo antes de ponerte a cambiar de runtime.
 
 ## Quest 3: el botón del runtime no decide qué panel te toca
 
@@ -30,24 +30,21 @@ Lo que el botón del runtime decide de verdad es cómo arranca Steam el juego. *
 
 Hay una pista para saber con qué panel te has quedado. Pulsa **−** y **+** en **Tamaño del panel** o en **Distancia** con el casco puesto. Si el panel se mueve mientras miras, estás en el de SteamVR. Si no pasa nada, estás en el panel que el mod dibuja dentro del juego, donde esos dos todavía no están conectados. El interruptor y la **Tecla de confirmación en VR** funcionan en los dos.
 
-## OpenComposite: el panel se salta a propósito
+## OpenComposite
 
-Si tu runtime de OpenVR activo es OpenComposite, la app lo comprueba antes de tocar el runtime siquiera y no arranca su panel de SteamVR. El juego sigue corriendo en VR, el enlace sigue funcionando y tu carrera profesional se sigue registrando. La app se queda en el monitor, sin más, y escribe el motivo en el registro.
+OpenComposite funciona, con el panel de la app en tu casco. Si juegas a través de él (con VDXR de Virtual Desktop, PimaxXR, WMR u OpenXR de Meta), el mod lo detecta solo: elige **SteamVR** u **Oculus VR** como siempre y el juego arranca directamente en OpenComposite sin abrir SteamVR. En los menús la app es un panel delante de ti, como en el modo Oculus: apunta con la cabeza y confirma con tu tecla o botón.
 
-Esa comprobación existe porque aquí no hay ningún fallo elegante disponible: pedirle una superposición a ese runtime termina el proceso de la app de golpe. Nos llegó como *AMS2 abre bien en VR, pero la app se cierra cuando pulso OK*. Detectarlo primero y apartarse es la solución entera, así que si ese es el cierre que recuerdas, esto es lo que lo sustituyó.
+La versión 0.8.1 podía hacer que AMS2 mostrara un error de OpenComposite y se cerrara en cuanto cargaba la VR. La 0.8.2 lo corrigió, así que actualiza si estás en la 0.8.1.
 
-Solo cuenta el runtime que esté activo ahora mismo. Haber probado OpenComposite una vez y haber vuelto a SteamVR no bloquea nada.
+## Tirones a través de Virtual Desktop y SteamVR
 
-Tienes dos salidas:
-
-- Apunta tu runtime activo de vuelta a SteamVR con el selector del propio OpenComposite, vuelve a lanzar y el panel regresa.
-- O quédate con OpenComposite y pon el **Panel VR** en **Desactivado**. Eso no es rebajarse a nada. Con el panel apagado, la app se comporta exactamente igual que en juego plano: viene al frente cuando el juego llega a su menú, se aparta en cuanto arranca tu carrera y vuelve con tu resultado. Eso es **Cambio de foco automático**, en **Ajustes** → **Preferencias de la app**, y solo se suprime mientras el panel del casco está encendido, porque quitarle el foco al juego en VR puede atascar su carga.
+La VR a través de Virtual Desktop y SteamVR puede ir a tirones, con o sin el mod. Quest Link en modo **Oculus VR**, u OpenComposite con VDXR, que se salta SteamVR, van fluidos en el equipo donde se vio esto.
 
 ## Plataformas de movimiento y el modo OpenXR de AMS2
 
 Las herramientas de compensación de movimiento se enganchan al modo OpenXR del juego. Ni **SteamVR** ni **Oculus VR** arrancan ese modo —piden a Steam las entradas de SteamVR y de Oculus—, y por eso una plataforma que compensa perfectamente cuando arrancas Automobilista 2 desde tu biblioteca de Steam se queda muerta en cuanto lo arrancas desde la app. No se está bloqueando nada. El juego está corriendo en un modo distinto del que vigilan tus herramientas.
 
-El camino es **Runtime VR** → **Elegir en Steam**, con la pista *Abre el selector de arranque de Steam — OpenXR, plataformas de movimiento, OpenComposite*. Pulsa **Jugar**, Steam te enseña la misma ventana de arranque que sale desde tu biblioteca, eliges la entrada OpenXR y tu plataforma funciona como siempre. La app sigue poniendo antes su archivo en su sitio y sigue vinculándose después, así que la parte de la carrera profesional no se ve afectada.
+El camino es **Runtime de VR** → **Elegir en Steam**, con la pista *Abre el selector de arranque de Steam — OpenXR, plataformas de movimiento, OpenComposite*. Pulsa **Jugar**, Steam te enseña la misma ventana de arranque que sale desde tu biblioteca, eliges la entrada OpenXR y tu plataforma funciona como siempre. La app sigue poniendo antes su archivo en su sitio y sigue vinculándose después, así que la parte de la carrera profesional no se ve afectada.
 
 Esa elección trae dos cosas consigo. La app no arma nada dentro de tu casco, por el motivo de más arriba. Y **Jugar** queda esperándote a ti: la ventana de Steam está abierta, la app va contando, y si dejas el selector sin contestar el tiempo suficiente te sale **AMS2 no ha arrancado a tiempo.** Ese mensaje no es el final del intento: contesta al selector y, cuando el juego arranque por fin, la app se vincula sola.
 
@@ -64,7 +61,7 @@ Tu carrera se escribe en el propio Custom Race de Automobilista 2 recorriendo lo
 Puedes ver el resultado antes de comprometerte. El panel muestra **Preparando tu carrera…** con la lista de lo que va entrando, y después un veredicto:
 
 - **TODO LISTO** — *Tu carrera está configurada. Parte de ella no se verá aquí hasta que la carrera cargue, así que no te preocupes si algo parece mal: déjalo y dale a Start.*
-- **REVISA LA CONFIGURACIÓN**, en ámbar — *No hemos podido aplicarlo todo. Revisa esto antes de dar a Start:* — seguido de los grupos que no llegaron, con los mismos nombres que usa la lista de configuración: **CARRERA**, **RIVALES**, **DIFICULTAD IA**, **CLIMA**, **HORA DE INICIO**, **SALIDA**, **REGLAS DE BOXES**, **LIBRES / CLASIFICACIÓN**, **COCHE**, **CIRCUITO**.
+- **REVISA LA CONFIGURACIÓN**, en ámbar — *No hemos podido aplicarlo todo. Revisa esto antes de dar a Start:* — seguido de los grupos que no llegaron, con los mismos nombres que usa la lista de configuración: **CARRERA**, **RIVALES**, **DIFICULTAD IA**, **CLIMA**, **HORA DE INICIO**, **Empezar**, **REGLAS DE BOXES**, **LIBRES / CLASIFICACIÓN**, **COCHE**, **CIRCUITO**.
 
 **COCHE** o **CIRCUITO** en esa línea significa que la carrera que se está construyendo no es la que dice tu calendario. Sal en vez de empezarla.
 
@@ -72,7 +69,7 @@ Así que, antes de dar a **Carrera**: deja la ventana de escritorio de Automobil
 
 Este último es el puntero de mirada del propio juego, un ajuste de sus opciones de VR y no nada nuestro, y es la razón de que una carrera pueda estropearla alguien que no ha tocado nada.
 
-Si descartaste el aviso con **No volver a mostrar**, vuelve desde **Ajustes** → **Preferencias de la app** → **Aviso previo a la carrera**.
+Si descartaste el aviso con **No volver a mostrar**, vuelve desde **Ajustes** → **Preferencias de la app** → **Aviso antes de la carrera**.
 
 ## El puntero que se sale de la ventana del juego
 
@@ -80,7 +77,7 @@ El síntoma es inconfundible: pulsas dentro de Automobilista 2 y, unos segundos 
 
 Eso es que el juego no está en ventana sin bordes. Es un requisito de la pantalla plana más que de VR —la app tapa la ventana del juego en modo de gestión y le devuelve el foco cuando arranca una carrera, y ninguna de las dos cosas funciona sobre una ventana que el juego posee en exclusiva—. Aun así, los jugadores de VR se topan con esto más a menudo, por lo que dice la sección anterior: la comprobación del asistente solo miraba el lado de la ventana de escritorio, y un lanzamiento en VR no lee ese ajuste.
 
-La comprobación además se hace una vez, en el asistente, y nunca más. Si meses después vuelves a pantalla completa, nada te avisa; te enteras por el puntero. [Ajustes necesarios en AMS2](ES-Required-AMS2-Settings) cuenta la parte del asistente, incluidos **Arreglarlo por mí** y **Volver a comprobar**.
+La comprobación además se hace una vez, en el asistente, y nunca más. Si meses después vuelves a pantalla completa, nada te avisa; te enteras por el puntero. [Ajustes necesarios en AMS2](ES-Required-AMS2-Settings) cuenta la parte del asistente, incluidos **Corregirlo por mí** y **Re-comprobar**.
 
 ## Shared Memory, leída desde dentro del casco
 
@@ -96,32 +93,29 @@ Nunca se muestra mientras conduces, y no lo anula nada: ni la tecla de confirmac
 
 Se aparta unos segundos después de que tu carrera quede configurada, y lo dice al irse: **Carrera lanzada** — *Conduce en Automobilista 2. Este panel se aparta ahora y vuelve solo con tu resultado cuando la carrera se liquide.* — y luego **Esperando a que termine la carrera…** y un botón **Atrás**. Cuando la carrera se liquida, vuelve solo.
 
-Y se aparta igualmente, al cabo de unos cuarenta segundos, si la configuración no llega a confirmarse: un intento abortado, o un juego que nunca contestó. Eso también es a propósito: un panel aparcado sobre el botón **Start** que nunca puedes alcanzar sería peor que no tener panel.
+Y se aparta igualmente, al cabo de unos cuarenta segundos, si la configuración no llega a confirmarse: un intento abortado, o un juego que nunca contestó. Eso también es a propósito: un panel aparcado sobre el botón **Empezar** que nunca puedes alcanzar sería peor que no tener panel.
 
-## Una etiqueta del panel que hay que leer con cuidado
+## El número de la esquina del panel
 
-El panel es una copia de la ventana de la app, así que la barra superior viene con ella, error incluido. Debajo de tu nombre, la esquina muestra **REP** seguido de un número de cuatro cifras. **Ese número es tu Rating, no tus puntos de reputación.** La etiqueta está en el sitio equivocado y se corregirá. Hasta entonces, lee esa esquina como tu Rating; tus puntos de reputación son el número de dos o tres cifras que hay en **Mercado**, bajo **REPUTACIÓN**.
+El panel es una copia de la ventana de la app, así que la barra superior viene con ella. Bajo tu nombre la esquina muestra **RATING** con un número de cuatro cifras, que es tu Rating. Los puntos de reputación son un número aparte, que se muestra como **REP** en **Resultados**.
 
-## Si algo parece mal
+## Si algo parece raro
 
-- **«La app dice Conectado pero en mi casco no hay nada»** - el enlace y el panel son cosas distintas. Comprueba que pulsaste **Jugar** con **Modo de lanzamiento del juego** en **VR**, que **Panel VR** pone **Activado**, y que **Runtime VR** está en **SteamVR** u **Oculus VR** y no en **Elegir en Steam**. Después, **Ajustes** → **Soporte** → **Ver registro**, que nombra el motivo.
+- **«La app dice Conectado pero en mi casco no hay nada»** - el enlace y el panel son cosas distintas. Comprueba que pulsaste **Jugar** con **Modo de lanzamiento del juego** en **VR**, que **Panel overlay en VR** pone **Activado**, y que **Runtime de VR** está en **SteamVR** u **Oculus VR** y no en **Elegir en Steam**. Después, **Ajustes** → **Soporte** → **Ver log**, que nombra el motivo.
 - **«Encendí el panel con el juego ya abierto y no pasó nada»** - se lee al lanzar. La **Tecla de confirmación en VR**, también. Vuelve a lanzar desde **Jugar**.
 - **«Quest 3: funciona por cable y no en inalámbrico»** - o al revés. El botón del runtime solo decide cómo arranca Steam el juego; el panel que te toca lo decide lo que el juego cargó, y Link y Steam Link no cargan lo mismo. Los dos están cubiertos, así que empieza por leer el registro y no por cambiar el botón.
 - **«Elegí SteamVR pero el juego no llegó a abrirse en VR»** - eso es la entrada de arranque, no el panel. Vuelve a lanzar con **Oculus VR** y mira qué entrada acepta tu transporte.
 - **«Tamaño del panel y Distancia no hacen nada»** - solo mueven el panel de SteamVR, y lo mueven mientras miras. Si no se mueve nada, estás en el panel que el mod dibuja dentro del juego, donde esos dos todavía no están conectados.
-- **«No hay nada en el casco y uso OpenComposite»** - allí el panel se salta a propósito, porque pedirle una superposición a ese runtime cerraría la app. Vuelve a apuntar tu runtime activo a SteamVR, o pon el **Panel VR** en **Desactivado** y usa el flujo de escritorio, que entonces se comporta exactamente como el juego plano.
-- **«Antes la app se cerraba al pulsar OK con OpenComposite»** - era la misma causa, y ahora se detecta antes de tocar el runtime.
-- **«Mi plataforma compensa cuando arranco el juego desde Steam pero no desde la app»** - tus herramientas vigilan el modo OpenXR, y ninguna de las dos opciones de runtime lo arranca. Usa **Runtime VR** → **Elegir en Steam** y elige la entrada OpenXR en la propia ventana de Steam. En ese modo no va nada al casco.
+- **«No se ve nada en el casco, y uso OpenComposite»** - debería funcionar; comprueba que estás en la última versión y que **Panel overlay en VR** está en **Activado**.
+- **«Mi plataforma compensa cuando arranco el juego desde Steam pero no desde la app»** - tus herramientas vigilan el modo OpenXR, y ninguna de las dos opciones de runtime lo arranca. Usa **Runtime de VR** → **Elegir en Steam** y elige la entrada OpenXR en la propia ventana de Steam. En ese modo no va nada al casco.
 - **«Jugar decía que AMS2 no había arrancado a tiempo, y Steam tenía una ventana abierta»** - esa ventana es el selector de arranque de Steam esperando una respuesta. La app no puede contestarlo, y sigue escuchando después del mensaje.
 - **«REVISA LA CONFIGURACIÓN, y el coche o el circuito están mal»** - la ventana de escritorio del juego no estaba delante mientras corría la configuración, o se pulsó algo durante ella. Sal en vez de empezar esa carrera, pon la ventana de Automobilista 2 delante y vuelve a lanzar.
 - **«Puse la ventana sin bordes en el asistente y en VR las carreras siguen saliendo a medio aplicar»** - el asistente lee el ajuste de pantalla de la ventana de escritorio. Un lanzamiento en VR construye su ventana a partir de los ajustes de pantalla de VR del propio juego, que la app no toca.
 - **«El ratón se sale de la ventana del juego a los pocos segundos»** - Automobilista 2 no está en ventana sin bordes. La comprobación del asistente se hace una vez y solo cubre el lado del escritorio, así que un visto bueno de hace meses no prueba nada hoy.
-- **«No pulsé nada y la carrera salió mal igual»** - el puntero de mirada del propio juego dispara donde miras si te quedas quieto el tiempo suficiente. Mueve la mirada hasta que veas **TODO LISTO**.
+- **«No he pulsado nada y la carrera sigue estando mal»** - si **Clic por mirada de AMS2** está activado, el puntero de mirada del propio juego dispara donde miras. Está desactivado por defecto.
 - **«La carrera no ha contado»** - el panel habría mostrado **SHARED MEMORY DESACTIVADA** antes de que dieras a Start. Ponlo en las opciones del juego y reinícialo una vez.
 - **«El panel desapareció justo al empezar la carrera»** - comportamiento correcto. Vuelve solo con tu resultado. Para verlo a mitad del fin de semana, pulsa tu tecla de confirmación.
 - **«El panel muestra una imagen congelada de la app»** - es una copia en vivo de la ventana de la app, así que comprueba que siga abierta y sin minimizar.
-- **«En la esquina del panel pone REP y ese número parece mi rating»** - es tu Rating. La etiqueta está mal y se corregirá. Tus puntos de reputación están en **Mercado**, bajo **REPUTACIÓN**.
-
 ## Ver también
 
 - [Jugar en VR](ES-Playing-In-VR)
@@ -138,7 +132,7 @@ El panel es una copia de la ventana de la app, así que la barra superior viene 
 
 [English](VR-Troubleshooting) · **Español** · [Português](PT-VR-Troubleshooting) · [Italiano](IT-VR-Troubleshooting) · [Deutsch](DE-VR-Troubleshooting) · [Français](FR-VR-Troubleshooting) · [Русский](RU-VR-Troubleshooting) · [한국어](KO-VR-Troubleshooting)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

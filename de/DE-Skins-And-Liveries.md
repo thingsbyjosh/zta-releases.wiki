@@ -1,6 +1,6 @@
 # Lackierungen und Skin-Packs
 
-Was eine Lackierung innerhalb deiner Karriere ist, was sich beim Installieren eines Packs ändert, warum ein längst installiertes Pack womöglich nicht **INSTALLED** sagt, und wie du eine eigene Lackierung fährst.
+Was eine Lackierung innerhalb deiner Karriere ist, was sich beim Installieren eines Packs ändert, warum ein längst installiertes Pack womöglich nicht **INSTALLIERT** sagt, und wie du eine eigene Lackierung fährst.
 
 ## Eine Lackierung ist eine Einheit, keine Farbe
 
@@ -12,7 +12,7 @@ Kaufst du ein Auto, kaufst du es in der Lackierung, die beim Druck auf **BUY** a
 
 ## Vor dem Rennen eine auswählen
 
-Der Vorbereitungsbildschirm hat ein Feld mit der Überschrift **LIVERY**: eine Reihe Miniaturbilder und rechts ein Zähler wie **3/12** – die Lackierung, auf der du stehst, von allen, die dieses Auto hat. Die Miniaturbilder tragen keine Namen; zeig auf eines, und es nennt dir die Nummer der Lackierung. Das Feld zeichnet höchstens vierundzwanzig davon, auch wenn der Zähler mehr angibt. Der Vorbereitungsbildschirm eines Special Events hat dasselbe Feld.
+Der Vorbereitungsbildschirm hat ein Feld mit der Überschrift **Lackierung**: eine Reihe Miniaturbilder und rechts ein Zähler wie **3/12** – die Lackierung, auf der du stehst, von allen, die dieses Auto hat. Die Miniaturbilder tragen keine Namen; zeig auf eines, und es nennt dir die Nummer der Lackierung. Das Feld zeichnet höchstens vierundzwanzig davon, auch wenn der Zähler mehr angibt. Der Vorbereitungsbildschirm eines Special Events hat dasselbe Feld.
 
 Welches Miniaturbild beim Start hervorgehoben ist, in dem fährst du hinaus.
 
@@ -21,47 +21,43 @@ Vier Dinge nehmen dir die Wahl ab. Die Leiste wird dabei nicht entfernt, sondern
 | Goldener Chip neben dem Rennnamen | Was das Team entschieden hat |
 |---|---|
 | **SET BY CONTRACT** | Auto und Lackierung. Dein Team stellt beides. **Garage** sagt dasselbe in der Vertragsleiste: **Car fixed by team**, mit dem Namen des Autos. |
-| **Tryout — team car** | Auto, Lackierung und Renndistanz. Das Team leiht dir das Material für das Vorfahren. |
+| **Tryout – Teamauto** | Auto, Lackierung und Renndistanz. Das Team leiht dir das Material für das Vorfahren. |
 | **ASSESSMENT: ALL FIXED** | Auto, Lackierung und Distanz, im Einstufungsrennen. |
 | gar kein Feld | Das Auto hat nur eine Lackierung, oder das Team stellt es, ohne eine festzunageln. |
 
 ## Die Paarung, auf die du dich festlegst
 
-Ohne Vertrag wählst du Auto und Lackierung selbst, und das erste Rennen, das du in einer Serie *beendest*, legt diese Paarung für die Saison fest. Ein Abbruch legt nichts fest. Von da an wählt der Vorbereitungsbildschirm sie vor und zeigt den goldenen Chip **Championship livery**.
+Ohne Vertrag wählst du Auto und Lackierung selbst, und das erste Rennen, das du in einer Serie *beendest*, legt diese Paarung für die Saison fest. Ein Abbruch legt nichts fest. Von da an wählt der Vorbereitungsbildschirm sie vor und zeigt den goldenen Chip **Meisterschafts-Lackierung**.
 
 Dieser Chip ist die eine Ausnahme zur Tabelle oben. Er trägt ein Vorhängeschloss wie die anderen, aber gesperrt ist nichts: Die Miniaturbilder bleiben aktiv, und du kannst davon abweichen. Was du stattdessen bekommst, ist eine Warnung unter den Knöpfen, bevor du dich festlegst, und die Kosten noch einmal im Knopf selbst:
 
-> Switching colours mid-season costs −{cr}, settled after the race, and your image with sponsors takes the hit. The new car & livery become your ride.
+> Ein Farbwechsel mitten in der Saison kostet −{cr}, verrechnet nach dem Rennen, und dein Ansehen bei den Sponsoren leidet darunter. Ab jetzt fährst du das neue Auto mit der neuen Lackierung.
 
-Mitten in der Saison die Farben zu wechseln kostet also den genannten Betrag, abgerechnet nach dem Rennen, und dein Ansehen bei den Sponsoren nimmt Schaden; das neue Auto und die neue Lackierung werden dein Gefährt.
-
-Die Credits gehen ab, wenn das Rennen abgerechnet wird, nicht beim Druck auf den Knopf, und das Auto und die Lackierung, zu denen du gewechselt hast, sind die, an die du für den Rest der Saison gebunden bist. Der Schaden am Ansehen sind Reputationspunkte – die kleine Zahl in **Market**, unter **REPUTATION**. Aufgeschlüsselt wird er auf dem Bildschirm nie; du liest dort hinterher schlicht eine niedrigere Zahl.
-
-Gemeint ist nicht die vierstellige Zahl oben rechts in der Ecke der App. Diese Zahl sitzt hinter dem Kürzel **REP**, ist aber dein Rating. Das Kürzel steht an der falschen Stelle und wird korrigiert. [Glossar](DE-Glossary) stellt die beiden Zahlen nebeneinander.
+Die Credits gehen ab, wenn das Rennen abgerechnet wird, nicht wenn du den Knopf drückst, und das Auto und die Lackierung, auf die du gewechselt bist, werden zu denen, an die du für den Rest der Saison gebunden bist. Der Schlag gegen dein Image sind Reputationspunkte (das **REP** in den **Ergebnissen**), nicht das vierstellige **RATING** oben rechts. [Glossar](DE-Glossary) stellt die beiden Zahlen nebeneinander.
 
 Zwischen zwei Saisons ist das kostenlos. Deine letzte Paarung bleibt der Bequemlichkeit halber vorgewählt, und davon abzuweichen kostet nichts, bis du in der neuen Saison ein Rennen damit beendet hast. Unter Vertrag gibt es überhaupt nichts zu wechseln: Das entscheidet das Team.
 
 ## Eine Lackierung ist auch ein Team
 
-Eine Lackierung ist nicht nur, wie ein Auto aussieht. Jeder Lackierungs-Slot gehört zu einem Team, und dieser Teamname ist das, was du an einem Cockpit in **Paddock** und an einem Angebot in **Market** liest. Das Auto, das auf diesem Angebot abgebildet ist, ist das Auto, zu dem diese Lackierung gehört – also das Auto, das du bei einer Unterschrift tatsächlich fährst.
+Eine Lackierung ist nicht nur das Aussehen eines Autos. Jeder Lackierungs-Slot gehört einem Team, und diesen Teamnamen liest du auf einem Cockpit oder Angebot im **Paddock**. Das auf dem Angebot abgebildete Auto ist das Auto, zu dem die Lackierung gehört, also das, das du tatsächlich fährst, wenn du unterschreibst.
 
 Unterschreibst du bei einem echten Team, übernimmst du eines seiner Autos in seinen Farben, und das heißt: Der Fahrer, der darin saß, fährt es nicht mehr. In den Meisterschaften, die mit fester Aufstellung ausgeliefert werden, behält jeder Gegner das ganze Jahr über seine eigene Lackierung und seine eigene Nummer, das Auto neben dir wechselt zwischen den Läufen also nicht die Farbe. [Gegner und Startfelder](DE-Rivals-And-Grids) behandelt, was das mit dem Feld macht.
 
 ## Was ein Pack ändert und was nicht
 
-Ein Pack lackiert Slots neu, die es bereits gibt. Es fügt keine Autos hinzu und keine Lackierungen: Der Zähler im Feld **LIVERY** zeigt vorher und nachher dieselbe Zahl.
+Ein Pack lackiert Slots neu, die es bereits gibt. Es fügt keine Autos hinzu und keine Lackierungen: Der Zähler im Feld **Lackierung** zeigt vorher und nachher dieselbe Zahl.
 
-Wofür du es bekommst, ist alles, was aus diesen Slots gezeichnet wird. Auf der Strecke tragen die Autos die neue Lackierung, und das Startfeld übernimmt die Namen, die diese Lackierungen tragen – deshalb tauchen Fahrer nicht mehr in den Farben eines fremden Teams auf. In der App ersetzen die echten Fotos die Werksbilder auf der Karte in **Skins**, in **Garage**, in der Auswahl **LIVERY** und in **Memories**. Angebote in **Market** und Cockpitkarten in **Paddock** zeichnen weiterhin die Werkslackierung; dort ist nur das Bild veraltet, das Auto und das Cockpit dahinter sind die richtigen.
+Was du dafür bekommst, ist alles, was aus diesen Slots gezeichnet wird. Auf der Strecke tragen die Autos die neue Lackierung, und das Feld übernimmt die Namen dieser Lackierungen, weshalb Fahrer nicht mehr in den Farben eines Rivalenteams auftauchen. In der App ersetzen die echten Fotos die Werksfotos auf der Karte unter **Skins**, in der **Garage**, in der Auswahl **Lackierung** und in den **Erinnerungen**. Angebote und Cockpit-Karten im **Paddock** zeichnen weiterhin die Werkslackierung; dort ist nur das Bild veraltet, Auto und Cockpit dahinter sind die richtigen.
 
 Diese Fotos werden im Hintergrund aus den Vorschaubildern des Packs gebaut, sobald die App mit einem laufenden Spiel verbunden ist, und die Bildschirme wechseln von selbst um.
 
-Was ein Pack nicht tut: Es benennt die Teams, die du in **Market** und **Paddock** liest, nicht um, es ändert nicht, wer neben dir in der Startaufstellung steht, und es rührt weder deine Credits noch dein Rating noch deine Reputationspunkte an. Fahrer, die deine Karriere bereits versetzt hat, behalten das Cockpit, das der Markt ihnen gegeben hat, Lackierung hin oder her – denn genau diesen Wechsel sollst du ja sehen.
+Was ein Paket nicht tut: Es benennt die Teams, die du im **Paddock** liest, nicht um, ändert nicht, wer neben dir startet, und rührt deine Credits, dein Rating und deine Reputationspunkte nicht an. Fahrer, die deine Karriere schon versetzt hat, behalten das Cockpit, das sie bekommen haben, mit oder ohne Lackierung, denn genau diesen Wechsel sollst du sehen.
 
 ## Eine eigene Lackierung fahren
 
 Ja, das geht, und in dieser einen Frage stecken zwei verschiedene.
 
-Meinst du die Auswahl unter den Lackierungen, die ein Auto ohnehin hat, ist das das Feld **LIVERY** von oben. Da ist nichts zu installieren.
+Meinst du die Auswahl unter den Lackierungen, die ein Auto ohnehin hat, ist das das Feld **Lackierung** von oben. Da ist nichts zu installieren.
 
 Meinst du eine Lackierung, die du selbst gemacht oder außerhalb unserer Auswahlliste heruntergeladen hast: Dem Mod ist es egal, woher sie kommt. Er liest, was im Ordner `Vehicles\Textures\CustomLiveries\Overrides` deiner AMS2-Installation liegt, es zählt also alles, was dort liegt – über die App installiert, von Hand installiert, deins oder das von jemand anderem.
 
@@ -75,7 +71,7 @@ Drei Dinge lohnen sich zu wissen, wenn du selbst lackierst:
 
 ## Warum ein installiertes Pack nicht INSTALLED sagt
 
-An 7-Zip liegt es nicht. Es entpackt nur das Archiv: Lief die Installation bis **Installed · restart AMS2 to see it** durch, hat das Entpacken funktioniert und die Dateien liegen in deinem Spielordner. Das Abzeichen stellt eine ganz andere, viel strengere Frage, und es interessiert sich nicht dafür, wie das Pack dorthin kam – es liest den Lackierungsordner deines Spiels, nicht das, was du auf das Fenster gezogen hast.
+An 7-Zip liegt es nicht. Es entpackt nur das Archiv: Lief die Installation bis **Installiert · AMS2 neu starten, um es zu sehen** durch, hat das Entpacken funktioniert und die Dateien liegen in deinem Spielordner. Das Abzeichen stellt eine ganz andere, viel strengere Frage, und es interessiert sich nicht dafür, wie das Pack dorthin kam – es liest den Lackierungsordner deines Spiels, nicht das, was du auf das Fenster gezogen hast.
 
 Fang mit den beiden gewöhnlichen Ursachen an. Spiel und Mod lesen Lackierungen beide beim Start, eine Karte bleibt also so, wie sie war, bis Automobilista 2 einmal mit dem Pack an Ort und Stelle gelaufen ist. Und eine Karte existiert nur für Packs auf unserer Auswahlliste – installierst du etwas, das nicht darauf steht, funktionieren die Lackierungen auf der Strecke tadellos, aber es gibt hier keine Karte, die aufleuchten könnte.
 
@@ -93,11 +89,11 @@ Lesen solltest du die Zählung, nicht das Abzeichen. **19/28** sagt dir genau, w
 
 Automobilista 2 hängt jeden Gegner über den Namen seiner Lackierung an ein Auto. Benenne die Lackierung um, auf die das Startfeld zeigte, und das Spiel wirft den ganzen Eintrag dieses Autos still weg und setzt einen eigenen Fahrer hinein. Das Rennen läuft; nur fühlt sich die KI falsch an.
 
-Der Mod prüft das bei jedem Rennen und schreibt, was er gefunden hat – einschließlich der Frage, ob ein Pack überhaupt die Ursache ist –, in das Support-Protokoll, das **Settings** für dich öffnet. Die vollständige Darstellung und die Lösung stehen in [Gegner und Startfelder](DE-Rivals-And-Grids).
+Der Mod prüft das bei jedem Rennen und schreibt, was er gefunden hat – einschließlich der Frage, ob ein Pack überhaupt die Ursache ist –, in das Support-Protokoll, das **Einstellungen** für dich öffnet. Die vollständige Darstellung und die Lösung stehen in [Gegner und Startfelder](DE-Rivals-And-Grids).
 
 ## Wenn etwas nicht stimmt
 
-- **„Ich habe ein Pack installiert und die Karte sagt weiterhin INSTALL ↗"** – bisher hat es niemand gelesen. Starte Automobilista 2 einmal aus **Hub**, dann komm zurück.
+- **„Ich habe ein Paket installiert und auf der Karte steht immer noch INSTALL ↗"** - noch hat es niemand gelesen. Starte Automobilista 2 einmal mit **Spielen** und komm dann zurück.
 - **„Die Zählung sagt 6/28"** – sechs Lackierungen dieses Packs liegen an Ort und Stelle. Meist ist danach ein anderes Pack für dasselbe Auto hineingegangen.
 - **„Ich habe zwei Packs für ein Auto und nur eines hat das Abzeichen"** – das Abzeichen folgt den Lackierungen, die dein Spiel wirklich benutzt. Das ohne Abzeichen ist nicht installiert, oder nicht mehr.
 - **„Der Chip sagt Championship livery und hat ein Vorhängeschloss, aber ich kann die Miniaturbilder trotzdem anklicken"** – richtig. Dieser Chip benennt das Auto und die Lackierung, auf die du dich in dieser Saison festgelegt hast; er sperrt nichts. Davon abzuweichen ist erlaubt und kostet das, was die Warnung unter den Knöpfen sagt.
@@ -125,7 +121,7 @@ Der Mod prüft das bei jedem Rennen und schreibt, was er gefunden hat – einsch
 
 [English](Skins-And-Liveries) · [Español](ES-Skins-And-Liveries) · [Português](PT-Skins-And-Liveries) · [Italiano](IT-Skins-And-Liveries) · **Deutsch** · [Français](FR-Skins-And-Liveries) · [Русский](RU-Skins-And-Liveries) · [한국어](KO-Skins-And-Liveries)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

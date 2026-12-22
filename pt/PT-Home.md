@@ -7,14 +7,14 @@ Uma camada de carreira que roda por cima do Automobilista 2. Você ganha um pilo
 
 ## Comece por aqui
 
-O app se configura sozinho na primeira vez que você o abre, em cinco passos: uma tela de boas-vindas onde você escolhe o **Language** (o idioma da interface), depois **Finding Automobilista 2** (encontrar o jogo), **Display requirement** (o requisito de janela), **Prepare game assets** (as imagens) e **Your career** — onde você escolhe entre **New career** (carreira nova), **Import existing save** (importar um save que você já tem) e **Just explore** (só dar uma olhada). O passo das imagens monta as fotos dos carros e os mapas das pistas a partir da sua própria cópia do jogo; **Generate now** roda isso na hora, e se você pular, o app trabalha com imagens provisórias até você gerar as de verdade depois, em **Settings** (os ajustes).
+O app se configura sozinho na primeira vez que você o abre, em cinco passos: uma tela de boas-vindas onde você escolhe o **Idioma**, depois **Procurando Automobilista 2**, **Requisito de tela**, **Preparar assets do jogo** e **Sua carreira** — onde você escolhe entre **Nova carreira**, **Importar save existente** e **Só explorar**. O passo das imagens monta as fotos dos carros e os mapas das pistas a partir da sua própria cópia do jogo; **Gerar agora** roda isso na hora, e se você pular, o app trabalha com imagens provisórias até você gerar as de verdade depois, em **Ajustes**.
 
 Se você ainda não correu, leia estas páginas nesta ordem.
 
 1. [O que é o Zero to Apex](PT-What-Is-Zero-To-Apex) — o que o mod acrescenta e o que ele deixa quieto.
 2. [Requisitos e compatibilidade](PT-Requirements-And-Compatibility) — o que o seu PC e a sua instalação do AMS2 precisam ter.
 3. [Instalação](PT-Installing) — o instalador, o aviso do antivírus e a geração das imagens.
-4. [Conectar com o AMS2](PT-Linking-With-AMS2) — como o app encontra o jogo e se prende a ele. O **Hub** (a tela inicial) diz sem rodeios: *Press Play to launch AMS2 and connect.* — aperte Play para abrir o AMS2 e conectar.
+4. [Conectar com o AMS2](PT-Linking-With-AMS2) — como o app encontra o jogo e se prende a ele. O **Início** diz sem rodeios: *Aperte Jogar para abrir o AMS2 e conectar.* — aperte Play para abrir o AMS2 e conectar.
 5. [Ajustes obrigatórios no AMS2](PT-Required-AMS2-Settings) — os ajustes que precisam estar certos dentro do AMS2, a janela sem bordas e o **Shared Memory** entre eles.
 6. [Criar o seu piloto](PT-Creating-Your-Driver) — a ficha que você preenche antes de qualquer outra coisa.
 7. [A corrida de calibração](PT-The-Calibration-Race) — uma corrida de medição que fixa o nível de IA de onde você parte.
@@ -22,61 +22,62 @@ Se você ainda não correu, leia estas páginas nesta ordem.
 
 ## Como é uma corrida vista do app
 
-Você escolhe uma etapa em **Race** (o calendário) e abre a tela de pré-corrida: carro, pintura, **RACE LENGTH** (a distância da corrida) e, embaixo de **YOU PAY**, quanto o fim de semana custa a você. Você aperta **RACE THIS CAR** — ou **RENT**, se estiver alugando um carro. As abas somem e o app mostra **Race launched** com *Switch to Automobilista 2 to drive. Your result appears here once the race settles.*: passe para o AMS2 e dirija, que o resultado aparece aqui assim que a corrida for apurada.
+Você escolhe uma etapa em **Corridas** e abre a tela de pré-corrida: carro, pintura, **Duração** e, embaixo de **VOCÊ PAGA**, quanto o fim de semana custa a você. Você aperta **RACE THIS CAR** — ou **RENT**, se estiver alugando um carro. As abas somem e o app mostra **Corrida lançada** com *Troque para o Automobilista 2 para pilotar. Seu resultado aparece aqui assim que a corrida for registrada.*: passe para o AMS2 e dirija, que o resultado aparece aqui assim que a corrida for apurada.
 
-Você dirige. Quando a corrida é apurada, aquela mesma tela vira **Race scored** e diz o que ainda depende de você: *Exit the race in Automobilista 2 to get back to the main menu, and it opens here.* — saia da sessão no AMS2 e volte ao menu principal do jogo, que os resultados abrem aqui. Os resultados abrem, a loja de patrocínio vem em seguida se você tiver ganhado uma carta, e você cai de volta em **Race**.
+Você dirige. Quando a corrida é apurada, aquela mesma tela vira **Corrida registrada** e diz o que ainda depende de você: *Exit the race in Automobilista 2 to get back to the main menu, and it opens here.* — saia da sessão no AMS2 e volte ao menu principal do jogo, que os resultados abrem aqui. Os resultados abrem, a loja de patrocínio vem em seguida se você tiver ganhado uma carta, e você cai de volta em **Corridas**.
 
-As abas ficam escondidas de propósito enquanto há uma corrida no ar. O botão **Back** leva você de volta ao **Hub** sem mexer na corrida. Veja [A tela de pré-corrida](PT-Pre-Race) e [Como ler os seus resultados](PT-Reading-Your-Results).
+As abas ficam escondidas de propósito enquanto há uma corrida no ar. O botão **Voltar** leva você de volta ao **Início** sem mexer na corrida. Veja [A tela de pré-corrida](PT-Pre-Race) e [Como ler os seus resultados](PT-Reading-Your-Results).
 
-## O **REP** no canto superior direito é o seu Rating
+## Rating e REP
 
-No canto superior direito, embaixo do nome do seu piloto, o app escreve **REP** e um número de quatro dígitos. Esse número é o seu Rating: o seu nível esportivo, o que as equipes olham quando oferecem uma vaga a você. Não são os seus pontos de reputação, que começam em 0 e continuam sendo um número bem menor por muito tempo. A etiqueta está no lugar errado. Vai ser corrigida; até lá, leia aquele canto como o seu Rating.
+No canto superior direito, embaixo do seu nome de piloto, o app imprime **RATING** e um número de quatro dígitos: o seu nível esportivo, o que as equipes leem quando te oferecem uma vaga. Os seus pontos de reputação são um número à parte, mostrado como **REP** em **Resultados** e como o seu nível e a barra **FANBASE** no **Início**. [Glossário](PT-Glossary) os separa e lista o que move cada um.
 
-Os seus pontos de reputação estão em **Paddock** → **OPPORTUNITIES**, sob o título **REPUTATION**. Depois de uma corrida, a tela de resultados coloca os dois na sua frente ao mesmo tempo, como uma carta **ELO** e uma carta **REP**, lado a lado, cada uma com o antes, o depois e a variação — a prova mais rápida de que são dois números diferentes. O [Glossário](PT-Glossary) separa os dois direito e lista o que mexe em cada um.
+## Novidades na 0.8.3
+
+O Zero to Apex 0.8.3 precisa do **Automobilista 2 V1.7.0**. No branch `previousbuild` da Steam, mantenha a 0.8.2. Faça backup dos saves antes e, depois de instalar, vá em **Ajustes** → **Assets do jogo** → **Regenerar**. Chegam com ela as **licenças** de piloto e superlicenças, a F1 1989, 1990 e 1991 passa a seguir as novas classes F-Classic, e os grids são recarregados sem reiniciar o AMS2. Veja [Versões e atualizações](PT-Versions-And-Updates).
 
 ## O app, aba por aba
 
-São treze abas no alto da janela, nesta ordem.
+Doze abas correm no topo, nesta ordem, e **Ajustes** é a engrenagem ao lado dos seus créditos.
 
-| Aba | O que tem ali | Página |
+| Aba | O que há nela | Página |
 |---|---|---|
-| **Hub** | O seu Rating e a barra rumo ao próximo nível de carreira, a temporada num relance, as suas próximas corridas, os resultados recentes, os eventos especiais e **NEXT AVAILABLE** para adiantar o relógio | [O Hub](PT-Hub) |
-| **Race** | O calendário dia a dia: cartões de etapa com classe, pista, formato, distância, tamanho do grid e prêmio, filtros e o caminho para a pré-corrida | [Race](PT-Race) |
-| **Tree** | Todas as categorias do jogo dispostas por disciplina e por nível, de L1 a L7, com tudo acima do seu nível apagado | [O Tree](PT-Tree) |
-| **Championships** | As temporadas em que você está inscrito, as tabelas de pontos etapa a etapa e como entrar nas que estão trancadas | [Championships](PT-Championships) |
-| **Times** | O seu histórico de corridas. Abra uma e você tem o grid completo, os tempos de volta e as diferenças | [Race Times](PT-Times) |
-| **Paddock** | Três sub-abas: **OPPORTUNITIES** (o mercado de pilotos), **THE PADDOCK** (quem pilota onde, e até quando) e **MY CONTRACTS** (os seus contratos) | [Paddock](PT-Paddock) · [A tela **Market**](PT-Market) |
-| **Sponsors** | As suas cartas de patrocínio: os espaços que pagam, o banco que não paga e o que cada carta cobra de você | [Sponsors](PT-Sponsors) |
-| **Memories** | As eras históricas. Uma etapa diz **Requires its car** até você ter o carro, e uma era trancada informa o nível que ela pede | [Memories](PT-Memories) |
-| **Profile** | A sua ficha: faixa de Rating, posição no ranking mundial, arco de carreira, títulos, rivais, forma recente e as suas superlicenças | [Profile](PT-Profile) |
-| **Inbox** | Correspondência da sua empresária, entrevistas à imprensa, ofertas e conversas de negociação | [Inbox](PT-Inbox) |
-| **Garage** | Os carros que você tem, as fichas técnicas reais deles e a faixa com o seu contrato ativo | [Garage](PT-Garage) |
-| **Skins** | O catálogo de pinturas, o que já está instalado e a área onde você solta os pacotes | [Skins](PT-Skins) |
-| **Settings** | Dificuldade, configuração de corrida, o conteúdo que você tem, o seu controle, o comportamento da janela, os perfis, a geração de imagens de carros e pistas, a sua conta e o registro de suporte | [Settings](PT-Settings) |
+| **Início** | O seu Rating e a barra para o próximo nível de carreira, a temporada em um olhar, as próximas corridas, resultados recentes, eventos especiais e **PRÓXIMA DISPONÍVEL** para mover o relógio | [O Hub](PT-Hub) |
+| **Corridas** | O calendário dia a dia: cartões de etapa com classe, pista, formato, duração, tamanho do grid e prêmio, filtros e a entrada para o pré-corrida | [Race](PT-Race) |
+| **Paddock** | Quatro abas: **Ofertas**, **Procura-se piloto**, **Meus contratos** e **O paddock** | [Paddock](PT-Paddock) |
+| **Caixa de entrada** | E-mails da sua equipe, da imprensa e dos rivais, convites e ofertas | [Inbox](PT-Inbox) |
+| **Perfil** | O seu histórico: faixa de Rating, ranking mundial, arco da carreira, conquistas, rivais, forma recente, licenças de piloto e superlicenças | [Profile](PT-Profile) |
+| **Memórias** | As eras históricas. Uma etapa diz **Requer seu carro** até você tê-lo, e uma era travada diz o nível que exige | [Memories](PT-Memories) |
+| **Árvore** | Todas as séries do jogo organizadas por disciplina e nível, L1 a L7, com tudo acima do seu nível esmaecido | [O Tree](PT-Tree) |
+| **Campeonatos** | As temporadas em que você está inscrito, tabelas de pontos etapa a etapa e como entrar nas que estão travadas | [Championships](PT-Championships) |
+| **Tempos** | O seu registro de corridas. Abra uma e você tem o grid completo, tempos de volta e diferenças | [Race Times](PT-Times) |
+| **Patrocinadores** | As suas cartas de patrocínio: os slots que pagam, o banco que não paga e o que cada carta pede de você | [Sponsors](PT-Sponsors) |
+| **Garagem** | Os carros que você tem, as especificações reais e a faixa do contrato ativo | [Garage](PT-Garage) |
+| **Skins** | O catálogo de pinturas, o que já está instalado e a área para soltar pacotes | [Skins](PT-Skins) |
+| **Ajustes** | Dificuldade, configuração da corrida, ritmo da carreira, o conteúdo que você possui, o controle, perfis, geração de imagens de carros e pistas, a sua conta e o registro de suporte | [Settings](PT-Settings) |
 
-Não existe aba Market. O mercado de pilotos mudou para dentro do **Paddock**, como sub-aba **OPPORTUNITIES**, e todo botão de "vá ver as ofertas" espalhado pelo app leva até lá.
+Não há aba Market: toda oferta, vaga aberta, renovação e convite está no **Paddock**.
 
-Um numerozinho numa aba quer dizer que tem coisa nova desde a última vez que você olhou. **Paddock**, **Sponsors** e **Memories** acendem quando há um aumento de verdade; **Inbox** simplesmente conta as mensagens não lidas e zera conforme você lê.
+Um numerozinho numa aba quer dizer que tem coisa nova desde a última vez que você olhou. **Paddock**, **Patrocinadores** e **Memórias** acendem quando há um aumento de verdade; **Caixa de entrada** simplesmente conta as mensagens não lidas e zera conforme você lê.
 
-A barra de cima carrega o resto: os seus créditos, o botão **EN**/**ES** que troca o idioma da interface, e minimizar, janela e fechar. O **Auto-switch focus** em **Settings** põe o AMS2 na frente quando a corrida começa e traz o app de volta quando ela termina; desligue e você mesmo cuida das janelas.
+A barra superior leva o resto: os seus créditos, o botão de bandeira que troca o idioma da interface, e minimizar, janela e fechar. **Troca automática de foco** em **Ajustes** põe o AMS2 na frente quando uma corrida começa e o app de volta quando termina; desligue e você gerencia a janela sozinho.
 
 ## Telas que não são abas
 
 Estas abrem dentro de um fluxo, então não adianta procurar por elas na barra de abas.
 
-- [A tela de pré-corrida](PT-Pre-Race) — a última tela antes de você dirigir. Abre a partir de um cartão de etapa em **Race**, de um evento especial ou de uma substituição que você aceitou no **Inbox**.
-- [As ofertas](PT-Offers) — a ficha completa de uma oferta. Abre ao clicar no cartão dela em **OPPORTUNITIES**.
-- [A tela de negociação](PT-Negotiation) — o vai e vem com uma equipe. Abre a partir de uma oferta e das mensagens de renovação.
-- [Testes de avaliação](PT-Tryouts) — a corrida-teste que uma equipe pode exigir antes de pôr uma oferta de verdade na mesa.
-- [A loja de patrocínio](PT-Card-Shop) — a **Sponsorship shop**, a loja de patrocínio. Abre sozinha depois de uma corrida em que você ganhou uma carta, e a partir de **Shop pending from your last race** em **Sponsors** se você a tiver fechado.
-- [A virada de temporada](PT-Season-Rollover) — a tela cheia de **Season end** que roda quando o relógio entra num ano novo.
-- [Eventos especiais](PT-Special-Events) — o carrossel do **Hub** e a grade completa por trás dele.
+- [A tela de pré-corrida](PT-Pre-Race) — a última tela antes de pilotar. Abre de um cartão de etapa em **Corridas**, de um evento especial ou de uma substituição que você aceitou na **Caixa de entrada**.
+- [As ofertas](PT-Offers) — a ficha completa de uma oferta, a partir do **Paddock**.
+- [Testes de avaliação](PT-Tryouts) — a corrida de audição que uma equipe pode exigir antes de colocar uma oferta real na mesa.
+- [A loja de patrocínio](PT-Card-Shop) — **Loja de Patrocinadores**. Abre sozinha depois de uma corrida quando você ganhou um cartão, e a partir de **Loja pendente da sua última corrida** em **Patrocinadores** se você a fechou.
+- [A virada de temporada](PT-Season-Rollover) — a tela de **Season end** que assume quando o relógio cruza para um ano novo.
+- [Eventos especiais](PT-Special-Events) — o carrossel no **Início** e a grade completa atrás dele.
 
 ## Como a carreira funciona
 
 Comece pelo [Glossário](PT-Glossary). Ele separa Rating, reputação, XP e nível de carreira — quatro números que o app rotula de formas que se confundem.
 
-Depois, mais ou menos na ordem em que começam a importar: [A escada e o acesso às séries](PT-The-Ladder-And-Series-Access) para o que o seu nível abre; [O relógio e o calendário](PT-The-Clock-And-The-Calendar) para como o tempo passa e quanto custa pular datas; [Contratos](PT-Contracts) para o que você assinou e quando começa a valer; [O mercado de pilotos](PT-The-Driver-Market) para como as equipes escolhem entre os candidatos; [Negociar](PT-Negotiating) para o que dá mesmo para exigir; [Dinheiro](PT-Money) para onde vão os créditos; [Cartas de patrocinador](PT-Sponsor-Cards) para as cartas que devolvem dinheiro a você; [Dificuldade e IA adaptativa](PT-Difficulty-And-Adaptive-AI) para o nível da IA e como ele aprende o seu ritmo; [Rivais e grids](PT-Rivals-And-Grids) para quem está correndo contra você; [Clima e formato de corrida](PT-Weather-And-Race-Format) para do que uma corrida é feita; [Superlicenças](PT-Superlicenses) para as permissões que alguns campeonatos exigem; e [O mundo vivo](PT-The-Living-World) para tudo o que acontece nos fins de semana em que você não correu.
+Depois, mais ou menos na ordem em que passam a importar: [A escada e o acesso às séries](PT-The-Ladder-And-Series-Access) para o que o seu nível abre; [O relógio e o calendário](PT-The-Clock-And-The-Calendar) para como o tempo anda e quanto custa pular; [Contratos](PT-Contracts) para o que você assinou e quando começa; [The Driver Market](PT-The-Driver-Market) para como as equipes escolhem entre candidatos; [Dinheiro](PT-Money) para onde vão os créditos; [Cartas de patrocinador](PT-Sponsor-Cards) para as cartas que te pagam de volta; [Dificuldade e IA adaptativa](PT-Difficulty-And-Adaptive-AI) para o nível da IA e como ela aprende o seu ritmo; [Rivais e grids](PT-Rivals-And-Grids) para contra quem você corre; [Clima e formato de corrida](PT-Weather-And-Race-Format) para do que uma corrida é feita; [Superlicenças](PT-Superlicenses) e [Glossário](PT-Glossary) para as licenças que as séries exigem; e [O mundo vivo](PT-The-Living-World) para tudo o que acontece nos fins de semana em que você não correu.
 
 ## O que dá para correr
 
@@ -94,13 +95,12 @@ Quando algo estiver esquisito, [Resolvendo problemas](PT-Troubleshooting) é a l
 
 ## Se algo parecer errado
 
-- **"O canto diz REP, mas aquele número parece o meu ELO"** - é o seu Rating. A etiqueta está errada e vai ser corrigida. O [Glossário](PT-Glossary) põe os dois números lado a lado.
-- **"Cadê o Market? Não tem aba Market"** - está dentro do **Paddock**, na sub-aba **OPPORTUNITIES**. Botões que ainda dizem **View in Market**, como o de um e-mail de oferta no **Inbox**, levam exatamente para lá. Veja [A tela **Market**](PT-Market).
-- **"Minhas abas sumiram"** - elas se escondem enquanto uma corrida está lançada, para você não sair de uma corrida em andamento. O **Back** leva você ao **Hub** e traz as abas de volta; a corrida no AMS2 segue sem você olhando.
-- **"Terminei a corrida e o app continua esperando"** - os resultados abrem quando você sai da sessão no AMS2 e volta ao menu principal dele. [Como ler os seus resultados](PT-Reading-Your-Results) explica o que fazer se mesmo assim não chegarem.
-- **"AMS2 didn't start in time."** - o app não conseguiu abrir o jogo. Comece por [Conectar com o AMS2](PT-Linking-With-AMS2) e depois vá a [Resolvendo problemas](PT-Troubleshooting).
-- **"Shared Memory disabled in AMS2"** - sem isso o mod não consegue ler os seus resultados. Resolva em [Ajustes obrigatórios no AMS2](PT-Required-AMS2-Settings).
-- **"O app está no idioma errado"** - o botão **EN**/**ES** na barra de cima troca. Esse botão é a única troca de idioma depois que a carreira está rodando; **Settings** não tem uma.
+- **"Cadê o Market? Não há aba Market"** - tudo sobre vagas está no **Paddock**.
+- **"Minhas abas sumiram"** - elas se escondem enquanto uma corrida é lançada, para você não sair de uma corrida em andamento. **Voltar** te devolve ao **Início** e as traz de volta; a corrida no AMS2 continua sem você assistindo.
+- **"Terminei a corrida e o app continua esperando"** - os resultados abrem quando você sai da sessão no AMS2 e volta ao menu principal. [Como ler os seus resultados](PT-Reading-Your-Results) explica o que fazer se mesmo assim não chegarem.
+- **"O AMS2 não iniciou a tempo."** - o app não conseguiu abrir o jogo. Comece por [Conectar com o AMS2](PT-Linking-With-AMS2), depois [Resolvendo problemas](PT-Troubleshooting).
+- **"Shared Memory desativada no AMS2"** - o mod não consegue ler os seus resultados sem ela. Coloque em **Project CARS 2** no AMS2: veja [Ajustes obrigatórios no AMS2](PT-Required-AMS2-Settings).
+- **"O app está no idioma errado"** - o botão de bandeira na barra superior troca. Veja [Ajudando com o seu idioma](PT-Helping-With-Your-Language).
 
 ## Veja também
 
@@ -113,7 +113,7 @@ Quando algo estiver esquisito, [Resolvendo problemas](PT-Troubleshooting) é a l
 
 [English](Home) · [Español](ES-Home) · **Português** · [Italiano](IT-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Русский](RU-Home) · [한국어](KO-Home)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

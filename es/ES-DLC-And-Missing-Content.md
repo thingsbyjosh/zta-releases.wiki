@@ -4,7 +4,7 @@ Qué hace la carrera con los packs de Automobilista 2 que no tienes, y cómo com
 
 ## No necesitas nada de eso
 
-Zero to Apex está hecho para funcionar con el AMS2 base. En el **Árbol**, 27 de las 102 fichas llevan la etiqueta morada **DLC**; las otras 75 categorías corren con contenido que el juego ya te dio. Puedes subir los siete niveles, ganar campeonatos y retirarte sin comprar un solo pack.
+Zero to Apex está hecho para funcionar con el AMS2 base. En el **Árbol**, las categorías que necesitan contenido de pago llevan una etiqueta morada **DLC**; las demás corren con contenido que el juego ya te dio. Puedes subir los siete niveles, ganar campeonatos y retirarte sin comprar un solo pack.
 
 El contenido que falta no detiene nunca la carrera, la desvía. Una cita en un circuito que no tienes se muda a otro circuito. Una categoría sin ningún coche que puedas usar se bloquea, y la escalera sigue por su lado. Los eventos especiales son el único sitio donde no hay ni mudanza ni desvío.
 
@@ -18,7 +18,7 @@ La ventana lista todos los packs, una línea cada uno: el nombre del pack, luego
 
 | Botón | Qué hace |
 |---|---|
-| **Auto** | Lo predeterminado. El pack sigue lo que la app encuentra en tu instalación, y la línea dice por dónde ha salido: **activado por detección** o **desactivado por detección**. |
+| **Auto** | Lo predeterminado. El pack sigue lo que la app encuentra en tu instalación, y la línea dice por dónde ha salido: **activo por detección** o **inactivo por detección**. |
 | **Sí** | Le estás diciendo a la app que lo tienes, piense lo que piense. |
 | **No** | Le estás diciendo a la app que juegue como si no lo tuvieras. |
 
@@ -44,6 +44,8 @@ La cita se muda en vez de desaparecer. En su ficha de **Carreras**, un pequeño 
 
 El suplente es elegido, no aleatorio, y a una misma cita le toca siempre el mismo. La app busca primero el mismo recinto en una época que sí tengas — una versión más antigua o más nueva de ese circuito vale, y coge la más cercana a la época de la propia serie —, y luego cualquier trazado de ese recinto. Si eso falla, coge otro circuito del mismo tipo: un trazado de carretera se sustituye por otro de carretera, un óvalo por un óvalo, un circuito de karting por otro de karting, y prefiere uno de categoría parecida en el mismo continente antes de preocuparse por cuadrar la época o el país. Los trazados monstruosos, el Nordschleife y el Gesamtstrecke completo, no se usan nunca como suplentes de la cita de otro; se corren cuando el calendario los pide de verdad.
 
+Dentro de una temporada el suplente tampoco se repite. La app recorre las citas del campeonato en orden y se salta los circuitos que el campeonato ya visita y los que ya ha dado a una cita anterior, mientras quede otro circuito adecuado. Solo cuando están todos los del tipo cogidos se repite un recinto, y eso puede pasar en las categorías con pocos circuitos entre los que elegir, como el rallycross.
+
 Lo único que cambia es el recinto. La fecha, el formato, la duración de la carrera, el tamaño de la parrilla, los puntos y el premio son los de la cita que escribió el campeonato. Cuando un fin de semana junta varias clases, se muda entero a un mismo suplente, así que una cita multiclase nunca se parte entre dos circuitos.
 
 Cuando no hay nada apropiado instalado, la cita se bloquea en su lugar. Su etiqueta de estado pone **Bloqueada**, la ficha lleva **Requiere DLC** seguido del nombre del pack, y no se puede entrar. El filtro **Bloqueadas**, arriba de **Carreras**, las reúne todas. Ese bloqueo vive en **Carreras**: **Campeonatos** es una vista informativa y sigue imprimiendo el nombre original del circuito de la cita.
@@ -52,7 +54,7 @@ Cuando no hay nada apropiado instalado, la cita se bloquea en su lugar. Su etiqu
 
 Los coches no se sustituyen. Si una categoría se queda sin ningún coche que puedas usar, se bloquea la serie entera — todas sus citas, toda la temporada —, marcadas **Bloqueada** y **Requiere DLC** con el pack que necesita. Esta comprobación va antes que la de los circuitos, así que una serie bloqueada por sus coches sigue bloqueada fuera donde fuese a correr.
 
-Ese bloqueo llega más lejos que el calendario. **Mercado** deja de ofrecer asientos en esa serie, porque una oferta que no podrías correr es una trampa, y ningún ascenso de cantera te encamina hacia ella. Los rivales del pack también desaparecen: una parrilla se construye solo con los modelos que puedes usar, así que un coche que te falta no se pone nunca a tu lado.
+Ese bloqueo llega más lejos que el calendario. **Paddock** deja de ofrecer asientos en esa serie, porque una oferta que no podrías correr es una trampa, y ningún ascenso de cantera te encamina hacia ella. Los rivales del pack también desaparecen: una parrilla se construye solo con los modelos que puedes usar, así que un coche que te falta no se pone nunca a tu lado.
 
 Cuando una categoría conserva parte de sus coches, no se bloquea nada. La parrilla sencillamente usa los que tienes.
 
@@ -120,7 +122,7 @@ El coche no está vendido, ni perdido, ni devuelto. La propiedad vive en tu part
 
 [English](DLC-And-Missing-Content) · **Español** · [Português](PT-DLC-And-Missing-Content) · [Italiano](IT-DLC-And-Missing-Content) · [Deutsch](DE-DLC-And-Missing-Content) · [Français](FR-DLC-And-Missing-Content) · [Русский](RU-DLC-And-Missing-Content) · [한국어](KO-DLC-And-Missing-Content)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

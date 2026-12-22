@@ -7,14 +7,14 @@ Eine Karriereebene, die auf Automobilista 2 aufsetzt. Du bekommst einen Fahrer, 
 
 ## Hier geht es los
 
-Beim ersten Start richtet sich die App in fünf Schritten selbst ein: eine Willkommensseite, auf der du deine **Language** (Sprache) wählst, dann **Finding Automobilista 2** (das Spiel suchen), **Display requirement** (Anforderung an den Anzeigemodus), **Prepare game assets** (Bildmaterial vorbereiten) und **Your career** (deine Karriere) – dort entscheidest du dich für **New career**, **Import existing save** oder **Just explore**. Der Bildmaterial-Schritt baut Fahrzeugfotos und Streckenkarten aus deiner eigenen Kopie des Spiels; **Generate now** startet ihn an Ort und Stelle, und wenn du ihn überspringst, arbeitet die App so lange mit Platzhaltern, bis du die Bilder später über **Settings** (Einstellungen) erzeugst.
+Beim ersten Start richtet sich die App in fünf Schritten selbst ein: eine Willkommensseite, auf der du deine **Sprache** wählst, dann **Automobilista 2 wird gesucht** (das Spiel suchen), **Anzeigeanforderung** (Anforderung an den Anzeigemodus), **Spiel-Assets vorbereiten** (Bildmaterial vorbereiten) und **Deine Karriere** (deine Karriere) – dort entscheidest du dich für **Neue Karriere**, **Spielstand importieren** oder **Nur erkunden**. Der Bildmaterial-Schritt baut Fahrzeugfotos und Streckenkarten aus deiner eigenen Kopie des Spiels; **Jetzt generieren** startet ihn an Ort und Stelle, und wenn du ihn überspringst, arbeitet die App so lange mit Platzhaltern, bis du die Bilder später über **Einstellungen** erzeugst.
 
 Wenn du noch kein Rennen gefahren bist, lies das Folgende der Reihe nach.
 
 1. [Was Zero to Apex ist](DE-What-Is-Zero-To-Apex) – was der Mod hinzufügt und was er unangetastet lässt.
 2. [Voraussetzungen und Kompatibilität](DE-Requirements-And-Compatibility) – was dein PC und deine AMS2-Installation mitbringen müssen.
 3. [Installation](DE-Installing) – das Installationsprogramm, die Warnung des Virenscanners und der Schritt mit dem Bildmaterial.
-4. [Die Verbindung mit AMS2](DE-Linking-With-AMS2) – wie die App das Spiel findet und sich an es hängt. **Hub** (die Übersichtsseite der App) sagt es unmissverständlich: *Press Play to launch AMS2 and connect.*
+4. [Die Verbindung mit AMS2](DE-Linking-With-AMS2) – wie die App das Spiel findet und sich an es hängt. **Zentrale** (die Übersichtsseite der App) sagt es unmissverständlich: *Drück Spielen, um AMS2 zu starten und zu verbinden.*
 5. [Erforderliche AMS2-Einstellungen](DE-Required-AMS2-Settings) – die Einstellungen in AMS2, die der Mod braucht, darunter der randlose Fenstermodus und **Shared Memory**.
 6. [Deinen Fahrer anlegen](DE-Creating-Your-Driver) – die Karte, die du vor allem anderen ausfüllst.
 7. [Das Kalibrierungsrennen](DE-The-Calibration-Race) – ein Messrennen, das die KI-Stufe festlegt, mit der du startest.
@@ -22,61 +22,62 @@ Wenn du noch kein Rennen gefahren bist, lies das Folgende der Reihe nach.
 
 ## Wie ein Rennen aus Sicht der App aussieht
 
-Du suchst dir in **Race** (dem Rennkalender) einen Lauf aus und öffnest seinen Vorstartbildschirm: Auto, Lackierung, **RACE LENGTH** (Renndistanz) und unter **YOU PAY**, was dich das Wochenende kostet. Du drückst **RACE THIS CAR** – oder **RENT**, wenn du ein Auto mietest. Die Reiter verschwinden, und die App zeigt **Race launched** mit dem Hinweis *Switch to Automobilista 2 to drive. Your result appears here once the race settles.*
+Du suchst dir in **Rennen** (dem Rennkalender) einen Lauf aus und öffnest seinen Vorstartbildschirm: Auto, Lackierung, **Rennlänge** (Renndistanz) und unter **DU ZAHLST**, was dich das Wochenende kostet. Du drückst **RACE THIS CAR** – oder **RENT**, wenn du ein Auto mietest. Die Reiter verschwinden, und die App zeigt **Rennen gestartet** mit dem Hinweis *Wechsle zu Automobilista 2, um zu fahren. Dein Ergebnis erscheint hier, sobald das Rennen ausgewertet ist.*
 
-Du fährst. Sobald das Rennen abgerechnet ist, wird aus demselben Bildschirm **Race scored**, und er sagt dir, was noch an dir hängt: *Exit the race in Automobilista 2 to get back to the main menu, and it opens here.* Die Ergebnisse gehen auf, danach folgt der Sponsorenshop, sobald du dir eine Karte verdient hast, und am Ende landest du wieder in **Race**.
+Du fährst. Sobald das Rennen abgerechnet ist, wird aus demselben Bildschirm **Rennen gewertet**, und er sagt dir, was noch an dir hängt: *Exit the race in Automobilista 2 to get back to the main menu, and it opens here.* Die Ergebnisse gehen auf, danach folgt der Sponsorenshop, sobald du dir eine Karte verdient hast, und am Ende landest du wieder in **Rennen**.
 
-Dass die Reiter während eines laufenden Rennens fehlen, ist Absicht. Ein **Back**-Knopf bringt dich zurück zum **Hub**, ohne das Rennen anzurühren. Siehe [Der Vorstartbildschirm](DE-Pre-Race) und [Dein Ergebnis lesen](DE-Reading-Your-Results).
+Dass die Reiter während eines laufenden Rennens fehlen, ist Absicht. Ein **Zurück**-Knopf bringt dich zurück zum **Zentrale**, ohne das Rennen anzurühren. Siehe [Der Vorstartbildschirm](DE-Pre-Race) und [Dein Ergebnis lesen](DE-Reading-Your-Results).
 
-## REP oben rechts ist dein Rating
+## Rating und REP
 
-Oben rechts, unter deinem Fahrernamen, schreibt die App **REP** und eine vierstellige Zahl. Diese Zahl ist dein Rating: dein sportliches Niveau, das die Teams lesen, wenn sie dir ein Cockpit anbieten. Es sind nicht deine Reputationspunkte, die bei 0 anfangen und noch sehr lange eine viel kleinere Zahl bleiben. Die Beschriftung sitzt an der falschen Stelle. Sie wird korrigiert; bis dahin liest du diese Ecke als dein Rating.
+Oben rechts, unter deinem Fahrernamen, schreibt die App **RATING** und eine vierstellige Zahl: dein sportliches Niveau, das Teams lesen, wenn sie dir ein Cockpit anbieten. Deine Reputationspunkte sind eine eigene Zahl, in den **Ergebnissen** als **REP** und in der **Zentrale** als deine Stufe und der **FANBASE**-Balken. [Glossar](DE-Glossary) nimmt beide auseinander und listet, was jede bewegt.
 
-Deine Reputationspunkte stehen in **Paddock** → **OPPORTUNITIES**, unter der Überschrift **REPUTATION**. Nach einem Rennen zeigt **Results** beide gleichzeitig, als **ELO**-Karte und als **REP**-Karte, nebeneinander mit jeweils eigenem Vorher, Nachher und Veränderung – der schnellste Beweis, dass es zwei verschiedene Zahlen sind. Das [Glossar](DE-Glossary) nimmt sie sauber auseinander und listet auf, was jede von beiden bewegt.
+## Neu in 0.8.3
+
+Zero to Apex 0.8.3 braucht **Automobilista 2 V1.7.0**. Auf dem Steam-Zweig `previousbuild` bleib bei 0.8.2. Sichere zuerst deine Spielstände und geh nach der Installation zu **Einstellungen** → **Spiel-Assets** → **Neu generieren**. Damit kommen die Fahrer-**Lizenzen** und Superlizenzen, F1 1989, 1990 und 1991 folgen den neuen F-Classic-Klassen, und die Aufstellungen werden ohne Neustart von AMS2 neu geladen. Siehe [Versionen und Updates](DE-Versions-And-Updates).
 
 ## Die App, Reiter für Reiter
 
-Oben laufen dreizehn Reiter durch, in dieser Reihenfolge.
+Oben laufen zwölf Reiter in dieser Reihenfolge, und **Einstellungen** ist das Zahnrad neben deinen Credits.
 
 | Reiter | Was dort steckt | Seite |
 |---|---|---|
-| **Hub** | Dein Rating und der Balken zur nächsten Karrierestufe, die Saison auf einen Blick, deine nächsten Rennen, aktuelle Ergebnisse, Sonderveranstaltungen und **NEXT AVAILABLE**, um die Uhr weiterzustellen | [Der Hub](DE-Hub) |
-| **Race** | Der Kalender Tag für Tag: Lauf-Karten mit Klasse, Strecke, Format, Distanz, Feldgröße und Preisgeld, dazu Filter und der Weg in den Vorstart | [Race](DE-Race) |
-| **Tree** | Alle Serien des Spiels, nach Disziplin und Stufe sortiert, L1 bis L7, wobei alles über deiner Stufe abgedunkelt ist | [Der Tree](DE-Tree) |
-| **Championships** | Die Saisons, in denen du eingeschrieben bist, die Punktetabellen Lauf für Lauf, und wie du in die gesperrten hineinkommst | [Championships](DE-Championships) |
-| **Times** | Dein Rennprotokoll. Öffne einen Eintrag und du bekommst das komplette Feld, Rundenzeiten und Abstände | [Rennzeiten](DE-Times) |
-| **Paddock** | Drei Unterreiter: **OPPORTUNITIES** (der Fahrermarkt), **THE PADDOCK** (wer wo fährt, und bis wann) und **MY CONTRACTS** | [Paddock](DE-Paddock) · [Der Market-Bildschirm](DE-Market) |
-| **Sponsors** | Deine Sponsorenkarten: die Plätze, die auszahlen, die Bank, die es nicht tut, und was jede Karte von dir verlangt | [Sponsors](DE-Sponsors) |
-| **Memories** | Die historischen Epochen. Ein Lauf zeigt **Requires its car**, solange dir das Auto nicht gehört, und eine gesperrte Epoche nennt die Stufe, die sie verlangt | [Memories](DE-Memories) |
-| **Profile** | Deine Bilanz: Rating-Band, Weltrangplatz, Karriereverlauf, Erfolge, Rivalen, aktuelle Form und deine Superlizenzen | [Profile](DE-Profile) |
-| **Inbox** | Post von deiner Managerin, Presseinterviews, Angebote und Verhandlungsverläufe | [Inbox](DE-Inbox) |
+| **Zentrale** | Dein Rating und der Balken zur nächsten Karrierestufe, die Saison auf einen Blick, deine nächsten Rennen, aktuelle Ergebnisse, Sonderveranstaltungen und **NÄCHSTES FREIES RENNEN**, um die Uhr weiterzustellen | [Der Hub](DE-Hub) |
+| **Rennen** | Der Kalender Tag für Tag: Lauf-Karten mit Klasse, Strecke, Format, Distanz, Feldgröße und Preisgeld, dazu Filter und der Weg in den Vorstart | [Race](DE-Race) |
+| **Paddock** | Vier Reiter: **Angebote**, **Fahrer gesucht**, **Meine Verträge** und **Das Paddock** (wer wo fährt) | [Paddock](DE-Paddock) |
+| **Posteingang** | Post von deinem Team, der Presse und Rivalen, Einladungen und Angebote | [Inbox](DE-Inbox) |
+| **Profil** | Deine Bilanz: Rating-Band, Weltrang, Karriereverlauf, Ehrungen, Rivalen, jüngste Form, deine Rennlizenzen und Superlizenzen | [Profile](DE-Profile) |
+| **Erinnerungen** | Die historischen Epochen. Ein Lauf zeigt **Erfordert ihr Auto**, solange dir das Auto nicht gehört, und eine gesperrte Epoche nennt die Stufe, die sie verlangt | [Memories](DE-Memories) |
+| **Baum** | Alle Serien des Spiels, nach Disziplin und Stufe sortiert, L1 bis L7, wobei alles über deiner Stufe abgedunkelt ist | [Der Tree](DE-Tree) |
+| **Meisterschaften** | Die Saisons, in denen du eingeschrieben bist, die Punktetabellen Lauf für Lauf, und wie du in die gesperrten hineinkommst | [Championships](DE-Championships) |
+| **Zeiten** | Dein Rennprotokoll. Öffne einen Eintrag und du bekommst das komplette Feld, Rundenzeiten und Abstände | [Rennzeiten](DE-Times) |
+| **Sponsoren** | Deine Sponsorenkarten: die Plätze, die auszahlen, die Bank, die es nicht tut, und was jede Karte von dir verlangt | [Sponsors](DE-Sponsors) |
 | **Garage** | Die Autos, die dir gehören, ihre echten Daten und die Leiste mit deinem laufenden Vertrag | [Garage](DE-Garage) |
 | **Skins** | Der Lackierungskatalog, was bereits installiert ist, und die Ablagefläche für Pakete | [Skins](DE-Skins) |
-| **Settings** | Schwierigkeit, Rennaufbau, die Inhalte, die dir gehören, dein Controller, das Fensterverhalten, Profile, die Erzeugung von Fahrzeug- und Streckenbildern, dein Konto und das Support-Protokoll | [Settings](DE-Settings) |
+| **Einstellungen** (Zahnrad) | Schwierigkeit, Renneinstellungen, Karrieretempo, deine Inhalte, dein Controller, Profile, Erzeugung von Auto- und Streckenbildern, dein Konto und das Support-Log | [Settings](DE-Settings) |
 
-Einen Market-Reiter gibt es nicht. Der Fahrermarkt ist in **Paddock** umgezogen, als dessen Unterreiter **OPPORTUNITIES**, und jeder Knopf im Rest der App, der dich zu den Angeboten schicken will, landet genau dort.
+Einen Markt-Reiter gibt es nicht: Jedes Angebot, jedes freie Cockpit, jede Verlängerung und jede Einladung liegt im **Paddock**.
 
-Eine kleine Zahl auf einem Reiter heißt: Da ist etwas Neues, seit du zuletzt hingesehen hast. **Paddock**, **Sponsors** und **Memories** leuchten bei einem echten Zuwachs auf; **Inbox** zählt schlicht die ungelesene Post und leert sich beim Lesen.
+Eine kleine Zahl auf einem Reiter heißt: Da ist etwas Neues, seit du zuletzt hingesehen hast. **Paddock**, **Sponsoren** und **Erinnerungen** leuchten bei einem echten Zuwachs auf; **Posteingang** zählt schlicht die ungelesene Post und leert sich beim Lesen.
 
-Die obere Leiste trägt den Rest: dein Guthaben, den **EN**/**ES**-Knopf, der die Sprache der Oberfläche umschaltet, sowie Minimieren, Fenstermodus und Schließen. **Auto-switch focus** in **Settings** holt AMS2 nach vorn, wenn ein Rennen startet, und die App wieder nach vorn, wenn es endet; schalte es ab, und du verwaltest die Fenster selbst.
+Die obere Leiste trägt den Rest: deine Credits, den Flaggenknopf, der die Sprache der Oberfläche wechselt, sowie Minimieren, Fenstermodus und Schließen. **Automatischer Fokuswechsel** in den **Einstellungen** holt AMS2 nach vorn, wenn ein Rennen startet, und die App wieder nach vorn, wenn es endet; schaltest du es aus, verwaltest du das Fenster selbst.
 
 ## Bildschirme, die keine Reiter sind
 
 Diese öffnen sich aus einem Ablauf heraus – in der Reiterleiste musst du sie also gar nicht erst suchen.
 
-- [Der Vorstartbildschirm](DE-Pre-Race) – der letzte Bildschirm, bevor du fährst. Er öffnet sich aus einer Lauf-Karte in **Race**, aus einer Sonderveranstaltung oder aus einem Ersatzeinsatz, den du in **Inbox** angenommen hast.
-- [Angebote](DE-Offers) – das vollständige Blatt zu einem Angebot. Es öffnet sich mit einem Klick auf dessen Karte in **OPPORTUNITIES**.
-- [Der Verhandlungsbildschirm](DE-Negotiation) – das Hin und Her mit einem Team. Öffnet sich aus einem Angebot und aus Verlängerungspost.
+- [Der Vorstartbildschirm](DE-Pre-Race) – der letzte Bildschirm, bevor du fährst. Er öffnet sich aus einer Lauf-Karte in **Rennen**, aus einer Sonderveranstaltung oder aus einem Ersatzeinsatz, den du in **Posteingang** angenommen hast.
+- [Angebote](DE-Offers) — das vollständige Blatt eines Angebots, aus dem **Paddock**.
 - [Tryouts](DE-Tryouts) – das Vorfahren, das ein Team verlangen kann, bevor es ein echtes Angebot auf den Tisch legt.
-- [Der Sponsorenshop](DE-Card-Shop) – der **Sponsorship shop**. Er geht nach einem Rennen von allein auf, wenn du dir eine Karte verdient hast, und über **Shop pending from your last race** in **Sponsors**, falls du ihn geschlossen hast.
+- [Der Sponsorenshop](DE-Card-Shop) – der **Sponsoren-Shop**. Er geht nach einem Rennen von allein auf, wenn du dir eine Karte verdient hast, und über **Shop ausstehend von deinem letzten Rennen** in **Sponsoren**, falls du ihn geschlossen hast.
 - [Der Jahreswechsel](DE-Season-Rollover) – die Übernahme **Season end**, die läuft, wenn die Uhr ins neue Jahr wechselt.
-- [Special Events](DE-Special-Events) – das Karussell auf dem **Hub** und das vollständige Raster dahinter.
+- [Special Events](DE-Special-Events) – das Karussell auf dem **Zentrale** und das vollständige Raster dahinter.
 
 ## Wie die Karriere funktioniert
 
 Fang beim [Glossar](DE-Glossary) an. Es trennt Rating, Reputation, XP und Karrierestufe – vier Zahlen, deren Beschriftungen sich in der App überschneiden.
 
-Danach, ungefähr in der Reihenfolge, in der sie wichtig werden: [Die Leiter und der Zugang zu den Serien](DE-The-Ladder-And-Series-Access) dafür, was deine Stufe öffnet; [Die Uhr und der Kalender](DE-The-Clock-And-The-Calendar) dafür, wie die Zeit läuft und was Überspringen kostet; [Verträge](DE-Contracts) für das, was du unterschrieben hast und ab wann es gilt; [Der Fahrermarkt](DE-The-Driver-Market) dafür, wie Teams zwischen Kandidaten wählen; [Verhandeln](DE-Negotiating) dafür, was du wirklich herausholen kannst; [Geld](DE-Money) dafür, wo die Credits hingehen; [Sponsorenkarten](DE-Sponsor-Cards) für die Karten, die dir etwas zurückzahlen; [Schwierigkeit und adaptive KI](DE-Difficulty-And-Adaptive-AI) für die KI-Stufe und wie sie dein Tempo lernt; [Gegner und Startfelder](DE-Rivals-And-Grids) dafür, gegen wen du fährst; [Wetter und Rennformat](DE-Weather-And-Race-Format) dafür, woraus ein Rennen besteht; [Superlizenzen](DE-Superlicenses) für die Berechtigungen, die manche Meisterschaften verlangen; und [Die lebende Welt](DE-The-Living-World) für alles, was an den Wochenenden passiert, an denen du nicht gefahren bist.
+Dann, ungefähr in der Reihenfolge, in der sie wichtig werden: [Die Leiter und der Zugang zu den Serien](DE-The-Ladder-And-Series-Access) dazu, was dein Level öffnet; [Die Uhr und der Kalender](DE-The-Clock-And-The-Calendar) dazu, wie die Zeit läuft und was Überspringen kostet; [Verträge](DE-Contracts) dazu, was du unterschrieben hast und wann es beginnt; [Der Fahrermarkt](DE-The-Driver-Market) dazu, wie Teams zwischen Kandidaten wählen; [Geld](DE-Money) dazu, wohin die Credits gehen; [Sponsorenkarten](DE-Sponsor-Cards) zu den Karten, die dir Geld zurückbringen; [Schwierigkeit und adaptive KI](DE-Difficulty-And-Adaptive-AI) zum KI-Level und wie es deine Pace lernt; [Gegner und Startfelder](DE-Rivals-And-Grids) dazu, gegen wen du fährst; [Wetter und Rennformat](DE-Weather-And-Race-Format) dazu, woraus ein Rennen besteht; [Superlizenzen](DE-Superlicenses) und [Glossar](DE-Glossary) zu den Lizenzen, die Serien verlangen; und [Die lebende Welt](DE-The-Living-World) zu allem, was an den Wochenenden passiert, an denen du nicht gefahren bist.
 
 ## Was du fahren kannst
 
@@ -94,13 +95,12 @@ Wenn etwas nicht stimmt, ist [Fehlersuche](DE-Troubleshooting) die lange Liste d
 
 ## Wenn etwas seltsam aussieht
 
-- **„In der Ecke steht REP, aber die Zahl sieht aus wie mein ELO"** – es ist dein Rating. Die Beschriftung ist falsch und wird korrigiert. Das [Glossar](DE-Glossary) stellt die beiden Zahlen nebeneinander.
-- **„Wo ist der Markt? Es gibt keinen Market-Reiter"** – in **Paddock**, Unterreiter **OPPORTUNITIES**. Knöpfe, auf denen noch **View in Market** steht, etwa der in einer Angebotsmail in **Inbox**, bringen dich genau dorthin. Siehe [Der Market-Bildschirm](DE-Market).
-- **„Meine Reiter sind verschwunden"** – sie verstecken sich, solange ein Rennen gestartet ist, damit du dich nicht aus einem laufenden Rennen wegklicken kannst. **Back** bringt dich zum **Hub** zurück und die Reiter mit; das Rennen in AMS2 läuft ohne dein Zusehen weiter.
+- **„Wo ist der Markt? Es gibt keinen Markt-Reiter"** - alles rund um Cockpits steht im **Paddock**.
+- **„Meine Reiter sind verschwunden"** – sie verstecken sich, solange ein Rennen gestartet ist, damit du dich nicht aus einem laufenden Rennen wegklicken kannst. **Zurück** bringt dich zum **Zentrale** zurück und die Reiter mit; das Rennen in AMS2 läuft ohne dein Zusehen weiter.
 - **„Ich bin im Ziel und die App wartet immer noch"** – die Ergebnisse gehen auf, wenn du die Session in AMS2 verlässt und zurück ins Hauptmenü des Spiels kommst. [Dein Ergebnis lesen](DE-Reading-Your-Results) behandelt, was zu tun ist, wenn sie trotzdem nicht kommen.
 - **„AMS2 didn't start in time."** – die App konnte das Spiel nicht starten. Fang bei [Die Verbindung mit AMS2](DE-Linking-With-AMS2) an, danach [Fehlersuche](DE-Troubleshooting).
-- **„Shared Memory disabled in AMS2"** – ohne diese Einstellung kann der Mod deine Ergebnisse nicht lesen. Behoben wird das in [Erforderliche AMS2-Einstellungen](DE-Required-AMS2-Settings).
-- **„Die App ist in der falschen Sprache"** – der **EN**/**ES**-Knopf in der oberen Leiste schaltet sie um. Dieser Knopf ist der einzige Sprachumschalter, sobald deine Karriere läuft; in **Settings** gibt es keinen.
+- **„Shared Memory disabled in AMS2"** - ohne Shared Memory kann der Mod deine Ergebnisse nicht lesen. Stell es in AMS2 auf **Project CARS 2**: siehe [Erforderliche AMS2-Einstellungen](DE-Required-AMS2-Settings).
+- **„Die App ist in der falschen Sprache"** - der Flaggenknopf in der oberen Leiste wechselt sie. Siehe [Bei deiner Sprache helfen](DE-Helping-With-Your-Language).
 
 ## Siehe auch
 
@@ -113,7 +113,7 @@ Wenn etwas nicht stimmt, ist [Fehlersuche](DE-Troubleshooting) die lange Liste d
 
 [English](Home) · [Español](ES-Home) · [Português](PT-Home) · [Italiano](IT-Home) · **Deutsch** · [Français](FR-Home) · [Русский](RU-Home) · [한국어](KO-Home)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Automatic adaptation of the English original. Corrections welcome on Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

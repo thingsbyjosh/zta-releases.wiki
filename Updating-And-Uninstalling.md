@@ -2,6 +2,10 @@
 
 How the app updates itself, what it writes into your Automobilista 2 folder, and how to get every one of those files back.
 
+## Updating to 0.8.3
+
+Back up `%LocalAppData%\ZeroToApex\saves` first. This version works with AMS2 V1.7.0 only; if you stay on the `previousbuild` branch on Steam, keep 0.8.2. After installing, go to **Settings** → **Game assets** → **Regenerate**, and do not open an updated career with 0.8.2 again. [[Versions-And-Updates]] has the steps.
+
 ## Updating the app
 
 The app checks for a new version each time it opens. If there is one, a panel headed **Update available** appears with the version number, a **What's new** list and two buttons.
@@ -18,7 +22,7 @@ Close Automobilista 2 before you install one. The update does not close the game
 
 ## What an update does to your career
 
-Nothing. Careers, profiles, settings and logs live in `%LOCALAPPDATA%\ZeroToApex`, and no update touches that folder. A save written by an older build opens after updating with its per-category difficulty, weather mode, yellow-flag setting, telemetry choice and contracts as they were. If your career came from a build that kept its files under the old folder name, the app still finds it. A career left loose outside the saves folder is filed into it on the next start, season and championship standings included, and it never overwrites a newer one sitting there.
+Careers, profiles, settings and logs live in `%LOCALAPPDATA%\ZeroToApex`, and installing a version does not touch that folder. A career opened in a newer version is updated, and going back to an older one is not supported. A save written by an older build opens after updating with its per-category difficulty, weather mode, yellow-flag setting, telemetry choice and contracts as they were. If your career came from a build that kept its files under the old folder name, the app still finds it. A career left loose outside the saves folder is filed into it on the next start, season and championship standings included, and it never overwrites a newer one sitting there.
 
 What an update does change is the mod's own data: calendars, series and the recommended livery list. The app checks that data every time it starts and copies the new version in when it has changed, so it lands on the first start after installing — which is the restart the updater does for you.
 
@@ -36,7 +40,7 @@ Three things, and they come back three different ways.
 
 | What | Where | Who takes it back |
 |---|---|---|
-| AI grids for the classes you race | `UserData\CustomAIDrivers` | **Restore originals**, and the uninstaller |
+| AI grids for the classes you race | `UserData\CustomAIDrivers` | the app when you close it, **Restore originals**, and the uninstaller |
 | `dinput8.dll`, the file the game loads the mod through | next to the game's executable | the app when you close it, and the uninstaller |
 | Livery packs you installed from **Skins** | `Vehicles\Textures\CustomLiveries\Overrides` | nobody |
 
@@ -144,6 +148,6 @@ Both are covered under what uninstalling leaves behind, above.
 
 **English** · [Español](ES-Updating-And-Uninstalling) · [Português](PT-Updating-And-Uninstalling) · [Italiano](IT-Updating-And-Uninstalling) · [Deutsch](DE-Updating-And-Uninstalling) · [Français](FR-Updating-And-Uninstalling) · [Русский](RU-Updating-And-Uninstalling) · [한국어](KO-Updating-And-Uninstalling)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

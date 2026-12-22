@@ -8,7 +8,7 @@ Toda esta página trata de una sola cifra: la fuerza de la IA que el mod escribe
 
 En **Ajustes** → **Dificultad** decides cómo se elige esa cifra. Lleva el subtítulo *Define el desafío general* y contiene seis tarjetas: **Fácil**, **Media**, **Difícil**, **Extrema**, **Adaptativa** y **Fija**.
 
-Siempre puedes comprobar con qué número salió una carrera sin fiarte de nada de lo que dice esta página. Mientras el mod está escribiendo tu carrera, el panel que dibuja sobre el juego muestra **DIFICULTAD IA** con la cifra, y detrás el valor de agresividad como `agr`. Y **Ajustes** → **Soporte** → **Registro de actividad** → **Ver registro** abre la carpeta donde viven tus registros. Allí queda anotado cada cambio de dificultad, con la categoría, el número de antes y el de después.
+Siempre puedes comprobar con qué número salió una carrera sin fiarte de nada de lo que dice esta página. Mientras el mod está escribiendo tu carrera, el panel que dibuja sobre el juego muestra **DIFICULTAD IA** con la cifra, y detrás el valor de agresividad como `agr`. Y **Ajustes** → **Soporte** → **Registro de actividad** → **Ver log** abre la carpeta donde viven tus registros. Allí queda anotado cada cambio de dificultad, con la categoría, el número de antes y el de después.
 
 ## Los seis modos
 
@@ -43,7 +43,7 @@ Pasa el ratón por el número grande y se despliega **POR CATEGORÍA**, con una 
 
 Una categoría en la que nunca has corrido no tiene número propio. Toma prestado tu nivel. En el desplegable **POR CATEGORÍA** su fila dice *de la comunidad · aún sin correr* donde iría el número de carreras; en **Dificultad por categoría** aparece marcada como **SEMBRADA** y su cifra lleva un `≈`. En cuanto la corras una vez, empieza a llevar la suya.
 
-Unas pocas categorías arrancan desfasadas a propósito, porque se sabe que la IA del juego es blanda o dura en ellas y hay carreras compartidas suficientes para demostrarlo. Hoy hay exactamente una: la TSI Cup empieza dos puntos por encima de tu nivel, lo que se ve como un `+2` en su fila sembrada antes incluso de que hayas entrado. En cuanto la corres una vez, manda tu resultado y la corrección deja de aplicarse.
+Una categoría que corres por primera vez parte de tu número habitual más la mayor parte de lo que otros jugadores necesitaron en sus primeras carreras allí, medido a partir de datos de carreras compartidos. La TSI Cup y el karting empiezan 8 puntos más arriba, la Copa Uno 1 más arriba, y los coches TC60S 3 o 4 más abajo. Tu primera temporada busca que vayas segundo o tercero, lo bastante cerca para ganar algunas carreras, y en tus tres primeras carreras en cada categoría se ajusta más rápido, hasta 16 puntos por carrera en cualquier sentido. A partir de la cuarta, y desde tu segunda temporada, se mueve hasta 8 puntos por carrera, y una carrera fuera de lo normal solo cambia el número si aceptas la oferta.
 
 ### Qué le enseña una carrera
 
@@ -55,8 +55,11 @@ Una carrera no enseña absolutamente nada cuando ocurre cualquiera de estas cosa
 - No marcaste ninguna vuelta válida.
 - Menos de tres rivales de tu propia clase marcaron vuelta. En una carrera multiclase solo cuenta la tuya.
 - Era una prueba, un **Test de superlicencia** o la carrera de calibración.
+
 - **Dificultad IA** estaba en **Heredado** en **Ajustes** → **Configuración de carrera**, así que el mod no sabe con qué número corrió la carrera.
 - No estás en **Adaptativa**. Los preajustes y **Fija** congelan todas las categorías donde estén.
+
+Una carrera en mojado mueve el número igual que una en seco, y el número baja tan rápido como sube.
 
 El registro anota cuál de ellas fue. Una categoría bloqueada no está en esa lista: la carrera sigue contando y tu vuelta se sigue midiendo, solo que el número no se mueve.
 
@@ -64,7 +67,7 @@ Una carrera suelta tampoco mueve una categoría por sí sola. Cada una decide so
 
 ### Ajuste manual
 
-**Ajuste manual** vive dentro de la tarjeta **Adaptativa** una vez la seleccionas: botones de menos y más alrededor de un número con signo, de -5 a +5. Se aplica encima de todas las categorías, y es un desplazamiento deliberado, no una corrección: el mod sabe que lo has pedido tú y no intenta desaprenderlo.
+**Ajuste manual** vive dentro de la tarjeta **Adaptativa** una vez la seleccionas: botones de menos y más alrededor de un número con signo, de -10 a +10. Se aplica encima de todas las categorías, y es un desplazamiento deliberado, no una corrección: el mod sabe que lo has pedido tú y no intenta desaprenderlo.
 
 Úsalo cuando el modo tenga el número bien y aun así quieras correr por encima o por debajo.
 
@@ -80,11 +83,11 @@ Una categoría sembrada no se puede bloquear por su cuenta, y su candado aparece
 
 **Resultados** tiene dos tarjetas sobre la dificultad, y hacen cosas distintas.
 
-**¿Cómo se sintió?** pregunta *¿Qué tal el ritmo de la IA en esta carrera?* en una escala de cinco pasos, de **Demasiado fácil** a **Demasiado difícil**, con motivos opcionales debajo: *Iban muy agrupados*, *Iban dispersos, sin pelea*, *Conducían como robots*, *Todos pararon en la misma vuelta*, *Nunca defienden ni adelantan*, *La salida y la primera vuelta*, *Su ritmo en mojado*, *Fue cosa de mi coche o de mi día, no de ellos*. Marcar la escala ya es la respuesta; el botón **Enviar** solo confirma que está guardada.
+**Qué tal se te ha dado** pregunta *¿Qué tal el ritmo de la IA en esta carrera?* en una escala de cinco pasos, de **Muy fácil** a **Muy difícil**, con motivos opcionales debajo: *Iban muy agrupados*, *Iban dispersos, sin pelea*, *Conducían como robots*, *Todos pararon en la misma vuelta*, *Nunca defienden ni adelantan*, *La salida y la primera vuelta*, *Su ritmo en mojado*, *Fue cosa de mi coche o de mi día, no de ellos*. Marcar la escala ya es la respuesta; el botón **Enviar** solo confirma que está guardada.
 
 Su efecto sobre tu partida es pequeño a propósito. Solo cuentan los dos extremos, solo cuando das el mismo dos veces seguidas en la misma categoría, y entonces mueve esa categoría un único punto. Cualquier respuesta intermedia no cambia nada en local, y una categoría en la que aún no has corrido no tiene número propio que empujar, así que allí la respuesta solo viaja. En un preajuste o en **Fija** no mueve nada, y la tarjeta te dice adónde va: *Tu respuesta sale con esta carrera cuando salgas de esta pantalla*, o *El envío está desactivado, así que esto se queda en tu máquina y solo afina tu partida*.
 
-**Diferencia inusual** es la objetiva, y solo aparece cuando la diferencia fue demasiado grande para creérsela. Dice *Has rodado un X% más rápido que la IA que peleaba por el podio. Demasiada diferencia como para tomarla al pie de la letra: puede ser el circuito o la clase, no tu nivel*, y ofrece el nivel que pondría si se creyera la carrera: **Ponerla en 96** frente a **Fue algo puntual**. Funciona igual al revés: cuando la IA fue la más rápida, la tarjeta abre con *La IA que peleaba por el podio ha rodado un X% más rápido que tú*.
+**Distancia poco habitual** es la objetiva, y solo aparece cuando la diferencia fue demasiado grande para creérsela. Dice *Has rodado un X% más rápido que la IA que peleaba por el podio. Demasiada diferencia como para tomarla al pie de la letra: puede ser el circuito o la clase, no tu nivel*, y ofrece el nivel que pondría si se creyera la carrera: **Ponerla en 96** frente a **Ha sido algo puntual**. Funciona igual al revés: cuando la IA fue la más rápida, la tarjeta abre con *La IA que peleaba por el podio ha rodado un X% más rápido que tú*.
 
 Lee la línea de debajo antes de cerrar la pantalla. Cuando dice *Si no respondes, esta carrera no contará para la dificultad adaptativa*, el mod no ha aplicado nada y está esperándote: rechazar, ignorarla o cerrar el juego dejan la categoría exactamente donde estaba. Es deliberado, porque la causa habitual de una diferencia salvaje es un coche roto o un neumático destrozado, no una dificultad equivocada, y un accidente no debería costarte varios fines de semana limpios de remontada.
 
@@ -100,26 +103,26 @@ Conviene saber por qué antes de tirar de **Alta**. Cada rival de tu parrilla ll
 
 Así que **Baja** no desactiva el contacto. Baja lo duro que ataca y defiende el conjunto; el rival al que se escribió agresivo sigue siendo el coche más agresivo de la pista. Y hay una carrera que ignora el ajuste por completo: un **Test de superlicencia** corre siempre con agresividad máxima, con la IA a 120 y con los errores de la IA del juego desactivados, porque está pensado para que ganarlo cueste.
 
-Los errores tampoco son tuyos mientras **Dificultad IA** esté en **Auto**. El mod escribe el ajuste de errores de la IA de AMS2 en cada carrera: el máximo en series hasta nivel 4, un escalón menos de nivel 5 en adelante. Los rivales bloquean ruedas, se van largos y regalan posiciones más a menudo en las categorías de abajo que en la élite, y eso es parte de lo que hace que el pie de la escalera se sienta como el pie de la escalera. Si prefieres conservar tu propio valor, pon **Dificultad IA** en **Heredado** dentro de **Ajustes** → **Configuración de carrera**; pero eso entrega el bloque entero, dificultad incluida, y entonces la categoría no aprende nada.
+Los errores tampoco son tuyos mientras **Dificultad IA** esté en **Auto**. El mod escribe el ajuste de errores de la IA de AMS2 en cada carrera: el máximo en series hasta nivel 4, un escalón menos de nivel 5 en adelante. Los eventos especiales son la excepción: cada evento fija el suyo, y el que no lo dice corre con el ajuste **x2** del juego. Los rivales bloquean ruedas, se van largos y regalan posiciones más a menudo en las categorías de abajo que en la élite, y eso es parte de lo que hace que el pie de la escalera se sienta como el pie de la escalera. Si prefieres conservar tu propio valor, pon **Dificultad IA** en **Heredado** dentro de **Ajustes** → **Configuración de carrera**; pero eso entrega el bloque entero, dificultad incluida, y entonces la categoría no aprende nada.
 
-La lluvia se trata aparte. Si alguna sesión del fin de semana está mojada, el ajuste de la IA para lluvia baja, y baja más cuanto más fuerte llueve. El número en seco no se toca.
+Hay un número por categoría, lluvia incluida. En lluvia corres con el número de tu categoría, y la diferencia entre pilotos sale de la habilidad en mojado de cada uno; con lluvia fuerte, la TSI Cup y el karting tienen en cuenta lo distinta que conduce la IA allí.
 
 ## Cuánto vale la dificultad
 
 El nivel al que corres no son puntos gratis. Cada rival vale más valoración cuando la IA está alta, así que la misma victoria paga una subida mayor, y la reputación que da terminar en los puntos también escala con el nivel de la IA. El premio en metálico y la XP no se mueven con él: esos dependen de la serie, del pelotón y de dónde acabes.
 
-Esa valoración es el número de la esquina superior derecha de la app, bajo tu nombre, el que lleva la etiqueta **REP** con cuatro dígitos. Esa etiqueta está mal puesta. **Ese número es tu Rating, no tus puntos de reputación**: los puntos de reputación son la cifra pequeña de **Mercado**, bajo **REPUTACIÓN**. La etiqueta se corregirá; hasta entonces, lee la esquina como tu Rating.
+Ese rating es el número de la esquina superior derecha de la app, bajo tu nombre, con la etiqueta **RATING**. Los puntos de reputación son una cifra aparte, en la tarjeta **REP** de **Resultados**.
 
 ## Carreras que nunca usan tu número
 
 | Carrera | Con qué corre la IA |
 |---|---|
 | La carrera de calibración | El nivel en el que dejaste el deslizador en la pantalla del mánager |
-| Una prueba | Fija en 80, igual para todo el mundo |
+| Una prueba | El número que tendría una carrera de esa serie, según tu modo de dificultad y el nivel propio de la clase |
 | **Test de superlicencia** | 120, agresividad máxima, errores de la IA desactivados |
 | Cualquier cosa con **Dificultad IA** en **Heredado** | Lo último que hubieras dejado en tu propia Custom Race |
 
-Ninguna de las cuatro enseña nada a tus categorías.
+Ninguno de los cuatro enseña nada a tus categorías. En dificultad adaptativa, las pruebas son algo más difíciles desde la 0.8.3: ganar a cuatro rivales pide más o menos el ritmo de pelear en cabeza con una parrilla llena. Con dificultad fija, tu número se respeta.
 
 ## Si algo parece raro
 
@@ -128,11 +131,11 @@ Ninguna de las cuatro enseña nada a tus categorías.
 - **«Los rivales de mi fichero de Custom AI Drivers están en 0,3, ¿esa es la dificultad?»** - no. La cifra de cada rival es su parte del nivel de la IA, no un nivel propio: la cabeza del pelotón se sitúa cerca del techo del rango y la cola por debajo, y ese reparto es lo que hace que una parrilla de novatos se estire y una profesional llegue pegada. Subir el nivel de la IA desplaza al pelotón entero hacia arriba; no cambia esas cifras.
 - **«El número adaptativo de la app no es el que vi en el juego»** - la cifra grande de la tarjeta es tu nivel, la media de tus categorías, más el ajuste. La carrera sale con el número propio de la categoría más ese mismo ajuste. Pasa el ratón, lee **POR CATEGORÍA** y compara la fila de la categoría que corriste.
 - **«¿Por qué no baja de 80?»** - si estás en **Media**, 80 es el suelo de su banda por diseño; **Fácil** es el preajuste que corre de 70 a 80. En **Adaptativa** sí llega a 70, pero el número grande es una media, así que una categoría que baja apenas la mueve: lee las filas. Y comprueba que esté aprendiendo: una categoría no aprende nada de una carrera de la que abandonaste, de una con menos de tres rivales de tu clase, mientras está bloqueada, ni mientras **Dificultad IA** está en **Heredado**.
-- **«Elegí Fácil al crear el perfil y la IA está igual»** - eso era el **Ritmo de carrera**, no la dificultad. Escala en un cuarto, arriba o abajo, el dinero, la REP y la XP que ganas, queda fijo para toda la vida de esa partida y **Ajustes** lo muestra en solo lectura con la nota *No cambia la IA en pista: esa se ajusta sola a tu ritmo.* La IA está en el bloque **Dificultad**, justo encima.
+- **«Elegí Fácil al crear el perfil y la IA está igual»** - eso era el **Ritmo de carrera**, no la dificultad. Escala en un cuarto, arriba o abajo, el dinero, la REP y la XP que ganas, y no cambia a la IA en pista. Puedes cambiarlo en **Ajustes**; la IA la fija el bloque **Dificultad**.
 - **«La agresividad está en Baja y me siguen entrando por dentro»** - **Baja** baja al pelotón entero, no desarma a los rivales agresivos, que conservan su carácter. Comprueba que la carrera no fuese un **Test de superlicencia**, que corre siempre con agresividad máxima tengas lo que tengas puesto.
 - **«Puse los errores de la IA bajos en el juego y me los cambia»** - el mod escribe ese ajuste en cada carrera mientras **Dificultad IA** esté en **Auto**: el máximo hasta nivel 4, un escalón menos por encima. **Heredado** te lo devuelve, junto con la dificultad.
 - **«Una categoría muestra un número al que nunca he corrido»** - busca **SEMBRADA** y *de la comunidad · aún sin correr* en la fila. Está siguiendo tu nivel, más una corrección si esa categoría tiene una. Tu primera carrera allí sustituye a las dos cosas.
-- **«La dificultad de la categoría no se movió después de una carrera»** - abre **Ajustes** → **Soporte** → **Ver registro** y lee los ficheros de la carpeta que se abre. Una carrera descartada anota por qué, y una que sí enseñó algo anota el número de antes y el de después.
+- **«La dificultad de la categoría no se movió después de una carrera»** - abre **Ajustes** → **Soporte** → **Ver log** y lee los ficheros de la carpeta que se abre. Una carrera descartada anota por qué, y una que sí enseñó algo anota el número de antes y el de después.
 - **«Respondí Demasiado fácil y no pasó nada»** - hace falta la misma respuesta extrema dos veces seguidas en la misma categoría. No hace nada fuera de **Adaptativa**, nada en una categoría en la que aún no has corrido y nada en una bloqueada.
 - **«Me salió la tarjeta de Diferencia inusual, la ignoré y la dificultad se quedó igual»** - es el resultado previsto. Cuando la tarjeta avisa de que la carrera no contará salvo que respondas, no se ha aplicado nada, y el único botón que cambia algo es **Ponerla en**.
 - **«Bloqueé una categoría y mi nivel cambió igualmente»** - el bloqueo congela el número propio de esa categoría. Sigue contando para la media, tu ajuste se sigue aplicando encima y las demás categorías siguen aprendiendo.
@@ -154,7 +157,7 @@ Ninguna de las cuatro enseña nada a tus categorías.
 
 [English](Difficulty-And-Adaptive-AI) · **Español** · [Português](PT-Difficulty-And-Adaptive-AI) · [Italiano](IT-Difficulty-And-Adaptive-AI) · [Deutsch](DE-Difficulty-And-Adaptive-AI) · [Français](FR-Difficulty-And-Adaptive-AI) · [Русский](RU-Difficulty-And-Adaptive-AI) · [한국어](KO-Difficulty-And-Adaptive-AI)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._

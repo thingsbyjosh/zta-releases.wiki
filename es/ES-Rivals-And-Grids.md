@@ -6,9 +6,9 @@ Quién se alinea contigo, cuántos son, a qué ritmo van y cómo corren.
 
 Cada clase que usa la carrera profesional tiene su propio pelotón de pilotos con nombre. La app escribe esos pelotones en `UserData\CustomAIDrivers`, dentro de tu carpeta de Automobilista 2, cada vez que pulsas **Jugar**, un instante antes de que Steam abra el juego.
 
-Automobilista 2 lee esa carpeta una vez, mientras carga, y ya no vuelve a mirarla. Casi todo lo demás de esta página se deduce de ese único hecho. Un fichaje, una retirada, un límite nuevo de coches o un cambio de perfil de carrera llegan a la pista en el siguiente arranque, no en la siguiente carrera.
+La app escribe esa carpeta y, cuando las parrillas de pilotos cambian con AMS2 en marcha, las recarga en el juego, pidiendo reiniciar solo si eso falla. Casi todo lo demás de esta página se deriva de lo que hay en esos archivos.
 
-Cuando la app sabe que las alineaciones en pista se han quedado atrás, lo dice en la barra superior: **Las parrillas en pista están desactualizadas** — *Ha habido cambios de asiento desde que arrancó AMS2. El juego solo lee las parrillas al iniciarse, así que reinícialo para correr contra las alineaciones nuevas* —, con un botón **Reiniciar AMS2 ahora**. Nunca lo ofrece durante una carrera que ya has lanzado.
+Si esa recarga no consigue poner al día las alineaciones en pista, la app lo dice en la barra superior: **Las parrillas en pista están desactualizadas** — *Ha habido cambios de asiento desde que arrancó AMS2. El juego solo lee las parrillas al iniciarse, así que reinícialo para correr contra las alineaciones nuevas* —, con un botón **Reiniciar AMS2 ahora**. Nunca lo ofrece durante una carrera que ya has lanzado.
 
 ## Quién anda ahí fuera
 
@@ -18,7 +18,7 @@ En tu parrilla conviven tres tipos de piloto.
 
 **La generación que crece contigo.** Un grupo de pilotos inventados empieza en karting el mismo año que tú y sube hasta donde le da su propio techo. Algunos llegan arriba contigo; otros se atascan en las copas menores y desaparecen. Cuatro de ellos te siguen de serie en serie y te escriben a **Correos**: Lucia Vega, Kenji Mori, Thiago Rocha y Amara Diallo. Lucia solo corre series modernas, así que una temporada de época no te la pondrá delante. Su talento es innato y no crece con los años: lo que crece es lo conocidos que son. Envejecen y se retiran contigo.
 
-**Pilotos que inventa el mundo.** Los asientos que dejan libres las retiradas y los ascensos se rellenan desde abajo con novatos de diecisiete a veintidós años. Sus nombres se recombinan a partir de nombres y apellidos reales de la misma nacionalidad que la gente que ya corre esa serie, así que una serie brasileña produce novatos brasileños y no un nombre sacado de un bombo.
+**Pilotos que inventa el mundo.** Los asientos que dejan libres las retiradas y los ascensos se rellenan desde abajo con novatos de dieciocho a veintiséis años. Sus nombres se recombinan a partir de nombres y apellidos reales de la misma nacionalidad que la gente que ya corre esa serie, así que una serie brasileña produce novatos brasileños y no un nombre sacado de un bombo.
 
 Puedes leer el reparto entero sin lanzar nada. **Paddock** muestra quién conduce dónde y hasta cuándo, y qué asientos están libres. **Tiempos** guarda la parrilla completa y los tiempos por vuelta de cada carrera que has corrido. **Campeonatos** tiene la tabla. **Perfil** muestra a tus rivales más directos con el cara a cara, y el ranking mundial.
 
@@ -26,7 +26,7 @@ Puedes leer el reparto entero sin lanzar nada. **Paddock** muestra quién conduc
 
 Cada piloto entra en el juego con un nombre y un código de país. Automobilista 2 tira sin decir nada cualquier código que no reconozca, y ese piloto acaba corriendo bajo la bandera equivocada. Por eso todos los países se comprueban antes de escribir una parrilla, y las grafías alternativas habituales de un país se traducen al código que el juego sí entiende.
 
-La valoración que aparece junto al nombre de un rival en **Perfil** y en el ranking mundial está en la misma escala que la tuya. Una etiqueta que conviene tener clara mientras lo lees: la esquina superior derecha muestra **REP** seguido de un número de cuatro dígitos, y ese número es tu Rating, no tus puntos de reputación. La etiqueta está mal puesta y se corregirá. Tus puntos de reputación son la cifra pequeña de **Mercado**, bajo **REPUTACIÓN**; consulta [Glosario](ES-Glossary).
+El rating que aparece junto al nombre de un rival en **Perfil** y en el ranking mundial está en la misma escala que el tuyo, el **RATING** de la esquina superior derecha. Los pilotos de la IA también necesitan las mismas licencias de piloto que tú, así que un equipo no puede llenar un asiento con cualquiera: consulta [Superlicencias](ES-Superlicenses).
 
 Si la app llega a mostrarte un código donde debería haber un nombre, se trata de un piloto que el mundo inventó para tapar un asiento vacío y cuyo nombre no llegó a construirse. Solo existen a partir de tu segunda temporada, cuando empiezan las retiradas, y por eso nadie ve esto en la primera. Merece la pena reportarlo: consulta [Reportar un fallo](ES-Reporting-A-Bug).
 
@@ -38,7 +38,7 @@ Hay dos cosas que recortan esa cifra. Una clase no puede sacar más coches que l
 
 La pantalla previa a la carrera te da la respuesta antes de salir: **Parrilla** y el número, en la misma línea que el nombre del circuito. Cada tarjeta de carrera en **Carreras** lo lleva también.
 
-**Ajustes** → **Rendimiento** → **Máximo de coches en pista** es cosa tuya, y es un ajuste sobre tu PC más que sobre las carreras: **Sin límite**, 32, 24, 20 o 16. *Las parrillas más grandes se recortan a este número. Las más pequeñas se dejan tal cual, y un fin de semana multiclase reparte el límite entre sus clases.* Surte efecto en el siguiente arranque: al cambiarlo, la nota se pone ámbar y lo avisa, y te dice que reinicies el juego si lo tienes abierto.
+**Ajustes** → **Rendimiento** → **Máximo de coches en pista** es cosa tuya, y es un ajuste sobre tu PC más que sobre las carreras: **Sin tope**, 32, 24, 20 o 16. *Las parrillas más grandes se recortan a este número. Las más pequeñas se dejan tal cual, y un fin de semana multiclase reparte el límite entre sus clases.* Surte efecto en el siguiente arranque: al cambiarlo, la nota se pone ámbar y lo avisa, y te dice que reinicies el juego si lo tienes abierto.
 
 Un fin de semana multiclase cuenta como una sola reunión, no como varios campeonatos apilados: el total es el de la reunión, repartido a partes iguales entre las clases presentes, y la clase que menos coches puede sacar limita la parte de todas. Con apenas un puñado de plazas por clase en una reunión de cuatro clases, no todos los habituales entran en todas las carreras. Eso es el endurance.
 
@@ -70,15 +70,15 @@ Las banderas azules dependen del coche. Los monoplazas ceden antes que los coche
 
 ## Combustible, neumáticos y paradas de la IA
 
-La IA vive bajo los mismos multiplicadores de desgaste y consumo que tú. **Ajustes** → **Configuración de carrera** contiene **Multiplicadores automáticos de carrera** —*Escala el desgaste de neumáticos y el consumo según la duración de cada carrera*—. Sube **Desgaste de neumáticos** y **Consumo de combustible** en las carreras cortas para que la estrategia siga significando algo, y devuelve tu ajuste global cuando acaba la carrera.
+La IA vive bajo los mismos multiplicadores de desgaste y consumo que tú. **Ajustes** → **Configuración de carrera** contiene **Multiplicadores automáticos** —*Escala el desgaste de neumáticos y el consumo según la duración de cada carrera*—. Sube **Desgaste de neumáticos** y **Consumo de combustible** en las carreras cortas para que la estrategia siga significando algo, y devuelve tu ajuste global cuando acaba la carrera.
 
 El repostaje solo está prohibido donde lo prohibía el reglamento real. El motivo es directo: prohibir el repostaje es una regla dura que ata también a la IA, y un rival que se queda sin gasolina simplemente se para en pista. En el resto de casos está permitido, lo que no obliga a nadie a parar: un sprint sin parada obligatoria sigue sin ver a nadie entrar en boxes. Si hay parada obligatoria, cuántos neumáticos hay que cambiar y cuál es el límite de velocidad en el pit lane salen de la serie y del formato de la ronda: una ronda de endurance añade siempre la parada y permite repostar; una de sprint quita la parada obligatoria. La pantalla previa a la carrera enumera lo que se aplica antes de salir; consulta [Clima y formato de carrera](ES-Weather-And-Race-Format).
 
-## Tus propios ficheros de Custom AI
+## Tus propios archivos de Custom AI Drivers
 
 Si ya tenías ficheros en `UserData\CustomAIDrivers`, la app no los destruye. La primera vez que toca una ranura aparta tu fichero y lo guarda; a partir de ahí solo sobrescribe los suyos. Una ranura que estaba vacía queda marcada como nuestra, así que un fichero escrito por nosotros no puede acabar haciéndose pasar por el tuyo original. Si la copia de seguridad no se puede hacer, no se escribe nada para esa clase: mejor una clase sin nuestra parrilla que tú sin tu fichero.
 
-**Restaurar originales** lo deshace. Está en el pie de la pantalla **Jugar**, junto al interruptor **Poca RAM (experimental)**. Pasa el ratón por encima y el aviso dice exactamente qué hace: *El mod de carrera escribe sus propias parrillas de IA en UserData\CustomAIDrivers y hace copia de cualquier fichero que ya tuvieras. Esto restaura tus originales y quita los ficheros del mod. Cierra AMS2 primero; el mod volverá a escribir sus parrillas la próxima vez que juegues.*
+**Restaurar originales** lo deshace. Está en el pie de la pantalla **Jugar**, junto al interruptor **Low RAM (experimental)**. Pasa el ratón por encima y el aviso dice exactamente qué hace: *El mod de carrera escribe sus propias parrillas de IA en UserData\CustomAIDrivers y hace copia de cualquier fichero que ya tuvieras. Esto restaura tus originales y quita los ficheros del mod. Cierra AMS2 primero; el mod volverá a escribir sus parrillas la próxima vez que juegues.*
 
 Hacen falta dos pulsaciones: el botón y luego **Confirmar restauración**. Automobilista 2 tiene que estar cerrado. Con el juego abierto sale *Cierra Automobilista 2 primero — sus ficheros están en uso mientras el juego corre* y no se toca nada; y si la app no puede saber si el juego está abierto, se niega igual en vez de adivinar. Cuando sale bien, informa de cuántos ficheros tuyos han vuelto y cuántos de los nuestros se han quitado.
 
@@ -99,7 +99,7 @@ Hay dos causas y necesitan arreglos distintos.
 
 La segunda es el motivo por el que circuitos de poca carga como Monza y Le Mans, y los óvalos, salían antes con un pelotón genérico: el coche cambia de carrocería, el juego busca la parrilla bajo ese otro nombre y, al no encontrar nada, tira de sus propios pilotos.
 
-El mod compara la parrilla real con la que escribió, en pista, en cada carrera. Necesita al menos cuatro coches que pueda juzgar —el tuyo y el coche de seguridad no cuentan— y solo se queja cuando menos de la mitad son nuestros, así que una parrilla corta o un genérico suelto no te van a asustar. Cuando sí se queja, anota cuál de las dos causas es, los nombres de los pilotos intrusos y el arreglo, en el registro de soporte. **Ajustes** → **Soporte** → **Registro de actividad** tiene el botón **Ver registro**, que abre la carpeta de registros.
+El mod compara la parrilla real con la que escribió, en pista, en cada carrera. Necesita al menos cuatro coches que pueda juzgar —el tuyo y el coche de seguridad no cuentan— y solo se queja cuando menos de la mitad son nuestros, así que una parrilla corta o un genérico suelto no te van a asustar. Cuando sí se queja, anota cuál de las dos causas es, los nombres de los pilotos intrusos y el arreglo, en el registro de soporte. **Ajustes** → **Soporte** → **Registro de actividad** tiene el botón **Ver log**, que abre la carpeta de registros.
 
 ## Si algo parece raro
 
@@ -111,7 +111,7 @@ El mod compara la parrilla real con la que escribió, en pista, en cada carrera.
 - **«Todos los rivales atacan igual»** - **Agresividad de la IA** está en **Alta** o **Máxima**. Por encima de **Media** el juego aplana el carácter de cada piloto.
 - **«Restaurar originales no funciona»** - Automobilista 2 tiene que estar completamente cerrado, y el botón pregunta dos veces. Si dice que el juego está abierto y tú crees que no, ciérralo desde Steam y vuelve a intentarlo.
 - **«Restauré mis ficheros y las parrillas del mod han vuelto»** - pulsar **Jugar** las vuelve a escribir. La restauración está funcionando como debe; lo que las quita de forma permanente es desinstalar.
-- **«Hay coches de IA parados en pista sin combustible»** - esto lo provocan dos cosas. Una prohibición de repostar ata también a la IA, y solo debería existir en series donde las reglas reales lo prohibían; en cualquier otra, repórtalo con la serie. Si no, comprueba **Fuel Usage** en las **Options** → **Gameplay** del propio Automobilista 2: un multiplicador alto que quedó de otra sesión vacía todos los depósitos, el tuyo incluido.
+- **«Hay coches de IA parados en pista sin combustible»** - esto lo provocan dos cosas. Una prohibición de repostar ata también a la IA, y solo debería existir en series donde las reglas reales lo prohibían; en cualquier otra, repórtalo con la serie. Si no, comprueba **Consumo de combustible** en las **Options** → **Gameplay** del propio Automobilista 2: un multiplicador alto que quedó de otra sesión vacía todos los depósitos, el tuyo incluido.
 - **«El pelotón entero para en la misma vuelta»** - no debería. El objetivo de combustible y el cambio a lluvia son de cada piloto. Reporta la clase.
 
 ## Ver también
@@ -132,7 +132,7 @@ El mod compara la parrilla real con la que escribió, en pista, en cada carrera.
 
 [English](Rivals-And-Grids) · **Español** · [Português](PT-Rivals-And-Grids) · [Italiano](IT-Rivals-And-Grids) · [Deutsch](DE-Rivals-And-Grids) · [Français](FR-Rivals-And-Grids) · [Русский](RU-Rivals-And-Grids) · [한국어](KO-Rivals-And-Grids)
 
-_Zero to Apex 0.6.5 - page reviewed 2026-09-02._
+_Zero to Apex 0.8.3 - page reviewed 2026-12-22._
 _Adaptacion automatica del original en ingles. Si ves algo raro, dilo en Discord._
 
 _This wiki is regenerated from the app itself; edits made here are overwritten._
